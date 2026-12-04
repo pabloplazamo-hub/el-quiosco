@@ -3,9 +3,11 @@
 Periódico digital de actualidad con cobertura amplia, páginas independientes por sección y análisis contextual.
 
 ## Criterio editorial
-No existe una cuota fija de noticias. La edición incorpora todas las noticias relevantes localizadas en los medios y agencias consultados durante las últimas 24 horas. La portada selecciona los asuntos principales; las páginas de sección reúnen toda la cobertura encontrada.
+La recopilación se hace de forma sistemática, medio por medio y sección por sección, en **El País, El Mundo, La Vanguardia y El Confidencial**. Se revisan la portada general y las portadas/páginas de inicio de todas las secciones editoriales disponibles en cada cabecera: España/política, tribunales, sociedad, sucesos, Comunitat Valenciana/local cuando exista, Internacional, Economía/Empresas, Cultura, Tecnología/Ciencia/Salud/Medio ambiente, Deportes y cualquier otra sección con contenido propio.
 
-Cuando varios medios informan del mismo acontecimiento, se publica un dossier común con resumen propio y enlaces separados a cada cobertura. No se repiten piezas idénticas. Las actualizaciones sustanciales se incorporan al dossier existente.
+Primero se inventarían las piezas visibles en los listados de cada sección, siguiendo paginación y enlaces de «más» cuando existan; después se clasifican en las secciones del Quiosco. No hay cuota ni máximo de noticias por medio, sección o edición. La portada del Quiosco es solo un índice: las páginas de sección deben contener todos los dossiers y artículos inventariados. Si una portada no es accesible o no se puede recorrer completa, se declara la limitación y no se presenta esa revisión como exhaustiva.
+
+Las piezas sobre un mismo acontecimiento, decisión o asunto concreto se agrupan en un dossier común dentro de la sección temática correspondiente. Cada cobertura conserva su titular literal, medio, sección original, autor, fecha/hora, enlace y fotografía original cuando pueda verificarse. Las piezas individuales no desaparecen por agruparse; las que no tengan equivalente en otros medios también se incluyen. Se evitan únicamente duplicados exactos y se justifican las exclusiones.
 
 ## Estructura
 - `index.html`: portada.
@@ -17,9 +19,9 @@ Cuando varios medios informan del mismo acontecimiento, se publica un dossier co
 - `.github/workflows/pages.yml`: despliegue de GitHub Pages al actualizar el repositorio.
 
 ## Preparación y publicación sin API de pago
-La edición diaria se prepara mediante la tarea programada de ChatGPT «El Quiosco de la mañana», configurada para las 8:30 (Europe/Madrid). La tarea se ha actualizado para intentar escribir directamente en este repositorio mediante la conexión autorizada de GitHub, sin usar `OPENAI_API_KEY` ni la API de OpenAI.
+La edición diaria se prepara mediante la tarea programada de ChatGPT «El Quiosco de la mañana», configurada para las 8:30 (Europe/Madrid). Sus instrucciones permanentes exigen revisar las portadas de sección de los cuatro periódicos, inventariar todas las piezas y agrupar por tema dentro de cada sección del Quiosco. La tarea intenta escribir directamente en este repositorio mediante la conexión autorizada de GitHub, sin usar `OPENAI_API_KEY` ni la API de OpenAI.
 
-La escritura de `data/edition.json` y del archivo diario de `data/archive/` activa el despliegue de GitHub Pages. La publicación desde esta conversación ya se ha probado correctamente; queda por comprobar que la tarea programada puede usar la conexión de GitHub en segundo plano en su siguiente ejecución. No es necesario crear una clave de API para esta vía.
+La escritura de `data/edition.json` y del archivo diario de `data/archive/` activa el despliegue de GitHub Pages. La tarea debe comprobar por separado que los archivos se han guardado y que Pages ha terminado el despliegue. No es necesario crear una clave de API para esta vía.
 
 ## Generación alternativa con API
 El script `scripts/build_edition.py` y el workflow manual `.github/workflows/editorial.yml` se conservan como alternativa. Su ejecución requiere una clave `OPENAI_API_KEY` y puede generar costes independientes de la suscripción de ChatGPT. No se ejecutan automáticamente. Si no se desea pagar la API, no hay que configurar ese secreto ni lanzar ese workflow.
