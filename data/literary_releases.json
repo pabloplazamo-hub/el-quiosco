@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-04",
+  "selection_window_months": 2,
+  "retention": "permanent",
+  "categories": [
+    {
+      "id": "narrativa",
+      "label": "Narrativa"
+    },
+    {
+      "id": "no-ficcion",
+      "label": "No ficción"
+    },
+    {
+      "id": "clasicos",
+      "label": "Clásicos"
+    }
+  ],
+  "books": []
+}
