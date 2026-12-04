@@ -1,232 +1,306 @@
 {
   "date": "2026-12-04",
-  "updated_at": "14:00",
-  "edition_label": "Edición actualizada · 4 de diciembre",
+  "updated_at": "14:53",
+  "edition_label": "Edición del viernes · 4 de diciembre de 2026",
   "stories": [
     {
       "section": "espana",
       "featured": true,
-      "title": "PP y Vox aceleran las conversaciones para formar el próximo Gobierno",
-      "summary": "Alberto Núñez Feijóo y Santiago Abascal han iniciado una negociación que ambas formaciones quieren mantener bajo discreción. El PP defiende la entrada de Vox en el Ejecutivo, mientras quedan por concretar el reparto de responsabilidades y el contenido del acuerdo. Las nuevas Cortes se constituirán el 23 de diciembre; después comenzará el procedimiento de investidura.",
-      "source": "EL PAÍS · EFE · Reuters",
-      "published_at": "4 dic 2026",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-      "type": "Política · Formación de Gobierno",
+      "title": "Comienza la negociación para el nuevo Gobierno (aunque Feijóo y Abascal no quieren que nadie sepa cómo va)",
+      "summary": "PP y Vox han abierto la negociación para formar un Gobierno de coalición y han acordado mantener en reserva la identidad de sus equipos y el contenido de las reuniones hasta cerrar un pacto. El PP quiere que el acuerdo incluya compromisos presupuestarios para toda la legislatura; Vox insiste en negociar primero el programa y deja para más adelante la decisión sobre su entrada en el Ejecutivo.",
+      "source": "EL PAÍS · La Vanguardia · EL MUNDO · El Confidencial",
+      "published_at": "4 dic 2026 · El Mundo publicó su información inicial el 3 dic, 23:22",
+      "url": "https://elpais.com/expres/2026-12-04/comienza-la-negociacion-para-el-nuevo-gobierno-aunque-feijoo-y-abascal-no-quieren-que-nadie-sepa-como-va.html",
+      "type": "Política · Negociación de Gobierno",
+      "image": "https://imagenes.elpais.com/resizer/v2/CBPCF5CXWJHDPLQZA6EZPKZHLM.jpg?auth=0dfa3ca62d7fc506a334985cf881bb1cf1e2fd473681c20e6c5bf706913a9785&height=311&smart=true&width=414",
+      "image_alt": "Fotografía principal de EL PAÍS para la información sobre el inicio de las negociaciones entre PP y Vox",
+      "image_credit": "Claudio Álvarez / EL PAÍS",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Reacciones tras las elecciones generales 29N, en directo",
+          "title": "Comienza la negociación para el nuevo Gobierno (aunque Feijóo y Abascal no quieren que nadie sepa cómo va)",
+          "published_at": "4 dic 2026 · 06:55",
+          "url": "https://elpais.com/expres/2026-12-04/comienza-la-negociacion-para-el-nuevo-gobierno-aunque-feijoo-y-abascal-no-quieren-que-nadie-sepa-como-va.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "PP y Vox negocian un acuerdo para aprobar todos los presupuestos de la legislatura",
+          "published_at": "4 dic 2026 · 11:03",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html"
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+          "published_at": "3 dic 2026 · 23:22",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html"
+        },
+        {
+          "source": "El Confidencial",
+          "title": "El movimiento de Vox que hizo posible un gobierno conjunto",
           "published_at": "4 dic 2026",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/reacciones-tras-las-elecciones-generales-29n-en-directo.html"
-        },
-        {
-          "source": "Reuters",
-          "title": "What happens now after Spain's general election?",
-          "published_at": "29 nov 2026",
-          "url": "https://www.reuters.com/world/europe/what-happens-now-after-spains-general-election-2026-11-29/"
-        },
-        {
-          "source": "EFE · Infobae",
-          "title": "Temas del día de EFE España del viernes 4 de diciembre",
-          "published_at": "3 dic 2026",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"
+          "url": "https://www.elconfidencial.com/espana/2026-12-04/movimiento-vox-posible-gobierno-conjunto_4478264/"
         }
       ]
     },
     {
       "section": "espana",
       "featured": true,
-      "title": "El PSOE elige a Francina Armengol para presidir la gestora que pilotará el partido",
-      "summary": "La comisión que dirigirá el PSOE hasta la celebración de un Congreso Federal estará formada por 22 integrantes: 12 mujeres y 10 hombres. Rebeca Torró ejercerá como coordinadora. La propuesta debe ser ratificada por el Comité Federal, mientras la formación aborda la sucesión de Pedro Sánchez tras su dimisión.",
-      "source": "EL PAÍS · EFE",
-      "published_at": "4 dic 2026",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+      "title": "El PSOE diseña una gestora con unanimidad de los líderes territoriales para pilotar la transición",
+      "summary": "La dirección interina propuesta para conducir el PSOE hasta el próximo congreso extraordinario tendrá 22 integrantes: 12 mujeres y 10 hombres. Francina Armengol será la presidenta y la valenciana Rebeca Torró ejercerá como coordinadora. La composición, acordada con representación de todas las federaciones, debe ser ratificada por el Comité Federal.",
+      "source": "La Vanguardia · EL PAÍS",
+      "published_at": "4 dic 2026 · La Vanguardia, 11:54; actualización 12:46",
+      "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
       "type": "Partidos · PSOE",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/03/6b11744dd6b91.r_d.3513-2285.jpeg",
+      "image_alt": "Francina Armengol junto a un retrato expuesto en una sala",
+      "image_credit": "Dani Duch / La Vanguardia",
       "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El PSOE diseña una gestora con unanimidad de los líderes territoriales para pilotar la transición",
+          "published_at": "4 dic 2026 · 11:54",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html"
+        },
         {
           "source": "EL PAÍS",
           "title": "El PSOE elige a 12 mujeres y 10 hombres para la gestora que dirigirá el partido",
           "published_at": "4 dic 2026",
-          "url": "https://elpais.com/?20260411%2F412321.shtml=true"
-        },
-        {
-          "source": "EFE · Infobae",
-          "title": "Temas del día de EFE España del viernes 4 de diciembre",
-          "published_at": "3 dic 2026",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"
+          "url": "https://elpais.com/?45142690.shtml=true"
         }
       ]
     },
     {
       "section": "espana",
-      "title": "El Supremo rechaza la querella de Vox contra Pedro Sánchez y Félix Bolaños",
-      "summary": "El Tribunal Supremo ha inadmitido la querella presentada por Vox contra el presidente del Gobierno en funciones y el ministro por el informe de la UCO relacionado con el caso Leire Díez. La decisión se conoce en plena discusión sobre el alcance judicial de las diligencias y la eventual responsabilidad de los cargos mencionados.",
+      "title": "El PP llevará a la Junta Electoral “anomalías” en el proceso electoral en Melilla",
+      "summary": "El PP anuncia que presentará ante la Junta Electoral un escrito sobre presuntas anomalías en las elecciones del 29-N en Melilla y no descarta acciones legales, aunque todavía no ha detallado los hechos. El resultado dio al PSOE el diputado y los dos senadores de la ciudad autónoma; los populares cuestionan el proceso, pero las supuestas irregularidades no están acreditadas.",
+      "source": "EL PAÍS · La Vanguardia",
+      "published_at": "4 dic 2026 · EL PAÍS, 12:14; La Vanguardia, 13:56",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-pp-llevara-a-la-junta-electoral-anomalias-en-el-proceso-electoral-en-melilla.html",
+      "type": "Política · Elecciones generales",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/08/03/6a707333852e4.jpeg",
+      "image_alt": "Juan José Imbroda, presidente de Melilla",
+      "image_credit": "Giner / EFE · La Vanguardia",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El PP llevará a la Junta Electoral “anomalías” en el proceso electoral en Melilla",
+          "published_at": "4 dic 2026 · 12:14",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-pp-llevara-a-la-junta-electoral-anomalias-en-el-proceso-electoral-en-melilla.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "El PP llevará a la Junta Electoral “anomalías” en Melilla durante las elecciones del 29-N",
+          "published_at": "4 dic 2026 · 13:56",
+          "url": "https://www.lavanguardia.com/politica/20261204/11701010/pp-llevara-junta-electoral-anomalias-melilla-elecciones-29-n.html"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "title": "El nuevo fiscal general decidirá si pide imputar a Sánchez tras las declaraciones de los miembros de las cloacas",
+      "summary": "El Confidencial aborda el recorrido que puede tener la petición de la UCO y el papel que tendrá el próximo fiscal general tras las declaraciones previstas en la investigación. EL PAÍS, en un pódcast publicado hoy, explica el contenido del informe policial y las consecuencias procesales que puede tener el aforamiento del presidente en funciones.",
+      "source": "El Confidencial · EL PAÍS",
+      "published_at": "4 dic 2026",
+      "url": "https://www.elconfidencial.com/espana/2026-12-04/nuevo-fiscal-general-decidira-imputar-sanchez-declaracion-cloacas_4478324/",
+      "type": "Justicia · Investigación sobre el entorno del PSOE",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "El nuevo fiscal general decidirá si pide imputar a Sánchez tras las declaraciones de los miembros de las cloacas",
+          "published_at": "4 dic 2026",
+          "url": "https://www.elconfidencial.com/espana/2026-12-04/nuevo-fiscal-general-decidira-imputar-sanchez-declaracion-cloacas_4478324/"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Qué hay detrás de la petición de la UCO contra Pedro Sánchez",
+          "published_at": "4 dic 2026 · 05:45",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-04/que-hay-detras-de-la-peticion-de-la-uco-contra-pedro-sanchez.html"
+        }
+      ]
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
+      "summary": "París y Londres han rechazado como falsa una supuesta transcripción de una conversación entre Emmanuel Macron y el primer ministro británico, Andy Burnham, difundida desde Rusia. La cobertura de La Vanguardia explica cómo Moscú utiliza el episodio para sostener que no puede negociar con los gobiernos europeos; EL PAÍS recoge la respuesta de ambos países y el contexto de la tensión por Ucrania.",
+      "source": "EL PAÍS · La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
+      "type": "Internacional · Rusia · Ucrania",
+      "image": "https://www.lavanguardia.com/files/image_150_155/files/fp/uploads/2026/12/04/6b1292732b13c.r_d.2070-1248.jpeg",
+      "image_alt": "Un dirigente europeo ante la prensa, fotografía publicada por La Vanguardia",
+      "image_credit": "La Vanguardia",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
+          "published_at": "4 dic 2026",
+          "url": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Rusia usa la “falsa” conversación de Macron y Burnham para justificar que no se puede negociar con los europeos",
+          "published_at": "4 dic 2026",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700789/rusia-utiliza-la-falsa-conversacion-de-macron-y-burnham-para-justificar-que-no-se-puede-negociar-con-los-europeos.html"
+        }
+      ]
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
+      "summary": "Edmundo González ha regresado a Venezuela después de más de dos años de exilio en España. La Vanguardia relata la recepción de la oposición, encabezada por María Corina Machado, y EL MUNDO reconstruye el viaje del dirigente en un avión en el que los pasajeros lo reconocieron y lo recibieron con aplausos.",
+      "source": "La Vanguardia · EL MUNDO",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html",
+      "type": "Venezuela · Oposición",
+      "image": "https://www.lavanguardia.com/files/image_449_464/files/fp/uploads/2026/12/04/6b125c64d24ba.r_d.2788-1882.jpeg",
+      "image_alt": "Edmundo González y María Corina Machado rodeados de simpatizantes a su llegada a Venezuela",
+      "image_credit": "Leonardo Fernández Viloria / Reuters",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
+          "published_at": "4 dic 2026",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html"
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: “¡Allá va nuestro presidente, bienvenido a casa!”",
+          "published_at": "4 dic 2026 · 01:44",
+          "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html"
+        }
+      ]
+    },
+    {
+      "section": "economia",
+      "featured": true,
+      "title": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
+      "summary": "La organización calcula que el gasto público neto español superará la senda pactada con la UE en 2026 y 2027, pese a que mantiene en el 2,6% su previsión de crecimiento para este año. También eleva al 3,8% la estimación de inflación. La OCDE atribuye la mejora del déficit sobre todo al crecimiento de los ingresos y a la retirada de ayudas, no a una contención adicional del gasto.",
       "source": "EL PAÍS",
-      "published_at": "4 dic 2026",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-      "type": "Justicia"
-    },
-    {
-      "section": "espana",
-      "title": "Felipe VI reclama una respuesta europea común ante la presión sobre las fronteras de Ceuta",
-      "summary": "El rey ha pedido a los países europeos reforzar la protección de las fronteras exteriores de la Unión y ha calificado los acontecimientos registrados en Ceuta durante el verano como un ataque grave a las fronteras españolas y europeas. Sus declaraciones se produjeron en una intervención ante el Comité Europeo de las Regiones en Bruselas.",
-      "source": "The Local",
-      "published_at": "4 dic 2026",
-      "url": "https://www.thelocal.es/20261204/today-in-spain-a-roundup-of-the-latest-news-on-friday-105",
-      "type": "Instituciones · Política exterior"
-    },
-    {
-      "section": "valencia",
-      "featured": true,
-      "title": "La ocupación hotelera en la Comunitat Valenciana roza el 80% para el puente de diciembre",
-      "summary": "Los establecimientos tienen reservado el 78,7% de sus plazas entre el 4 y el 8 de diciembre, según los datos de BigDataHOSBEC difundidos por la patronal. València alcanza el 83,9% y Benidorm el 82,4%. Las cifras corresponden a reservas confirmadas y pueden aumentar con las contrataciones de última hora.",
-      "source": "Valencia Plaza · Europa Press",
-      "published_at": "4 dic 2026 · 12:47",
-      "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-ocupacion-hotelera-en-la-comunitat-valenciana-roza-el-80-en-el-puente-de-la-constitucion",
-      "type": "Turismo · Economía valenciana"
-    },
-    {
-      "section": "valencia",
-      "featured": true,
-      "title": "El Consell busca activar antes de fin de año el plan de promoción citrícola anunciado en enero",
-      "summary": "La Conselleria de Agricultura asegura que prepara el programa de promoción, todavía pendiente cuando ya ha comenzado el periodo de mayor producción y consumo de cítricos. El sector reclama que se ponga en marcha antes de que termine el año para aprovechar la campaña navideña y aliviar la situación de los productores.",
-      "source": "Valencia Plaza",
-      "published_at": "4 dic 2026 · actualizado 08:55",
-      "url": "https://valenciaplaza.com/valenciaplaza/empresas1/el-consell-busca-activar-in-extremis-el-plan-de-promocion-citricola-que-prometio-en-enero",
-      "type": "Agricultura · Política económica"
-    },
-    {
-      "section": "valencia",
-      "featured": true,
-      "title": "La Feria del Automóvil de València reúne 52 marcas y más de 4.000 vehículos",
-      "summary": "La vigésima octava edición abre con más de 50.000 metros cuadrados de exposición y una oferta que incorpora fabricantes tradicionales y nuevas marcas internacionales. La electrificación y la presencia creciente de vehículos eléctricos marcan una cita que se prolongará durante el fin de semana en Feria Valencia.",
-      "source": "Valencia Plaza",
-      "published_at": "4 dic 2026",
-      "url": "https://valenciaplaza.com/valenciaplaza/plazamotor/el-auge-del-coche-electrico-y-una-oferta-record-de-4000-vehiculos-y-52-marcas-protagonistas-este-fin-de-semana-de-la-feria-del-automovil-de-valencia",
-      "type": "Empresas · Automoción"
-    },
-    {
-      "section": "valencia",
-      "title": "El APLEC de Arroz de València llevará a la Albufera la actividad arrocera y sus tradiciones",
-      "summary": "La quinta edición del encuentro se celebrará los días 13 y 14 de diciembre con actividades para mostrar la relación entre el cultivo del arroz, la pesca, la agricultura y la biodiversidad del parque natural. El proyecto está impulsado por la D.O. Arròs de València junto a Turisme Comunitat Valenciana.",
-      "source": "Valencia Plaza",
-      "published_at": "4 dic 2026 · actualizado 11:32",
-      "url": "https://valenciaplaza.com/guiahedonista/comer3/aplec-2026-arroz-de-valencia-se-adentra-en-la-albufera-en-invierno-para-descubrir-su-otra-vida",
-      "type": "Territorio · Cultura · Gastronomía"
-    },
-    {
-      "section": "economia",
-      "featured": true,
-      "title": "La vivienda sube un 11,9% interanual en el tercer trimestre y la Comunitat supera la media",
-      "summary": "El Índice de Precios de Vivienda del INE registra un avance interanual del 11,9% y un aumento trimestral del 2,7%. La vivienda usada se encarece un 12,1% y la nueva un 10,4%. La información publicada por el INE sitúa a la Comunitat Valenciana entre las autonomías con incrementos superiores a la media nacional.",
-      "source": "INE · EL PAÍS",
-      "published_at": "4 dic 2026",
-      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
-      "type": "Vivienda · Indicadores",
-      "coverage": [
-        {
-          "source": "Instituto Nacional de Estadística",
-          "title": "Índice de Precios de Vivienda. Tercer trimestre de 2026",
-          "published_at": "4 dic 2026",
-          "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm"
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
-          "published_at": "4 dic 2026",
-          "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html"
-        }
-      ]
-    },
-    {
-      "section": "economia",
-      "featured": true,
-      "title": "La OCDE advierte de que España rebasará la senda de gasto pactada con Bruselas en 2026 y 2027",
-      "summary": "La organización prevé que el gasto público neto supere los compromisos fiscales europeos por la falta de medidas suficientes de contención. Mantiene el crecimiento español de 2026 en el 2,6% y eleva la previsión de inflación al 3,8%. La Comisión Europea y la Airef también han advertido de desviaciones en la trayectoria fiscal.",
-      "source": "EL PAÍS · OCDE",
-      "published_at": "4 dic 2026",
+      "published_at": "4 dic 2026 · 11:26",
       "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
-      "type": "Economía · Finanzas públicas"
+      "type": "Economía · Finanzas públicas",
+      "image": "https://imagenes.elpais.com/resizer/v2/K2CZWOHSNJIN3NV7X5ARFOS32A.jpg?auth=5ca9507d44e16b37f76f60ff5f4124963877320cf504fa609ff737b424f983d1&width=414",
+      "image_alt": "Operarios asfaltan una calle de Madrid",
+      "image_credit": "Eduardo Parra / Europa Press"
+    },
+    {
+      "section": "economia",
+      "title": "Los hoteles estiman un nuevo año al alza por el crecimiento del 26% de las reservas para el 2027",
+      "summary": "La patronal hotelera y PwC prevén que el impulso turístico se prolongue durante la primavera de 2027. Las reservas anticipadas realizadas a través de canales directos aumentan un 26% en ingresos respecto al mismo periodo del año anterior, aunque el sector advierte de que la inflación y los costes energéticos pueden moderar las perspectivas.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 13:28; actualización 14:21",
+      "url": "https://www.lavanguardia.com/economia/20261204/11700955/hoteles-estiman-nuevo-ano-alza-crecimiento-26-reservas-2027.html",
+      "type": "Turismo · Empresas",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/11/12/69145056525ce.jpeg",
+      "image_alt": "Jorge Marichal, presidente de la Confederación Española de Hoteles y Alojamientos Turísticos",
+      "image_credit": "Europa Press / La Vanguardia"
+    },
+    {
+      "section": "economia",
+      "title": "Las ejecuciones hipotecarias por impago de la vivienda crecieron un 16% en el trimestre marcado por las protestas",
+      "summary": "Las ejecuciones hipotecarias sobre vivienda habitual alcanzaron las 2.386 en el tercer trimestre, un 16% más que un año antes y la cifra más alta para ese periodo desde 2016. La información advierte de que no todos los procedimientos terminan en desahucio y relaciona el dato con el debate sobre la vivienda y la protección de los hogares.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 09:48; actualización 10:38",
+      "url": "https://www.lavanguardia.com/economia/20261204/11700691/ejecuciones-hipotecarias-impago-vivienda-crecieron-16-trimestre-marcado-protestas.html",
+      "type": "Vivienda · Indicadores",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/09/30/6abce6a886766.jpeg",
+      "image_alt": "Una persona sin hogar en una calle de Barcelona",
+      "image_credit": "La Vanguardia"
     },
     {
       "section": "internacional",
-      "featured": true,
-      "title": "Unos 40 países coordinan en París medidas contra la flota fantasma rusa",
-      "summary": "Francia y Reino Unido copresiden una reunión destinada a mejorar la coordinación frente a los petroleros que Rusia utiliza para sortear las sanciones. Los aliados estudian compartir información, armonizar inspecciones y reforzar las medidas contra los servicios que facilitan el transporte de crudo. Persisten diferencias sobre el riesgo de escalada y los límites jurídicos de las operaciones marítimas.",
-      "source": "Le Monde · Reuters",
-      "published_at": "4 dic 2026",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/04/war-in-ukraine-allies-want-to-unite-with-kyiv-to-choke-off-russian-maritime-routes_6795043_4.html",
-      "type": "Guerra de Ucrania · Geopolítica",
-      "coverage": [
-        {
-          "source": "Le Monde",
-          "title": "War in Ukraine: Allies want to unite with Kyiv to choke off Russian maritime routes",
-          "published_at": "4 dic 2026 · 12:15",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/04/war-in-ukraine-allies-want-to-unite-with-kyiv-to-choke-off-russian-maritime-routes_6795043_4.html"
-        },
-        {
-          "source": "Reuters · Yahoo News",
-          "title": "Allies to discuss targeting fuel supplies to Russia, France says",
-          "published_at": "4 dic 2026 · 10:56 UTC",
-          "url": "https://malaysia.news.yahoo.com/allies-discuss-targeting-fuel-supplies-083544760.html"
-        }
-      ]
+      "title": "Los países desbloquean el presupuesto del IPCC para sacar de la parálisis al panel científico que radiografía el calentamiento",
+      "summary": "Los cerca de 200 países que participan en el organismo climático de la ONU han desbloqueado el presupuesto de 2027 y permiten que continúe el trabajo científico. Sin embargo, siguen sin acordar el calendario del séptimo gran informe, cuya fecha de publicación se volverá a discutir en marzo en Singapur.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 06:57; actualización 07:24",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-04/los-paises-desbloquean-el-presupuesto-del-ipcc-para-sacar-de-la-paralisis-al-panel-cientifico-que-radiografia-el-calentamiento.html",
+      "type": "Clima · Ciencia · Naciones Unidas",
+      "image": "https://imagenes.elpais.com/resizer/v2/3ZQX3OPT75L2TDSRRMHRMWVB5E.jpg?auth=5bebd0f3846bcaacbf9c515916a3e9f048d14d23064f83eb1df532c00a6ac16b&height=311&smart=true&width=414",
+      "image_alt": "Plenario de cierre de la COP31 en Antalya, Turquía",
+      "image_credit": "Khalil Hamra / AP"
     },
     {
-      "section": "internacional",
+      "section": "valencia",
       "featured": true,
-      "title": "Rusia convoca a los embajadores británico y francés por una conversación falsa atribuida a Macron",
-      "summary": "Moscú ha citado a los representantes diplomáticos después de que medios rusos difundieran una supuesta transcripción de una conversación entre Emmanuel Macron y el primer ministro británico, Andy Burnham. París y Londres niegan su autenticidad. Associated Press señala que el texto procede de un blog poco conocido y presenta indicios de falsificación; el episodio se produce en medio de las disputas sobre la participación europea en las conversaciones sobre Ucrania.",
-      "source": "Associated Press",
-      "published_at": "4 dic 2026",
-      "url": "https://apnews.com/article/c606fcae1792b753814ccee4c27555ee",
-      "type": "Desinformación · Relaciones internacionales"
+      "title": "Compromís tantea ya al BNG para formar grupo parlamentario en el Congreso de los Diputados",
+      "summary": "La coalición valenciana ha iniciado contactos informales con el BNG para intentar constituir un grupo propio en el Congreso. También mantiene abierta la posibilidad de un acuerdo con Adelante Andalucía. La decisión dependerá, entre otros factores, del recuento del voto exterior, que podría alterar la representación de los nacionalistas gallegos.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 05:30",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11700099/compromis-tantea-bng-formar-grupo-parlamentario-congreso-diputados.html",
+      "type": "Comunitat Valenciana · Política",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/07/22/687f8831a2542.jpeg",
+      "image_alt": "La diputada de Compromís en el Congreso, Águeda Micó",
+      "image_credit": "Jesús Hellín / Europa Press"
+    },
+    {
+      "section": "valencia",
+      "title": "Bielsa defiende junto a los alcaldes del PSPV que el congreso sea tras las elecciones ante el silencio de Morant",
+      "summary": "La ejecutiva provincial del PSPV en Valencia, encabezada por Carlos Fernández Bielsa, defiende aplazar el congreso extraordinario del partido hasta después de las elecciones municipales y autonómicas de mayo. La dirección provincial considera prioritario concentrar los esfuerzos en la preparación electoral, mientras la dirección autonómica de Diana Morant evita fijar públicamente una posición.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 10:19",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11700721/bielsa-defiende-alcaldes-pspv-congreso-sea-elecciones-silencio-morant.html",
+      "type": "Comunitat Valenciana · PSPV",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/04/6b12839653e93.r_d.1017-941-5859.jpeg",
+      "image_alt": "Reunión de la dirección provincial del PSPV de Valencia",
+      "image_credit": "PSPV"
+    },
+    {
+      "section": "valencia",
+      "title": "Castellón lidera el nivel de renta por valenciano y Alicante, la tasa de riesgo de pobreza",
+      "summary": "El desglose provincial de la Encuesta de Condiciones de Vida del INE sitúa la renta media por hogar de la Comunitat Valenciana en 34.682 euros en 2025, casi un 5% más que el año anterior. Alicante registra la mayor tasa AROPE, con un 30,8%, frente al 23,3% de Castellón y el 23,8% de Valencia.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 05:55",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11699933/castellon-lidera-nivel-renta-valenciano-alicante-tasa-riesgo-pobreza.html",
+      "type": "Comunitat Valenciana · Sociedad · Economía",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/02/03/6981d352996d8.r_d.796-549.jpeg",
+      "image_alt": "Una persona sin hogar en las calles del centro de València",
+      "image_credit": "Compromís x València"
+    },
+    {
+      "section": "valencia",
+      "title": "Precaución y cautela con el buque 'Med Emre' en el puerto de Cartagena ante la extracción de las 7.000 toneladas de gasóleo",
+      "summary": "El petrolero siniestrado cerca de Eivissa ha llegado al fondeadero de Cartagena y ha comenzado la maniobra para entrar y quedar amarrado en Escombreras, donde se inspeccionará el casco antes de extraer la carga. El operativo reúne a más de 150 profesionales y una quincena de embarcaciones; las autoridades aseguran que hasta el momento no se ha producido ningún vertido.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 08:17; actualización 11:53",
+      "url": "https://www.lavanguardia.com/vida/20261204/11700648/comienza-operacion-entrada-amarre-buque-med-emre-puerto-cartagena.html",
+      "type": "Medio ambiente · Emergencias marítimas",
+      "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b126f2d01c40.r_d.1879-902.jpeg",
+      "image_alt": "El petrolero Med Emre y los buques de apoyo frente a Cartagena",
+      "image_credit": "Marcial Guillén / EFE"
+    },
+    {
+      "section": "valencia",
+      "title": "Aglomeraciones y largas colas en El Prat por la huelga de vigilantes de seguridad",
+      "summary": "El paro convocado por CSIF en los controles de acceso del aeropuerto de Barcelona ha provocado largas colas durante la mañana. La huelga afecta a unos 600 trabajadores y está prevista hasta el 7 de enero; los servicios mínimos se han fijado en el 90%. La operativa de vuelos no se había visto alterada de forma significativa a primera hora.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 09:48; actualización 13:21",
+      "url": "https://www.lavanguardia.com/economia/20261204/11700699/aglomeraciones-largas-colas-prat-huelga-vigilantes-seguridad.html",
+      "type": "Catalunya · Trabajo · Transporte",
+      "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b127954ccff5.r_d.815-501.jpeg",
+      "image_alt": "Pasajeros acumulados ante los controles de seguridad del aeropuerto de El Prat",
+      "image_credit": "La Vanguardia"
     },
     {
       "section": "cultura",
       "featured": true,
-      "title": "Granada será Capital Europea de la Cultura en 2031",
-      "summary": "La ciudad andaluza ha sido seleccionada por el comité internacional de expertos entre las cuatro finalistas españolas y compartirá el año de capitalidad con Victoria, en Malta. La candidatura, titulada 'Una llave para Europa', deberá convertir la designación en un programa cultural con dimensión europea y efectos duraderos para la ciudad y su entorno.",
-      "source": "Ministerio de Cultura · EFE · EL PAÍS",
-      "published_at": "3 dic 2026",
-      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/Paginas/2026/031226-granada-capital-europea-cultura.aspx",
-      "type": "Cultura · Política cultural",
-      "coverage": [
-        {
-          "source": "Ministerio de Cultura",
-          "title": "Granada será Capital Europea de la Cultura en 2031",
-          "published_at": "3 dic 2026",
-          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/Paginas/2026/031226-granada-capital-europea-cultura.aspx"
-        },
-        {
-          "source": "EFE",
-          "title": "Granada, elegida Capital Europea de la Cultura en el año 2031",
-          "published_at": "3 dic 2026",
-          "url": "https://efe.com/cultura/2026-12-03/granada-capital-europea-cultura-2031/"
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "Granada, elegida Capital Europea de la Cultura 2031",
-          "published_at": "3 dic 2026",
-          "url": "https://elpais.com/cultura/2026-12-03/granada-sera-capital-europea-de-la-cultura-2031.html"
-        }
-      ]
-    },
-    {
-      "section": "cultura",
-      "title": "El Centre del Carme analiza la influencia de José Segrelles en el cine fantástico",
-      "summary": "El Centre del Carme celebra este viernes una charla sobre la huella del ilustrador valenciano en el cine fantástico. Participan cineastas valencianos, un compositor de bandas sonoras y responsables del ámbito cultural. La actividad forma parte del programa paralelo a la exposición dedicada a Segrelles, que puede visitarse hasta enero de 2027.",
-      "source": "Consorci de Museus de la Comunitat Valenciana",
-      "published_at": "4 dic 2026 · 18:30",
-      "url": "https://www.consorcimuseus.gva.es/centro-del-carmen/actividades/charla-jose-segrelles-y-el-cine-fantastico/?lang=es",
-      "type": "Arte · Cine · Agenda cultural"
+      "title": "Estos son los mejores 26 autores jóvenes de la literatura en español",
+      "summary": "La Feria Internacional del Libro de Guadalajara ha seleccionado a 26 escritores en español menores de 41 años. La lista reúne a 16 mujeres y 10 hombres de distintos países, con tres representantes españoles, y busca identificar algunas de las voces con mayor proyección de la literatura en castellano.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 06:00; actualización 06:25",
+      "url": "https://www.lavanguardia.com/cultura/20261204/11700157/26-autores-jovenes-literatura-espanol-lista-fil-guadalajara.html",
+      "type": "Cultura · Literatura",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/03/6b11905196385.r_d.2000-1333-3000.jpeg",
+      "image_alt": "Los escritores seleccionados por la Feria Internacional del Libro de Guadalajara",
+      "image_credit": "Ignacio Rodríguez / La Vanguardia"
     }
   ],
-  "analysis": "EL NUEVO CICLO POLÍTICO: PACTO DE GOBIERNO Y REORDENACIÓN DEL PSOE\nLas conversaciones entre PP y Vox y la reorganización interna del PSOE concentran la agenda política tras las elecciones del 29 de noviembre. La negociación entre las dos formaciones que pueden sumar mayoría deberá resolver el reparto de poder y las condiciones programáticas. En paralelo, la gestora socialista abre una etapa transitoria cuya duración dependerá del calendario del próximo Congreso Federal. El rechazo de la querella de Vox por el Supremo es una decisión procesal concreta y no debe confundirse con el resto de diligencias del caso Leire.\n\nLA COMUNITAT ENTRE EL TURISMO, EL CAMPO Y LA INDUSTRIA\nLa ocupación hotelera prevista para el puente ofrece una fotografía de la demanda turística de diciembre, aunque se trata de reservas confirmadas y no de ocupación final. En el campo, el retraso del plan citrícola vuelve a enfrentar los tiempos administrativos con la ventana comercial de la campaña. La Feria del Automóvil muestra el peso creciente de la electrificación y la diversificación de fabricantes; el APLEC pone el foco en la Albufera como territorio productivo, natural y cultural.\n\nVIVIENDA Y REGLAS FISCALES\nEl dato del INE confirma que los precios de compraventa mantienen crecimientos de dos dígitos y que la Comunitat Valenciana supera la media nacional. La advertencia de la OCDE añade presión sobre el próximo Ejecutivo: el crecimiento económico convive con una trayectoria de gasto que, según la organización, se desviará de los compromisos europeos durante dos ejercicios. Son problemas distintos, pero ambos condicionan el margen de actuación presupuestaria y social.\n\nUCRANIA: PRESIÓN MARÍTIMA Y GUERRA DE INFORMACIÓN\nLa reunión de París busca cerrar brechas en la aplicación de sanciones a la flota fantasma rusa. La eficacia de las medidas dependerá de la coordinación jurídica, la inteligencia compartida y la disposición de los países a asumir riesgos marítimos. Al mismo tiempo, la difusión de una transcripción falsa atribuida a dirigentes europeos ilustra cómo la desinformación se integra en la disputa diplomática sobre las negociaciones de paz.\n\nCULTURA: UNA CAPITALIDAD Y UN LEGADO VALENCIANO\nLa designación de Granada para 2031 abre una etapa de planificación que deberá traducir el reconocimiento en actividad cultural sostenida. En València, el programa del Centre del Carme aborda la influencia de José Segrelles más allá de la ilustración, conectándola con el cine fantástico y la creación contemporánea.",
+  "analysis": "PP Y VOX ABREN LA NEGOCIACIÓN MIENTRAS EL PSOE ORGANIZA LA TRANSICIÓN\nLas conversaciones para formar Gobierno avanzan con discreción y con los Presupuestos como uno de los ejes del pacto. En paralelo, el PSOE ha acordado una gestora de 22 miembros con representación territorial. La disputa sobre las presuntas anomalías electorales en Melilla añade un frente postelectoral que, por ahora, se mueve en el terreno de las denuncias políticas y no de irregularidades acreditadas.\n\nVENEZUELA Y RUSIA, DOS FOCOS DE TENSIÓN INTERNACIONAL\nEl regreso de Edmundo González pone el foco en la nueva etapa política venezolana. En Europa, París y Londres niegan la autenticidad de una supuesta conversación difundida desde Rusia, mientras Moscú utiliza el episodio en su discurso sobre las negociaciones relativas a Ucrania.\n\nLA AGENDA VALENCIANA: REPRESENTACIÓN, PARTIDO Y CONDICIONES DE VIDA\nCompromís busca aliados para constituir grupo propio en el Congreso y el PSPV provincial debate el calendario de su sucesión. Los datos de renta y pobreza muestran diferencias entre Alicante, Castellón y Valencia. En paralelo, el operativo del Med Emre y la huelga de El Prat concentran la atención sobre transporte, actividad económica y riesgos ambientales.\n\nECONOMÍA, VIVIENDA Y CULTURA\nLa OCDE alerta de desviaciones en la senda fiscal española; La Vanguardia recoge el aumento de las ejecuciones hipotecarias y las perspectivas favorables del sector hotelero para 2027. En cultura, la selección de 26 autores jóvenes por la FIL de Guadalajara ofrece una fotografía de nuevas voces de la literatura en español.",
   "archive": [
     {
       "date": "4 diciembre 2026",
-      "title": "Edición actualizada · 14 dossiers",
+      "title": "Edición actualizada · 16 dossiers",
       "url": "./data/archive/2026-12-04.json"
     }
   ]
