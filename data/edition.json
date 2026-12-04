@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "20:25",
+  "updated_at": "20:31",
   "edition_label": "Edición completa · viernes 4 de diciembre · DOGV incorporado",
   "stories": [
     {
@@ -1993,13 +1993,38 @@
       "image": "",
       "image_alt": "",
       "image_credit": ""
+    },
+    {
+      "section": "dogv",
+      "importance": "relevante",
+      "featured": true,
+      "subsection": "Municipios · Calendario laboral",
+      "title": "El DOGV publica los festivos locales de los municipios valencianos para 2027",
+      "summary": "El Diari Oficial publica la resolución sobre las fiestas locales del próximo año. En Elche serán festivos el 5 de abril, San Vicente Ferrer y segundo lunes de mona, y el 29 de diciembre, la Venida de la Virgen; ambos serán retribuidos y no recuperables. Santa Pola tendrá como fiestas locales el 16 de julio y el 8 de septiembre, mientras que en Crevillent serán el 25 de marzo y el 4 de octubre. La información disponible confirma estos municipios, pero no se ha recuperado el anexo oficial completo para reproducir el calendario de todos los ayuntamientos.",
+      "source": "DOGV · Resolución sobre fiestas locales 2027",
+      "author": "Dirección Territorial competente en materia de trabajo",
+      "published_at": "4 dic 2026 · Cadena SER, 09:38",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/elche-tendra-como-festivos-locales-en-2027-el-5-de-abril-y-el-29-de-diciembre-radio-elche/",
+      "type": "Municipios · Calendario laboral · 2026/12/04",
+      "coverage": [
+        {
+          "source": "Cadena SER · Radio Elche",
+          "author": "Mario Abril",
+          "title": "Elche tendrá como festivos locales en 2027 el 5 de abril y el 29 de diciembre",
+          "published_at": "4 dic 2026 · 09:38",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/elche-tendra-como-festivos-locales-en-2027-el-5-de-abril-y-el-29-de-diciembre-radio-elche/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": ""
     }
   ],
   "analysis": "## España\nLa actualidad política está dominada por el inicio de la negociación entre PP y Vox tras las elecciones del 29-N y por la crisis interna del PSOE. El proceso se ha diseñado con un nivel de opacidad inusual: equipos no identificados, reuniones no comunicadas y un mando único de comunicación. En paralelo, la investigación del caso Leire Díez mantiene abierto el frente judicial y político, aunque el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa agenda autonómica combina el primer balance de Juanfran Pérez Llorca, la negociación estatal de la vivienda y la aplicación de la subida salarial del personal público. La extensión de los avales del IVF hasta los 50 años y el convenio de 798 millones para vivienda son decisiones de impacto directo; la sesión de control de Les Corts servirá para medir las tensiones entre los socios del Consell y la oposición.\n\n## Internacional\nLa guerra de Ucrania sigue condicionando la seguridad europea: los ataques rusos contra la red energética, la presión diplomática sobre Moscú y el debate sobre la participación europea en futuras negociaciones se cruzan con la disputa por las sanciones y la flota fantasma. El informe anual de GEOPOL 21 aporta un marco de lectura sobre el peso creciente de los bloqueos navales, los chips y las infraestructuras críticas como instrumentos de poder.\n\n## Economía y sociedad\nLa OCDE dibuja una economía española que mantiene un crecimiento superior al de buena parte de Europa, pero con inflación más persistente de lo previsto. Los datos de vivienda y ejecuciones hipotecarias muestran, al mismo tiempo, la tensión que soportan los hogares y la dificultad de acceso a la vivienda.\n\n## Cultura\nLa Feria Internacional del Libro de Guadalajara concentra buena parte de la actualidad literaria, mientras el cine de estreno deja dos títulos destacados, Fatherland y Primavera. La elección pendiente de la dirección de la RAE y los movimientos editoriales alrededor de Michel Houellebecq completan la agenda cultural.",
   "archive": [
     {
       "date": "4 diciembre 2026",
-      "title": "Edición completa · DOGV incorporado · 89 noticias",
+      "title": "Edición completa · DOGV incorporado · 90 noticias",
       "url": "./data/archive/2026-12-04-6.json"
     },
     {
@@ -2025,14 +2050,14 @@
   ],
   "quality_control": {
     "checked_at": "2026-12-04T19:38:00+01:00",
-    "total_stories": 89,
+    "total_stories": 90,
     "stories_by_section": {
       "espana": 15,
       "valencia": 21,
       "internacional": 25,
       "economia": 11,
       "cultura": 12,
-      "dogv": 5
+      "dogv": 6
     },
     "methodology": "Edición reconstruida el 4 de diciembre de 2026 a las 19:38 (hora peninsular). Se ha partido del inventario de la edición previa, conservando las piezas publicadas o actualizadas hoy, y se han añadido noticias localizadas en búsquedas y portadas de EFE, RTVE, EL PAÍS, La Vanguardia, À Punt, Euronews, The Guardian, Sky News y Cinco Días. Se han agrupado coberturas del mismo asunto cuando se han podido verificar y se ha asignado importance a cada dossier. El inventario no puede calificarse de exhaustivo respecto de todas las cabeceras porque existen bloqueos de acceso y limitaciones de indexación.",
     "sources": [
@@ -2130,7 +2155,7 @@
     "image_status": "Las noticias previas conservan las imágenes ya registradas. Las piezas añadidas en esta actualización quedan pendientes de fotografía original o ilustrativa con procedencia y licencia verificables.",
     "images_filled_this_update": 0,
     "dogv": {
-      "checked_at": "2026-12-04T20:25:00+01:00",
+      "checked_at": "2026-12-04T20:31:00+01:00",
       "sources": [
         {
           "publisher": "DOGV / Generalitat Valenciana",
@@ -2151,12 +2176,18 @@
           "publisher": "Valencia Plaza",
           "url": "https://valenciaplaza.com/valenciaplaza/educacion/la-generalitat-aporta-dos-millones-de-euros-a-la-implantacion-de-la-facultad-de-veterinaria-en-ontinyent",
           "status": "Cobertura publicada el 4 de diciembre sobre la ayuda de Ontinyent."
+        },
+        {
+          "publisher": "Cadena SER · Radio Elche",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/elche-tendra-como-festivos-locales-en-2027-el-5-de-abril-y-el-29-de-diciembre-radio-elche/",
+          "status": "Cobertura del 4 de diciembre que identifica la resolución DOGV y detalla festivos locales de Elche, Santa Pola y Crevillent."
         }
       ],
       "limitations": [
         "No se ha podido verificar mediante descarga el PDF oficial íntegro de todas las disposiciones del 4 de diciembre; se incluyen referencias de publicación y enlaces a listados o coberturas accesibles.",
         "Los requisitos y plazos específicos de las convocatorias de empleo no se reproducen cuando no se ha podido consultar el texto íntegro.",
-        "La información sobre la subvención de Veterinaria corresponde a una disposición publicada el 3 de diciembre y se incluye como seguimiento por su relevancia para la edición del día 4."
+        "La información sobre la subvención de Veterinaria corresponde a una disposición publicada el 3 de diciembre y se incluye como seguimiento por su relevancia para la edición del día 4.",
+        "No se ha recuperado el anexo íntegro de la resolución de fiestas locales de 2027; solo se reproducen los municipios y fechas confirmados por la cobertura consultada."
       ]
     }
   },
@@ -2348,6 +2379,10 @@
     {
       "heading": "Qué conviene comprobar",
       "body": "La resolución de la subvención de Ontinyent merece una consulta a la Conselleria y a la Universitat sobre la notificación y la justificación, dado que las fechas de publicación y cierre no coinciden. En las convocatorias de investigación conviene extraer por separado perfiles, modalidad contractual, duración, financiación y plazo de solicitudes. En el caso de Meliana, las bases deben confirmar quién puede participar y qué antigüedad o categoría se exige. La edición consultada permite identificar los expedientes, pero no se ha recuperado el texto íntegro de todas las bases y resoluciones de empleo; por eso no se atribuyen requisitos ni plazos que no constan en los listados."
+    },
+    {
+      "heading": "Fiestas locales de 2027",
+      "body": "La edición del día incluye la publicación de la resolución sobre fiestas locales. La cobertura de Radio Elche confirma las fechas de Elche (5 de abril y 29 de diciembre), Santa Pola (16 de julio y 8 de septiembre) y Crevillent (25 de marzo y 4 de octubre), con carácter retribuido y no recuperable. No se ha recuperado el anexo oficial completo en esta actualización, por lo que no se presenta como verificado el listado de todos los municipios. Conviene contrastar la relación íntegra y comprobar las fechas de València y de los municipios de interés para la cobertura local."
     }
   ]
 }
