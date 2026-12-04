@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "15:05",
-  "edition_label": "Edición del viernes · 4 de diciembre de 2026",
+  "updated_at": "15:20",
+  "edition_label": "Edición ampliada · 4 de diciembre de 2026",
   "stories": [
     {
       "section": "espana",
@@ -148,16 +148,22 @@
     {
       "section": "internacional",
       "featured": true,
-      "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
-      "summary": "Edmundo González ha regresado a Venezuela después de más de dos años de exilio en España. La Vanguardia relata la recepción de la oposición, encabezada por María Corina Machado, y EL MUNDO reconstruye el viaje del dirigente en un avión en el que los pasajeros lo reconocieron y lo recibieron con aplausos.",
-      "source": "La Vanguardia · EL MUNDO",
+      "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+      "summary": "El excandidato presidencial opositor ha regresado a Venezuela tras más de dos años de exilio en España. María Corina Machado lo ha recibido en el aeropuerto de Caracas ante cientos de seguidores. El regreso abre una nueva fase para la oposición y plantea interrogantes sobre el papel que podrá desempeñar González en el escenario político venezolano.",
+      "source": "EL PAÍS · La Vanguardia · EL MUNDO",
       "published_at": "4 dic 2026",
-      "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html",
+      "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
       "type": "Venezuela · Oposición",
       "image": "https://www.lavanguardia.com/files/image_449_464/files/fp/uploads/2026/12/04/6b125c64d24ba.r_d.2788-1882.jpeg",
       "image_alt": "Edmundo González y María Corina Machado rodeados de simpatizantes a su llegada a Venezuela",
       "image_credit": "Leonardo Fernández Viloria / Reuters",
       "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+          "published_at": "4 dic 2026 · 04:09",
+          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html"
+        },
         {
           "source": "La Vanguardia",
           "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
@@ -166,7 +172,7 @@
         },
         {
           "source": "EL MUNDO",
-          "title": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: “¡Allá va nuestro presidente, bienvenido a casa!”",
+          "title": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje",
           "published_at": "4 dic 2026 · 01:44",
           "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html"
         }
@@ -208,18 +214,6 @@
       "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/09/30/6abce6a886766.jpeg",
       "image_alt": "Una persona sin hogar en una calle de Barcelona",
       "image_credit": "La Vanguardia"
-    },
-    {
-      "section": "internacional",
-      "title": "Los países desbloquean el presupuesto del IPCC para sacar de la parálisis al panel científico que radiografía el calentamiento",
-      "summary": "Los cerca de 200 países que participan en el organismo climático de la ONU han desbloqueado el presupuesto de 2027 y permiten que continúe el trabajo científico. Sin embargo, siguen sin acordar el calendario del séptimo gran informe, cuya fecha de publicación se volverá a discutir en marzo en Singapur.",
-      "source": "EL PAÍS",
-      "published_at": "4 dic 2026 · 06:57; actualización 07:24",
-      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-04/los-paises-desbloquean-el-presupuesto-del-ipcc-para-sacar-de-la-paralisis-al-panel-cientifico-que-radiografia-el-calentamiento.html",
-      "type": "Clima · Ciencia · Naciones Unidas",
-      "image": "https://imagenes.elpais.com/resizer/v2/3ZQX3OPT75L2TDSRRMHRMWVB5E.jpg?auth=5bebd0f3846bcaacbf9c515916a3e9f048d14d23064f83eb1df532c00a6ac16b&height=311&smart=true&width=414",
-      "image_alt": "Plenario de cierre de la COP31 en Antalya, Turquía",
-      "image_credit": "Khalil Hamra / AP"
     },
     {
       "section": "valencia",
@@ -294,13 +288,89 @@
       "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/03/6b11905196385.r_d.2000-1333-3000.jpeg",
       "image_alt": "Los escritores seleccionados por la Feria Internacional del Libro de Guadalajara",
       "image_credit": "Ignacio Rodríguez / La Vanguardia"
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
+      "summary": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero apenas ha mejorado los resultados de anteriores ejecutivos. Entre 2015 y 2025 se emitieron 302.000 órdenes de expulsión y solo se ejecutó el 22%. El reportaje de Íñigo Domínguez examina los límites prácticos de la política migratoria de Giorgia Meloni y ofrece una referencia directa para evaluar las propuestas de “remigración” de Vox.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
+      "type": "Europa · Italia · Inmigración"
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Ley del silencio y del miedo en Trappes: “Nunca pensamos que podríamos ser el foco de un ataque racista”",
+      "summary": "El reportaje de Raquel Villaécija recoge el impacto en la localidad francesa de Trappes del atentado racista que dejó un fallecido y cuatro heridos, todos ellos negros y árabes. Francia celebra un homenaje a las víctimas mientras la comunidad trata de recuperar la normalidad y afrontar el miedo y la amenaza de nuevos ataques.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/ley-del-silencio-y-del-miedo-en-trappes-nunca-pensamos-que-podriamos-ser-el-foco-de-un-ataque-racista.html",
+      "type": "Europa · Francia · Racismo"
+    },
+    {
+      "section": "internacional",
+      "title": "Los rusos afrontan un periplo de vuelos caros y kilométricos ante el cierre de fronteras terrestres",
+      "summary": "El cierre de las fronteras terrestres obliga a los ciudadanos rusos a recurrir a rutas aéreas largas y costosas para viajar a Europa y América. Estambul se ha convertido en una escala clave y los trayectos pueden prolongarse uno o dos días, condicionados además por las cancelaciones del tráfico aéreo ante los ataques de drones ucranios.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/los-rusos-afrontan-un-periplo-de-vuelos-caros-y-kilometricos-ante-el-cierre-de-fronteras-terrestres.html",
+      "type": "Europa del Este · Rusia · Guerra de Ucrania"
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Alemania exporta una cifra récord de armas a Israel en 2026",
+      "summary": "La información de Cristian Segura desde Berlín aborda el máximo alcanzado por las exportaciones alemanas de armamento a Israel durante 2026 y el debate político y jurídico que acompaña a las licencias. La evolución de las ventas sitúa a Alemania en el centro de las contradicciones europeas sobre el suministro militar y la guerra en Oriente Próximo.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 12:27",
+      "url": "https://elpais.com/internacional/2026-12-04/alemania-exporta-una-cifra-record-de-armas-a-israel-en-2026.html",
+      "type": "Europa · Alemania · Oriente Próximo"
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
+      "summary": "Una explosión calificada de accidental en un centro ruso de investigación nuclear ha causado varias víctimas y ha vuelto a situar bajo escrutinio las condiciones de seguridad de las instalaciones científicas estratégicas del país. La información de EL PAÍS, firmada por Javier G. Cuesta, se publicó a primera hora de la tarde.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 14:18",
+      "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+      "type": "Rusia · Seguridad nuclear"
+    },
+    {
+      "section": "internacional",
+      "title": "Francia devuelve a la Guayana los restos de indígenas exhibidos en zoos humanos en el siglo XIX",
+      "summary": "Francia ha devuelto a la Guayana los restos de indígenas que fueron trasladados a Europa y exhibidos en los llamados zoos humanos durante el siglo XIX. La restitución reabre el debate sobre la memoria colonial, la reparación histórica y la devolución de restos humanos conservados en instituciones europeas.",
+      "source": "EL PAÍS · EFE",
+      "published_at": "4 dic 2026 · 11:59",
+      "url": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html",
+      "type": "Francia · Guayana · Memoria colonial"
+    },
+    {
+      "section": "internacional",
+      "title": "Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes",
+      "summary": "Brasil ha advertido a sus socios de Mercosur de que podría avanzar por su cuenta si Argentina y Uruguay mantienen sus posiciones en la negociación comercial. El aviso anticipa una cumbre presidencial marcada por las diferencias sobre la estrategia del bloque y sus relaciones comerciales exteriores.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 21:52",
+      "url": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
+      "type": "América Latina · Mercosur"
+    },
+    {
+      "section": "internacional",
+      "title": "Vídeo | Elecciones en España: ¿se afianza la ultraderecha en la UE?",
+      "summary": "El análisis audiovisual de EL PAÍS examina cómo la victoria electoral del PP y Vox en España refuerza el giro a la derecha de los Veintisiete y debilita el contrapeso socialdemócrata en la Unión Europea. Una lectura europea de las consecuencias del resultado electoral español.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 11:41",
+      "url": "https://elpais.com/internacional/2026-12-04/video-elecciones-en-espana-se-afianza-la-ultraderecha-en-la-ue.html",
+      "type": "Unión Europea · Análisis político"
     }
   ],
-  "analysis": "PP Y VOX ABREN LA NEGOCIACIÓN MIENTRAS EL PSOE ORGANIZA LA TRANSICIÓN\nLas conversaciones para formar Gobierno avanzan con discreción y con los Presupuestos como uno de los ejes del pacto. En paralelo, el PSOE ha acordado una gestora de 22 miembros con representación territorial. La disputa sobre las presuntas anomalías electorales en Melilla añade un frente postelectoral que, por ahora, se mueve en el terreno de las denuncias políticas y no de irregularidades acreditadas.\n\nVENEZUELA Y RUSIA, DOS FOCOS DE TENSIÓN INTERNACIONAL\nEl regreso de Edmundo González pone el foco en la nueva etapa política venezolana. En Europa, París y Londres niegan la autenticidad de una supuesta conversación difundida desde Rusia, mientras Moscú utiliza el episodio en su discurso sobre las negociaciones relativas a Ucrania.\n\nLA AGENDA VALENCIANA: REPRESENTACIÓN, PARTIDO Y CONDICIONES DE VIDA\nCompromís busca aliados para constituir grupo propio en el Congreso y el PSPV provincial debate el calendario de su sucesión. Los datos de renta y pobreza muestran diferencias entre Alicante, Castellón y Valencia. En paralelo, el operativo del Med Emre y la huelga de El Prat concentran la atención sobre transporte, actividad económica y riesgos ambientales.\n\nECONOMÍA, VIVIENDA Y CULTURA\nLa OCDE alerta de desviaciones en la senda fiscal española; La Vanguardia recoge el aumento de las ejecuciones hipotecarias y las perspectivas favorables del sector hotelero para 2027. En cultura, la selección de 26 autores jóvenes por la FIL de Guadalajara ofrece una fotografía de nuevas voces de la literatura en español.",
+  "analysis": "PP Y VOX ABREN LA NEGOCIACIÓN MIENTRAS EL PSOE ORGANIZA LA TRANSICIÓN\nLas conversaciones para formar Gobierno avanzan con discreción y con los Presupuestos como uno de los ejes del pacto. En paralelo, el PSOE ha acordado una gestora de 22 miembros con representación territorial. La disputa sobre las presuntas anomalías electorales en Melilla añade un frente postelectoral que, por ahora, se mueve en el terreno de las denuncias políticas y no de irregularidades acreditadas.\n\nUNA AGENDA INTERNACIONAL MUCHO MÁS AMPLIA: EUROPA, RUSIA Y AMÉRICA LATINA\nLa portada internacional de EL PAÍS combina la política migratoria italiana —un contraste útil con la propuesta de “remigración” de Vox— con el impacto de un atentado racista en Francia, las dificultades de movilidad de los rusos por el cierre de fronteras y la cifra récord de exportaciones alemanas de armas a Israel. También destacan la explosión accidental en un centro de investigación nuclear ruso y la devolución a Guayana de restos indígenas exhibidos en zoos humanos. En América Latina, el regreso de Edmundo González a Venezuela y el ultimátum brasileño a sus socios de Mercosur apuntan a dos procesos políticos distintos. La falsa conversación atribuida a Macron y Burnham completa el cuadro de tensión informativa en torno a Ucrania.\n\nLA AGENDA VALENCIANA: REPRESENTACIÓN, PARTIDO Y CONDICIONES DE VIDA\nCompromís busca aliados para constituir grupo propio en el Congreso y el PSPV provincial debate el calendario de su sucesión. Los datos de renta y pobreza muestran diferencias entre Alicante, Castellón y Valencia. En paralelo, el operativo del Med Emre y la huelga de El Prat concentran la atención sobre transporte, actividad económica y riesgos ambientales.\n\nECONOMÍA, VIVIENDA Y CULTURA\nLa OCDE alerta de desviaciones en la senda fiscal española; La Vanguardia recoge el aumento de las ejecuciones hipotecarias y las perspectivas favorables del sector hotelero para 2027. En cultura, la selección de 26 autores jóvenes por la FIL de Guadalajara ofrece una fotografía de nuevas voces de la literatura en español.",
   "archive": [
     {
       "date": "4 diciembre 2026",
-      "title": "Edición actualizada · 16 dossiers",
+      "title": "Edición ampliada · 23 noticias",
       "url": "./data/archive/2026-12-04.json"
     }
   ]
