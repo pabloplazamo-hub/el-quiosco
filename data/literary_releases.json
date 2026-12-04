@@ -16,5 +16,312 @@
       "label": "Clásicos"
     }
   ],
-  "books": []
+  "books": [
+    {
+      "id": "jacky-anthony-passeron-2026",
+      "category": "narrativa",
+      "title": "Jacky",
+      "author": "Anthony Passeron",
+      "publisher": "Libros del Asteroide",
+      "publication_date": "2026-11-02",
+      "genre": "Narrativa",
+      "isbn": "9791388056239",
+      "book_url": "https://www.casadellibro.com/libro-jacky/9791388056239/18592913",
+      "why_selected": "Una novela autobiográfica sobre la infancia en los años ochenta y noventa, el abandono paterno y el refugio de los videojuegos. Passeron cruza la memoria familiar con la historia de las primeras consolas: una combinación de relato íntimo y memoria cultural que destaca entre las novedades del mes.",
+      "press_context": "ELLE destaca su mirada nostálgica sobre la llegada de los videojuegos y el modo en que se convierten en refugio ante el abandono familiar. La Crónica del Henares subraya el cruce entre la historia de la industria del videojuego y la ausencia del padre. La fecha y la edición española constan en la ficha comercial.",
+      "sources": [
+        {
+          "name": "ELLE",
+          "title": "9 novedades literarias de noviembre de 2026",
+          "url": "https://www.elle.com/es/living/ocio-cultura/a74293825/novedades-libros-novelas-noviembre-2026/",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "La Crónica del Henares",
+          "title": "Novedades literarias de noviembre de 2026: nueve libros recomendados",
+          "url": "https://www.cronicadelhenares.com/2026/11/novedades-literarias-noviembre-2026.html",
+          "date": "2026-11-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "nada-es-negro-deirdre-madden-2026",
+      "category": "narrativa",
+      "title": "Nada es negro",
+      "author": "Deirdre Madden",
+      "publisher": "Errata Naturae",
+      "publication_date": "2026-11-02",
+      "genre": "Novela",
+      "isbn": "9791387597450",
+      "book_url": "https://www.agapea.com/Deirdre-Madden/Nada-es-negro-9791387597450-i.htm",
+      "why_selected": "Una novela irlandesa centrada en tres mujeres cuyas vidas se cruzan en la costa de Donegal. La independencia, la maternidad, el arte, la pérdida y el perdón aparecen ligados a la vida cotidiana, con una prosa que ha despertado interés crítico.",
+      "press_context": "ELLE la destaca por su retrato de la independencia, la maternidad, el arte, el amor y la pérdida, y por la delicadeza narrativa de Madden. Babelia la incluye entre los títulos destacados de noviembre y recuerda el reconocimiento de la autora con el premio Windham-Campbell en 2024.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de noviembre",
+          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "ELLE",
+          "title": "9 novedades literarias de noviembre de 2026",
+          "url": "https://www.elle.com/es/living/ocio-cultura/a74293825/novedades-libros-novelas-noviembre-2026/",
+          "date": "2026-11-02"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-hombre-que-solo-escribia-en-los-aviones-2026",
+      "category": "narrativa",
+      "title": "El hombre que solo escribía en los aviones",
+      "author": "Pedro Almodóvar",
+      "publisher": "Reservoir Books",
+      "publication_date": "2026-10-29",
+      "genre": "Narrativa",
+      "isbn": "9791387740566",
+      "book_url": "https://www.casadellibro.com/libro-el-hombre-que-solo-escribia-en-los-aviones/9791387740566/18257408",
+      "why_selected": "El regreso de Almodóvar a la ficción narrativa, después de su trayectoria cinematográfica, convierte el libro en una novedad cultural singular. Es una oportunidad para observar cómo traslada a la escritura su universo de personajes, memoria y emociones.",
+      "press_context": "La presentación editorial y las reseñas previas lo sitúan como su regreso a la ficción tras El último sueño. La ficha bibliográfica confirma la publicación española el 29 de octubre de 2026.",
+      "sources": [
+        {
+          "name": "La Crónica del Henares",
+          "title": "Ocho libros de octubre de 2026 que merecen tu tiempo",
+          "url": "https://www.cronicadelhenares.com/2026/09/novedades-literarias-octubre-2026.html",
+          "date": "2026-09-27"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "la-madre-de-la-novia-alba-quintas-2026",
+      "category": "narrativa",
+      "title": "La madre de la novia",
+      "author": "Alba Quintas Garciandia",
+      "publisher": "Lava Editorial",
+      "publication_date": "2026-11-25",
+      "genre": "Novela histórica / relectura literaria",
+      "isbn": "9791399081374",
+      "book_url": "https://www.fnac.es/a13580661/Alba-Quintas-Garciandia-La-Madre-De-La-Novia",
+      "why_selected": "Reescribe Bodas de sangre desde la perspectiva de la madre de la novia, un personaje prácticamente silenciado en la tragedia de Lorca. La propuesta dialoga con un clásico español y lo revisita desde la experiencia de las mujeres y la violencia heredada.",
+      "press_context": "Babelia destaca que la novela recupera la voz de un personaje ausente en la obra original y plantea una lectura feminista y antipatriarcal del mito lorquiano. La ficha de Fnac confirma su publicación el 25 de noviembre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de noviembre",
+          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Fnac",
+          "title": "La madre de la novia",
+          "url": "https://www.fnac.es/a13580661/Alba-Quintas-Garciandia-La-Madre-De-La-Novia",
+          "date": "2026-11-25"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "rilke-vida-abierta-sandra-richter-2026",
+      "category": "no-ficcion",
+      "title": "Rainer Maria Rilke o La vida abierta",
+      "author": "Sandra Richter",
+      "publisher": "Editorial Trotta",
+      "publication_date": "2026-11-02",
+      "genre": "Biografía / ensayo literario",
+      "isbn": "9788413643687",
+      "book_url": "https://www.trotta.es/libros/rainer-maria-rilke-o-la-vida-abierta/9788413643687/",
+      "why_selected": "Una biografía que revisa la imagen del poeta aislado y entregado exclusivamente a su obra. A partir de correspondencia, documentos inéditos y testimonios, reconstruye a un Rilke más implicado en la vida social, cultural y política de su tiempo. Es una de las propuestas de no ficción con mayor afinidad con la literatura y el pensamiento.",
+      "press_context": "Nueva Revista destaca que Richter desmonta el mito del poeta solitario y presenta sus relaciones personales y su posición en el mundo cultural. Zenda publicó en diciembre un adelanto del libro y subraya la dimensión existencial y artística de su idea de «lo abierto». La editorial confirma la edición española de noviembre de 2026.",
+      "sources": [
+        {
+          "name": "Nueva Revista",
+          "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
+          "url": "https://www.nuevarevista.net/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "Zenda",
+          "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
+          "url": "https://www.zendalibros.com/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Editorial Trotta",
+          "title": "Ficha editorial",
+          "url": "https://www.trotta.es/libros/rainer-maria-rilke-o-la-vida-abierta/9788413643687/",
+          "date": "2026-11-02"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-primer-posmoderno-javier-cercas-2026",
+      "category": "no-ficcion",
+      "title": "El primer posmoderno",
+      "author": "Javier Cercas",
+      "publisher": "Taurus",
+      "publication_date": "2026-11-05",
+      "genre": "Ensayo / literatura",
+      "isbn": "9788430629473",
+      "book_url": "https://www.casadellibro.com/libro-el-primer-posmoderno/9788430629473/18394616",
+      "why_selected": "Cercas estudia la obra de Gonzalo Suárez, un creador que se adelantó a su tiempo y cuya narrativa fue considerada excéntrica antes de influir en generaciones posteriores. Interesa como ensayo sobre literatura, modernidad y la construcción de una tradición cultural.",
+      "press_context": "La ficha editorial y comercial presenta el libro como un estudio de la obra literaria de Gonzalo Suárez y recoge la idea de que su escritura, inicialmente inclasificable, anticipó formas narrativas que después se normalizaron.",
+      "sources": [
+        {
+          "name": "Casa del Libro",
+          "title": "El primer posmoderno",
+          "url": "https://www.casadellibro.com/libro-el-primer-posmoderno/9788430629473/18394616",
+          "date": "2026-11-05"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "all-you-need-is-hate-daniel-sedcontra-2026",
+      "category": "no-ficcion",
+      "title": "All You Need Is Hate",
+      "author": "Daniel Sedcontra",
+      "publisher": "Contra",
+      "publication_date": "2026-11-25",
+      "genre": "Ensayo / música y cultura",
+      "isbn": "9788410045538",
+      "book_url": "https://www.casadellibro.com/libro-all-you-need-is-hate/9788410045538/19012650",
+      "why_selected": "Un ensayo sobre la música industrial que la aborda como subcultura: experimentación sonora, provocación estética, pensamiento crítico, activismo y artes visuales. Su interés está en estudiar un movimiento cultural radical más allá de la historia de sus grupos.",
+      "press_context": "Babelia lo incluye entre los lanzamientos destacados de noviembre y subraya el perfil multidisciplinar del autor y el cruce entre música, pensamiento y cultura. La ficha del libro detalla el recorrido por Throbbing Gristle, Industrial Records y las corrientes postindustriales.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de noviembre",
+          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Casa del Libro",
+          "title": "All You Need Is Hate",
+          "url": "https://www.casadellibro.com/libro-all-you-need-is-hate/9788410045538/19012650",
+          "date": "2026-11-25"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-mundo-de-juan-lobon-luis-berenguer-2026",
+      "category": "clasicos",
+      "title": "El mundo de Juan Lobón",
+      "author": "Luis Berenguer",
+      "publisher": "Libros del Asteroide",
+      "publication_date": "2026-10-26",
+      "original_year": 1967,
+      "genre": "Clásico recuperado / narrativa española",
+      "isbn": "9791388056222",
+      "book_url": "https://www.librosdelasteroide.com/public/libro/el-mundo-de-juan-lobon",
+      "why_selected": "Recuperación de una novela española publicada originalmente en 1967 y distinguida con el Premio de la Crítica. Su protagonista, un cazador furtivo andaluz, cuenta desde la cárcel la desaparición de un mundo rural y una forma de relacionarse con la naturaleza. La edición incorpora un prólogo de Ignacio Peyró.",
+      "press_context": "La editorial destaca la recreación del habla popular, la conexión del protagonista con la naturaleza y la vigencia de la novela. La recuperación fue señalada también por medios especializados como una de las reediciones relevantes del otoño.",
+      "sources": [
+        {
+          "name": "Libros del Asteroide",
+          "title": "El mundo de Juan Lobón",
+          "url": "https://www.librosdelasteroide.com/public/libro/el-mundo-de-juan-lobon",
+          "date": "2026-10-26"
+        },
+        {
+          "name": "Caza Libre",
+          "title": "El mundo de Juan Lobón regresa a las librerías el 26 de octubre",
+          "url": "https://cazalibre.com/noticias/el-mundo-juan-lobon-reedicion-26-octubre-2026",
+          "date": "2026-10-15"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-vivo-anna-starobinets-2026",
+      "category": "clasicos",
+      "title": "El Vivo",
+      "author": "Anna Starobinets",
+      "publisher": "Impedimenta",
+      "publication_date": "2026-11-02",
+      "original_year": 2011,
+      "genre": "Clásico contemporáneo recuperado / ciencia ficción",
+      "isbn": "9791388412042",
+      "book_url": "https://impedimenta.es/producto/el-vivo",
+      "why_selected": "Reedición de la novela distópica de 2011 que imagina una sociedad gobernada por una conciencia colectiva y por la estadística. Su reflexión sobre identidad, memoria, vigilancia y control resulta especialmente pertinente en el presente.",
+      "press_context": "Babelia la selecciona entre los libros destacados de noviembre y la describe a partir de su inquietante sistema de reencarnación y control colectivo. Impedimenta la presenta como una fábula oscura sobre los límites de la condición humana; la crítica la ha relacionado con las distopías de Orwell y Atwood.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de noviembre",
+          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Impedimenta",
+          "title": "El Vivo",
+          "url": "https://impedimenta.es/producto/el-vivo",
+          "date": "2026-11-02"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "la-muerte-en-venecia-la-enganada-thomas-mann-2026",
+      "category": "clasicos",
+      "title": "La muerte en Venecia · La engañada",
+      "author": "Thomas Mann",
+      "publisher": "Trotalibros",
+      "publication_date": "2026-11-25",
+      "original_year": "1912 / 1953",
+      "genre": "Clásicos / novela breve",
+      "isbn": "9789992083291",
+      "book_url": "https://trotalibros.com/libro/la-muerte-en-venecia-%C2%B7-la-enganada/",
+      "why_selected": "Dos novelas breves que recorren distintas etapas de la obra de Mann y abordan el deseo, la belleza, la vejez, la obsesión y la conciencia de la mortalidad. La nueva edición reúne ambos textos en un volumen ilustrado y con nueva traducción.",
+      "press_context": "La editorial presenta el volumen como un diálogo entre dos obras separadas por más de cuarenta años, unidas por la tensión entre Eros y Tánatos. La ficha de lanzamiento confirma la edición española de noviembre de 2026.",
+      "sources": [
+        {
+          "name": "Trotalibros",
+          "title": "La muerte en Venecia · La engañada",
+          "url": "https://trotalibros.com/libro/la-muerte-en-venecia-%C2%B7-la-enganada/",
+          "date": "2026-11-25"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-arte-de-tener-la-razon-schopenhauer-2026",
+      "category": "clasicos",
+      "title": "El arte de tener la razón",
+      "author": "Arthur Schopenhauer",
+      "publisher": "Paidós",
+      "publication_date": "2026-11-25",
+      "original_year": 1864,
+      "genre": "Clásico filosófico / ensayo",
+      "isbn": "9788449346118",
+      "book_url": "https://www.casadellibro.com/libro-el-arte-de-tener-la-razon/9788449346118/18585927",
+      "why_selected": "Una edición reciente de uno de los textos más conocidos de Schopenhauer sobre la dialéctica erística: las estrategias para imponerse en una discusión, incluso cuando no se tiene razón. Su lectura ofrece una pequeña anatomía de la disputa pública y de los mecanismos de persuasión.",
+      "press_context": "Nuevos Libros lo recoge entre las novedades de ensayo de noviembre. La ficha comercial confirma la publicación de Paidós el 25 de noviembre de 2026 y la nueva edición en castellano.",
+      "sources": [
+        {
+          "name": "Nuevos Libros",
+          "title": "Ensayo: novedades editoriales",
+          "url": "https://nuevoslibros.com/genero/ensayo/",
+          "date": "2026-11-23"
+        },
+        {
+          "name": "Casa del Libro",
+          "title": "El arte de tener la razón",
+          "url": "https://www.casadellibro.com/libro-el-arte-de-tener-la-razon/9788449346118/18585927",
+          "date": "2026-11-25"
+        }
+      ],
+      "added_at": "2026-12-04"
+    }
+  ],
+  "last_catalog_update": "2026-12-04",
+  "selection_window": {
+    "from": "2026-10-04",
+    "to": "2026-12-04",
+    "description": "Publicaciones en España de los dos meses anteriores a la actualización"
+  }
 }
