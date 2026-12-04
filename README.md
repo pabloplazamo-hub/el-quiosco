@@ -11,7 +11,7 @@ Las piezas sobre un mismo acontecimiento, decisión o asunto concreto se agrupan
 
 ## Estructura
 - `index.html`: portada.
-- `espana/`, `valencia/`, `internacional/`, `economia/`, `cultura/`: páginas por sección.
+- `espana/`, `valencia/`, `internacional/`, `economia/`, `cultura/` y `dogv/`: páginas por sección; DOGV es un bloque editorial independiente.
 - `data/edition.json`: edición vigente.
 - `data/archive/`: ediciones archivadas.
 - `scripts/build_edition.py`: generador alternativo basado en la API de OpenAI (opcional, de pago).
