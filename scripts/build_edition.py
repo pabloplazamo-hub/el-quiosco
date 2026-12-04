@@ -34,7 +34,7 @@ No inventes titulares, fuentes, fechas, declaraciones, datos ni enlaces. No uses
 Devuelve SOLO JSON: {{"stories":[{{"section":"{sid}","title":"titular español","summary":"resumen sustantivo de 2-4 frases","source":"medio principal","published_at":"fecha/hora","url":"URL directa","type":"Información/Análisis/Opinión/Dato oficial/Agenda","featured":true,"coverage":[{{"source":"medio","title":"titular de ese medio","published_at":"fecha","url":"URL directa"}}]}}],"analysis":"análisis contextual en varios párrafos"}}.
 featured solo para asuntos centrales de portada. Incluye la fuente principal en coverage. Si no encuentras piezas verificables, devuelve stories vacío. Sin Markdown.
 """
- r=post("https://api.openai.com/v1/responses",{"model":MODEL,"store":False,"tools":[{"type":"web_search","search_context_size":"high"}],"max_output_tokens":7000,"input":prompt})
+ r=post("https://api.openai.com/v1/responses",{"model":MODEL,"store":False,"tools":[{"type":"web_search","search_context_size":"high"}],"max_output_tokens":7000,"text":{"format":{"type":"json_object"}},"input":prompt})
  txt=response_text(r).strip()
  if not txt: raise RuntimeError("Respuesta vacía para "+sid)
  obj=json.loads(txt)
