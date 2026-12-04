@@ -1817,5 +1817,167 @@
     ],
     "images_filled_this_update": 7,
     "image_status": "24 de 78 noticias con fotografía; 6 imágenes identificadas como ilustrativas. Se han añadido 7 imágenes temáticas con procedencia y nota descriptiva. Quedan 54 noticias sin imagen y pendientes de completar."
-  }
+  },
+  "film_releases": [
+    {
+      "title": "Trinidad",
+      "release_date": "2026-12-04",
+      "genre": "Acción · Aventura",
+      "director": "Laura Alvea y José F. Ortuño",
+      "cast": "Gabriela Andrada, Paz Vega y Karla Sofía Gascón",
+      "synopsis": "Una joven española llega al Salvaje Oeste y, tras ser acusada injustamente, se convierte en fugitiva y lidera una banda en busca de justicia.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Club Kid",
+      "release_date": "2026-12-04",
+      "genre": "Comedia dramática",
+      "director": "Jordan Firstman",
+      "cast": "Jordan Firstman, Reggie Absolom y Diego Calva",
+      "synopsis": "La vida de un veterano promotor nocturno cambia cuando descubre que tiene un hijo de diez años y debe decidir si asume su nueva responsabilidad.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Fatherland",
+      "release_date": "2026-12-04",
+      "genre": "Drama",
+      "director": "Paweł Pawlikowski",
+      "cast": "Sandra Hüller, Hanns Zischler y August Diehl",
+      "synopsis": "En 1949, Thomas Mann regresa a Alemania junto a su hija Erika y recorre un país devastado y dividido tras la guerra.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Desposados",
+      "release_date": "2026-12-04",
+      "genre": "Comedia",
+      "director": "Vicente Villanueva",
+      "cast": "Pablo Chiapella, Patricia Conde y Elia Galera",
+      "synopsis": "Cuatro matrimonios descubren que sus bodas han quedado anuladas porque el sacerdote que los casó era un impostor.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Burundanga",
+      "release_date": "2026-12-04",
+      "genre": "Comedia · Romance",
+      "director": "José Corbacho",
+      "cast": "Adriana Torrebejano, Carol Rovira y Marcel Borràs",
+      "synopsis": "Una mujer embarazada administra burundanga a su pareja para conocer sus verdaderos sentimientos y descubre un secreto inesperado.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Primavera",
+      "release_date": "2026-12-04",
+      "genre": "Biopic · Drama histórico · Música",
+      "director": "Damiano Michieletto",
+      "cast": "Tecla Insolia, Michele Riondino y Fabrizia Sacchi",
+      "synopsis": "En la Venecia del siglo XVIII, una joven violinista conoce a Vivaldi en el orfanato donde vive y encuentra en la música una forma de cambiar su destino.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Crawlers (Arácnidos)",
+      "release_date": "2026-12-04",
+      "genre": "Terror · Suspense",
+      "director": "Ángel Gómez Hernández",
+      "cast": "Chris Rogers, Matilda Lutz y Gregg Sulkin",
+      "synopsis": "Una muerte en un complejo residencial precede a una infestación de arañas que deja atrapados a sus habitantes.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Momonsters. La película de Navidad",
+      "release_date": "2026-12-04",
+      "genre": "Animación · Familiar",
+      "director": "Javier Martínez y Christian Garnez",
+      "cast": "",
+      "synopsis": "Los Momonsters viajan a Laponia para visitar a Papá Noel, pero la aventura navideña se complica cuando las nuevas criaturas se vuelven difíciles de controlar.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Noche de paz 2",
+      "release_date": "2026-12-04",
+      "genre": "Acción · Comedia",
+      "director": "Tommy Wirkola",
+      "cast": "David Harbour, Kristen Bell y Jared Harris",
+      "synopsis": "Papá Noel se enfrenta a una nueva amenaza que pone a prueba sus poderes y su capacidad para proteger la Navidad.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "I Want Your Sex",
+      "release_date": "2026-12-04",
+      "genre": "Comedia · Suspense",
+      "director": "Gregg Araki",
+      "cast": "Olivia Wilde, Cooper Hoffman y Mason Gooding",
+      "synopsis": "Un joven consigue trabajo con una artista reconocida que lo convierte en su musa y lo introduce en una relación marcada por el poder y la obsesión.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "La banda de Rafadan: Capadòcia",
+      "release_date": "2026-12-04",
+      "genre": "Animación · Aventura",
+      "director": "",
+      "cast": "",
+      "synopsis": "Durante una competición de acertijos en Capadocia, una pandilla descubre una reliquia legendaria y debe protegerla de unos agentes secretos.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "El Blasco",
+      "release_date": "2026-12-04",
+      "genre": "Documental",
+      "director": "Nacho Sánchez Quevedo",
+      "cast": "",
+      "synopsis": "Documental sobre la organización vecinal y la solidaridad desplegada en Benetússer durante las inundaciones de octubre de 2024.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Forqué. El oficio de hacer cine",
+      "release_date": "2026-12-04",
+      "genre": "Documental",
+      "director": "Gaizka Urresti y Rafael Maluenda",
+      "cast": "",
+      "synopsis": "Un documental que reivindica la trayectoria del cineasta José María Forqué y su influencia en el cine popular español.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "2+2",
+      "release_date": "2026-12-11",
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+    },
+    {
+      "title": "Jasmine & Jambo",
+      "release_date": "2026-12-11",
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+    },
+    {
+      "title": "Kiro",
+      "release_date": "2026-12-11",
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+    },
+    {
+      "title": "Lejos de los árboles",
+      "release_date": "2026-12-11",
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+    },
+    {
+      "title": "Salen las lobas",
+      "release_date": "2026-12-11",
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+    }
+  ]
 }
