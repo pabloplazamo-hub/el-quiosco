@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "updated_at": "18:00",
-  "edition_label": "Edición actualizada · 4 de diciembre de 2026 · 19 noticias",
+  "edition_label": "Edición actualizada · 4 de diciembre de 2026 · 18 noticias",
   "stories": [
     {
       "section": "espana",
@@ -182,14 +182,6 @@
       "type": "Economía · Previsiones"
     },
     {
-      "section": "economia",
-      "title": "La cesta de Navidad se encarece un 8,6%, el mayor aumento desde 2018",
-      "source": "La Vanguardia",
-      "published_at": "4 dic 2026",
-      "url": "https://www.lavanguardia.com/economia",
-      "type": "Consumo · Alimentación"
-    },
-    {
       "section": "cultura",
       "featured": true,
       "title": "Los 13 estrenos de cine del viernes: de 'Fatherland' y 'Primavera' a 'Noche de paz 2'",
@@ -230,12 +222,12 @@
   ],
   "quality_control": {
     "checked_at": "2026-12-04T18:00:00+01:00",
-    "total_stories": 19,
+    "total_stories": 18,
     "stories_by_section": {
       "espana": 5,
       "valencia": 4,
       "internacional": 4,
-      "economia": 3,
+      "economia": 2,
       "cultura": 3
     },
     "methodology": "Edición nueva elaborada con criterio de selección periodística y corte a las 18:00 (Europe/Madrid) del 4 de diciembre de 2026. Se priorizan decisiones institucionales, novedades judiciales, datos económicos con impacto social, acontecimientos geopolíticos y asuntos relevantes para la Comunitat Valenciana. Se agrupan coberturas del mismo hecho y se mantienen separadas las piezas con enfoques distintos. No se fija una cuota por sección ni se incorporan noticias de relleno.",
@@ -319,7 +311,6 @@
       }
     ],
     "limitations": [
-      "No se ha podido verificar un enlace individual para la noticia sobre el encarecimiento de la cesta navideña; se conserva el enlace de Economía de La Vanguardia como referencia, no como enlace directo.",
       "El artículo de Euronews agrupa varias noticias del día; se usa como referencia para el incendio de Sarov y el regreso de Edmundo González.",
       "No se ha incorporado una noticia local si no se ha podido verificar un enlace individual y una relevancia suficiente."
     ],
