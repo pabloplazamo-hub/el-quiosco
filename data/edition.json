@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "updated_at": "18:00",
-  "edition_label": "Edición actualizada · 4 de diciembre de 2026 · 18 noticias",
+  "edition_label": "Edición actualizada · 4 de diciembre de 2026 · 19 noticias",
   "stories": [
     {
       "section": "espana",
@@ -70,26 +70,6 @@
       "published_at": "4 dic 2026 · 11:00",
       "url": "https://www.rtve.es/noticias/20261204/ocde-mejora-prevision-crecimiento-espana-2027-mantiene-alta-inflacion/17344106.shtml",
       "type": "Economía · Previsiones macroeconómicas"
-    },
-    {
-      "section": "espana",
-      "title": "La vivienda se encarece un 11,9% en el tercer trimestre y aumentan las ejecuciones hipotecarias",
-      "source": "EL PAÍS · INE",
-      "published_at": "4 dic 2026",
-      "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
-      "type": "Vivienda · Estadística",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
-          "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html"
-        },
-        {
-          "source": "INE",
-          "title": "Índice de Precios de Vivienda y Estadística sobre Ejecuciones Hipotecarias",
-          "url": "https://www.ine.es/index.htm?cid=1"
-        }
-      ]
     },
     {
       "section": "valencia",
@@ -250,9 +230,9 @@
   ],
   "quality_control": {
     "checked_at": "2026-12-04T18:00:00+01:00",
-    "total_stories": 20,
+    "total_stories": 19,
     "stories_by_section": {
-      "espana": 6,
+      "espana": 5,
       "valencia": 4,
       "internacional": 4,
       "economia": 3,
