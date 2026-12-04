@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "17:45",
-  "edition_label": "Edición revisada con todas las directrices · 4 de diciembre de 2026",
+  "updated_at": "18:00",
+  "edition_label": "Selección editorial de seis temas por sección · 4 de diciembre de 2026",
   "stories": [
     {
       "section": "espana",
@@ -93,7 +93,8 @@
           "published_at": "4 dic 2026 · 13:56",
           "url": "https://www.lavanguardia.com/politica/20261204/11701010/pp-llevara-junta-electoral-anomalias-melilla-elecciones-29-n.html"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "espana",
@@ -116,7 +117,8 @@
           "published_at": "4 dic 2026 · 05:45",
           "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-04/que-hay-detras-de-la-peticion-de-la-uco-contra-pedro-sanchez.html"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "internacional",
@@ -227,7 +229,8 @@
       "type": "Turismo · Empresas",
       "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/11/12/69145056525ce.jpeg",
       "image_alt": "Jorge Marichal, presidente de la Confederación Española de Hoteles y Alojamientos Turísticos",
-      "image_credit": "Europa Press / La Vanguardia"
+      "image_credit": "Europa Press / La Vanguardia",
+      "featured": true
     },
     {
       "section": "economia",
@@ -239,11 +242,12 @@
       "type": "Vivienda · Indicadores",
       "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/09/30/6abce6a886766.jpeg",
       "image_alt": "Una persona sin hogar en una calle de Barcelona",
-      "image_credit": "La Vanguardia"
+      "image_credit": "La Vanguardia",
+      "featured": true
     },
     {
       "section": "valencia",
-      "featured": true,
+      "featured": false,
       "title": "Compromís tantea ya al BNG para formar grupo parlamentario en el Congreso de los Diputados",
       "summary": "La coalición valenciana ha iniciado contactos informales con el BNG para intentar constituir un grupo propio en el Congreso. También mantiene abierta la posibilidad de un acuerdo con Adelante Andalucía. La decisión dependerá, entre otros factores, del recuento del voto exterior, que podría alterar la representación de los nacionalistas gallegos.",
       "source": "La Vanguardia",
@@ -264,7 +268,8 @@
       "type": "Comunitat Valenciana · PSPV",
       "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/04/6b12839653e93.r_d.1017-941-5859.jpeg",
       "image_alt": "Reunión de la dirección provincial del PSPV de Valencia",
-      "image_credit": "PSPV"
+      "image_credit": "PSPV",
+      "featured": false
     },
     {
       "section": "valencia",
@@ -276,7 +281,8 @@
       "type": "Comunitat Valenciana · Sociedad · Economía",
       "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/02/03/6981d352996d8.r_d.796-549.jpeg",
       "image_alt": "Una persona sin hogar en las calles del centro de València",
-      "image_credit": "Compromís x València"
+      "image_credit": "Compromís x València",
+      "featured": true
     },
     {
       "section": "espana",
@@ -288,7 +294,8 @@
       "type": "Medio ambiente · Emergencias marítimas",
       "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b126f2d01c40.r_d.1879-902.jpeg",
       "image_alt": "El petrolero Med Emre y los buques de apoyo frente a Cartagena",
-      "image_credit": "Marcial Guillén / EFE"
+      "image_credit": "Marcial Guillén / EFE",
+      "featured": false
     },
     {
       "section": "economia",
@@ -300,7 +307,8 @@
       "type": "Catalunya · Trabajo · Transporte",
       "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b127954ccff5.r_d.815-501.jpeg",
       "image_alt": "Pasajeros acumulados ante los controles de seguridad del aeropuerto de El Prat",
-      "image_credit": "La Vanguardia"
+      "image_credit": "La Vanguardia",
+      "featured": true
     },
     {
       "section": "cultura",
@@ -318,7 +326,7 @@
     },
     {
       "section": "internacional",
-      "featured": true,
+      "featured": false,
       "title": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
       "summary": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero apenas ha mejorado los resultados de anteriores ejecutivos. Entre 2015 y 2025 se emitieron 302.000 órdenes de expulsión y solo se ejecutó el 22%. El reportaje de Íñigo Domínguez examina los límites prácticos de la política migratoria de Giorgia Meloni y ofrece una referencia directa para evaluar las propuestas de “remigración” de Vox.",
       "source": "EL PAÍS",
@@ -328,7 +336,7 @@
     },
     {
       "section": "internacional",
-      "featured": true,
+      "featured": false,
       "title": "Ley del silencio y del miedo en Trappes: “Nunca pensamos que podríamos ser el foco de un ataque racista”",
       "summary": "El reportaje de Raquel Villaécija recoge el impacto en la localidad francesa de Trappes del atentado racista que dejó un fallecido y cuatro heridos, todos ellos negros y árabes. Francia celebra un homenaje a las víctimas mientras la comunidad trata de recuperar la normalidad y afrontar el miedo y la amenaza de nuevos ataques.",
       "source": "EL PAÍS",
@@ -348,7 +356,8 @@
       "image_alt": "Aviones de Aeroflot estacionados en el aeropuerto Sheremétievo de Moscú; imagen ilustrativa",
       "image_credit": "The Wall Street Journal",
       "image_note": "Fotografía de archivo del tráfico aéreo ruso; ilustrativa.",
-      "image_is_illustrative": true
+      "image_is_illustrative": true,
+      "featured": false
     },
     {
       "section": "internacional",
@@ -362,7 +371,7 @@
     },
     {
       "section": "internacional",
-      "featured": true,
+      "featured": false,
       "title": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
       "summary": "Una explosión calificada de accidental en un centro ruso de investigación nuclear ha causado varias víctimas y ha vuelto a situar bajo escrutinio las condiciones de seguridad de las instalaciones científicas estratégicas del país. La información de EL PAÍS, firmada por Javier G. Cuesta, se publicó a primera hora de la tarde.",
       "source": "EL PAÍS",
@@ -387,7 +396,8 @@
       "source": "EL PAÍS · EFE",
       "published_at": "4 dic 2026 · 11:59",
       "url": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html",
-      "type": "Francia · Guayana · Memoria colonial"
+      "type": "Francia · Guayana · Memoria colonial",
+      "featured": false
     },
     {
       "section": "internacional",
@@ -401,7 +411,8 @@
       "image_alt": "Representantes de los países de Mercosur durante una reunión ministerial en Uruguay",
       "image_credit": "Federico Gutiérrez / EFE / EL PAÍS",
       "image_note": "Fotografía de una reunión del Mercosur relacionada con la cumbre; ilustrativa.",
-      "image_is_illustrative": true
+      "image_is_illustrative": true,
+      "featured": false
     },
     {
       "section": "internacional",
@@ -410,11 +421,12 @@
       "source": "EL PAÍS",
       "published_at": "4 dic 2026 · 11:41",
       "url": "https://elpais.com/internacional/2026-12-04/video-elecciones-en-espana-se-afianza-la-ultraderecha-en-la-ue.html",
-      "type": "Unión Europea · Análisis político"
+      "type": "Unión Europea · Análisis político",
+      "featured": false
     },
     {
       "section": "internacional",
-      "featured": true,
+      "featured": false,
       "title": "El independentismo avanza en Taiwán",
       "summary": "La mejora del Partido Democrático Progresista en las elecciones municipales refuerza al presidente Lai Ching-te y despeja su camino hacia la reelección en 2028. El resultado supone un revés para Pekín, aunque el Kuomintang conserva Taipéi y Nuevo Taipéi. El análisis de Georgina Higueras conecta la política local con la pugna estratégica entre China y la isla.",
       "source": "EL PAÍS",
@@ -439,7 +451,8 @@
       "image_alt": "Mijaíl Akínchenko, corresponsal de Pervy Kanal, en una imagen del medio",
       "image_credit": "Pervy Kanal / EL PAÍS",
       "image_note": "Fotografía del propio protagonista, según el pie de foto de EL PAÍS.",
-      "image_is_illustrative": false
+      "image_is_illustrative": false,
+      "featured": false
     },
     {
       "section": "internacional",
@@ -448,7 +461,8 @@
       "source": "EL PAÍS",
       "published_at": "3 dic 2026 · 17:03",
       "url": "https://elpais.com/internacional/2026-12-03/le-pen-cuestiona-alianza-franco-alemana-y-apuesta-por-una-minoria-de-bloqueo-para-cambiar-la-ue.html",
-      "type": "Europa · Francia · Unión Europea"
+      "type": "Europa · Francia · Unión Europea",
+      "featured": false
     },
     {
       "section": "internacional",
@@ -457,7 +471,8 @@
       "source": "EL PAÍS",
       "published_at": "3 dic 2026 · 05:30",
       "url": "https://elpais.com/internacional/2026-12-03/el-laberinto-judicial-de-nicolas-sarkozy.html",
-      "type": "Europa · Francia · Justicia"
+      "type": "Europa · Francia · Justicia",
+      "featured": false
     },
     {
       "section": "espana",
@@ -491,7 +506,8 @@
       "image_alt": "Dirigentes de Podemos durante un acto público; fotografía ilustrativa sobre la dirección del partido",
       "image_credit": "Claudio Álvarez / EL PAÍS",
       "image_note": "Imagen ilustrativa de un acto de Podemos; no documenta el anuncio de la convocatoria.",
-      "image_is_illustrative": true
+      "image_is_illustrative": true,
+      "featured": true
     },
     {
       "section": "espana",
@@ -517,7 +533,8 @@
       "image_alt": "Koldo García a su llegada al Tribunal Supremo en una imagen de archivo",
       "image_credit": "EL PAÍS",
       "image_note": "Fotografía de archivo del protagonista, no documenta la apertura de la investigación.",
-      "image_is_illustrative": true
+      "image_is_illustrative": true,
+      "featured": true
     },
     {
       "section": "espana",
@@ -538,7 +555,8 @@
           "author": "Luis B. García",
           "original_section": "Política"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -559,7 +577,8 @@
           "author": "Asier Martiarena",
           "original_section": "Política"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "internacional",
@@ -580,7 +599,8 @@
           "author": "Helena Pelicano",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "internacional",
@@ -601,7 +621,8 @@
           "author": "Daniel R. Caruncho",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "internacional",
@@ -622,7 +643,8 @@
           "author": "Jordi Joan Baños",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "internacional",
@@ -643,7 +665,8 @@
           "author": "María-Paz López",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "internacional",
@@ -664,7 +687,8 @@
           "author": "Eusebio Val",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "internacional",
@@ -685,7 +709,8 @@
           "author": "Daniel R. Caruncho",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "internacional",
@@ -706,7 +731,8 @@
           "author": "Xavier Aldekoa",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "internacional",
@@ -727,7 +753,8 @@
           "author": "Agencias",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "economia",
@@ -748,7 +775,8 @@
           "author": "Maite Gutiérrez",
           "original_section": "Dinero"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "economia",
@@ -774,7 +802,8 @@
       "image_alt": "Jensen Huang durante una intervención pública; imagen ilustrativa",
       "image_credit": "La Vanguardia",
       "image_note": "Fotografía ilustrativa de archivo del directivo.",
-      "image_is_illustrative": true
+      "image_is_illustrative": true,
+      "featured": false
     },
     {
       "section": "economia",
@@ -795,7 +824,8 @@
           "author": "Blanca Gispert",
           "original_section": "Dinero"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "economia",
@@ -816,7 +846,8 @@
           "author": "La Vanguardia",
           "original_section": "Economía"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -837,7 +868,8 @@
           "author": "Francesc Bracero",
           "original_section": "Sociedad"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -858,7 +890,8 @@
           "author": "Celeste López",
           "original_section": "Sociedad"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -879,7 +912,8 @@
           "author": "Antoni López Tovar",
           "original_section": "Sociedad"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -900,7 +934,8 @@
           "author": "Lorena Ferro",
           "original_section": "Sociedad"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -921,7 +956,8 @@
           "author": "Josep Corbella",
           "original_section": "Ciencia"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -942,7 +978,8 @@
           "author": "Aitana Palomar S.",
           "original_section": "Sociedad"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -963,7 +1000,8 @@
           "author": "Maria Guarinos",
           "original_section": "Sociedad"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "espana",
@@ -984,7 +1022,8 @@
           "author": "Emili Mora Núñez",
           "original_section": "Natural"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "valencia",
@@ -1005,7 +1044,8 @@
           "author": "Agencias",
           "original_section": "Comunitat Valenciana"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1027,7 +1067,8 @@
           "author": "Elena San José",
           "original_section": "Libros"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1049,7 +1090,8 @@
           "author": "Gladys Serrano / Paulina Estrada",
           "original_section": "Libros"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "cultura",
@@ -1071,7 +1113,8 @@
           "author": "Erika Rosete",
           "original_section": "Libros"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1093,7 +1136,8 @@
           "author": "Juan Arnau",
           "original_section": "Babelia"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1115,7 +1159,8 @@
           "author": "Max Leonard",
           "original_section": "Cultura / Libros"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1137,7 +1182,8 @@
           "author": "Lara Gómez Ruiz",
           "original_section": "Cultura / Libros"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1159,7 +1205,8 @@
           "author": "Flavia Monasterio Suárez",
           "original_section": "Cultura / Libros"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "cultura",
@@ -1189,7 +1236,8 @@
           "author": "Carlos Boyero",
           "original_section": "Cine"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1219,7 +1267,8 @@
           "author": "Noelia Ramírez",
           "original_section": "Cine"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1241,7 +1290,8 @@
           "author": "Astrid Meseguer",
           "original_section": "Cultura / Cine"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1263,7 +1313,8 @@
           "author": "Astrid Meseguer",
           "original_section": "Cultura / Cine"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1285,7 +1336,8 @@
           "author": "Flavia Monasterio Suárez",
           "original_section": "Cultura / Cine"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1307,7 +1359,8 @@
           "author": "La Vanguardia",
           "original_section": "Cultura / Cine"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1337,7 +1390,8 @@
           "author": "Jorge Morla",
           "original_section": "Cultura"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1359,7 +1413,8 @@
           "author": "Francesc Bombí-Vilaseca",
           "original_section": "Cultura"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1381,7 +1436,8 @@
           "author": "Ismael Arana",
           "original_section": "Cultura"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1403,7 +1459,8 @@
           "author": "Magí Camps",
           "original_section": "Cultura"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "cultura",
@@ -1425,7 +1482,8 @@
           "author": "Guillermo Le Monnier",
           "original_section": "Cultura"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "valencia",
@@ -1474,7 +1532,8 @@
           "author": "Lucas Marco",
           "original_section": "Comunitat Valenciana"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "valencia",
@@ -1495,7 +1554,8 @@
           "author": "Laura Martínez",
           "original_section": "Comunitat Valenciana / Política"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "valencia",
@@ -1519,7 +1579,8 @@
           "author": "EFE",
           "original_section": "Comunitat Valenciana / València"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "section": "valencia",
@@ -1537,7 +1598,8 @@
           "url": "https://www.levante-emv.com/cultura/2026/12/04/festival-bigsound-incorpora-carolina-durante-137173143.html",
           "published_at": "4 dic 2026"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "valencia",
@@ -1555,7 +1617,8 @@
           "url": "https://www.levante-emv.com/safor/2026/12/04/transformar-manera-aprender-colegio-santa-137175382.html",
           "published_at": "4 dic 2026"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "valencia",
@@ -1573,7 +1636,8 @@
           "url": "https://www.levante-emv.com/ribera/2026/12/04/peso-deuda-heredada-cullera-liquidacion-23-2-millones-deja-11-3-pendiente-bancos-137174874.html",
           "published_at": "4 dic 2026"
         }
-      ]
+      ],
+      "featured": false
     },
     {
       "section": "valencia",
@@ -1591,7 +1655,8 @@
           "url": "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html",
           "published_at": "4 dic 2026"
         }
-      ]
+      ],
+      "featured": false
     }
   ],
   "analysis": "EL CICLO POLÍTICO POSTELECTORAL SE ABRE EN VARIOS FRENTES\\n\\nEl PP y Vox negocian las condiciones de un nuevo Gobierno mientras el PSOE organiza su transición interna con una gestora territorial. La salida de Ione Belarra añade un movimiento propio en Podemos. En paralelo, la Fiscalía abre diligencias sobre los pagos de la defensa de Koldo García y la discusión postelectoral sigue con las denuncias sobre Melilla. La portada de El Confidencial también apunta a la prórroga de las ayudas a los carburantes: por su foco en la relación entre partidos y Gobierno, se clasifica en España, no en Economía.\\n\\nUNA AGENDA INTERNACIONAL QUE VA DEL LÍBANO AL INDO-PACÍFICO\\n\\nLas tensiones en Oriente Medio se intensifican con la movilización de Hizbulah en Beirut y el nuevo golpe hutí en Riad. La cobertura europea gira en torno a la seguridad continental y la disuasión nuclear francesa, mientras La Vanguardia incorpora conflictos y crisis en Papúa Occidental y Kenia. En América Latina, el vídeo difundido por Javier Milei vuelve a situar la relación entre poder político y prensa en el centro del debate.\\n\\nECONOMÍA: INFLACIÓN, VIVIENDA, INFRAESTRUCTURAS Y TECNOLOGÍA\\n\\nEl diagnóstico de la OCDE sobre la senda fiscal española se completa con sus previsiones de inflación. La presión residencial aparece en el repunte de las ejecuciones hipotecarias; Aena prepara inversiones para El Prat y Nvidia amplía su presencia en Barcelona. En la portada de El Confidencial, los contenidos sobre banca, empresas, empleo y mercados se clasifican aquí por su objeto económico, aunque el medio los presente en una portada general.\\n\\nSOCIEDAD: SANIDAD, EDUCACIÓN, COSTE DE VIDA Y CLIMA\\n\\nLas listas de espera sanitarias, el coste de una alimentación saludable y el crecimiento de la Formación Profesional muestran distintas dimensiones de la presión sobre los servicios y los hogares. La agenda científica y tecnológica incorpora la transición al cifrado poscuántico, la cirugía robótica y los nuevos tratamientos, junto con alertas sobre biodiversidad y calentamiento global.\\n\\nCULTURA EN TRES ÁMBITOS: LIBROS, CINE Y MÁS CULTURA\\n\\nLa FIL de Guadalajara concentra varias piezas literarias sobre escritoras, autores jóvenes y novedades editoriales. En cine, las críticas de Fatherland y Club Kid conviven con noticias de rodajes y premios. La sección Más Cultura recoge el relevo en la RAE, la música, el teatro y el patrimonio.",
