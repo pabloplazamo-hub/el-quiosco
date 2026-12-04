@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "17:18",
+  "updated_at": "17:45",
   "edition_label": "Edición revisada con todas las directrices · 4 de diciembre de 2026",
   "stories": [
     {
@@ -343,7 +343,12 @@
       "source": "EL PAÍS",
       "published_at": "4 dic 2026 · 05:45",
       "url": "https://elpais.com/internacional/2026-12-04/los-rusos-afrontan-un-periplo-de-vuelos-caros-y-kilometricos-ante-el-cierre-de-fronteras-terrestres.html",
-      "type": "Europa del Este · Rusia · Guerra de Ucrania"
+      "type": "Europa del Este · Rusia · Guerra de Ucrania",
+      "image": "https://s.wsj.net/public/resources/images/BN-IB801_0426ru_M_20150424161729.jpg",
+      "image_alt": "Aviones de Aeroflot estacionados en el aeropuerto Sheremétievo de Moscú; imagen ilustrativa",
+      "image_credit": "The Wall Street Journal",
+      "image_note": "Fotografía de archivo del tráfico aéreo ruso; ilustrativa.",
+      "image_is_illustrative": true
     },
     {
       "section": "internacional",
@@ -391,7 +396,12 @@
       "source": "EL PAÍS",
       "published_at": "3 dic 2026 · 21:52",
       "url": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
-      "type": "América Latina · Mercosur"
+      "type": "América Latina · Mercosur",
+      "image": "https://imagenes.elpais.com/resizer/v2/ODCGSWY3Z5JEDDJGC6MC26TGRY.jpg?auth=6a62d31685ee1407c4fe930a8149467684a0c24f0a28fa4d58189e1b390c060b&width=414",
+      "image_alt": "Representantes de los países de Mercosur durante una reunión ministerial en Uruguay",
+      "image_credit": "Federico Gutiérrez / EFE / EL PAÍS",
+      "image_note": "Fotografía de una reunión del Mercosur relacionada con la cumbre; ilustrativa.",
+      "image_is_illustrative": true
     },
     {
       "section": "internacional",
@@ -410,7 +420,12 @@
       "source": "EL PAÍS",
       "published_at": "4 dic 2026 · 05:45",
       "url": "https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html",
-      "type": "Asia · Taiwán · China"
+      "type": "Asia · Taiwán · China",
+      "image": "https://s.yimg.com/ny/api/res/1.2/vdvTlf9bD.lZDhRA9PQPCA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xNjEy/https%3A/media.zenfs.com/zh-tw/newtalk.tw/4dc1a90410b2b8fda1c8cf2618d143e8",
+      "image_alt": "Manifestantes en una concentración política en Taiwán; imagen ilustrativa",
+      "image_credit": "Newtalk / Yahoo News",
+      "image_note": "Fotografía ilustrativa de una movilización política en Taiwán.",
+      "image_is_illustrative": true
     },
     {
       "section": "internacional",
@@ -419,7 +434,12 @@
       "source": "EL PAÍS",
       "published_at": "3 dic 2026 · 12:51",
       "url": "https://elpais.com/internacional/2026-12-03/estados-unidos-detiene-al-corresponsal-de-uno-de-los-principales-canales-del-kremlin.html",
-      "type": "Estados Unidos · Rusia · Libertad de prensa"
+      "type": "Estados Unidos · Rusia · Libertad de prensa",
+      "image": "https://imagenes.elpais.com/resizer/v2/LAXRBYXFGFEOPOJGMZDAWI7O4I.jpg?auth=7cbba0eb905e975df054d993442c6c175f48fddc43ac112c5f2b5ccb2a83a298&width=414",
+      "image_alt": "Mijaíl Akínchenko, corresponsal de Pervy Kanal, en una imagen del medio",
+      "image_credit": "Pervy Kanal / EL PAÍS",
+      "image_note": "Fotografía del propio protagonista, según el pie de foto de EL PAÍS.",
+      "image_is_illustrative": false
     },
     {
       "section": "internacional",
@@ -466,7 +486,12 @@
           "author": "Paula Chouza",
           "original_section": "España"
         }
-      ]
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/WEAKBZMOHO6DOYBCDVJY7233AQ.jpg?auth=aa9c14c0a7c31622a5b828005e34c1fbaf08de2aeb2557832cc54d8c6eb5d945&width=1200",
+      "image_alt": "Dirigentes de Podemos durante un acto público; fotografía ilustrativa sobre la dirección del partido",
+      "image_credit": "Claudio Álvarez / EL PAÍS",
+      "image_note": "Imagen ilustrativa de un acto de Podemos; no documenta el anuncio de la convocatoria.",
+      "image_is_illustrative": true
     },
     {
       "section": "espana",
@@ -487,7 +512,12 @@
           "author": "Carlota Guindal",
           "original_section": "Política"
         }
-      ]
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/DJ75DM7Y5RFQXKCMOMDEY5UCOI.jpg?auth=f81818bc381f6666df46673d0258cd82bc71a1121c8c5c7a300ae05999a2e025&height=1470&smart=true&width=1960",
+      "image_alt": "Koldo García a su llegada al Tribunal Supremo en una imagen de archivo",
+      "image_credit": "EL PAÍS",
+      "image_note": "Fotografía de archivo del protagonista, no documenta la apertura de la investigación.",
+      "image_is_illustrative": true
     },
     {
       "section": "espana",
@@ -739,7 +769,12 @@
           "author": "Francesc Peirón",
           "original_section": "Economía"
         }
-      ]
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/02/28/67c20ff281a78.r_d.2685-1494-2270.jpeg",
+      "image_alt": "Jensen Huang durante una intervención pública; imagen ilustrativa",
+      "image_credit": "La Vanguardia",
+      "image_note": "Fotografía ilustrativa de archivo del directivo.",
+      "image_is_illustrative": true
     },
     {
       "section": "economia",
@@ -1568,7 +1603,7 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T17:18:00+01:00",
+    "checked_at": "2026-12-04T17:45:00+01:00",
     "total_stories": 78,
     "stories_by_section": {
       "espana": 17,
@@ -1714,6 +1749,8 @@
       "Las Provincias: se identificaron múltiples titulares valencianos del 4 de diciembre, pero no se pudo recuperar de forma fiable la URL canónica de la mayoría. No se han inventado enlaces; no se puede afirmar que su cobertura esté completa.",
       "Las imágenes ilustrativas están permitidas por el nuevo criterio, pero no se deben improvisar URL ni usar imágenes protegidas sin permiso. Las piezas sin fotografía siguen pendientes de una imagen temática utilizable.",
       "No se agotó la paginación de todas las secciones de EL PAÍS, La Vanguardia ni elDiario.es."
-    ]
+    ],
+    "images_filled_this_update": 7,
+    "image_status": "24 de 78 noticias con fotografía; 6 imágenes identificadas como ilustrativas. Se han añadido 7 imágenes temáticas con procedencia y nota descriptiva. Quedan 54 noticias sin imagen y pendientes de completar."
   }
 }
