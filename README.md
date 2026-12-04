@@ -12,20 +12,17 @@ Cuando varios medios informan del mismo acontecimiento, se publica un dossier co
 - `espana/`, `valencia/`, `internacional/`, `economia/`, `cultura/`: páginas por sección.
 - `data/edition.json`: edición vigente.
 - `data/archive/`: ediciones archivadas.
-- `scripts/build_edition.py`: investigación web, agrupación editorial y extracción de imágenes de los artículos.
-- `.github/workflows/editorial.yml`: generación diaria y publicación de Pages.
+- `scripts/build_edition.py`: generador alternativo basado en la API de OpenAI (opcional, de pago).
+- `.github/workflows/editorial.yml`: ejecución manual del generador alternativo; ya no tiene programación diaria.
+- `.github/workflows/pages.yml`: despliegue de GitHub Pages al actualizar el repositorio.
 
-## Activación necesaria: clave de API
-El generador utiliza la API de OpenAI (Responses API con búsqueda web). Para activarlo, hay que guardar una clave de API como secreto del repositorio:
-1. Crear una clave en https://platform.openai.com/api-keys (la API tiene facturación independiente de la suscripción de ChatGPT).
-2. En GitHub, abrir Settings → Secrets and variables → Actions → New repository secret.
-3. Nombre: `OPENAI_API_KEY`.
-4. Valor: la clave de API. Guardarla directamente en GitHub; no pegarla en el código ni en el chat.
+## Preparación y publicación sin API de pago
+La edición diaria se prepara mediante la tarea programada de ChatGPT «El Quiosco de la mañana», configurada para las 8:30 (Europe/Madrid). La tarea se ha actualizado para intentar escribir directamente en este repositorio mediante la conexión autorizada de GitHub, sin usar `OPENAI_API_KEY` ni la API de OpenAI.
 
-Una vez creado el secreto, el workflow puede ejecutarse cada día a las 8:30 hora de Madrid. GitHub programa dos comprobaciones en UTC para adaptarse al horario de verano e invierno; solo genera la edición en la franja de las 8 de Madrid.
+La escritura de `data/edition.json` y del archivo diario de `data/archive/` activa el despliegue de GitHub Pages. La publicación desde esta conversación ya se ha probado correctamente; queda por comprobar que la tarea programada puede usar la conexión de GitHub en segundo plano en su siguiente ejecución. No es necesario crear una clave de API para esta vía.
 
-## Generación manual
-En la portada, «Preparar nueva edición» abre el workflow de GitHub. Allí, con la sesión iniciada, pulsa «Run workflow». El botón no guarda credenciales en el navegador: la ejecución y la clave permanecen en GitHub Actions.
+## Generación alternativa con API
+El script `scripts/build_edition.py` y el workflow manual `.github/workflows/editorial.yml` se conservan como alternativa. Su ejecución requiere una clave `OPENAI_API_KEY` y puede generar costes independientes de la suscripción de ChatGPT. No se ejecutan automáticamente. Si no se desea pagar la API, no hay que configurar ese secreto ni lanzar ese workflow.
 
 ## Fotografías y verificación
 El script intenta extraer la imagen Open Graph o Twitter de cada artículo original. Si no encuentra una imagen, deja el campo vacío; no inventa una foto ni presenta una imagen genérica como si documentara el hecho. El crédito identifica el medio o sitio de origen cuando la página lo declara.
