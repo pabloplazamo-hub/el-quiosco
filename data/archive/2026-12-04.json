@@ -1668,7 +1668,7 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T17:45:00+01:00",
+    "checked_at": "2026-12-04T15:00:00+01:00",
     "total_stories": 78,
     "stories_by_section": {
       "espana": 17,
@@ -1742,18 +1742,23 @@
           "https://www.levante-emv.com/cultura/2026/12/04/festival-bigsound-incorpora-carolina-durante-137173143.html",
           "https://www.levante-emv.com/safor/2026/12/04/transformar-manera-aprender-colegio-santa-137175382.html",
           "https://www.levante-emv.com/ribera/2026/12/04/peso-deuda-heredada-cullera-liquidacion-23-2-millones-deja-11-3-pendiente-bancos-137174874.html",
-          "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html"
+          "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html",
+          "https://www.levante-emv.com/comunitat-valenciana/",
+          "https://www.levante-emv.com/valencia/"
         ],
-        "status": "Portada territorial y listado del agregador consultados. Cuatro artículos del 4 de diciembre conservados con URL original directa; la apertura de los artículos de Levante falla, por lo que las síntesis se limitan a lo que puede sostener el titular. Se excluyeron titulares generales, duplicados y piezas sin foco valenciano."
+        "status": "Portada territorial y listado del agregador consultados. Cuatro artículos del 4 de diciembre conservados con URL original directa; la apertura de los artículos de Levante falla, por lo que las síntesis se limitan a lo que puede sostener el titular. Se excluyeron titulares generales, duplicados y piezas sin foco valenciano. Se añaden como fuentes fijas para próximas revisiones Comunitat Valenciana y Valencia; su incorporación al listado no implica que se hayan verificado hoy."
       },
       {
         "publisher": "Las Provincias",
         "urls": [
           "https://www.lasprovincias.es/",
           "https://www.xn--periodicosespaa-crb.com/regional/valenciana",
-          "https://teapaw.org/lasprovincias"
+          "https://teapaw.org/lasprovincias",
+          "https://www.lasprovincias.es/valencia-ciudad/",
+          "https://www.lasprovincias.es/politica/",
+          "https://www.lasprovincias.es/comunit/"
         ],
-        "status": "Se revisó el índice de titulares del 4 de diciembre y el flujo público de la cabecera. Se identificaron piezas territoriales sobre apartamentos turísticos, innovación, FP, Egevasa, Sagunt, Mestalla, la ley antivapeo, la huelga educativa y sucesos; sin embargo, el agregador no proporciona enlaces originales verificables para todas y el espejo de portada devuelve contenido antiguo. No se inventan URL. Los enlaces accesibles a contenido comercial de afiliación se excluyeron por no ser noticias editoriales."
+        "status": "Se revisó el índice de titulares del 4 de diciembre y el flujo público de la cabecera. Se identificaron piezas territoriales sobre apartamentos turísticos, innovación, FP, Egevasa, Sagunt, Mestalla, la ley antivapeo, la huelga educativa y sucesos; sin embargo, el agregador no proporciona enlaces originales verificables para todas y el espejo de portada devuelve contenido antiguo. No se inventan URL. Los enlaces accesibles a contenido comercial de afiliación se excluyeron por no ser noticias editoriales. Se añaden como fuentes fijas para próximas revisiones las secciones Valencia ciudad, Política y Comunitat; su incorporación al listado no implica que se hayan verificado hoy."
       },
       {
         "publisher": "elDiario.es",
@@ -1816,7 +1821,8 @@
       "No se agotó la paginación de todas las secciones de EL PAÍS, La Vanguardia ni elDiario.es."
     ],
     "images_filled_this_update": 7,
-    "image_status": "24 de 78 noticias con fotografía; 6 imágenes identificadas como ilustrativas. Se han añadido 7 imágenes temáticas con procedencia y nota descriptiva. Quedan 54 noticias sin imagen y pendientes de completar."
+    "image_status": "24 de 78 noticias con fotografía; 6 imágenes identificadas como ilustrativas. Se han añadido 7 imágenes temáticas con procedencia y nota descriptiva. Quedan 54 noticias sin imagen y pendientes de completar.",
+    "editorial_priority_valencia": "Prioridad de seguimiento y selección: política autonómica/local y economía valenciana, sin excluir otros asuntos territoriales relevantes."
   },
   "film_releases": [
     {
