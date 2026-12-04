@@ -1,0 +1,64 @@
+name: Build and publish El Quiosco
+on:
+  schedule:
+    # GitHub cron is UTC; check twice so 08:30 Madrid works in CET and CEST.
+    - cron: "30 6,7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: quiosco-editorial
+  cancel-in-progress: false
+jobs:
+  build-edition:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Madrid schedule window
+        id: schedule
+        run: |
+          HOUR=$(TZ=Europe/Madrid date +%H)
+          if [ "\${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOUR" = "08" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Checkout
+        if: steps.schedule.outputs.run == 'true'
+        uses: actions/checkout@v4
+      - name: Set up Python
+        if: steps.schedule.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate the full editorial edition
+        if: steps.schedule.outputs.run == 'true'
+        env:
+          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gpt-6.1-sol
+        run: python scripts/build_edition.py
+      - name: Commit edition and archive
+        if: steps.schedule.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/edition.json data/archive/
+          if git diff --cached --quiet; then
+            echo "No editorial changes to publish."
+          else
+            git commit -m "Publica edición diaria de El Quiosco"
+            git push
+          fi
+      - name: Configure GitHub Pages
+        if: steps.schedule.outputs.run == 'true'
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        if: steps.schedule.outputs.run == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy to GitHub Pages
+        if: steps.schedule.outputs.run == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
