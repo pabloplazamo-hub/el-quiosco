@@ -28,7 +28,10 @@ a{color:inherit}nav a{text-decoration:none}nav a:hover{color:var(--red)}
 .analysis{padding:22px 0 20px;display:grid;gap:18px}
 .analysis article{padding:23px 26px 25px;background:#fffdf8;border:1px solid #ded9cc;border-left:4px solid var(--red);border-radius:8px;box-shadow:0 5px 18px rgba(23,32,29,.045)}
 .analysis h3{font:700 25px/1.25 'Playfair Display';margin:0 0 17px;padding-bottom:13px;border-bottom:1px solid #e6e1d6}
-.analysis p{margin:0 0 14px;color:#3f4942;font-size:16px;line-height:1.8;max-width:850px}
+.analysis p{margin:0 0 14px;color:#3f4942;font-size:16px;line-height:1.65;max-width:850px}
+.analysis ul,.analysis ol{margin:0 0 14px;padding-left:23px;color:#3f4942;max-width:850px;line-height:1.65}
+.analysis li{padding-left:3px;margin:0 0 6px}
+.analysis li:last-child{margin-bottom:0}
 .analysis p:last-child{margin-bottom:0}
 .analysis strong{color:#17201d;font-weight:700;background:linear-gradient(transparent 62%,#f0dfc8 62%)}
 .heading p{max-width:700px;margin:10px auto 0}
@@ -72,8 +75,15 @@ async function load(){
  document.getElementById('date').textContent=d.date?new Date(d.date+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}):'';
  document.getElementById('edition-label').textContent=d.edition_label||'';
  const blocks=d.dogv_analysis||[];
+ const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+ const renderBody=s=>String(s??'').split(/\n\s*\n/).filter(Boolean).map(chunk=>{
+  const lines=chunk.split('\n').filter(Boolean);
+  if(lines.every(x=>/^\s*-\s+/.test(x))) return '<ul>'+lines.map(x=>'<li>'+fmt(x.replace(/^\s*-\s+/,''))+'</li>').join('')+'</ul>';
+  if(lines.every(x=>/^\s*\d+\.\s+/.test(x))) return '<ol>'+lines.map(x=>'<li>'+fmt(x.replace(/^\s*\d+\.\s+/,''))+'</li>').join('')+'</ol>';
+  return '<p>'+lines.map(fmt).join('<br>')+'</p>';
+ }).join('');
  document.getElementById('analysis-content').innerHTML=blocks.length
-  ?blocks.map(b=>'<article><h3>'+esc(b.heading)+'</h3>'+String(b.body??'').split(/\n\s*\n/).filter(Boolean).map(p=>'<p>'+esc(p).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')+'</p>').join('')+'</article>').join('')
+  ?blocks.map(b=>'<article><h3>'+esc(b.heading)+'</h3>'+renderBody(b.body)+'</article>').join('')
   :'<div class="empty">El análisis del DOGV de esta edición todavía no está disponible.</div>';
 }
 load().catch(()=>{document.getElementById('analysis-content').innerHTML='<div class="empty">No se ha podido cargar el análisis.</div>'});
