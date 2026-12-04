@@ -1186,10 +1186,10 @@
     {
       "section": "espana",
       "title": "El plan de ‘remigración’ que Vox quiere aplicar contempla la deportación de españoles nacionalizados",
-      "summary": "La propuesta elaborada por el Institute for Remigration plantea expulsiones de personas de origen extranjero a terceros países, incluidos ciudadanos españoles nacionalizados. La cuestión sitúa la política migratoria y el alcance de la nacionalidad en el centro de las exigencias de Vox para el eventual acuerdo de Gobierno con el PP.",
+      "summary": "La hoja de ruta elaborada por el Institute for Remigration plantea endurecer la política de expulsiones, dificultar el arraigo y llegar a deportar a terceros países a personas de origen extranjero, incluidos españoles nacidos en España si no acreditan una supuesta identificación duradera con la comunidad nacional. El documento también propone un ministerio específico y medidas para revocar permisos.",
       "source": "elDiario.es",
       "published_at": "4 dic 2026",
-      "url": "https://www.eldiario.es/adelanto/4-de-diciembre-de-2026/",
+      "url": "https://www.eldiario.es/desalambre/plan-remigracion-vox-quiere-aplicar-gobierno-contempla-deportacion-espanoles-nacionalizados_1_13714278.html",
       "type": "Política · Análisis",
       "featured": true,
       "coverage": [
@@ -1197,7 +1197,7 @@
           "source": "elDiario.es",
           "title": "El plan de ‘remigración’ que Vox quiere aplicar contempla la deportación de españoles nacionalizados",
           "published_at": "4 dic 2026",
-          "url": "https://www.eldiario.es/adelanto/4-de-diciembre-de-2026/"
+          "url": "https://www.eldiario.es/desalambre/plan-remigracion-vox-quiere-aplicar-gobierno-contempla-deportacion-espanoles-nacionalizados_1_13714278.html"
         }
       ],
       "image": "",
@@ -1261,27 +1261,6 @@
           "title": "GEOPOL 21 sitúa la guerra, los bloqueos navales y el control tecnológico entre los riesgos que marcarán 2027",
           "published_at": "3 dic 2026",
           "url": "https://geopol21.com/informe-geopolitico-anual-2026-el-ano-de-la-ruptura/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": ""
-    },
-    {
-      "section": "internacional",
-      "title": "Descifrando la Guerra analiza el tratado de seguridad firmado por Australia y las Islas Salomón",
-      "summary": "El medio especializado en geopolítica y conflictos destaca el acuerdo de seguridad entre Australia y las Islas Salomón, una noticia relevante para el equilibrio estratégico del Pacífico y la competencia de influencia en la región.",
-      "source": "Descifrando la Guerra",
-      "published_at": "3 dic 2026",
-      "url": "https://www.descifrandolaguerra.es/",
-      "type": "Análisis · Indo-Pacífico",
-      "featured": false,
-      "coverage": [
-        {
-          "source": "Descifrando la Guerra",
-          "title": "Descifrando la Guerra analiza el tratado de seguridad firmado por Australia y las Islas Salomón",
-          "published_at": "3 dic 2026",
-          "url": "https://www.descifrandolaguerra.es/"
         }
       ],
       "image": "",
@@ -1451,10 +1430,10 @@
   ],
   "quality_control": {
     "checked_at": "2026-12-04T18:20:00+01:00",
-    "total_stories": 68,
+    "total_stories": 67,
     "stories_by_section": {
       "espana": 11,
-      "internacional": 23,
+      "internacional": 22,
       "economia": 8,
       "valencia": 15,
       "cultura": 11
@@ -1590,7 +1569,7 @@
       "No se han añadido fotografías ajenas o protegidas sin licencia verificable. Se mantienen las imágenes originales ya registradas y se señalan las piezas sin imagen."
     ],
     "images_filled_this_update": 0,
-    "image_status": "24 noticias conservan fotografía registrada; 44 no tienen URL de imagen verificada. No se han inventado URL, créditos ni licencias.",
+    "image_status": "24 noticias conservan fotografía registrada; 43 no tienen URL de imagen verificada. No se han inventado URL, créditos ni licencias.",
     "editorial_priority_valencia": "La sección territorial prioriza decisiones del Consell, vivienda, retribuciones públicas, Les Corts y economía turística, e incorpora noticias municipales y comarcales del inventario que siguen vigentes."
   },
   "film_releases": [
