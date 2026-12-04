@@ -10,4 +10,24 @@ function subsectionOf(s){const v=String(s.subsection||'mas_cultura').toLocaleLow
 async function load(){const r=await fetch('../../data/edition.json?t='+Date.now(),{cache:'no-store'});const d=await r.json();stories=(d.stories||[]).filter(s=>s.section===section&&subsectionOf(s)===wanted);document.getElementById('date').textContent=d.date?new Date(d.date+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}):'';document.getElementById('edition-label').textContent=d.edition_label||'';document.getElementById('count').textContent=stories.length+' noticias';draw()}
 function draw(){const q=document.getElementById('search').value.toLocaleLowerCase('es');const a=stories.filter(s=>(s.title+' '+s.summary+' '+s.source+' '+s.type).toLocaleLowerCase('es').includes(q));document.getElementById('stories').innerHTML=a.length?'<div class="grid">'+a.map(card).join('')+'</div>':'<div class="empty">No hay noticias en esta subsección para esta búsqueda.</div>'}
 document.getElementById('search').addEventListener('input',draw);document.getElementById('reload').addEventListener('click',load);load();
-</script></body></html>
+</script>
+<script>
+// Guardarraíl para GitHub Pages: los enlaces internos nunca deben salir de /el-quiosco/.
+(function(){
+  const base='/el-quiosco/';
+  document.addEventListener('click',function(event){
+    const link=event.target.closest('a[href]');
+    if(!link || link.target==='_blank') return;
+    const raw=link.getAttribute('href');
+    if(!raw || /^(https?:|mailto:|tel:|javascript:)/i.test(raw)) return;
+    const url=new URL(raw,window.location.href);
+    if(url.origin!==window.location.origin) return;
+    if(url.pathname===base.slice(0,-1) || url.pathname.startsWith(base)) return;
+    if(url.pathname.startsWith('/')) url.pathname=base.slice(0,-1)+url.pathname;
+    else url.pathname=base+url.pathname.replace(/^\\/+/, '');
+    event.preventDefault();
+    window.location.assign(url.pathname+url.search+url.hash);
+  },true);
+})();
+</script>
+</body></html>
