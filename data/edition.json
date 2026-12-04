@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "18:20",
-  "edition_label": "Edición reconstruida · 68 noticias · 4 de diciembre de 2026",
+  "updated_at": "19:05",
+  "edition_label": "Edición actualizada · 68 noticias · 4 de diciembre de 2026",
   "stories": [
     {
       "section": "espana",
@@ -735,22 +735,26 @@
     },
     {
       "section": "valencia",
-      "title": "Sindicatos educativos que sostuvieron la huelga en Valencia salen reforzados de las elecciones sindicales",
-      "summary": "Las organizaciones que respaldaron la huelga educativa en la Comunitat Valenciana mejoran su representación en las elecciones sindicales. El resultado mide el respaldo del profesorado a los sindicatos tras el conflicto laboral.",
-      "source": "La Vanguardia",
-      "published_at": "4 dic 2026",
-      "url": "https://www.lavanguardia.com/local/valencia/20261204/11700778/sindicatos-educativos-sostuvieron-huelga-valencia-salen-reforzados-elecciones-sindicales.html",
+      "title": "STEPV refuerza su mayoría absoluta y UGT duplica su representación en las elecciones sindicales docentes valencianas",
+      "summary": "STEPV-Iv ha revalidado y ampliado su mayoría absoluta en las elecciones sindicales docentes de la Comunitat Valenciana, celebradas el 3 de diciembre: ha obtenido 111 de los 191 representantes y 28.914 votos, según los resultados provisionales. ANPE logra 30 delegados; CSIF y UGT, 17 cada uno, y CCOO PV, 16. UGT duplica su representación y aumenta un 70% sus votos respecto a 2022. La votación se ha celebrado tras la huelga indefinida del profesorado iniciada en mayo y suspendida durante las negociaciones con la Conselleria.",
+      "source": "Cadena SER · La Vanguardia",
+      "published_at": "4 dic 2026 · Cadena SER, 06:00",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/stepv-refuerza-su-mayoria-absoluta-y-ugt-duplica-su-representacion-en-las-elecciones-sindicales-docentes-valencianas-radio-valencia/",
       "type": "Comunitat Valenciana · Educación",
       "author": "Agencias",
       "original_section": "Sociedad / Comunitat Valenciana",
       "coverage": [
         {
+          "source": "Cadena SER",
+          "title": "STEPV refuerza su mayoría absoluta y UGT duplica su representación en las elecciones sindicales docentes valencianas",
+          "published_at": "4 dic 2026 · 06:00",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/stepv-refuerza-su-mayoria-absoluta-y-ugt-duplica-su-representacion-en-las-elecciones-sindicales-docentes-valencianas-radio-valencia/"
+        },
+        {
           "source": "La Vanguardia",
           "title": "Sindicatos educativos que sostuvieron la huelga en Valencia salen reforzados de las elecciones sindicales",
-          "url": "https://www.lavanguardia.com/local/valencia/20261204/11700778/sindicatos-educativos-sostuvieron-huelga-valencia-salen-reforzados-elecciones-sindicales.html",
           "published_at": "4 dic 2026",
-          "author": "Agencias",
-          "original_section": "Comunitat Valenciana"
+          "url": "https://www.lavanguardia.com/local/valencia/20261204/11700778/sindicatos-educativos-sostuvieron-huelga-valencia-salen-reforzados-elecciones-sindicales.html"
         }
       ],
       "featured": false
@@ -1413,6 +1417,38 @@
       "image": "",
       "image_alt": "",
       "image_credit": ""
+    },
+    {
+      "section": "valencia",
+      "title": "València logra la Capital Europea de la Innovación 2027 tras seis años y tres candidaturas",
+      "summary": "La Comisión Europea ha elegido a València como Capital Europea de la Innovación 2027, un reconocimiento dotado con un millón de euros. La candidatura ha puesto en valor el ecosistema local de innovación, el València Urban Sandbox —que permite probar soluciones en entornos urbanos reales— y la colaboración entre Ayuntamiento, universidades, empresas y centros tecnológicos. La ciudad se impuso a Madrid y Montpellier; el proyecto combina experimentación urbana, compra pública de innovación y políticas de sostenibilidad e inclusión.",
+      "source": "Valencia Plaza · Ayuntamiento de València · Cadena SER",
+      "published_at": "4 dic 2026 · Valencia Plaza, 06:48; actualización y reacciones municipales durante el día",
+      "url": "https://valenciaplaza.com/valenciaplaza/valencia/a-la-tercera-va-la-vencida-las-claves-de-valencia-para-lograr-al-fin-la-capitalidad-europea-de-la-innovacion",
+      "type": "València · Innovación · Capitalidad europea",
+      "image": "",
+      "image_alt": "",
+      "image_note": "Fotografía pendiente de recuperación; no se ha asignado una imagen no verificada.",
+      "coverage": [
+        {
+          "source": "Valencia Plaza",
+          "title": "A la tercera va la vencida: las claves de València para lograr (al fin) la Capitalidad Europea de la Innovación",
+          "published_at": "4 dic 2026 · 06:48",
+          "url": "https://valenciaplaza.com/valenciaplaza/valencia/a-la-tercera-va-la-vencida-las-claves-de-valencia-para-lograr-al-fin-la-capitalidad-europea-de-la-innovacion"
+        },
+        {
+          "source": "Ayuntamiento de València",
+          "title": "Catalá: “La Capitalidad Europea de la Innovación València 2027 no sólo es un reconocimiento; es sobre todo una responsabilidad”",
+          "published_at": "4 dic 2026",
+          "url": "https://www.valencia.es/cas/actualidad/-/content/val%C3%A8ncia-ecosistema-innovador-y-capital-europea-2027"
+        },
+        {
+          "source": "Cadena SER",
+          "title": "València es elegida Capital Europea de la Innovación 2027",
+          "published_at": "3 dic 2026 · 11:28",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/03/valencia-es-elegida-capital-europea-de-la-innovacion-2027-radio-valencia/"
+        }
+      ]
     }
   ],
   "analysis": "## España\nLa actualidad política está dominada por el inicio de la negociación entre PP y Vox tras las elecciones del 29-N y por la crisis interna del PSOE. El proceso se ha diseñado con un nivel de opacidad inusual: equipos no identificados, reuniones no comunicadas y un mando único de comunicación. En paralelo, la investigación del caso Leire Díez mantiene abierto el frente judicial y político, aunque el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa agenda autonómica combina el primer balance de Juanfran Pérez Llorca, la negociación estatal de la vivienda y la aplicación de la subida salarial del personal público. La extensión de los avales del IVF hasta los 50 años y el convenio de 798 millones para vivienda son decisiones de impacto directo; la sesión de control de Les Corts servirá para medir las tensiones entre los socios del Consell y la oposición.\n\n## Internacional\nLa guerra de Ucrania sigue condicionando la seguridad europea: los ataques rusos contra la red energética, la presión diplomática sobre Moscú y el debate sobre la participación europea en futuras negociaciones se cruzan con la disputa por las sanciones y la flota fantasma. El informe anual de GEOPOL 21 aporta un marco de lectura sobre el peso creciente de los bloqueos navales, los chips y las infraestructuras críticas como instrumentos de poder.\n\n## Economía y sociedad\nLa OCDE dibuja una economía española que mantiene un crecimiento superior al de buena parte de Europa, pero con inflación más persistente de lo previsto. Los datos de vivienda y ejecuciones hipotecarias muestran, al mismo tiempo, la tensión que soportan los hogares y la dificultad de acceso a la vivienda.\n\n## Cultura\nLa Feria Internacional del Libro de Guadalajara concentra buena parte de la actualidad literaria, mientras el cine de estreno deja dos títulos destacados, Fatherland y Primavera. La elección pendiente de la dirección de la RAE y los movimientos editoriales alrededor de Michel Houellebecq completan la agenda cultural.",
@@ -1429,13 +1465,13 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T18:20:00+01:00",
-    "total_stories": 67,
+    "checked_at": "2026-12-04T19:05:00+01:00",
+    "total_stories": 68,
     "stories_by_section": {
       "espana": 11,
       "internacional": 22,
       "economia": 8,
-      "valencia": 15,
+      "valencia": 16,
       "cultura": 11
     },
     "methodology": "Edición reconstruida desde cero para el 4 de diciembre de 2026. Se han retirado piezas antiguas que no aportaban actualidad diaria y se ha revisado de nuevo la cobertura de EL PAÍS, La Vanguardia, elDiario.es, Valencia Plaza, À Punt, EFE, RTVE, Público, Cinco Días y medios especializados en geopolítica. Se han incorporado piezas verificadas del día y análisis recientes de GEOPOL 21 y Descifrando la Guerra. No se han dado por consultadas íntegramente las fuentes cuyo acceso ha fallado o cuyos listados no han podido recorrerse completos.",
@@ -1561,16 +1597,54 @@
           "https://www.lisanews.org/"
         ],
         "status": "Consultada la portada; no se ha incorporado una pieza fechada hoy que aporte un hecho noticioso adicional verificable."
+      },
+      {
+        "publisher": "Levante-EMV RSS 4511",
+        "urls": [
+          "https://www.levante-emv.com/rss/section/4511"
+        ],
+        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
+      },
+      {
+        "publisher": "Levante-EMV RSS 4509",
+        "urls": [
+          "https://www.levante-emv.com/rss/section/4509"
+        ],
+        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
+      },
+      {
+        "publisher": "Las Provincias RSS Comunitat",
+        "urls": [
+          "https://www.lasprovincias.es/rss/2.0/?section=/comunitat"
+        ],
+        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
+      },
+      {
+        "publisher": "Las Provincias RSS Política",
+        "urls": [
+          "https://www.lasprovincias.es/rss/2.0/?section=/politica"
+        ],
+        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
+      },
+      {
+        "publisher": "Las Provincias RSS Valencia ciudad",
+        "urls": [
+          "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad"
+        ],
+        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
       }
     ],
     "limitations": [
       "La selección no puede considerarse un vaciado exhaustivo de El Mundo, El Confidencial, Las Provincias y Levante-EMV por bloqueos o fallos de acceso.",
       "Algunas URLs de portadas o adelantos reúnen varias piezas y no equivalen a enlaces canónicos individuales; se han conservado como enlaces de referencia cuando no se ha recuperado una URL de artículo.",
-      "No se han añadido fotografías ajenas o protegidas sin licencia verificable. Se mantienen las imágenes originales ya registradas y se señalan las piezas sin imagen."
+      "No se han añadido fotografías ajenas o protegidas sin licencia verificable. Se mantienen las imágenes originales ya registradas y se señalan las piezas sin imagen.",
+      "Los cinco RSS territoriales facilitados (dos de Levante-EMV y tres de Las Provincias) no han podido abrirse directamente en esta actualización. Se han contrastado titulares indexados con artículos directos de otros medios y fuentes institucionales; no se afirma que se haya vaciado el contenido completo de los feeds.",
+      "La noticia de las elecciones sindicales docentes se ha actualizado con los resultados publicados por Cadena SER y se ha enlazado con la cobertura de La Vanguardia.",
+      "Se ha añadido la información de la capitalidad europea de la innovación con enlaces directos a Valencia Plaza, Ayuntamiento de València y Cadena SER; queda pendiente recuperar una fotografía verificable."
     ],
     "images_filled_this_update": 0,
     "image_status": "24 noticias conservan fotografía registrada; 43 no tienen URL de imagen verificada. No se han inventado URL, créditos ni licencias.",
-    "editorial_priority_valencia": "La sección territorial prioriza decisiones del Consell, vivienda, retribuciones públicas, Les Corts y economía turística, e incorpora noticias municipales y comarcales del inventario que siguen vigentes."
+    "editorial_priority_valencia": "La sección se ha ampliado con la actualización de los resultados sindicales docentes y la capitalidad europea de la innovación. Los RSS facilitados siguen pendientes de lectura íntegra por bloqueo del acceso directo; se han utilizado resultados indexados y fuentes directas alternativas sin atribuirles contenidos no verificados."
   },
   "film_releases": [
     {
