@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "19:38",
-  "edition_label": "Edición completa · viernes 4 de diciembre",
+  "updated_at": "20:25",
+  "edition_label": "Edición completa · viernes 4 de diciembre · DOGV incorporado",
   "stories": [
     {
       "section": "espana",
@@ -1864,10 +1864,144 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "dogv",
+      "importance": "principal",
+      "featured": true,
+      "subsection": "Análisis",
+      "title": "La Generalitat concede dos millones a la Universitat de València para preparar Veterinaria en Ontinyent",
+      "summary": "La Conselleria de Educación concede una subvención directa de hasta dos millones de euros a la Universitat de València-Estudi General para financiar proyectos técnicos, estudios topográficos, geotécnicos y medioambientales y la preparación de las futuras infraestructuras docentes y complementarias del grado en Ontinyent. No financia la construcción de la facultad ni del hospital veterinario. La resolución, firmada el 27 de noviembre y publicada en el DOGV el 3 de diciembre, limita los gastos subvencionables al periodo que concluye el 30 de noviembre y fija ese mismo día como fecha límite para justificar la ayuda; también establece diez días hábiles desde la notificación para aceptar la subvención.",
+      "source": "DOGV · Conselleria de Educación, Cultura y Universidades",
+      "author": "Resolución administrativa",
+      "published_at": "3 dic 2026",
+      "url": "https://www.eldiario.es/comunitat-valenciana/politica/generalitat-inyecta-millones-universitat-valencia-lanzar-facultad-veterinaria-ontinyent_1_13714797.html",
+      "type": "Subvenciones · Universidad · Ontinyent",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "author": "elDiariocv",
+          "title": "La Generalitat inyecta dos millones a la Universitat de València para lanzar la facultad de Veterinaria en Ontinyent",
+          "published_at": "3 dic 2026 · 16:30",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/generalitat-inyecta-millones-universitat-valencia-lanzar-facultad-veterinaria-ontinyent_1_13714797.html"
+        },
+        {
+          "source": "Valencia Plaza",
+          "author": "Europa Press",
+          "title": "La Generalitat aporta dos millones de euros a la implantación de la Facultad de Veterinaria en Ontinyent",
+          "published_at": "4 dic 2026 · 07:35",
+          "url": "https://valenciaplaza.com/valenciaplaza/educacion/la-generalitat-aporta-dos-millones-de-euros-a-la-implantacion-de-la-facultad-de-veterinaria-en-ontinyent"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada: no se ha verificado una fotografía original reutilizable."
+    },
+    {
+      "section": "dogv",
+      "importance": "relevante",
+      "featured": true,
+      "subsection": "Empleo público",
+      "title": "Función Pública convoca el concurso ordinario 130/2026 para cubrir puestos de ingeniería técnica agrícola",
+      "summary": "La Dirección General de Función Pública convoca el concurso ordinario 130/2026 para proveer puestos funcionariales de administración especial del cuerpo A2-02, escala de ingeniería técnica agrícola (A2-02-06). La publicación abre un procedimiento de provisión de puestos, no una convocatoria de acceso libre a nuevas plazas. Conviene consultar las bases para comprobar requisitos de participación, méritos, destinos y plazos.",
+      "source": "DOGV · Conselleria de Economía, Hacienda y Administración Pública",
+      "author": "Dirección General de Función Pública",
+      "published_at": "4 dic 2026",
+      "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo",
+      "type": "Empleo público · Provisión de puestos · 2026/37852",
+      "coverage": [
+        {
+          "source": "Oficius · referencia DOGV 2026/37852",
+          "title": "Resolución de 27 de noviembre de 2026: concurso ordinario número 130/2026 para ingeniería técnica agrícola",
+          "published_at": "4 dic 2026",
+          "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": ""
+    },
+    {
+      "section": "dogv",
+      "importance": "relevante",
+      "featured": false,
+      "subsection": "Empleo público",
+      "title": "Las universidades de Alicante y València publican nuevas convocatorias de personal investigador",
+      "summary": "El DOGV recoge varias convocatorias de contratación vinculadas a proyectos de investigación. La Universidad de Alicante convoca procesos para personal investigador colaborador y personal tecnólogo, además de una plaza de investigador júnior; la Universitat de València publica una oferta de diferentes plazas laborales con cargo a varias líneas de investigación. Son procedimientos distintos y sus requisitos, perfiles, referencias de proyecto y plazos deben revisarse en cada resolución.",
+      "source": "DOGV · Universidad de Alicante y Universitat de València",
+      "author": "Rectorados",
+      "published_at": "4 dic 2026",
+      "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo",
+      "type": "Empleo público · Investigación · 2026/37861, 2026/37924, 2026/37843 y 2026/36803",
+      "coverage": [
+        {
+          "source": "Oficius · publicaciones DOGV",
+          "title": "Convocatorias de empleo investigador publicadas el 4 de diciembre",
+          "published_at": "4 dic 2026",
+          "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": ""
+    },
+    {
+      "section": "dogv",
+      "importance": "seguimiento",
+      "featured": false,
+      "subsection": "Empleo público local",
+      "title": "Meliana convoca dos plazas de oficial de Policía Local por promoción interna",
+      "summary": "El Ayuntamiento de Meliana publica las bases específicas para cubrir en propiedad dos plazas de oficial u oficiala de Policía Local, correspondientes a los puestos 024.SEG y 127.SEG. El procedimiento es de promoción interna ordinaria y las plazas se vinculan a las ofertas de empleo público de 2023 y 2025; no se trata de un acceso libre abierto a cualquier aspirante.",
+      "source": "DOGV · Ayuntamiento de Meliana",
+      "author": "Ayuntamiento de Meliana",
+      "published_at": "4 dic 2026",
+      "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo",
+      "type": "Empleo público local · 2026/36001",
+      "coverage": [
+        {
+          "source": "Oficius · referencia DOGV 2026/36001",
+          "title": "Bases para dos plazas de oficial de Policía Local en Meliana",
+          "published_at": "4 dic 2026",
+          "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": ""
+    },
+    {
+      "section": "dogv",
+      "importance": "seguimiento",
+      "featured": false,
+      "subsection": "Empleo público",
+      "title": "El DOGV publica nombramientos, adjudicaciones y correcciones en varios procesos selectivos",
+      "summary": "La edición del 4 de diciembre incorpora resoluciones de Función Pública sobre nombramientos y adjudicación de destinos en escalas de ingeniería técnica de minas e ingeniería técnica industrial; decisiones de Sanidad sobre personal funcionario de carrera; una actualización de bolsas temporales del Consorcio Hospital General de València y correcciones de procesos de Justicia y de la Sociedad Valenciana de Gestión Integral de Servicios de Emergencias. Son actos de fases distintas: nombramientos y destinos culminan procesos, mientras que las correcciones modifican anuncios previos y deben contrastarse con sus bases originales.",
+      "source": "DOGV · Generalitat Valenciana y entidades del sector público",
+      "author": "Varios órganos convocantes",
+      "published_at": "4 dic 2026",
+      "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo?page=1",
+      "type": "Empleo público · Nombramientos y correcciones · 2026/38252, 2026/38249, 2026/37983, 2026/37981, 2026/37923, 2026/37928, 2026/37873, 2026/37844 y 2026/38349",
+      "coverage": [
+        {
+          "source": "Oficius · listado de publicaciones DOGV",
+          "title": "Empleo público de la Generalitat Valenciana: publicaciones del 4 de diciembre",
+          "published_at": "4 dic 2026",
+          "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo?page=1"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": ""
     }
   ],
   "analysis": "## España\nLa actualidad política está dominada por el inicio de la negociación entre PP y Vox tras las elecciones del 29-N y por la crisis interna del PSOE. El proceso se ha diseñado con un nivel de opacidad inusual: equipos no identificados, reuniones no comunicadas y un mando único de comunicación. En paralelo, la investigación del caso Leire Díez mantiene abierto el frente judicial y político, aunque el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa agenda autonómica combina el primer balance de Juanfran Pérez Llorca, la negociación estatal de la vivienda y la aplicación de la subida salarial del personal público. La extensión de los avales del IVF hasta los 50 años y el convenio de 798 millones para vivienda son decisiones de impacto directo; la sesión de control de Les Corts servirá para medir las tensiones entre los socios del Consell y la oposición.\n\n## Internacional\nLa guerra de Ucrania sigue condicionando la seguridad europea: los ataques rusos contra la red energética, la presión diplomática sobre Moscú y el debate sobre la participación europea en futuras negociaciones se cruzan con la disputa por las sanciones y la flota fantasma. El informe anual de GEOPOL 21 aporta un marco de lectura sobre el peso creciente de los bloqueos navales, los chips y las infraestructuras críticas como instrumentos de poder.\n\n## Economía y sociedad\nLa OCDE dibuja una economía española que mantiene un crecimiento superior al de buena parte de Europa, pero con inflación más persistente de lo previsto. Los datos de vivienda y ejecuciones hipotecarias muestran, al mismo tiempo, la tensión que soportan los hogares y la dificultad de acceso a la vivienda.\n\n## Cultura\nLa Feria Internacional del Libro de Guadalajara concentra buena parte de la actualidad literaria, mientras el cine de estreno deja dos títulos destacados, Fatherland y Primavera. La elección pendiente de la dirección de la RAE y los movimientos editoriales alrededor de Michel Houellebecq completan la agenda cultural.",
   "archive": [
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición completa · DOGV incorporado · 89 noticias",
+      "url": "./data/archive/2026-12-04-6.json"
+    },
     {
       "date": "4 diciembre 2026",
       "title": "Edición completa · 84 noticias",
@@ -1891,13 +2025,14 @@
   ],
   "quality_control": {
     "checked_at": "2026-12-04T19:38:00+01:00",
-    "total_stories": 84,
+    "total_stories": 89,
     "stories_by_section": {
       "espana": 15,
       "valencia": 21,
       "internacional": 25,
       "economia": 11,
-      "cultura": 12
+      "cultura": 12,
+      "dogv": 5
     },
     "methodology": "Edición reconstruida el 4 de diciembre de 2026 a las 19:38 (hora peninsular). Se ha partido del inventario de la edición previa, conservando las piezas publicadas o actualizadas hoy, y se han añadido noticias localizadas en búsquedas y portadas de EFE, RTVE, EL PAÍS, La Vanguardia, À Punt, Euronews, The Guardian, Sky News y Cinco Días. Se han agrupado coberturas del mismo asunto cuando se han podido verificar y se ha asignado importance a cada dossier. El inventario no puede calificarse de exhaustivo respecto de todas las cabeceras porque existen bloqueos de acceso y limitaciones de indexación.",
     "sources": [
@@ -1993,7 +2128,37 @@
       "Las noticias nuevas incorporadas en esta actualización no tienen fotografía verificada. Se deja el campo image vacío en vez de inventar URLs, créditos o licencias. Debe completarse la búsqueda de imágenes antes de dar por cerrada la edición."
     ],
     "image_status": "Las noticias previas conservan las imágenes ya registradas. Las piezas añadidas en esta actualización quedan pendientes de fotografía original o ilustrativa con procedencia y licencia verificables.",
-    "images_filled_this_update": 0
+    "images_filled_this_update": 0,
+    "dogv": {
+      "checked_at": "2026-12-04T20:25:00+01:00",
+      "sources": [
+        {
+          "publisher": "DOGV / Generalitat Valenciana",
+          "url": "https://dogv.gva.es/",
+          "status": "Portal oficial identificado; la descarga directa automatizada de las fichas y PDF no ha podido verificarse en esta consulta."
+        },
+        {
+          "publisher": "Oficius",
+          "url": "https://oficius.es/empleo-ayudas-publicas/dogv-diari-oficial-de-la-generalitat-valenciana/empleo?page=1",
+          "status": "Listado de publicaciones de empleo del 4 de diciembre; usado para identificar referencias y títulos."
+        },
+        {
+          "publisher": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/generalitat-inyecta-millones-universitat-valencia-lanzar-facultad-veterinaria-ontinyent_1_13714797.html",
+          "status": "Información sobre la resolución DOGV 2026/38263, publicada el 3 de diciembre."
+        },
+        {
+          "publisher": "Valencia Plaza",
+          "url": "https://valenciaplaza.com/valenciaplaza/educacion/la-generalitat-aporta-dos-millones-de-euros-a-la-implantacion-de-la-facultad-de-veterinaria-en-ontinyent",
+          "status": "Cobertura publicada el 4 de diciembre sobre la ayuda de Ontinyent."
+        }
+      ],
+      "limitations": [
+        "No se ha podido verificar mediante descarga el PDF oficial íntegro de todas las disposiciones del 4 de diciembre; se incluyen referencias de publicación y enlaces a listados o coberturas accesibles.",
+        "Los requisitos y plazos específicos de las convocatorias de empleo no se reproducen cuando no se ha podido consultar el texto íntegro.",
+        "La información sobre la subvención de Veterinaria corresponde a una disposición publicada el 3 de diciembre y se incluye como seguimiento por su relevancia para la edición del día 4."
+      ]
+    }
   },
   "film_releases": [
     {
@@ -2169,6 +2334,20 @@
       "source": "ICAA · Ministerio de Cultura",
       "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html",
       "filmaffinity_url": "https://www.filmaffinity.com/es/film837486.html"
+    }
+  ],
+  "dogv_analysis": [
+    {
+      "heading": "La ayuda de Veterinaria en Ontinyent y el calendario de justificación",
+      "body": "La resolución 2026/38263 concede hasta dos millones de euros a la Universitat de València para trabajos preparatorios de la futura titulación en Ontinyent. El objeto es técnico y administrativo: proyectos, estudios previos y preparación de contrataciones; no equivale a financiar las obras ni acredita que el grado vaya a comenzar en una fecha determinada. El punto que requiere comprobación administrativa es el calendario: la resolución se firmó el 27 de noviembre, se publicó el 3 de diciembre, limita los gastos subvencionables al 30 de noviembre y establece ese mismo día como fecha límite de justificación. Además, la aceptación se fija en diez días hábiles desde la notificación. La publicación posterior al cierre exige aclarar cuándo se notificó y cómo se articula la justificación; no permite concluir por sí sola que la ayuda sea irregular."
+    },
+    {
+      "heading": "Empleo público: separar acceso libre, promoción interna y provisión",
+      "body": "Las publicaciones de empleo del 4 de diciembre incluyen convocatorias de investigación universitaria, provisión de puestos funcionariales, promoción interna, nombramientos y correcciones. No deben presentarse todas como nuevas oposiciones: el concurso ordinario 130/2026 de ingeniería técnica agrícola es un procedimiento de provisión; las dos plazas de oficial de Policía Local de Meliana son de promoción interna; y varias resoluciones de Sanidad y Función Pública formalizan nombramientos o destinos de personas que ya han superado procesos selectivos. Para una información de servicio es imprescindible comprobar en cada resolución los destinatarios, requisitos, méritos y plazo concreto."
+    },
+    {
+      "heading": "Qué conviene comprobar",
+      "body": "La resolución de la subvención de Ontinyent merece una consulta a la Conselleria y a la Universitat sobre la notificación y la justificación, dado que las fechas de publicación y cierre no coinciden. En las convocatorias de investigación conviene extraer por separado perfiles, modalidad contractual, duración, financiación y plazo de solicitudes. En el caso de Meliana, las bases deben confirmar quién puede participar y qué antigüedad o categoría se exige. La edición consultada permite identificar los expedientes, pero no se ha recuperado el texto íntegro de todas las bases y resoluciones de empleo; por eso no se atribuyen requisitos ni plazos que no constan en los listados."
     }
   ]
 }
