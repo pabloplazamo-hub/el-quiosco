@@ -318,6 +318,160 @@
         }
       ],
       "added_at": "2026-12-04"
+    },
+    {
+      "id": "hotel-vaim-jon-fosse-2026",
+      "category": "narrativa",
+      "title": "Hotel Vaim",
+      "author": "Jon Fosse",
+      "publisher": "Random House",
+      "publication_date": "2026-10-01",
+      "genre": "Novela",
+      "isbn": "9788439746607",
+      "book_url": "https://www.casadellibro.com/libro-vaim-hotel/9788439746607/18288206",
+      "why_selected": "Segunda entrega de la trilogía de Vaim: Fosse vuelve a explorar el tiempo, la identidad y la extrañeza de lo cotidiano con su prosa minimalista.",
+      "press_context": "Babelia la incluyó entre sus 25 libros más esperados de octubre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "contenta-santiago-lorenzo-2026",
+      "category": "narrativa",
+      "title": "Contenta",
+      "author": "Santiago Lorenzo",
+      "publisher": "Blackie Books",
+      "publication_date": "2026-10-07",
+      "genre": "Novela",
+      "isbn": "9791388154751",
+      "book_url": "https://blackiebooks.org/producto/santiago-lorenzo-contenta/",
+      "why_selected": "Una mujer debe grabar un vídeo turístico sobre un municipio que no tiene nada que mostrar. Lorenzo convierte la premisa en una historia de mirada crítica, humor y extrañeza.",
+      "press_context": "Librotea la señaló entre los lanzamientos más interesantes de octubre; la editorial la presenta como una novela política y lírica.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://librotea.eldiario.es/estanterias/los-mejores-libros-que-se-publican-en-octubre",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "cosamala-alana-portero-2026",
+      "category": "narrativa",
+      "title": "Cosamala",
+      "author": "Alana S. Portero",
+      "publisher": "Seix Barral",
+      "publication_date": "2026-10-14",
+      "genre": "Novela gótica / histórica",
+      "isbn": "9788432251436",
+      "book_url": "https://www.planetadelibros.com/libros-primeros-capitulos/cosamala/458658",
+      "why_selected": "Novela gótica ambientada en la Andalucía de 1937, donde un grupo de mujeres recurre a la hechicería como forma de resistencia frente a la violencia franquista.",
+      "press_context": "Babelia y El Cultural destacaron el regreso de Portero tras La mala costumbre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "mi-amor-no-muere-roberto-saviano-2026",
+      "category": "narrativa",
+      "title": "Mi amor no muere",
+      "author": "Roberto Saviano",
+      "publisher": "Alfaguara",
+      "publication_date": "2026-10-15",
+      "genre": "Narrativa basada en hechos reales",
+      "isbn": "9791387846794",
+      "book_url": "https://www.penguinlibros.com/es/libro-de-biografias/634618-libro-mi-amor-no-muere-9791387846794",
+      "why_selected": "Saviano reconstruye la historia real de Rossella Casini, desaparecida tras enamorarse de un hombre vinculado a la mafia calabresa.",
+      "press_context": "Babelia incluyó la obra entre las novedades de octubre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "no-puedes-quedarte-aqui-eternamente-edurne-portela-2026",
+      "category": "no-ficcion",
+      "title": "No puedes quedarte aquí eternamente",
+      "author": "Edurne Portela",
+      "publisher": "Galaxia Gutenberg",
+      "publication_date": "2026-10-28",
+      "genre": "Ensayo biográfico / memoria histórica",
+      "isbn": "9791388236013",
+      "book_url": "https://www.galaxiagutenberg.com/producto/no-puedes-quedarte-aqui-eternamente/",
+      "why_selected": "Portela reconstruye la vida de Marie-Jeanne Echeverria, resistente vascofrancesa deportada a Ravensbrück, y examina qué significa sobrevivir a la deportación y transmitir esa memoria.",
+      "press_context": "Babelia lo incluyó entre sus títulos destacados de octubre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "la-mochila-ander-izagirre-2026",
+      "category": "no-ficcion",
+      "title": "La mochila. Vida de Muñagorri",
+      "author": "Ander Izagirre",
+      "publisher": "Libros del K.O.",
+      "publication_date": "2026-10-05",
+      "genre": "Crónica / memoria",
+      "isbn": "9791387839505",
+      "book_url": "https://www.elkar.eus/es/liburu_fitxa/la-mochila-vida-de-munagorri/izagirre-ander/9791387839505",
+      "why_selected": "A partir de la historia de Alberto Muñagorri, herido de niño por una bomba de ETA en Rentería, Izagirre aborda las secuelas de la violencia y la memoria de las víctimas.",
+      "press_context": "Babelia y El País Exprés la recomendaron entre las lecturas destacadas de octubre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/expres/2026-10-02/cinco-libros-que-llegan-en-octubre-para-disfrutar-la-entrada-del-otono.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-hervidero-simon-sebag-montefiore-2026",
+      "category": "no-ficcion",
+      "title": "El hervidero. Historia de Oriente Próximo, 1900-2026",
+      "author": "Simon Sebag Montefiore",
+      "publisher": "Crítica",
+      "publication_date": "2026-10-07",
+      "genre": "Historia",
+      "isbn": "9788491999195",
+      "book_url": "https://www.planetadelibros.com/libro-el-hervidero/458830",
+      "why_selected": "Ensayo histórico de amplio recorrido sobre Oriente Próximo desde comienzos del siglo XX hasta la actualidad, con contexto para comprender los conflictos contemporáneos.",
+      "press_context": "Babelia lo destacó en su selección de octubre y El País Exprés lo incluyó entre sus cinco recomendaciones del mes.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
     }
   ],
   "last_catalog_update": "2026-12-04",
