@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "15:27",
+  "updated_at": "16:25",
   "edition_label": "Edición revisada y ampliada · 4 de diciembre de 2026",
   "stories": [
     {
@@ -1391,6 +1391,100 @@
           "original_section": "Cultura"
         }
       ]
+    },
+    {
+      "section": "valencia",
+      "featured": true,
+      "title": "El Consell autoriza el convenio con el Gobierno para invertir en vivienda 798 millones hasta 2030",
+      "summary": "La Generalitat ha autorizado la ejecución del Plan Estatal de Vivienda 2026-2030 en la Comunitat Valenciana, con una dotación de 798 millones financiada en un 40% por el Consell y un 60% por el Estado. El reparto prevé destinar el 40% a vivienda social y asequible, el 30% a rehabilitación y renovación urbana y el 30% a ayudas de acceso y emancipación juvenil. Incluye más de 66 millones para alquiler en 2026, 25 millones para alquiler joven y 15 millones para compra por jóvenes. La Comunitat recibirá el 11,4% de los recursos estatales territorializados.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 14:21",
+      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html",
+      "type": "Comunitat Valenciana · Vivienda · Política pública",
+      "author": "El País",
+      "original_section": "Comunidad Valenciana / Vivienda",
+      "image": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888&width=414",
+      "image_alt": "Viviendas en construcción",
+      "image_credit": "Jaime Villanueva",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Consell autoriza el convenio con el Gobierno para invertir en vivienda 798 millones hasta 2030",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html",
+          "published_at": "4 dic 2026 · 14:21",
+          "author": "El País",
+          "original_section": "Comunidad Valenciana / Vivienda"
+        }
+      ]
+    },
+    {
+      "section": "valencia",
+      "title": "Presidencia movilizó a Emergencias para que el jefe de gabinete de Mazón acudiera a una misteriosa visita en plena dana",
+      "summary": "Un audio incorporado a la causa judicial de la dana refleja que personal de Presidencia pidió al servicio autonómico de Emergencias que buscara una ruta para que José Manuel Cuenca, jefe de gabinete de Carlos Mazón, pudiera desplazarse hacia Xàtiva durante la alerta roja. La petición habría llegado a través del entonces secretario autonómico de Emergencias, Emilio Argüeso. La información sitúa la llamada en una jornada en la que las comunicaciones y los desplazamientos ya estaban afectados por las inundaciones.",
+      "source": "elDiario.es",
+      "published_at": "3 dic 2026 · 23:01",
+      "url": "https://www.eldiario.es/comunitat-valenciana/val/presidencia-mobilitzar-emergencies-perque-cap-gabinet-mazon-acudira-misteriosa-visita-enmig-dana_1_13715355.html",
+      "type": "Comunitat Valenciana · Dana · Investigación judicial",
+      "author": "Lucas Marco",
+      "original_section": "Comunitat Valenciana",
+      "image": "https://static.eldiario.es/clip/c7fc58be-34ea-4281-b52d-f5f1d229e50c_16-9-discover-aspect-ratio_default_0_x650y316.jpg",
+      "image_alt": "Carlos Mazón acompañado por su jefe de gabinete durante un homenaje a las víctimas de la dana",
+      "image_credit": "Eduardo Manzana / Europa Press",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "title": "Presidencia movilizó a Emergencias para que el jefe de gabinete de Mazón acudiera a una misteriosa visita en plena dana",
+          "url": "https://www.eldiario.es/comunitat-valenciana/val/presidencia-mobilitzar-emergencies-perque-cap-gabinet-mazon-acudira-misteriosa-visita-enmig-dana_1_13715355.html",
+          "published_at": "3 dic 2026 · 23:01",
+          "author": "Lucas Marco",
+          "original_section": "Comunitat Valenciana"
+        }
+      ]
+    },
+    {
+      "section": "valencia",
+      "title": "Así cambiaron PP y Vox la ley para controlar la televisión pública valenciana: sin mayoría cualificada y sin examen al director",
+      "summary": "El análisis reconstruye la reforma de À Punt impulsada por PP y Vox desde su llegada al Consell. La modificación sustituyó la Corporació Valenciana de Mitjans de Comunicació por una sociedad anónima dependiente de Presidencia, redujo los mecanismos de supervisión editorial y permitió que el director general fuera designado directamente por el president, sin concurso de méritos ni examen parlamentario. La información recoge además las críticas de trabajadores por presuntas injerencias y manipulación en los informativos.",
+      "source": "elDiario.es",
+      "published_at": "3 dic 2026 · 21:58 · actualizado 4 dic 2026 · 12:15",
+      "url": "https://www.eldiario.es/comunitat-valenciana/politica/cambiaron-pp-vox-ley-controlar-television-publica-valenciana-mayoria-cualificada-examen-director_1_13710466.amp.html",
+      "type": "Comunitat Valenciana · Política · Medios públicos",
+      "author": "Laura Martínez",
+      "original_section": "Comunitat Valenciana / Política",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "title": "Así cambiaron PP y Vox la ley para controlar la televisión pública valenciana: sin mayoría cualificada y sin examen al director",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/cambiaron-pp-vox-ley-controlar-television-publica-valenciana-mayoria-cualificada-examen-director_1_13710466.amp.html",
+          "published_at": "3 dic 2026 · 21:58 · actualizado 4 dic 2026 · 12:15",
+          "author": "Laura Martínez",
+          "original_section": "Comunitat Valenciana / Política"
+        }
+      ]
+    },
+    {
+      "section": "valencia",
+      "title": "València gana la Capitalidad Europea de la Innovación 2027 entre más de 20 ciudades",
+      "summary": "València ha sido elegida Capital Europea de la Innovación 2027 en los iCapital Awards, por delante de Madrid y Montpellier. La candidatura destaca un ecosistema de más de 1.600 startups y el proyecto del Sandbox Urbano, que permite probar soluciones innovadoras en espacios y servicios de la ciudad. El reconocimiento está dotado con un millón de euros y busca reforzar la proyección internacional del tejido innovador valenciano.",
+      "source": "elDiario.es",
+      "published_at": "3 dic 2026 · 18:22",
+      "url": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-gana-capitalidad-europea-innovacion-2027-20-ciudades_1_13715264.html",
+      "type": "Comunitat Valenciana · Innovación · València",
+      "author": "EFE",
+      "original_section": "Comunitat Valenciana / València",
+      "image": "https://static.eldiario.es/clip/96674a1b-76a3-403a-a315-453815ff870e_16-9-discover-aspect-ratio_default_0.jpg",
+      "image_alt": "Imagen de archivo del Ayuntamiento de València y su candidatura",
+      "image_credit": "elDiario.es",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "title": "València gana la Capitalidad Europea de la Innovación 2027 entre más de 20 ciudades",
+          "url": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-gana-capitalidad-europea-innovacion-2027-20-ciudades_1_13715264.html",
+          "published_at": "3 dic 2026 · 18:22",
+          "author": "EFE",
+          "original_section": "Comunitat Valenciana / València"
+        }
+      ]
     }
   ],
   "analysis": "EL CICLO POLÍTICO POSTELECTORAL SE ABRE EN VARIOS FRENTES\\n\\nEl PP y Vox negocian las condiciones de un nuevo Gobierno mientras el PSOE organiza su transición interna con una gestora territorial. La salida de Ione Belarra añade un movimiento propio en Podemos. En paralelo, la Fiscalía abre diligencias sobre los pagos de la defensa de Koldo García y la discusión postelectoral sigue con las denuncias sobre Melilla. La portada de El Confidencial también apunta a la prórroga de las ayudas a los carburantes: por su foco en la relación entre partidos y Gobierno, se clasifica en España, no en Economía.\\n\\nUNA AGENDA INTERNACIONAL QUE VA DEL LÍBANO AL INDO-PACÍFICO\\n\\nLas tensiones en Oriente Medio se intensifican con la movilización de Hizbulah en Beirut y el nuevo golpe hutí en Riad. La cobertura europea gira en torno a la seguridad continental y la disuasión nuclear francesa, mientras La Vanguardia incorpora conflictos y crisis en Papúa Occidental y Kenia. En América Latina, el vídeo difundido por Javier Milei vuelve a situar la relación entre poder político y prensa en el centro del debate.\\n\\nECONOMÍA: INFLACIÓN, VIVIENDA, INFRAESTRUCTURAS Y TECNOLOGÍA\\n\\nEl diagnóstico de la OCDE sobre la senda fiscal española se completa con sus previsiones de inflación. La presión residencial aparece en el repunte de las ejecuciones hipotecarias; Aena prepara inversiones para El Prat y Nvidia amplía su presencia en Barcelona. En la portada de El Confidencial, los contenidos sobre banca, empresas, empleo y mercados se clasifican aquí por su objeto económico, aunque el medio los presente en una portada general.\\n\\nSOCIEDAD: SANIDAD, EDUCACIÓN, COSTE DE VIDA Y CLIMA\\n\\nLas listas de espera sanitarias, el coste de una alimentación saludable y el crecimiento de la Formación Profesional muestran distintas dimensiones de la presión sobre los servicios y los hogares. La agenda científica y tecnológica incorpora la transición al cifrado poscuántico, la cirugía robótica y los nuevos tratamientos, junto con alertas sobre biodiversidad y calentamiento global.\\n\\nCULTURA EN TRES ÁMBITOS: LIBROS, CINE Y MÁS CULTURA\\n\\nLa FIL de Guadalajara concentra varias piezas literarias sobre escritoras, autores jóvenes y novedades editoriales. En cine, las críticas de Fatherland y Club Kid conviven con noticias de rodajes y premios. La sección Más Cultura recoge el relevo en la RAE, la música, el teatro y el patrimonio.",
@@ -1402,21 +1496,22 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T15:27:00+01:00",
-    "total_stories": 70,
+    "checked_at": "2026-12-04T16:25:00+01:00",
+    "total_stories": 74,
     "stories_by_section": {
       "espana": 17,
-      "valencia": 4,
       "internacional": 22,
       "economia": 8,
+      "valencia": 8,
       "cultura": 19
     },
-    "methodology": "Inventario de titulares y piezas localizables en las páginas consultadas; agrupación de coberturas del mismo asunto y conservación de las piezas individuales. Las páginas de sección con paginación no se han recorrido íntegramente.",
+    "methodology": "Nueva versión: se conserva la selección anterior y se amplía Comunitat Valenciana con piezas recientes verificadas de EL PAÍS y elDiario.es. No se afirma exhaustividad de portadas o paginaciones que no han podido recorrerse. Las fotografías añadidas proceden de las imágenes enlazadas por los artículos; los artículos sin imagen verificable permanecen sin imagen.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
           "https://elpais.com/espana/",
+          "https://elpais.com/espana/comunidad-valenciana/",
           "https://elpais.com/internacional/",
           "https://elpais.com/economia/",
           "https://elpais.com/sociedad/",
@@ -1424,7 +1519,7 @@
           "https://elpais.com/cultura/cine/",
           "https://elpais.com/cultura/"
         ],
-        "status": "Consultadas el 4 de diciembre; listados y artículos accesibles, no se ha completado toda la paginación."
+        "status": "Consultadas el 4 de diciembre; se incorporó la noticia del convenio de vivienda de 798 millones publicada a las 14:21. No se agotó toda la paginación."
       },
       {
         "publisher": "EL MUNDO",
@@ -1435,9 +1530,10 @@
           "https://www.elmundo.es/la-lectura.html",
           "https://www.elmundo.es/cultura/literatura.html",
           "https://www.elmundo.es/cultura/cine.html",
-          "https://www.elmundo.es/cultura.html"
+          "https://www.elmundo.es/cultura.html",
+          "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
         ],
-        "status": "No accesibles durante esta revisión; no se han inventado titulares ni enlaces."
+        "status": "No se pudo acceder a las páginas ni recuperar el RSS en esta revisión; no se han inventado piezas."
       },
       {
         "publisher": "La Vanguardia",
@@ -1446,18 +1542,43 @@
           "https://www.lavanguardia.com/internacional",
           "https://www.lavanguardia.com/economia",
           "https://www.lavanguardia.com/vida",
+          "https://www.lavanguardia.com/local/valencia",
           "https://www.lavanguardia.com/cultura",
           "https://www.lavanguardia.com/cultura/libros",
           "https://www.lavanguardia.com/cultura/cine"
         ],
-        "status": "Consultadas; se han añadido piezas de los listados visibles. No se ha recorrido toda la paginación."
+        "status": "Se revisó el listado local visible. El rastreo de esa página devolvió parte de los artículos con fecha de noviembre, por lo que no se incorporaron como novedades del 4 de diciembre; la pieza del 4 de diciembre sobre renta provincial ya estaba en la edición."
       },
       {
         "publisher": "El Confidencial",
         "urls": [
-          "https://www.elconfidencial.com/"
+          "https://www.elconfidencial.com/",
+          "https://www.elconfidencial.com/espana/comunidad-valenciana/"
         ],
-        "status": "La portada general se ha usado para clasificar editorialmente piezas de España y Economía. Algunos titulares no ofrecían enlace directo verificable y se registran como pendientes, sin crear URL ficticias."
+        "status": "La sección territorial abrió con contenido rastreado hace seis meses, no fiable como inventario actual del 4 de diciembre. Se conserva como fuente a revisar, pero no se añadieron piezas antiguas como si fueran nuevas."
+      },
+      {
+        "publisher": "Levante-EMV",
+        "urls": [
+          "https://www.levante-emv.com/"
+        ],
+        "status": "La portada no fue accesible mediante la consulta web. Se detectaron titulares sindicados en un agregador, pero sin poder verificar el artículo original ni recuperar enlaces directos; no se incorporaron."
+      },
+      {
+        "publisher": "Las Provincias",
+        "urls": [
+          "https://www.lasprovincias.es/"
+        ],
+        "status": "La portada no fue accesible mediante la consulta web. Se detectaron titulares sindicados en un agregador, pero sin poder verificar el artículo original ni recuperar enlaces directos; no se incorporaron."
+      },
+      {
+        "publisher": "elDiario.es",
+        "urls": [
+          "https://www.eldiario.es/comunitat-valenciana/",
+          "https://www.eldiario.es/comunitat-valenciana/valencia/",
+          "https://www.eldiario.es/temas/comunitat-valenciana/"
+        ],
+        "status": "Se revisaron las páginas territorial y provincial y se verificaron tres artículos recientes: investigación sobre la dana, reforma de À Punt y Capitalidad Europea de la Innovación. La página territorial incluye listados de varios días; no se agotó toda la paginación."
       }
     ],
     "el_confidencial_homepage_classification": {
@@ -1503,10 +1624,12 @@
       ]
     },
     "limitations": [
-      "El Mundo bloqueó el acceso a las páginas de sección.",
-      "La portada de El Confidencial mostró titulares actuales, pero no permitió recuperar todos los enlaces individuales.",
-      "Las páginas de La Vanguardia y EL PAÍS se consultaron en sus listados visibles; no se agotó la paginación.",
-      "No se han añadido fotografías nuevas cuando no se pudo verificar que fueran la imagen principal original del artículo."
+      "El Mundo y su RSS de España no se pudieron recuperar.",
+      "Levante-EMV y Las Provincias no fueron accesibles directamente; no se añadieron titulares sindicados sin URL original verificada.",
+      "El Confidencial devolvió una sección territorial rastreada seis meses atrás, por lo que no se usó para atribuir actualidad al 4 de diciembre.",
+      "El rastreo de La Vanguardia mostró listados con artículos de noviembre; se excluyeron como novedades actuales.",
+      "EL PAÍS y elDiario.es sí aportaron piezas verificadas del día o de la víspera; no se completó toda la paginación.",
+      "Quedan artículos de la edición anterior sin imagen verificada; no se han sustituido por fotografías genéricas."
     ]
   }
 }
