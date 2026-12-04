@@ -1,8 +1,347 @@
 {
   "date": "2026-12-04",
-  "updated_at": "19:27",
-  "edition_label": "Edición actualizada · 69 noticias · 4 de diciembre de 2026 · corte 19:27",
+  "updated_at": "19:38",
+  "edition_label": "Edición completa · viernes 4 de diciembre",
   "stories": [
+    {
+      "section": "espana",
+      "importance": "principal",
+      "featured": true,
+      "title": "La Fiscalía abre una investigación sobre los pagos de Okdiario a la defensa de Koldo García",
+      "summary": "La Fiscalía Provincial de Madrid ha abierto diligencias preprocesales tras la denuncia del PSOE contra el PP, su abogado Alberto Durán, Okdiario y Eduardo Inda. La investigación debe aclarar si los pagos de 242.000 euros de la editora del medio a la defensa de Koldo García respondían a derechos editoriales o a un posible ofrecimiento de dinero a cambio de información contra el Gobierno. Durán niega la acusación y Feijóo rechaza que el PP actuara con autorización.",
+      "source": "EL PAÍS · EFE · elDiario.es · Cadena SER",
+      "author": "Irene Dorta",
+      "published_at": "4 dic 2026 · EL PAÍS, 14:15; Cadena SER, 14:53",
+      "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html",
+      "type": "Tribunales · Investigación",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "author": "Irene Dorta",
+          "title": "La Fiscalía abre una investigación sobre los pagos de Okdiario a la defensa de Koldo García",
+          "published_at": "4 dic 2026 · 14:15",
+          "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html"
+        },
+        {
+          "source": "Cadena SER",
+          "author": "Ana Fernández Vila",
+          "title": "El PSOE pide a la Justicia que investigue 'hasta el final' los pagos de OkDiario al abogado de Koldo García y exige explicaciones a Feijóo",
+          "published_at": "4 dic 2026 · 14:53",
+          "url": "https://cadenaser.com/actualidad/politica/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "valencia",
+      "importance": "principal",
+      "featured": true,
+      "title": "Pérez Llorca reclama a Feijóo que cumpla las ayudas estatales a las víctimas de la dana",
+      "summary": "El president de la Generalitat ha asegurado que pedirá al futuro presidente del Gobierno que desarrolle las ayudas estatales para las familias de las víctimas de la dana de 2024 y para los afectados por la dana Adam en la Safor y la Marina Alta. También ha situado la financiación autonómica, el agua y las infraestructuras entre los asuntos que quiere abordar.",
+      "source": "EFE · À Punt",
+      "author": "EFE",
+      "published_at": "4 dic 2026 · À Punt, entrevista de la mañana",
+      "url": "https://efe.com/comunidad-valenciana/2026-12-04/perez-llorca-lo-primero-que-pedire-a-feijoo-es-que-cumpla-con-las-ayudas-a-victimas-de-la-dana/",
+      "type": "Política autonómica · Dana",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "Pérez Llorca: Lo primero que pediré a Feijóo es que cumpla con las ayudas a víctimas de la dana",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/comunidad-valenciana/2026-12-04/perez-llorca-lo-primero-que-pedire-a-feijoo-es-que-cumpla-con-las-ayudas-a-victimas-de-la-dana/"
+        },
+        {
+          "source": "À Punt",
+          "title": "Pérez Llorca anuncia una remodelació menor del Consell per l’eixida de Camarero",
+          "published_at": "4 dic 2026 · 10:29",
+          "url": "https://www.apuntmedia.es/noticies/politica/perez-llorca-anuncia-una-remodelacio-menor-consell-l-eixida-camarero-hi-haura-grans-canvis-importa-continuistes_1_1913551.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "Edmundo González Urrutia regresa a Venezuela tras más de dos años de exilio",
+      "summary": "El dirigente opositor ha aterrizado en Caracas y no ha sido detenido, pese a la recompensa anunciada por las autoridades. Su regreso se produce en plena negociación entre la oposición y el Gobierno encabezado por Delcy Rodríguez, y abre una nueva fase de incertidumbre política.",
+      "source": "Euronews · EL PAÍS · La Vanguardia",
+      "author": "Juan Carlos De Santos Pascual",
+      "published_at": "4 dic 2026 · Euronews, 18:00",
+      "url": "https://es.euronews.com/2026/12/04/euronews-hoy-noticias-4-diciembre-incendio-nuclear-rusia-regreso-edmundo",
+      "type": "América Latina · Venezuela",
+      "coverage": [
+        {
+          "source": "Euronews",
+          "author": "Juan Carlos De Santos Pascual",
+          "title": "Euronews Hoy | Las noticias del 4 de diciembre: Un incendio nuclear en Rusia y el regreso de González Urrutia",
+          "published_at": "4 dic 2026 · 18:00",
+          "url": "https://es.euronews.com/2026/12/04/euronews-hoy-noticias-4-diciembre-incendio-nuclear-rusia-regreso-edmundo"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": true,
+      "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el caso Leire",
+      "summary": "La Sala de lo Penal del Tribunal Supremo ha decidido no tramitar la querella presentada por Vox contra Pedro Sánchez y Félix Bolaños. El tribunal considera que el escrito reproduce parcialmente un informe policial dirigido a otro órgano judicial y no contiene una relación circunstanciada de hechos, por lo que una nueva acción podría duplicar la investigación abierta en la Audiencia Nacional.",
+      "source": "EFE · EL PAÍS · laSexta",
+      "author": "EFE",
+      "published_at": "4 dic 2026 · EFE, durante la mañana; laSexta, 14:00",
+      "url": "https://efe.com/espana/",
+      "type": "Tribunales · Caso Leire",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "El Tribunal Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el caso Leire",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/espana/"
+        },
+        {
+          "source": "laSexta",
+          "title": "Última hora política tras las elecciones generales: el Supremo rechaza la querella de Vox",
+          "published_at": "4 dic 2026 · 14:00",
+          "url": "https://www.lasexta.com/elecciones/generales/ultima-hora-politica-elecciones-generales-directo-jose-felix-tezanos-dimite-como-presidente-cis_202612026b10034a50b7057c6d1baed2.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El escrutinio del voto exterior puede mover escaños en varias provincias, incluida Valencia",
+      "summary": "El escrutinio general de las elecciones del 29-N ha comenzado con el recuento del voto CERA. En Valencia, Compromís-Front Valencià se encuentra a 1.558 votos de arrebatar un diputado al PSOE, según los resultados provisionales y los datos recogidos por RTVE. El recuento puede prolongarse hasta el 7 de diciembre.",
+      "source": "RTVE",
+      "author": "María Navarro Sorolla · Mario Pérez Galindo",
+      "published_at": "4 dic 2026 · 17:55",
+      "url": "https://www.rtve.es/noticias/20261204/elecciones-2026-recuento-voto-cera-provincias-escanos/17345545.shtml",
+      "type": "Elecciones · Escrutinio",
+      "coverage": [
+        {
+          "source": "RTVE",
+          "author": "María Navarro Sorolla · Mario Pérez Galindo",
+          "title": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
+          "published_at": "4 dic 2026 · 17:55",
+          "url": "https://www.rtve.es/noticias/20261204/elecciones-2026-recuento-voto-cera-provincias-escanos/17345545.shtml"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La ocupación hotelera de València alcanza el 84% para el puente de diciembre por la Maratón",
+      "summary": "Los hoteles de València tienen reservadas cerca del 84% de sus plazas para el puente de la Constitución, coincidiendo con la Maratón. La ocupación media en la Comunitat Valenciana se aproxima al 79%, según Hosbec.",
+      "source": "À Punt",
+      "author": "À Punt NTC",
+      "published_at": "4 dic 2026 · 12:59",
+      "url": "https://www.apuntmedia.es/noticies/economia/marato-estira-l-ocupacio-hotelera-valencia-te-84-llits-reservats-pont_1_1913631.html",
+      "type": "Economía valenciana · Turismo",
+      "coverage": [
+        {
+          "source": "À Punt",
+          "author": "À Punt NTC",
+          "title": "La Marató estira l’ocupació hotelera: València té el 84% dels llits reservats per al pont",
+          "published_at": "4 dic 2026 · 12:59",
+          "url": "https://www.apuntmedia.es/noticies/economia/marato-estira-l-ocupacio-hotelera-valencia-te-84-llits-reservats-pont_1_1913631.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Guardia Civil detiene en València a cuatro presuntos miembros de un grupo acusado de más de 40 robos en empresas",
+      "summary": "La Guardia Civil ha detenido en València a cuatro de los once presuntos integrantes de un grupo itinerante al que atribuye más de cuarenta robos con fuerza en empresas e instalaciones de distintas zonas de España. La investigación sitúa parte de los hechos en la provincia valenciana.",
+      "source": "À Punt",
+      "author": "À Punt NTC",
+      "published_at": "4 dic 2026 · 15:07",
+      "url": "https://www.apuntmedia.es/noticies/societat/desarticulen-un-grup-acusat-quaranta-robatoris-forca-empreses-tot-espanya_1_1913634.html",
+      "type": "Sucesos · Seguridad",
+      "coverage": [
+        {
+          "source": "À Punt",
+          "author": "À Punt NTC",
+          "title": "Desarticulen un grup acusat de més de quaranta robatoris amb força en empreses de tot Espanya",
+          "published_at": "4 dic 2026 · 15:07",
+          "url": "https://www.apuntmedia.es/noticies/societat/desarticulen-un-grup-acusat-quaranta-robatoris-forca-empreses-tot-espanya_1_1913634.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Nick Cave actuará en València en septiembre de 2027",
+      "summary": "El músico australiano ofrecerá un concierto en el Palau de les Arts el 20 de septiembre de 2027, dentro de una gira que también pasará por L’Auditori de Barcelona. El anuncio incorpora una cita internacional destacada a la agenda musical valenciana.",
+      "source": "EFE",
+      "author": "EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/comunidad-valenciana/",
+      "type": "Cultura valenciana · Música",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "Nick Cave regresa a España en septiembre con dos conciertos en Barcelona y València",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/comunidad-valenciana/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Ibex cae un 0,6% y pierde los 19.500 puntos, aunque cierra la semana con una subida del 0,4%",
+      "summary": "La Bolsa española ha terminado la sesión con un retroceso del 0,6%, por debajo de los 19.500 puntos. Pese a la caída de este viernes, el selectivo acumula un avance semanal del 0,4%.",
+      "source": "Cinco Días",
+      "author": "Redacción",
+      "published_at": "4 dic 2026 · actualización 17:47",
+      "url": "https://cincodias.elpais.com/",
+      "type": "Mercados · Bolsa",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "El Ibex cae un 0,6% y pierde los 19.500 puntos pero sube un 0,4% en la semana",
+          "published_at": "4 dic 2026 · 17:47",
+          "url": "https://cincodias.elpais.com/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Inditex adjudicará a grupos logísticos la operativa de sus grandes almacenes de Sagunto",
+      "summary": "La compañía textil maneja alrededor de media docena de candidatos para operar los dos centros de distribución que construye en Sagunto. La decisión tendrá impacto en la actividad logística y el empleo del área valenciana.",
+      "source": "Cinco Días",
+      "author": "Javier García Ropero",
+      "published_at": "4 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/hemeroteca/2026-12-04/",
+      "type": "Empresas · Industria valenciana",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "author": "Javier García Ropero",
+          "title": "Inditex adjudicará a grupos logísticos la operativa de sus mega almacenes de Sagunto",
+          "published_at": "4 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/hemeroteca/2026-12-04/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Rubio acusa a Rusia de no negociar de buena fe mientras Moscú vuelve a atacar infraestructuras energéticas ucranianas",
+      "summary": "El secretario de Estado estadounidense ha afirmado ante sus aliados que Moscú no muestra seriedad para alcanzar un acuerdo de paz. Las autoridades ucranianas han informado de nuevos ataques contra instalaciones energéticas, en una jornada marcada por la presión diplomática sobre Rusia.",
+      "source": "Sky News · EFE",
+      "author": "Harry Stedman",
+      "published_at": "4 dic 2026 · Sky News, 08:03 (Reino Unido)",
+      "url": "https://news.sky.com/story/ukraine-war-latest-eu-formally-approves-ukraine-loan-teenagers-hired-for-school-terror-attacks-by-russia-detained-12541713?postid=11638085",
+      "type": "Guerra de Ucrania · Diplomacia",
+      "coverage": [
+        {
+          "source": "Sky News",
+          "author": "Harry Stedman",
+          "title": "Ukraine war latest: Russia not serious about ending conflict, Rubio tells NATO allies",
+          "published_at": "4 dic 2026 · 08:03",
+          "url": "https://news.sky.com/story/ukraine-war-latest-eu-formally-approves-ukraine-loan-teenagers-hired-for-school-terror-attacks-by-russia-detained-12541713?postid=11638085"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La violencia vinculada al independentismo de Papúa sacude Indonesia",
+      "summary": "Una nueva escalada de violencia en Papúa Occidental ha provocado muertos, heridos y desplazamientos, según los balances difundidos por medios internacionales. El conflicto vuelve a poner el foco en la situación de seguridad y los movimientos independentistas de la región.",
+      "source": "The Guardian · La Vanguardia",
+      "author": "Agencias",
+      "published_at": "4 dic 2026 · The Guardian, 02:38 EST",
+      "url": "https://www.theguardian.com/world/all",
+      "type": "Asia · Indonesia",
+      "coverage": [
+        {
+          "source": "The Guardian",
+          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+          "published_at": "4 dic 2026 · 02:38 EST",
+          "url": "https://www.theguardian.com/world/all"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Yunchan Lim deslumbra en su debut en Ibermúsica con cinco sonatas de Mozart",
+      "summary": "El pianista surcoreano, de 22 años, ha ofrecido un recital en el que abordó cinco sonatas de Mozart con una interpretación marcada por la imaginación y los ecos de grandes pianistas del siglo XX.",
+      "source": "EL PAÍS",
+      "author": "Pablo L. Rodríguez",
+      "published_at": "4 dic 2026 · 12:44",
+      "url": "https://elpais.com/noticias/cultura/",
+      "type": "Música · Crítica",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "author": "Pablo L. Rodríguez",
+          "title": "Yunchan Lim hace suyo a Mozart sin alterar sus partituras",
+          "published_at": "4 dic 2026 · 12:44",
+          "url": "https://elpais.com/noticias/cultura/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
     {
       "section": "espana",
       "featured": true,
@@ -1251,27 +1590,6 @@
       "image_credit": ""
     },
     {
-      "section": "internacional",
-      "title": "GEOPOL 21 sitúa la guerra, los bloqueos navales y el control tecnológico entre los riesgos que marcarán 2027",
-      "summary": "El informe anual de GEOPOL 21 describe 2026 como un año en el que la fuerza militar, los aranceles, los bloqueos navales, el control de los chips y los ataques a cables submarinos se han convertido en instrumentos ordinarios de poder. El estudio identifica diez megatendencias y doce focos de riesgo para 2027, con especial atención a Irán, Ucrania y la presión sobre la frontera sur europea.",
-      "source": "GEOPOL 21",
-      "published_at": "3 dic 2026",
-      "url": "https://geopol21.com/informe-geopolitico-anual-2026-el-ano-de-la-ruptura/",
-      "type": "Análisis geopolítico",
-      "featured": false,
-      "coverage": [
-        {
-          "source": "GEOPOL 21",
-          "title": "GEOPOL 21 sitúa la guerra, los bloqueos navales y el control tecnológico entre los riesgos que marcarán 2027",
-          "published_at": "3 dic 2026",
-          "url": "https://geopol21.com/informe-geopolitico-anual-2026-el-ano-de-la-ruptura/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": ""
-    },
-    {
       "section": "economia",
       "title": "La OCDE mejora al 1,9% su previsión de crecimiento para España en 2027, pero eleva la inflación",
       "summary": "El organismo prevé que la economía española crezca un 2,6% en 2026 y un 1,9% en 2027. Al mismo tiempo, eleva la inflación media al 3,8% este año y al 3,4% en 2027, y calcula que la deuda pública bajará al 95,2% del PIB en 2028.",
@@ -1473,10 +1791,88 @@
           "url": "https://www.europapress.es/comunitat-valenciana/noticia-perez-llorca-descarta-grandes-cambios-consell-salida-camarero-senado-20261204120201.html"
         }
       ]
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Más de 400 personas llegan a El Hierro en cinco cayucos",
+      "summary": "Cinco embarcaciones han llegado a El Hierro este viernes con 411 personas, entre ellas menores y una mujer embarazada, según los datos difundidos por EFE. La jornada se enmarca en un repunte de las llegadas a Canarias.",
+      "source": "EFE",
+      "author": "EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/",
+      "type": "Sociedad · Inmigración",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "Ascienden a 411 las personas llegadas a El Hierro en cinco cayucos este viernes",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Abertis estudia comprar el negocio de autopistas de Globalvía",
+      "summary": "La compañía analiza una posible operación sobre los activos de autopistas de Globalvía. Los contactos con los potenciales vendedores se encuentran en una fase inicial y la operación se considera compleja.",
+      "source": "Cinco Días",
+      "author": "J. F. Magariño",
+      "published_at": "4 dic 2026",
+      "url": "https://cincodias.elpais.com/?id=65793160",
+      "type": "Empresas · Infraestructuras",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "author": "J. F. Magariño",
+          "title": "Abertis analiza la compra del negocio de autopistas de Globalvía en una operación de alta complejidad",
+          "published_at": "4 dic 2026",
+          "url": "https://cincodias.elpais.com/?id=65793160"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Gadi Eisenkot asegura que trabaja para formar un Gobierno de unidad en Israel la próxima semana",
+      "summary": "El dirigente de Yashar! ha anunciado que intenta reunir una coalición amplia y que, si no lo consigue, someterá igualmente a votación un Ejecutivo en minoría.",
+      "source": "EFE",
+      "author": "EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/portada-espana/",
+      "type": "Oriente Próximo · Política israelí",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "Eisenkot asegura trabajar para formar un Gobierno para Israel «la semana que viene»",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/portada-espana/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
     }
   ],
   "analysis": "## España\nLa actualidad política está dominada por el inicio de la negociación entre PP y Vox tras las elecciones del 29-N y por la crisis interna del PSOE. El proceso se ha diseñado con un nivel de opacidad inusual: equipos no identificados, reuniones no comunicadas y un mando único de comunicación. En paralelo, la investigación del caso Leire Díez mantiene abierto el frente judicial y político, aunque el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa agenda autonómica combina el primer balance de Juanfran Pérez Llorca, la negociación estatal de la vivienda y la aplicación de la subida salarial del personal público. La extensión de los avales del IVF hasta los 50 años y el convenio de 798 millones para vivienda son decisiones de impacto directo; la sesión de control de Les Corts servirá para medir las tensiones entre los socios del Consell y la oposición.\n\n## Internacional\nLa guerra de Ucrania sigue condicionando la seguridad europea: los ataques rusos contra la red energética, la presión diplomática sobre Moscú y el debate sobre la participación europea en futuras negociaciones se cruzan con la disputa por las sanciones y la flota fantasma. El informe anual de GEOPOL 21 aporta un marco de lectura sobre el peso creciente de los bloqueos navales, los chips y las infraestructuras críticas como instrumentos de poder.\n\n## Economía y sociedad\nLa OCDE dibuja una economía española que mantiene un crecimiento superior al de buena parte de Europa, pero con inflación más persistente de lo previsto. Los datos de vivienda y ejecuciones hipotecarias muestran, al mismo tiempo, la tensión que soportan los hogares y la dificultad de acceso a la vivienda.\n\n## Cultura\nLa Feria Internacional del Libro de Guadalajara concentra buena parte de la actualidad literaria, mientras el cine de estreno deja dos títulos destacados, Fatherland y Primavera. La elección pendiente de la dirección de la RAE y los movimientos editoriales alrededor de Michel Houellebecq completan la agenda cultural.",
   "archive": [
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición completa · 84 noticias",
+      "url": "./data/archive/2026-12-04-5.json"
+    },
     {
       "date": "4 diciembre 2026",
       "title": "Edición actualizada · 69 noticias",
@@ -1494,37 +1890,26 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T19:27:00+01:00",
-    "total_stories": 69,
+    "checked_at": "2026-12-04T19:38:00+01:00",
+    "total_stories": 84,
     "stories_by_section": {
-      "espana": 11,
-      "internacional": 22,
-      "economia": 8,
-      "valencia": 17,
-      "cultura": 11
+      "espana": 15,
+      "valencia": 21,
+      "internacional": 25,
+      "economia": 11,
+      "cultura": 12
     },
-    "methodology": "Edición reconstruida desde cero para el 4 de diciembre de 2026. Se han retirado piezas antiguas que no aportaban actualidad diaria y se ha revisado de nuevo la cobertura de EL PAÍS, La Vanguardia, elDiario.es, Valencia Plaza, À Punt, EFE, RTVE, Público, Cinco Días y medios especializados en geopolítica. Se han incorporado piezas verificadas del día y análisis recientes de GEOPOL 21 y Descifrando la Guerra. No se han dado por consultadas íntegramente las fuentes cuyo acceso ha fallado o cuyos listados no han podido recorrerse completos. Nueva actualización a las 19:27: se han contrastado búsquedas por secciones de las seis cabeceras prioritarias y se ha añadido la información de Valencia Plaza/Europa Press sobre la salida de Susana Camarero y la continuidad del Consell. Se ha recuperado además un inventario ampliado de 68 piezas elaborado durante la jornada, manteniendo expresamente las limitaciones de acceso consignadas.",
+    "methodology": "Edición reconstruida el 4 de diciembre de 2026 a las 19:38 (hora peninsular). Se ha partido del inventario de la edición previa, conservando las piezas publicadas o actualizadas hoy, y se han añadido noticias localizadas en búsquedas y portadas de EFE, RTVE, EL PAÍS, La Vanguardia, À Punt, Euronews, The Guardian, Sky News y Cinco Días. Se han agrupado coberturas del mismo asunto cuando se han podido verificar y se ha asignado importance a cada dossier. El inventario no puede calificarse de exhaustivo respecto de todas las cabeceras porque existen bloqueos de acceso y limitaciones de indexación.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
-          "https://elpais.com/",
           "https://elpais.com/espana/",
           "https://elpais.com/internacional/",
           "https://elpais.com/economia/",
-          "https://elpais.com/cultura/",
-          "https://elpais.com/espana/comunidad-valenciana/"
+          "https://elpais.com/noticias/cultura/"
         ],
-        "status": "Se han localizado y seleccionado piezas fechadas el 4 de diciembre y análisis de los últimos días; no se ha agotado toda la paginación."
-      },
-      {
-        "publisher": "EL MUNDO",
-        "urls": [
-          "https://www.elmundo.es/",
-          "https://www.elmundo.es/espana.html",
-          "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
-        ],
-        "status": "No se ha podido verificar la recuperación del RSS ni el recorrido íntegro de las secciones; no se afirma cobertura completa."
+        "status": "Se han consultado listados y artículos individuales del día; no se ha agotado toda la paginación."
       },
       {
         "publisher": "La Vanguardia",
@@ -1535,155 +1920,80 @@
           "https://www.lavanguardia.com/local/valencia",
           "https://www.lavanguardia.com/cultura"
         ],
-        "status": "Se han incorporado las noticias del día y algunas piezas con continuidad informativa."
+        "status": "Se han recuperado noticias del día y coberturas individuales; revisión no exhaustiva."
       },
       {
-        "publisher": "El Confidencial",
+        "publisher": "EFE",
         "urls": [
-          "https://www.elconfidencial.com/",
-          "https://www.elconfidencial.com/espana/comunidad-valenciana/"
+          "https://efe.com/espana/",
+          "https://efe.com/comunidad-valenciana/",
+          "https://efe.com/economia/",
+          "https://efe.com/portada-espana/"
         ],
-        "status": "Acceso directo bloqueado en la consulta; no se da por revisado de forma completa."
+        "status": "Portadas y listados temáticos consultados; se han añadido piezas del día con enlaces directos cuando estaban disponibles."
       },
       {
-        "publisher": "elDiario.es",
+        "publisher": "RTVE",
         "urls": [
-          "https://www.eldiario.es/adelanto/4-de-diciembre-de-2026/",
-          "https://www.eldiario.es/comunitat-valenciana/",
-          "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13715955.amp.html"
+          "https://www.rtve.es/noticias/"
         ],
-        "status": "Portada del día y sección valenciana consultadas; se han añadido noticias nacionales y territoriales. No se agotó la paginación."
+        "status": "Se han consultado piezas electorales y políticas del día."
+      },
+      {
+        "publisher": "À Punt",
+        "urls": [
+          "https://www.apuntmedia.es/noticies/"
+        ],
+        "status": "Se han consultado noticias territoriales y económicas publicadas el 4 de diciembre."
       },
       {
         "publisher": "Valencia Plaza",
         "urls": [
           "https://valenciaplaza.com/comunitat-valenciana1/"
         ],
-        "status": "Se han localizado noticias del día sobre vivienda, Consell, Les Corts, turismo y movilidad."
+        "status": "Se conservan piezas de la edición anterior con fecha de hoy; no se ha podido recorrer íntegramente la portada."
       },
       {
-        "publisher": "Levante-EMV",
+        "publisher": "Levante-EMV y Las Provincias",
         "urls": [
-          "https://www.levante-emv.com/comunitat-valenciana/",
-          "https://www.levante-emv.com/valencia/"
+          "https://www.levante-emv.com/",
+          "https://www.lasprovincias.es/"
         ],
-        "status": "No se pudo completar la apertura de artículos; se conservan solo los enlaces directos recuperados en el inventario previo."
+        "status": "Bloqueo de acceso automatizado; no se afirma revisión completa de portadas ni RSS."
       },
       {
-        "publisher": "Las Provincias",
+        "publisher": "El Mundo y El Confidencial",
         "urls": [
-          "https://www.lasprovincias.es/valencia-ciudad/",
-          "https://www.lasprovincias.es/politica/",
-          "https://www.lasprovincias.es/comunit/"
+          "https://www.elmundo.es/",
+          "https://www.elconfidencial.com/"
         ],
-        "status": "Bloqueo de acceso automatizado; no se afirma que la cobertura esté completa."
+        "status": "No se ha podido verificar el recorrido íntegro de sus secciones; se mantienen solo coberturas ya recuperadas con enlace."
       },
       {
-        "publisher": "À Punt",
+        "publisher": "Euronews, The Guardian y Sky News",
         "urls": [
-          "https://www.apuntmedia.es/",
-          "https://www.apuntmedia.es/noticies/"
+          "https://es.euronews.com/",
+          "https://www.theguardian.com/world/all",
+          "https://news.sky.com/"
         ],
-        "status": "Portada y actualidad consultadas; no se ha podido verificar cada enlace de noticia individual."
+        "status": "Se han consultado listados internacionales del 4 de diciembre."
       },
       {
-        "publisher": "EFE y RTVE",
+        "publisher": "Cinco Días",
         "urls": [
-          "https://efe.com/espana/",
-          "https://efe.com/mundo/",
-          "https://efe.com/economia/",
-          "https://efe.com/comunidad-valenciana/",
-          "https://www.rtve.es/noticias/"
+          "https://cincodias.elpais.com/hemeroteca/2026-12-04/"
         ],
-        "status": "Se han usado noticias y datos publicados el 4 de diciembre como contraste y fuente directa."
-      },
-      {
-        "publisher": "El Orden Mundial",
-        "urls": [
-          "https://elordenmundial.com/",
-          "https://elordenmundial.com/en-profundidad/",
-          "https://elordenmundial.com/politica-y-elecciones/"
-        ],
-        "status": "Revisión de análisis de contexto recientes; no se ha localizado una pieza nueva publicada el 4 de diciembre."
-      },
-      {
-        "publisher": "GEOPOL 21",
-        "urls": [
-          "https://geopol21.com/"
-        ],
-        "status": "Incorporado su informe geopolítico anual publicado el 3 de diciembre."
-      },
-      {
-        "publisher": "Descifrando la Guerra",
-        "urls": [
-          "https://www.descifrandolaguerra.es/"
-        ],
-        "status": "Incorporada la noticia del tratado de seguridad entre Australia y las Islas Salomón publicada el 3 de diciembre."
-      },
-      {
-        "publisher": "LISA News",
-        "urls": [
-          "https://www.lisanews.org/"
-        ],
-        "status": "Consultada la portada; no se ha incorporado una pieza fechada hoy que aporte un hecho noticioso adicional verificable."
-      },
-      {
-        "publisher": "Levante-EMV RSS 4511",
-        "urls": [
-          "https://www.levante-emv.com/rss/section/4511"
-        ],
-        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
-      },
-      {
-        "publisher": "Levante-EMV RSS 4509",
-        "urls": [
-          "https://www.levante-emv.com/rss/section/4509"
-        ],
-        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
-      },
-      {
-        "publisher": "Las Provincias RSS Comunitat",
-        "urls": [
-          "https://www.lasprovincias.es/rss/2.0/?section=/comunitat"
-        ],
-        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
-      },
-      {
-        "publisher": "Las Provincias RSS Política",
-        "urls": [
-          "https://www.lasprovincias.es/rss/2.0/?section=/politica"
-        ],
-        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
-      },
-      {
-        "publisher": "Las Provincias RSS Valencia ciudad",
-        "urls": [
-          "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad"
-        ],
-        "status": "No accesible directamente en esta consulta (bloqueo/error del lector web); se han contrastado titulares indexados y artículos directos alternativos cuando ha sido posible. No se afirma lectura íntegra del feed."
-      },
-      {
-        "publisher": "Valencia Plaza / Europa Press",
-        "urls": [
-          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/perez-llorca-descarta-grandes-cambios-en-el-consell-por-la-salida-de-camarero-al-senado",
-          "https://www.europapress.es/comunitat-valenciana/noticia-perez-llorca-descarta-grandes-cambios-consell-salida-camarero-senado-20261204120201.html"
-        ],
-        "status": "Artículo individual abierto y contrastado; incorporado a Comunitat Valenciana."
+        "status": "Se han consultado noticias de economía y mercados del día."
       }
     ],
     "limitations": [
-      "La selección no puede considerarse un vaciado exhaustivo de El Mundo, El Confidencial, Las Provincias y Levante-EMV por bloqueos o fallos de acceso.",
-      "Algunas URLs de portadas o adelantos reúnen varias piezas y no equivalen a enlaces canónicos individuales; se han conservado como enlaces de referencia cuando no se ha recuperado una URL de artículo.",
-      "No se han añadido fotografías ajenas o protegidas sin licencia verificable. Se mantienen las imágenes originales ya registradas y se señalan las piezas sin imagen.",
-      "Los cinco RSS territoriales facilitados (dos de Levante-EMV y tres de Las Provincias) no han podido abrirse directamente en esta actualización. Se han contrastado titulares indexados con artículos directos de otros medios y fuentes institucionales; no se afirma que se haya vaciado el contenido completo de los feeds.",
-      "La noticia de las elecciones sindicales docentes se ha actualizado con los resultados publicados por Cadena SER y se ha enlazado con la cobertura de La Vanguardia.",
-      "Se ha añadido la información de la capitalidad europea de la innovación con enlaces directos a Valencia Plaza, Ayuntamiento de València y Cadena SER; queda pendiente recuperar una fotografía verificable.",
-      "La revisión adicional de hoy ha recuperado listados de titulares de Levante-EMV y Las Provincias, pero algunos resultados no ofrecían URL canónica individual comprobable; no se han incorporado esos titulares con enlaces indirectos o inventados.",
-      "El corte de esta edición es 19:27 (hora peninsular). La recopilación ampliada no equivale a un vaciado íntegro de todas las secciones: El Mundo, El Confidencial y los RSS territoriales siguen con limitaciones de acceso ya descritas."
+      "No ha sido posible vaciar íntegramente Levante-EMV ni Las Provincias por bloqueo automatizado; tampoco verificar la revisión completa de El Mundo y El Confidencial.",
+      "La selección se ha ampliado con búsquedas por secciones y portadas, pero no puede garantizarse que incluya absolutamente todas las piezas publicadas hoy por todos los medios.",
+      "Algunas URLs de agencias y portadas conducen a listados temáticos en vez de fichas individuales; se han mantenido cuando el buscador no ofrecía una URL individual verificable.",
+      "Las noticias nuevas incorporadas en esta actualización no tienen fotografía verificada. Se deja el campo image vacío en vez de inventar URLs, créditos o licencias. Debe completarse la búsqueda de imágenes antes de dar por cerrada la edición."
     ],
-    "images_filled_this_update": 0,
-    "image_status": "Se mantienen los estados de imagen consignados en el inventario de 68 piezas; la nueva noticia añadida no tiene imagen individual verificada. No se han inventado URL, créditos ni licencias.",
-    "editorial_priority_valencia": "La sección se ha ampliado con la actualización de los resultados sindicales docentes y la capitalidad europea de la innovación. Los RSS facilitados siguen pendientes de lectura íntegra por bloqueo del acceso directo; se han utilizado resultados indexados y fuentes directas alternativas sin atribuirles contenidos no verificados."
+    "image_status": "Las noticias previas conservan las imágenes ya registradas. Las piezas añadidas en esta actualización quedan pendientes de fotografía original o ilustrativa con procedencia y licencia verificables.",
+    "images_filled_this_update": 0
   },
   "film_releases": [
     {
