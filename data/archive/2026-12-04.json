@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "15:26",
+  "updated_at": "15:27",
   "edition_label": "Edición revisada y ampliada · 4 de diciembre de 2026",
   "stories": [
     {
@@ -211,7 +211,7 @@
           "source": "La Vanguardia",
           "title": "España cerrará el año con una de las mayores tasas de inflación de las economías occidentales",
           "url": "https://www.lavanguardia.com/economia/20261204/11700919/espana-cerrara-ano-mayores-tasas-inflacion-economias-occidentales.html",
-          "published_at": "4 dic 2026 · 10:xx",
+          "published_at": "4 dic 2026",
           "author": "Piergiorgio M. Sandri",
           "original_section": "Economía"
         }
@@ -1297,7 +1297,7 @@
         {
           "source": "EL PAÍS",
           "title": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la semana que viene la dirección de la RAE al no alcanzarse una mayoría en la primera votación",
-          "url": "https://elpais.com/cultura/2026-12-03/ines-fernandez-ordonez-y-juan-luis-cebrian-se-disputaran-la-direccion-de-la-rae.html",
+          "url": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html",
           "published_at": "3 dic 2026 · 20:10",
           "author": "Jorge Morla",
           "original_section": "Cultura"
@@ -1308,10 +1308,10 @@
       "section": "cultura",
       "subsection": "mas_cultura",
       "title": "Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine, entre los grandes nombres del GuitarBCN",
-      "summary": "El festival GuitarBCN anuncia una programación que reúne artistas de distintas generaciones y procedencias, con Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine entre sus principales nombres.",
+      "summary": "El festival anuncia 47 conciertos con 45 artistas para su próxima edición, con nombres como Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine. La programación combina grandes recintos y salas pequeñas y medianas, con especial atención al talento local.",
       "source": "La Vanguardia",
-      "published_at": "4 dic 2026",
-      "url": "https://www.lavanguardia.com/cultura/20261204/11700280/kiko-veneno-toquinho-fito-fitipaldis-benjamin-clementine-guitarbcn.html",
+      "published_at": "3 dic 2026 · 18:52; actualización 19:52",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11700264/kiko-veneno-toquinho-fito-fitipaldis-benjamin-clementine-grandes-nombres-guitar-bcn.html",
       "type": "Más Cultura · Música",
       "author": "Francesc Bombí-Vilaseca",
       "original_section": "Cultura",
@@ -1319,8 +1319,8 @@
         {
           "source": "La Vanguardia",
           "title": "Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine, entre los grandes nombres del GuitarBCN",
-          "url": "https://www.lavanguardia.com/cultura/20261204/11700280/kiko-veneno-toquinho-fito-fitipaldis-benjamin-clementine-guitarbcn.html",
-          "published_at": "4 dic 2026",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11700264/kiko-veneno-toquinho-fito-fitipaldis-benjamin-clementine-grandes-nombres-guitar-bcn.html",
+          "published_at": "3 dic 2026 · 18:52; actualización 19:52",
           "author": "Francesc Bombí-Vilaseca",
           "original_section": "Cultura"
         }
@@ -1402,7 +1402,7 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T15:26:44+01:00",
+    "checked_at": "2026-12-04T15:27:00+01:00",
     "total_stories": 70,
     "stories_by_section": {
       "espana": 17,
