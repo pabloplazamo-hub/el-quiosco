@@ -1,0 +1,13 @@
+name: Comprobar fuentes RSS de El Quiosco
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Comprobar cinco fuentes RSS
+        run: python scripts/check_rss.py
