@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "16:52",
-  "edition_label": "Edición revisada y ampliada · 4 de diciembre de 2026",
+  "updated_at": "17:18",
+  "edition_label": "Edición revisada con todas las directrices · 4 de diciembre de 2026",
   "stories": [
     {
       "section": "espana",
@@ -1568,7 +1568,7 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T16:52:00+01:00",
+    "checked_at": "2026-12-04T17:18:00+01:00",
     "total_stories": 78,
     "stories_by_section": {
       "espana": 17,
@@ -1577,11 +1577,12 @@
       "valencia": 12,
       "cultura": 19
     },
-    "methodology": "Edición ampliada conservando la selección previa y añadiendo cuatro piezas de Levante-EMV con titular y URL directa recuperados de un agregador territorial fechado el 4 de diciembre. Los enlaces originales responden con error al intentar abrirlos; los resúmenes se limitan a lo que permite afirmar el titular. No se han inventado imágenes. No se afirma exhaustividad de portadas ni paginaciones.",
+    "methodology": "Revisión adicional de las fuentes y criterios editoriales permanentes. Se conserva el inventario de 78 piezas y se actualiza la auditoría con los resultados de la comprobación de portadas y agregadores de prensa. Las noticias se seleccionan por foco editorial y territorial; los artículos sin acceso directo no reciben resúmenes inventados. Las fotografías ilustrativas se aceptan como alternativa a la original, pero solo se asignan cuando existe una imagen temática utilizable con URL y procedencia identificables; no se han generado ni inventado imágenes para completar artificialmente tarjetas.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
+          "https://elpais.com/",
           "https://elpais.com/espana/",
           "https://elpais.com/espana/comunidad-valenciana/",
           "https://elpais.com/internacional/",
@@ -1591,11 +1592,12 @@
           "https://elpais.com/cultura/cine/",
           "https://elpais.com/cultura/"
         ],
-        "status": "Consultadas el 4 de diciembre; se incorporó la noticia del convenio de vivienda de 798 millones publicada a las 14:21. No se agotó toda la paginación."
+        "status": "Portada y secciones consultadas; se mantiene la noticia del convenio de vivienda de 798 millones. No se ha completado toda la paginación."
       },
       {
         "publisher": "EL MUNDO",
         "urls": [
+          "https://www.elmundo.es/",
           "https://www.elmundo.es/espana.html",
           "https://www.elmundo.es/internacional.html",
           "https://www.elmundo.es/economia.html",
@@ -1605,7 +1607,7 @@
           "https://www.elmundo.es/cultura.html",
           "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
         ],
-        "status": "No se pudo acceder a las páginas ni recuperar el RSS en esta revisión; no se han inventado piezas."
+        "status": "No se pudo recuperar el contenido de las páginas ni el RSS durante esta revisión; se registra como limitación."
       },
       {
         "publisher": "La Vanguardia",
@@ -1619,42 +1621,48 @@
           "https://www.lavanguardia.com/cultura/libros",
           "https://www.lavanguardia.com/cultura/cine"
         ],
-        "status": "Se revisó el listado local visible. El rastreo de esa página devolvió parte de los artículos con fecha de noviembre, por lo que no se incorporaron como novedades del 4 de diciembre; la pieza del 4 de diciembre sobre renta provincial ya estaba en la edición."
+        "status": "Secciones y portada de papel del 4 de diciembre revisadas. Se conserva la selección ya incluida; los listados digitales muestran mezcla de piezas de fechas anteriores."
       },
       {
         "publisher": "El Confidencial",
         "urls": [
           "https://www.elconfidencial.com/",
-          "https://www.elconfidencial.com/espana/comunidad-valenciana/"
+          "https://www.elconfidencial.com/espana/comunidad-valenciana/",
+          "https://www.elconfidencial.com/mundo/",
+          "https://www.elconfidencial.com/cultura/",
+          "https://www.elconfidencial.com/cultura/cine/"
         ],
-        "status": "La sección territorial abrió con contenido rastreado hace seis meses, no fiable como inventario actual del 4 de diciembre. Se conserva como fuente a revisar, pero no se añadieron piezas antiguas como si fueran nuevas."
-      },
-      {
-        "publisher": "elDiario.es",
-        "urls": [
-          "https://www.eldiario.es/comunitat-valenciana/",
-          "https://www.eldiario.es/comunitat-valenciana/valencia/",
-          "https://www.eldiario.es/temas/comunitat-valenciana/"
-        ],
-        "status": "Se revisaron las páginas territorial y provincial y se verificaron tres artículos recientes: investigación sobre la dana, reforma de À Punt y Capitalidad Europea de la Innovación. La página territorial incluye listados de varios días; no se agotó toda la paginación."
+        "status": "Acceso directo bloqueado en la consulta web. La sección territorial no ha ofrecido un listado actual verificable."
       },
       {
         "publisher": "Levante-EMV",
         "urls": [
           "https://www.levante-emv.com/",
+          "https://www.xn--periodicosespaa-crb.com/regional/valenciana",
           "https://www.levante-emv.com/cultura/2026/12/04/festival-bigsound-incorpora-carolina-durante-137173143.html",
           "https://www.levante-emv.com/safor/2026/12/04/transformar-manera-aprender-colegio-santa-137175382.html",
           "https://www.levante-emv.com/ribera/2026/12/04/peso-deuda-heredada-cullera-liquidacion-23-2-millones-deja-11-3-pendiente-bancos-137174874.html",
           "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html"
         ],
-        "status": "Se recuperaron cuatro titulares y enlaces directos fechados el 4 de diciembre mediante el listado territorial de Periódicos España. Los cuatro enlaces del dominio original no pudieron abrirse; se incorporan con resumen limitado al titular y sin fotografía no verificada."
+        "status": "Portada territorial y listado del agregador consultados. Cuatro artículos del 4 de diciembre conservados con URL original directa; la apertura de los artículos de Levante falla, por lo que las síntesis se limitan a lo que puede sostener el titular. Se excluyeron titulares generales, duplicados y piezas sin foco valenciano."
       },
       {
         "publisher": "Las Provincias",
         "urls": [
-          "https://www.lasprovincias.es/"
+          "https://www.lasprovincias.es/",
+          "https://www.xn--periodicosespaa-crb.com/regional/valenciana",
+          "https://teapaw.org/lasprovincias"
         ],
-        "status": "El índice de titulares fechado el 4 de diciembre permitió identificar varias piezas locales, entre ellas apartamentos turísticos pendientes de licencia, capitalidad europea de la innovación, cambios en el Consell y el cinturón rojo de l'Horta. Sin embargo, la página espejo recuperada muestra una portada fechada el 29 de noviembre y no permite verificar enlaces directos ni texto de los artículos del día. No se incorporan fichas sin URL original verificable; quedan pendientes de acceso directo."
+        "status": "Se revisó el índice de titulares del 4 de diciembre y el flujo público de la cabecera. Se identificaron piezas territoriales sobre apartamentos turísticos, innovación, FP, Egevasa, Sagunt, Mestalla, la ley antivapeo, la huelga educativa y sucesos; sin embargo, el agregador no proporciona enlaces originales verificables para todas y el espejo de portada devuelve contenido antiguo. No se inventan URL. Los enlaces accesibles a contenido comercial de afiliación se excluyeron por no ser noticias editoriales."
+      },
+      {
+        "publisher": "elDiario.es",
+        "urls": [
+          "https://www.eldiario.es/adelanto/4-de-diciembre-de-2026/",
+          "https://www.eldiario.es/comunitat-valenciana/",
+          "https://www.eldiario.es/comunitat-valenciana/valencia/"
+        ],
+        "status": "Portada del 4 de diciembre y sección territorial consultadas; se mantienen las tres piezas territoriales ya incorporadas. La portada incluye más artículos, pero no se completó el rastreo de todos sus enlaces."
       }
     ],
     "el_confidencial_homepage_classification": {
@@ -1700,13 +1708,12 @@
       ]
     },
     "limitations": [
-      "El Mundo y su RSS de España no se pudieron recuperar.",
-      "El Confidencial devolvió una sección territorial rastreada seis meses atrás, por lo que no se usó para atribuir actualidad al 4 de diciembre.",
-      "El rastreo de La Vanguardia mostró listados con artículos de noviembre; se excluyeron como novedades actuales.",
-      "EL PAÍS y elDiario.es sí aportaron piezas verificadas del día o de la víspera; no se completó toda la paginación.",
-      "Quedan artículos de la edición anterior sin imagen verificada; no se han sustituido por fotografías genéricas.",
-      "Levante-EMV: cuatro titulares y URLs recuperados del agregador territorial, pero los artículos originales no abrieron; sin imagen ni resumen completo verificados.",
-      "Las Provincias: se localizaron titulares del 4 de diciembre en un agregador y redes sociales, pero la página espejo disponible mostraba una portada antigua y no se pudieron verificar los artículos originales de la mayoría de piezas. No se añadieron enlaces inventados ni fichas incompletas."
+      "El Mundo y su RSS de España no se pudieron recuperar; su cobertura no puede considerarse completa.",
+      "El Confidencial no ofreció acceso directo verificable a las secciones general y territorial.",
+      "Levante-EMV: se recuperaron cuatro enlaces originales mediante el agregador, pero sus páginas de artículo no abrieron; las síntesis se mantienen prudentes.",
+      "Las Provincias: se identificaron múltiples titulares valencianos del 4 de diciembre, pero no se pudo recuperar de forma fiable la URL canónica de la mayoría. No se han inventado enlaces; no se puede afirmar que su cobertura esté completa.",
+      "Las imágenes ilustrativas están permitidas por el nuevo criterio, pero no se deben improvisar URL ni usar imágenes protegidas sin permiso. Las piezas sin fotografía siguen pendientes de una imagen temática utilizable.",
+      "No se agotó la paginación de todas las secciones de EL PAÍS, La Vanguardia ni elDiario.es."
     ]
   }
 }
