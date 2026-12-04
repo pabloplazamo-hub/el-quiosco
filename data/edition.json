@@ -352,50 +352,65 @@
     {
       "title": "2+2",
       "release_date": "2026-12-11",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film613750.html",
+      "director": "Gracia Querejeta",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film613750.html"
     },
     {
       "title": "Jasmine & Jambo",
       "release_date": "2026-12-11",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film973660.html",
+      "director": "Sílvia Cortés",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film973660.html"
     },
     {
       "title": "Kiro",
       "release_date": "2026-12-11",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/cat_upc_th_es.html",
+      "director": "María Yáñez"
     },
     {
       "title": "Lejos de los árboles",
       "release_date": "2026-12-11",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film385436.html",
+      "director": "Meritxell Colell",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film385436.html"
     },
     {
       "title": "Salen las lobas",
       "release_date": "2026-12-11",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film837486.html",
+      "director": "Claudia Estrada Tarascó",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film837486.html"
     },
     {
       "title": "Sucederá esta noche",
       "release_date": "2026-12-25",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film822886.html",
+      "director": "Nanni Moretti",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film822886.html"
     },
     {
       "title": "Perfectos conocidos",
       "release_date": "2027-01-01",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film826748.html",
+      "director": "Javier Fesser",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film826748.html"
     },
     {
       "title": "Vaya tropa",
       "release_date": "2027-01-01",
-      "source": "ICAA · Ministerio de Cultura",
-      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film862985.html",
+      "director": "Curro Velázquez",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film862985.html"
     }
   ]
 }
