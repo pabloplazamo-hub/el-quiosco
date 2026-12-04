@@ -1,11 +1,1666 @@
 {
   "date": "2026-12-04",
-  "updated_at": "16:30",
-  "edition_label": "Nueva edición · revisión desde cero · 4 de diciembre de 2026",
+  "updated_at": "16:45",
+  "edition_label": "Edición revisada · inventario recuperado y ampliado · 4 de diciembre de 2026",
   "stories": [
     {
       "section": "espana",
       "featured": true,
+      "title": "Comienza la negociación para el nuevo Gobierno (aunque Feijóo y Abascal no quieren que nadie sepa cómo va)",
+      "summary": "PP y Vox han abierto la negociación para formar un Gobierno de coalición y han acordado mantener en reserva la identidad de sus equipos y el contenido de las reuniones hasta cerrar un pacto. El PP quiere que el acuerdo incluya compromisos presupuestarios para toda la legislatura; Vox insiste en negociar primero el programa y deja para más adelante la decisión sobre su entrada en el Ejecutivo.",
+      "source": "EL PAÍS · La Vanguardia · EL MUNDO · El Confidencial",
+      "published_at": "4 dic 2026 · El Mundo publicó su información inicial el 3 dic, 23:22",
+      "url": "https://elpais.com/expres/2026-12-04/comienza-la-negociacion-para-el-nuevo-gobierno-aunque-feijoo-y-abascal-no-quieren-que-nadie-sepa-como-va.html",
+      "type": "Política · Negociación de Gobierno",
+      "image": "https://imagenes.elpais.com/resizer/v2/CBPCF5CXWJHDPLQZA6EZPKZHLM.jpg?auth=0dfa3ca62d7fc506a334985cf881bb1cf1e2fd473681c20e6c5bf706913a9785&height=311&smart=true&width=414",
+      "image_alt": "Fotografía principal de EL PAÍS para la información sobre el inicio de las negociaciones entre PP y Vox",
+      "image_credit": "Claudio Álvarez / EL PAÍS",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Comienza la negociación para el nuevo Gobierno (aunque Feijóo y Abascal no quieren que nadie sepa cómo va)",
+          "published_at": "4 dic 2026 · 06:55",
+          "url": "https://elpais.com/expres/2026-12-04/comienza-la-negociacion-para-el-nuevo-gobierno-aunque-feijoo-y-abascal-no-quieren-que-nadie-sepa-como-va.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "PP y Vox negocian un acuerdo para aprobar todos los presupuestos de la legislatura",
+          "published_at": "4 dic 2026 · 11:03",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html"
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+          "published_at": "3 dic 2026 · 23:22",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html"
+        },
+        {
+          "source": "El Confidencial",
+          "title": "El movimiento de Vox que hizo posible un gobierno conjunto",
+          "published_at": "4 dic 2026",
+          "url": "https://www.elconfidencial.com/espana/2026-12-04/movimiento-vox-posible-gobierno-conjunto_4478264/"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "featured": true,
+      "title": "El PSOE diseña una gestora con unanimidad de los líderes territoriales para pilotar la transición",
+      "summary": "La dirección interina propuesta para conducir el PSOE hasta el próximo congreso extraordinario tendrá 22 integrantes: 12 mujeres y 10 hombres. Francina Armengol será la presidenta y la valenciana Rebeca Torró ejercerá como coordinadora. La composición, acordada con representación de todas las federaciones, debe ser ratificada por el Comité Federal.",
+      "source": "La Vanguardia · EL PAÍS",
+      "published_at": "4 dic 2026 · La Vanguardia, 11:54; actualización 12:46",
+      "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
+      "type": "Partidos · PSOE",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/03/6b11744dd6b91.r_d.3513-2285.jpeg",
+      "image_alt": "Francina Armengol junto a un retrato expuesto en una sala",
+      "image_credit": "Dani Duch / La Vanguardia",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El PSOE diseña una gestora con unanimidad de los líderes territoriales para pilotar la transición",
+          "published_at": "4 dic 2026 · 11:54",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "El PSOE elige a 12 mujeres y 10 hombres para la gestora que dirigirá el partido",
+          "published_at": "4 dic 2026",
+          "url": "https://elpais.com/?45142690.shtml=true"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "title": "El PP llevará a la Junta Electoral “anomalías” en el proceso electoral en Melilla",
+      "summary": "El PP anuncia que presentará ante la Junta Electoral un escrito sobre presuntas anomalías en las elecciones del 29-N en Melilla y no descarta acciones legales, aunque todavía no ha detallado los hechos. El resultado dio al PSOE el diputado y los dos senadores de la ciudad autónoma; los populares cuestionan el proceso, pero las supuestas irregularidades no están acreditadas.",
+      "source": "EL PAÍS · La Vanguardia",
+      "published_at": "4 dic 2026 · EL PAÍS, 12:14; La Vanguardia, 13:56",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-pp-llevara-a-la-junta-electoral-anomalias-en-el-proceso-electoral-en-melilla.html",
+      "type": "Política · Elecciones generales",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/08/03/6a707333852e4.jpeg",
+      "image_alt": "Juan José Imbroda, presidente de Melilla",
+      "image_credit": "Giner / EFE · La Vanguardia",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El PP llevará a la Junta Electoral “anomalías” en el proceso electoral en Melilla",
+          "published_at": "4 dic 2026 · 12:14",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-pp-llevara-a-la-junta-electoral-anomalias-en-el-proceso-electoral-en-melilla.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "El PP llevará a la Junta Electoral “anomalías” en Melilla durante las elecciones del 29-N",
+          "published_at": "4 dic 2026 · 13:56",
+          "url": "https://www.lavanguardia.com/politica/20261204/11701010/pp-llevara-junta-electoral-anomalias-melilla-elecciones-29-n.html"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "espana",
+      "title": "El nuevo fiscal general decidirá si pide imputar a Sánchez tras las declaraciones de los miembros de las cloacas",
+      "summary": "El Confidencial aborda el recorrido que puede tener la petición de la UCO y el papel que tendrá el próximo fiscal general tras las declaraciones previstas en la investigación. EL PAÍS, en un pódcast publicado hoy, explica el contenido del informe policial y las consecuencias procesales que puede tener el aforamiento del presidente en funciones.",
+      "source": "El Confidencial · EL PAÍS",
+      "published_at": "4 dic 2026",
+      "url": "https://www.elconfidencial.com/espana/2026-12-04/nuevo-fiscal-general-decidira-imputar-sanchez-declaracion-cloacas_4478324/",
+      "type": "Justicia · Investigación sobre el entorno del PSOE",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "El nuevo fiscal general decidirá si pide imputar a Sánchez tras las declaraciones de los miembros de las cloacas",
+          "published_at": "4 dic 2026",
+          "url": "https://www.elconfidencial.com/espana/2026-12-04/nuevo-fiscal-general-decidira-imputar-sanchez-declaracion-cloacas_4478324/"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Qué hay detrás de la petición de la UCO contra Pedro Sánchez",
+          "published_at": "4 dic 2026 · 05:45",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-04/que-hay-detras-de-la-peticion-de-la-uco-contra-pedro-sanchez.html"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
+      "summary": "París y Londres han rechazado como falsa una supuesta transcripción de una conversación entre Emmanuel Macron y el primer ministro británico, Andy Burnham, difundida desde Rusia. La cobertura de La Vanguardia explica cómo Moscú utiliza el episodio para sostener que no puede negociar con los gobiernos europeos; EL PAÍS recoge la respuesta de ambos países y el contexto de la tensión por Ucrania.",
+      "source": "EL PAÍS · La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
+      "type": "Internacional · Rusia · Ucrania",
+      "image": "https://www.lavanguardia.com/files/image_150_155/files/fp/uploads/2026/12/04/6b1292732b13c.r_d.2070-1248.jpeg",
+      "image_alt": "Un dirigente europeo ante la prensa, fotografía publicada por La Vanguardia",
+      "image_credit": "La Vanguardia",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
+          "published_at": "4 dic 2026",
+          "url": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Rusia usa la “falsa” conversación de Macron y Burnham para justificar que no se puede negociar con los europeos",
+          "published_at": "4 dic 2026",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700789/rusia-utiliza-la-falsa-conversacion-de-macron-y-burnham-para-justificar-que-no-se-puede-negociar-con-los-europeos.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Rusia usa la “falsa” conversación de Macron y Burnham para justificar que no se puede negociar con los europeos",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700789/rusia-utiliza-la-falsa-conversacion-de-macron-y-burnham-para-justificar-que-no-se-puede-negociar-con-los-europeos.html",
+          "published_at": "4 dic 2026",
+          "author": "Gonzalo Aragonés",
+          "original_section": "Internacional"
+        }
+      ]
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+      "summary": "El excandidato presidencial opositor ha regresado a Venezuela tras más de dos años de exilio en España. María Corina Machado lo ha recibido en el aeropuerto de Caracas ante cientos de seguidores. El regreso abre una nueva fase para la oposición y plantea interrogantes sobre el papel que podrá desempeñar González en el escenario político venezolano.",
+      "source": "EL PAÍS · La Vanguardia · EL MUNDO",
+      "published_at": "4 dic 2026",
+      "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+      "type": "Venezuela · Oposición",
+      "image": "https://www.lavanguardia.com/files/image_449_464/files/fp/uploads/2026/12/04/6b125c64d24ba.r_d.2788-1882.jpeg",
+      "image_alt": "Edmundo González y María Corina Machado rodeados de simpatizantes a su llegada a Venezuela",
+      "image_credit": "Leonardo Fernández Viloria / Reuters",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+          "published_at": "4 dic 2026 · 04:09",
+          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
+          "published_at": "4 dic 2026",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html"
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje",
+          "published_at": "4 dic 2026 · 01:44",
+          "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html",
+          "published_at": "4 dic 2026",
+          "author": "Agencias",
+          "original_section": "Internacional"
+        }
+      ]
+    },
+    {
+      "section": "economia",
+      "featured": true,
+      "title": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
+      "summary": "La organización calcula que el gasto público neto español superará la senda pactada con la UE en 2026 y 2027, pese a que mantiene en el 2,6% su previsión de crecimiento para este año. También eleva al 3,8% la estimación de inflación. La OCDE atribuye la mejora del déficit sobre todo al crecimiento de los ingresos y a la retirada de ayudas, no a una contención adicional del gasto.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 11:26",
+      "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
+      "type": "Economía · Previsiones de la OCDE",
+      "image": "https://imagenes.elpais.com/resizer/v2/K2CZWOHSNJIN3NV7X5ARFOS32A.jpg?auth=5ca9507d44e16b37f76f60ff5f4124963877320cf504fa609ff737b424f983d1&width=414",
+      "image_alt": "Operarios asfaltan una calle de Madrid",
+      "image_credit": "Eduardo Parra / Europa Press",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "España cerrará el año con una de las mayores tasas de inflación de las economías occidentales",
+          "url": "https://www.lavanguardia.com/economia/20261204/11700919/espana-cerrara-ano-mayores-tasas-inflacion-economias-occidentales.html",
+          "published_at": "4 dic 2026",
+          "author": "Piergiorgio M. Sandri",
+          "original_section": "Economía"
+        }
+      ]
+    },
+    {
+      "section": "economia",
+      "title": "Los hoteles estiman un nuevo año al alza por el crecimiento del 26% de las reservas para el 2027",
+      "summary": "La patronal hotelera y PwC prevén que el impulso turístico se prolongue durante la primavera de 2027. Las reservas anticipadas realizadas a través de canales directos aumentan un 26% en ingresos respecto al mismo periodo del año anterior, aunque el sector advierte de que la inflación y los costes energéticos pueden moderar las perspectivas.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 13:28; actualización 14:21",
+      "url": "https://www.lavanguardia.com/economia/20261204/11700955/hoteles-estiman-nuevo-ano-alza-crecimiento-26-reservas-2027.html",
+      "type": "Turismo · Empresas",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/11/12/69145056525ce.jpeg",
+      "image_alt": "Jorge Marichal, presidente de la Confederación Española de Hoteles y Alojamientos Turísticos",
+      "image_credit": "Europa Press / La Vanguardia",
+      "featured": true
+    },
+    {
+      "section": "economia",
+      "title": "Las ejecuciones hipotecarias por impago de la vivienda crecieron un 16% en el trimestre marcado por las protestas",
+      "summary": "Las ejecuciones hipotecarias sobre vivienda habitual alcanzaron las 2.386 en el tercer trimestre, un 16% más que un año antes y la cifra más alta para ese periodo desde 2016. La información advierte de que no todos los procedimientos terminan en desahucio y relaciona el dato con el debate sobre la vivienda y la protección de los hogares.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 09:48; actualización 10:38",
+      "url": "https://www.lavanguardia.com/economia/20261204/11700691/ejecuciones-hipotecarias-impago-vivienda-crecieron-16-trimestre-marcado-protestas.html",
+      "type": "Vivienda · Indicadores",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/09/30/6abce6a886766.jpeg",
+      "image_alt": "Una persona sin hogar en una calle de Barcelona",
+      "image_credit": "La Vanguardia",
+      "featured": true
+    },
+    {
+      "section": "valencia",
+      "featured": false,
+      "title": "Compromís tantea ya al BNG para formar grupo parlamentario en el Congreso de los Diputados",
+      "summary": "La coalición valenciana ha iniciado contactos informales con el BNG para intentar constituir un grupo propio en el Congreso. También mantiene abierta la posibilidad de un acuerdo con Adelante Andalucía. La decisión dependerá, entre otros factores, del recuento del voto exterior, que podría alterar la representación de los nacionalistas gallegos.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 05:30",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11700099/compromis-tantea-bng-formar-grupo-parlamentario-congreso-diputados.html",
+      "type": "Comunitat Valenciana · Política",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/07/22/687f8831a2542.jpeg",
+      "image_alt": "La diputada de Compromís en el Congreso, Águeda Micó",
+      "image_credit": "Jesús Hellín / Europa Press"
+    },
+    {
+      "section": "valencia",
+      "title": "Bielsa defiende junto a los alcaldes del PSPV que el congreso sea tras las elecciones ante el silencio de Morant",
+      "summary": "La ejecutiva provincial del PSPV en Valencia, encabezada por Carlos Fernández Bielsa, defiende aplazar el congreso extraordinario del partido hasta después de las elecciones municipales y autonómicas de mayo. La dirección provincial considera prioritario concentrar los esfuerzos en la preparación electoral, mientras la dirección autonómica de Diana Morant evita fijar públicamente una posición.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 10:19",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11700721/bielsa-defiende-alcaldes-pspv-congreso-sea-elecciones-silencio-morant.html",
+      "type": "Comunitat Valenciana · PSPV",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/04/6b12839653e93.r_d.1017-941-5859.jpeg",
+      "image_alt": "Reunión de la dirección provincial del PSPV de Valencia",
+      "image_credit": "PSPV",
+      "featured": false
+    },
+    {
+      "section": "valencia",
+      "title": "Castellón lidera el nivel de renta por valenciano y Alicante, la tasa de riesgo de pobreza",
+      "summary": "El desglose provincial de la Encuesta de Condiciones de Vida del INE sitúa la renta media por hogar de la Comunitat Valenciana en 34.682 euros en 2025, casi un 5% más que el año anterior. Alicante registra la mayor tasa AROPE, con un 30,8%, frente al 23,3% de Castellón y el 23,8% de Valencia.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 05:55",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11699933/castellon-lidera-nivel-renta-valenciano-alicante-tasa-riesgo-pobreza.html",
+      "type": "Comunitat Valenciana · Sociedad · Economía",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/02/03/6981d352996d8.r_d.796-549.jpeg",
+      "image_alt": "Una persona sin hogar en las calles del centro de València",
+      "image_credit": "Compromís x València",
+      "featured": true
+    },
+    {
+      "section": "espana",
+      "title": "Precaución y cautela con el buque 'Med Emre' en el puerto de Cartagena ante la extracción de las 7.000 toneladas de gasóleo",
+      "summary": "El petrolero siniestrado cerca de Eivissa ha llegado al fondeadero de Cartagena y ha comenzado la maniobra para entrar y quedar amarrado en Escombreras, donde se inspeccionará el casco antes de extraer la carga. El operativo reúne a más de 150 profesionales y una quincena de embarcaciones; las autoridades aseguran que hasta el momento no se ha producido ningún vertido.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 08:17; actualización 11:53",
+      "url": "https://www.lavanguardia.com/vida/20261204/11700648/comienza-operacion-entrada-amarre-buque-med-emre-puerto-cartagena.html",
+      "type": "Medio ambiente · Emergencias marítimas",
+      "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b126f2d01c40.r_d.1879-902.jpeg",
+      "image_alt": "El petrolero Med Emre y los buques de apoyo frente a Cartagena",
+      "image_credit": "Marcial Guillén / EFE",
+      "featured": false
+    },
+    {
+      "section": "economia",
+      "title": "Aglomeraciones y largas colas en El Prat por la huelga de vigilantes de seguridad",
+      "summary": "El paro convocado por CSIF en los controles de acceso del aeropuerto de Barcelona ha provocado largas colas durante la mañana. La huelga afecta a unos 600 trabajadores y está prevista hasta el 7 de enero; los servicios mínimos se han fijado en el 90%. La operativa de vuelos no se había visto alterada de forma significativa a primera hora.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 09:48; actualización 13:21",
+      "url": "https://www.lavanguardia.com/economia/20261204/11700699/aglomeraciones-largas-colas-prat-huelga-vigilantes-seguridad.html",
+      "type": "Catalunya · Trabajo · Transporte",
+      "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b127954ccff5.r_d.815-501.jpeg",
+      "image_alt": "Pasajeros acumulados ante los controles de seguridad del aeropuerto de El Prat",
+      "image_credit": "La Vanguardia",
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "featured": true,
+      "title": "Estos son los mejores 26 autores jóvenes de la literatura en español",
+      "summary": "La Feria Internacional del Libro de Guadalajara ha seleccionado a 26 escritores en español menores de 41 años. La lista reúne a 16 mujeres y 10 hombres de distintos países, con tres representantes españoles, y busca identificar algunas de las voces con mayor proyección de la literatura en castellano.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 06:00; actualización 06:25",
+      "url": "https://www.lavanguardia.com/cultura/20261204/11700157/26-autores-jovenes-literatura-espanol-lista-fil-guadalajara.html",
+      "type": "Cultura · Literatura",
+      "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/03/6b11905196385.r_d.2000-1333-3000.jpeg",
+      "image_alt": "Los escritores seleccionados por la Feria Internacional del Libro de Guadalajara",
+      "image_credit": "Ignacio Rodríguez / La Vanguardia",
+      "subsection": "Libros"
+    },
+    {
+      "section": "internacional",
+      "featured": false,
+      "title": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
+      "summary": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero apenas ha mejorado los resultados de anteriores ejecutivos. Entre 2015 y 2025 se emitieron 302.000 órdenes de expulsión y solo se ejecutó el 22%. El reportaje de Íñigo Domínguez examina los límites prácticos de la política migratoria de Giorgia Meloni y ofrece una referencia directa para evaluar las propuestas de “remigración” de Vox.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
+      "type": "Europa · Italia · Inmigración"
+    },
+    {
+      "section": "internacional",
+      "featured": false,
+      "title": "Ley del silencio y del miedo en Trappes: “Nunca pensamos que podríamos ser el foco de un ataque racista”",
+      "summary": "El reportaje de Raquel Villaécija recoge el impacto en la localidad francesa de Trappes del atentado racista que dejó un fallecido y cuatro heridos, todos ellos negros y árabes. Francia celebra un homenaje a las víctimas mientras la comunidad trata de recuperar la normalidad y afrontar el miedo y la amenaza de nuevos ataques.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/ley-del-silencio-y-del-miedo-en-trappes-nunca-pensamos-que-podriamos-ser-el-foco-de-un-ataque-racista.html",
+      "type": "Europa · Francia · Racismo"
+    },
+    {
+      "section": "internacional",
+      "title": "Los rusos afrontan un periplo de vuelos caros y kilométricos ante el cierre de fronteras terrestres",
+      "summary": "El cierre de las fronteras terrestres obliga a los ciudadanos rusos a recurrir a rutas aéreas largas y costosas para viajar a Europa y América. Estambul se ha convertido en una escala clave y los trayectos pueden prolongarse uno o dos días, condicionados además por las cancelaciones del tráfico aéreo ante los ataques de drones ucranios.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/los-rusos-afrontan-un-periplo-de-vuelos-caros-y-kilometricos-ante-el-cierre-de-fronteras-terrestres.html",
+      "type": "Europa del Este · Rusia · Guerra de Ucrania",
+      "image": "https://s.wsj.net/public/resources/images/BN-IB801_0426ru_M_20150424161729.jpg",
+      "image_alt": "Aviones de Aeroflot estacionados en el aeropuerto Sheremétievo de Moscú; imagen ilustrativa",
+      "image_credit": "The Wall Street Journal",
+      "image_note": "Fotografía de archivo del tráfico aéreo ruso; ilustrativa.",
+      "image_is_illustrative": true,
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "Alemania exporta una cifra récord de armas a Israel en 2026",
+      "summary": "La información de Cristian Segura desde Berlín aborda el máximo alcanzado por las exportaciones alemanas de armamento a Israel durante 2026 y el debate político y jurídico que acompaña a las licencias. La evolución de las ventas sitúa a Alemania en el centro de las contradicciones europeas sobre el suministro militar y la guerra en Oriente Próximo.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 12:27",
+      "url": "https://elpais.com/internacional/2026-12-04/alemania-exporta-una-cifra-record-de-armas-a-israel-en-2026.html",
+      "type": "Europa · Alemania · Oriente Próximo"
+    },
+    {
+      "section": "internacional",
+      "featured": false,
+      "title": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
+      "summary": "Una explosión calificada de accidental en un centro ruso de investigación nuclear ha causado varias víctimas y ha vuelto a situar bajo escrutinio las condiciones de seguridad de las instalaciones científicas estratégicas del país. La información de EL PAÍS, firmada por Javier G. Cuesta, se publicó a primera hora de la tarde.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 14:18",
+      "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+      "type": "Rusia · Seguridad nuclear",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Una explosión de pólvora deja cinco muertos en un centro de investigación nuclear ruso",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700711/situacion-emergencia-centro-investigacion-nuclear-ruso-deja-cinco-muertos.html",
+          "published_at": "4 dic 2026",
+          "author": "Gonzalo Aragonés",
+          "original_section": "Internacional"
+        }
+      ]
+    },
+    {
+      "section": "internacional",
+      "title": "Francia devuelve a la Guayana los restos de indígenas exhibidos en zoos humanos en el siglo XIX",
+      "summary": "Francia ha devuelto a la Guayana los restos de indígenas que fueron trasladados a Europa y exhibidos en los llamados zoos humanos durante el siglo XIX. La restitución reabre el debate sobre la memoria colonial, la reparación histórica y la devolución de restos humanos conservados en instituciones europeas.",
+      "source": "EL PAÍS · EFE",
+      "published_at": "4 dic 2026 · 11:59",
+      "url": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html",
+      "type": "Francia · Guayana · Memoria colonial",
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes",
+      "summary": "Brasil ha advertido a sus socios de Mercosur de que podría avanzar por su cuenta si Argentina y Uruguay mantienen sus posiciones en la negociación comercial. El aviso anticipa una cumbre presidencial marcada por las diferencias sobre la estrategia del bloque y sus relaciones comerciales exteriores.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 21:52",
+      "url": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
+      "type": "América Latina · Mercosur",
+      "image": "https://imagenes.elpais.com/resizer/v2/ODCGSWY3Z5JEDDJGC6MC26TGRY.jpg?auth=6a62d31685ee1407c4fe930a8149467684a0c24f0a28fa4d58189e1b390c060b&width=414",
+      "image_alt": "Representantes de los países de Mercosur durante una reunión ministerial en Uruguay",
+      "image_credit": "Federico Gutiérrez / EFE / EL PAÍS",
+      "image_note": "Fotografía de una reunión del Mercosur relacionada con la cumbre; ilustrativa.",
+      "image_is_illustrative": true,
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "Vídeo | Elecciones en España: ¿se afianza la ultraderecha en la UE?",
+      "summary": "El análisis audiovisual de EL PAÍS examina cómo la victoria electoral del PP y Vox en España refuerza el giro a la derecha de los Veintisiete y debilita el contrapeso socialdemócrata en la Unión Europea. Una lectura europea de las consecuencias del resultado electoral español.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 11:41",
+      "url": "https://elpais.com/internacional/2026-12-04/video-elecciones-en-espana-se-afianza-la-ultraderecha-en-la-ue.html",
+      "type": "Unión Europea · Análisis político",
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "featured": false,
+      "title": "El independentismo avanza en Taiwán",
+      "summary": "La mejora del Partido Democrático Progresista en las elecciones municipales refuerza al presidente Lai Ching-te y despeja su camino hacia la reelección en 2028. El resultado supone un revés para Pekín, aunque el Kuomintang conserva Taipéi y Nuevo Taipéi. El análisis de Georgina Higueras conecta la política local con la pugna estratégica entre China y la isla.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html",
+      "type": "Asia · Taiwán · China",
+      "image": "https://s.yimg.com/ny/api/res/1.2/vdvTlf9bD.lZDhRA9PQPCA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xNjEy/https%3A/media.zenfs.com/zh-tw/newtalk.tw/4dc1a90410b2b8fda1c8cf2618d143e8",
+      "image_alt": "Manifestantes en una concentración política en Taiwán; imagen ilustrativa",
+      "image_credit": "Newtalk / Yahoo News",
+      "image_note": "Fotografía ilustrativa de una movilización política en Taiwán.",
+      "image_is_illustrative": true
+    },
+    {
+      "section": "internacional",
+      "title": "Estados Unidos detiene al corresponsal de uno de los principales canales del Kremlin",
+      "summary": "La detención en Estados Unidos del corresponsal de la televisión estatal rusa Piervy Kanal ha abierto un nuevo choque diplomático entre Washington y Moscú. Rusia exige su liberación y denuncia cargos que considera inverosímiles, mientras las autoridades estadounidenses sostienen que el periodista incumplió la legislación del país.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 12:51",
+      "url": "https://elpais.com/internacional/2026-12-03/estados-unidos-detiene-al-corresponsal-de-uno-de-los-principales-canales-del-kremlin.html",
+      "type": "Estados Unidos · Rusia · Libertad de prensa",
+      "image": "https://imagenes.elpais.com/resizer/v2/LAXRBYXFGFEOPOJGMZDAWI7O4I.jpg?auth=7cbba0eb905e975df054d993442c6c175f48fddc43ac112c5f2b5ccb2a83a298&width=414",
+      "image_alt": "Mijaíl Akínchenko, corresponsal de Pervy Kanal, en una imagen del medio",
+      "image_credit": "Pervy Kanal / EL PAÍS",
+      "image_note": "Fotografía del propio protagonista, según el pie de foto de EL PAÍS.",
+      "image_is_illustrative": false,
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "Le Pen cuestiona la alianza francoalemana y apuesta por una minoría de bloqueo para cambiar la UE",
+      "summary": "La líder de la extrema derecha francesa rechaza lo que considera un “chantaje” de Berlín y plantea construir una minoría de bloqueo para modificar la orientación de la Unión Europea si llega al Elíseo el próximo año. La posición anticipa un posible choque con Alemania sobre el futuro institucional y político de la UE.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 17:03",
+      "url": "https://elpais.com/internacional/2026-12-03/le-pen-cuestiona-alianza-franco-alemana-y-apuesta-por-una-minoria-de-bloqueo-para-cambiar-la-ue.html",
+      "type": "Europa · Francia · Unión Europea",
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "El laberinto judicial de Sarkozy: el expresidente francés tiene dos condenas firmes y tres procesos pendientes",
+      "summary": "El expresidente francés acumula dos condenas firmes y tres procedimientos judiciales pendientes. El reportaje repasa además otras investigaciones en las que ha sido exculpado o ha comparecido como testigo, y reconstruye el prolongado recorrido judicial de Nicolas Sarkozy.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-03/el-laberinto-judicial-de-nicolas-sarkozy.html",
+      "type": "Europa · Francia · Justicia",
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
+      "summary": "La secretaria general de Podemos abandonará el liderazgo cuando la Asamblea Ciudadana elija una nueva dirección. La decisión abre un proceso de reorganización tras el resultado electoral del 29-N y coincide con el debate sobre el futuro del espacio situado a la izquierda del PSOE.",
+      "source": "La Vanguardia · EL PAÍS",
+      "published_at": "4 dic 2026 · La Vanguardia, 13:47; EL PAÍS, 14:24",
+      "url": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html",
+      "type": "Política · Podemos",
+      "author": "Pedro Ruiz Claveria",
+      "original_section": "Política",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html",
+          "published_at": "4 dic 2026 · 13:47",
+          "author": "Pedro Ruiz Claveria",
+          "original_section": "Política"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
+          "published_at": "4 dic 2026 · 14:24",
+          "author": "Paula Chouza",
+          "original_section": "España"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/WEAKBZMOHO6DOYBCDVJY7233AQ.jpg?auth=aa9c14c0a7c31622a5b828005e34c1fbaf08de2aeb2557832cc54d8c6eb5d945&width=1200",
+      "image_alt": "Dirigentes de Podemos durante un acto público; fotografía ilustrativa sobre la dirección del partido",
+      "image_credit": "Claudio Álvarez / EL PAÍS",
+      "image_note": "Imagen ilustrativa de un acto de Podemos; no documenta el anuncio de la convocatoria.",
+      "image_is_illustrative": true,
+      "featured": true
+    },
+    {
+      "section": "espana",
+      "title": "La Fiscalía abre una investigación al PP y a Ok Diario por el pago de la defensa de Koldo García",
+      "summary": "La Fiscalía ha abierto diligencias tras la denuncia del PSOE sobre los pagos a la abogada Leticia de la Hoz, que ejerce la defensa de Koldo García. La información sitúa el foco en el origen y la justificación de esos pagos y en el alcance de la investigación del ministerio público.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 13:34; actualización 14:21",
+      "url": "https://www.lavanguardia.com/politica/20261204/11700965/fiscalia-abre-investigacion-pp-ok-diario-pago-defensa-koldo-garcia.html",
+      "type": "Justicia · Caso Koldo",
+      "author": "Carlota Guindal",
+      "original_section": "Política",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La Fiscalía abre una investigación al PP y a Ok Diario por el pago de la defensa de Koldo García",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700965/fiscalia-abre-investigacion-pp-ok-diario-pago-defensa-koldo-garcia.html",
+          "published_at": "4 dic 2026 · 13:34",
+          "author": "Carlota Guindal",
+          "original_section": "Política"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/DJ75DM7Y5RFQXKCMOMDEY5UCOI.jpg?auth=f81818bc381f6666df46673d0258cd82bc71a1121c8c5c7a300ae05999a2e025&height=1470&smart=true&width=1960",
+      "image_alt": "Koldo García a su llegada al Tribunal Supremo en una imagen de archivo",
+      "image_credit": "EL PAÍS",
+      "image_note": "Fotografía de archivo del protagonista, no documenta la apertura de la investigación.",
+      "image_is_illustrative": true,
+      "featured": true
+    },
+    {
+      "section": "espana",
+      "title": "Illa culpa a Junts por la caída de Sánchez y desoye la oferta de diálogo del PP catalán",
+      "summary": "El president de la Generalitat atribuye a Junts responsabilidad en la caída del Gobierno de Pedro Sánchez y no recoge la propuesta de diálogo formulada por el PP catalán. La pieza aborda las consecuencias del cambio político estatal en las relaciones entre los partidos en Catalunya.",
+      "source": "La Vanguardia",
+      "published_at": "2 dic 2026",
+      "url": "https://www.lavanguardia.com/politica/20261202/11698789/illa-culpa-junts-caida-sanchez-desoye-oferta-dialogo-pp-catalan.html",
+      "type": "Política · Catalunya",
+      "author": "Luis B. García",
+      "original_section": "Política",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Illa culpa a Junts por la caída de Sánchez y desoye la oferta de diálogo del PP catalán",
+          "url": "https://www.lavanguardia.com/politica/20261202/11698789/illa-culpa-junts-caida-sanchez-desoye-oferta-dialogo-pp-catalan.html",
+          "published_at": "2 dic 2026",
+          "author": "Luis B. García",
+          "original_section": "Política"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "El Frente Amplio busca erigirse en eje de la oposición tras el 29-N frente a un PSOE sin líder",
+      "summary": "El espacio político que agrupa a fuerzas a la izquierda del PSOE intenta ocupar el papel de principal referencia opositora tras las elecciones, mientras los socialistas afrontan la dimisión de Pedro Sánchez y la elección de una nueva dirección.",
+      "source": "La Vanguardia",
+      "published_at": "1 dic 2026",
+      "url": "https://www.lavanguardia.com/politica/20261201/11698209/frente-amplio-busca-erigirse-eje-oposicion-29-n-frente-psoe-lider.html",
+      "type": "Análisis · Reordenación de la izquierda",
+      "author": "Asier Martiarena",
+      "original_section": "Política",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El Frente Amplio busca erigirse en eje de la oposición tras el 29-N frente a un PSOE sin líder",
+          "url": "https://www.lavanguardia.com/politica/20261201/11698209/frente-amplio-busca-erigirse-eje-oposicion-29-n-frente-psoe-lider.html",
+          "published_at": "1 dic 2026",
+          "author": "Asier Martiarena",
+          "original_section": "Política"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "Día de Ira en Beirut: Hizbulah toma las calles en un pulso contra el gobierno libanés",
+      "summary": "La milicia chií se moviliza contra la decisión del Gobierno libanés de requisar un cargamento de armas destinado a combatir a Israel. La protesta abre un nuevo pulso interno sobre el poder de Hizbulah y el control estatal del armamento.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 14:52",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11701061/dia-ira-beirut-hizbulah-toma-calles-pulso-gobierno-libanes.html",
+      "type": "Oriente Medio · Líbano",
+      "author": "Helena Pelicano",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Día de Ira en Beirut: Hizbulah toma las calles en un pulso contra el gobierno libanés",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11701061/dia-ira-beirut-hizbulah-toma-calles-pulso-gobierno-libanes.html",
+          "published_at": "4 dic 2026 · 14:52",
+          "author": "Helena Pelicano",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "internacional",
+      "title": "Los hutíes golpean por primera vez el corazón de Riad mientras continúan avanzando en Yemen",
+      "summary": "La milicia hutí ha llevado su ofensiva contra Arabia Saudí al centro de Riad. La Vanguardia interpreta el impacto contra un edificio de la capital como una nueva muestra de la vulnerabilidad saudí ante la escalada de la guerra yemení.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 13:48",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700990/huties-golpean-primera-vez-corazon-riad-continuan-avanzando-yemen.html",
+      "type": "Oriente Medio · Yemen",
+      "author": "Daniel R. Caruncho",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Los hutíes golpean por primera vez el corazón de Riad mientras continúan avanzando en Yemen",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700990/huties-golpean-primera-vez-corazon-riad-continuan-avanzando-yemen.html",
+          "published_at": "4 dic 2026 · 13:48",
+          "author": "Daniel R. Caruncho",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "internacional",
+      "title": "La violencia étnica deja 62 muertos, 69 heridos y 11.000 desplazados en Papúa Occidental",
+      "summary": "La muerte de un estudiante independentista papú en Célebes desencadenó disturbios y represalias en Nueva Guinea. La cobertura describe una escalada de violencia étnica que ha provocado numerosas víctimas y desplazamientos.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 10:50; actualización 11:33",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700645/violencia-papua-occidental-deja-62-muertos.html",
+      "type": "Asia · Conflicto interno",
+      "author": "Jordi Joan Baños",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La violencia étnica deja 62 muertos, 69 heridos y 11.000 desplazados en Papúa Occidental",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700645/violencia-papua-occidental-deja-62-muertos.html",
+          "published_at": "4 dic 2026 · 10:50",
+          "author": "Jordi Joan Baños",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "La doble excepción de la danesa Frederiksen: socialdemócrata y abanderada del no a la inmigración",
+      "summary": "La primera ministra danesa aparece como una de las pocas voces socialdemócratas que seguirán gobernando en la Unión Europea tras la salida de Pedro Sánchez. Su posición restrictiva en inmigración la convierte en una figura singular dentro de la familia política europea.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700330/frederiksen-socialdemocrata-dinamarca-pedro-sanchez-inmigracion-polemica.html",
+      "type": "Europa · Política e inmigración",
+      "author": "María-Paz López",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La doble excepción de la danesa Frederiksen: socialdemócrata y abanderada del no a la inmigración",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700330/frederiksen-socialdemocrata-dinamarca-pedro-sanchez-inmigracion-polemica.html",
+          "published_at": "4 dic 2026",
+          "author": "María-Paz López",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "Dinamarca y los Países Bajos se acercan al ‘paraguas’ nuclear francés",
+      "summary": "Los dos países exploran una mayor cooperación con Francia en materia de disuasión nuclear, en un contexto de debate europeo sobre las garantías de seguridad y el futuro de la defensa continental.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700289/dinamarca-paises-bajos-acercan-paraguas-nuclear-frances.html",
+      "type": "Europa · Defensa",
+      "author": "Eusebio Val",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Dinamarca y los Países Bajos se acercan al ‘paraguas’ nuclear francés",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700289/dinamarca-paises-bajos-acercan-paraguas-nuclear-frances.html",
+          "published_at": "4 dic 2026",
+          "author": "Eusebio Val",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "EE.UU., China y Rusia se preparan para la guerra en el espacio",
+      "summary": "La competencia entre las tres potencias se extiende al ámbito espacial, donde las capacidades militares y la protección de infraestructuras orbitales adquieren un peso creciente en sus estrategias de seguridad.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11699079/ee-uu-china-rusia-preparan-guerra-espacio.html",
+      "type": "Geopolítica · Defensa y tecnología",
+      "author": "Daniel R. Caruncho",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "EE.UU., China y Rusia se preparan para la guerra en el espacio",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11699079/ee-uu-china-rusia-preparan-guerra-espacio.html",
+          "published_at": "4 dic 2026",
+          "author": "Daniel R. Caruncho",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "internacional",
+      "title": "El pastor asesino de Kenia que obligó a 430 seguidores a morir de hambre",
+      "summary": "La investigación reconstruye el caso de un líder religioso keniano que impuso a sus seguidores prácticas extremas de ayuno con consecuencias mortales. La pieza aborda el alcance de la manipulación sectaria y la investigación judicial.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11697382/pastor-asesino-apocalipsis.html",
+      "type": "África · Reportaje",
+      "author": "Xavier Aldekoa",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El pastor asesino de Kenia que obligó a 430 seguidores a morir de hambre",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11697382/pastor-asesino-apocalipsis.html",
+          "published_at": "4 dic 2026",
+          "author": "Xavier Aldekoa",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "internacional",
+      "title": "Milei difunde un vídeo de IA en el que golpea y mata a reconocidos periodistas argentinos",
+      "summary": "El presidente argentino difundió una pieza audiovisual generada con inteligencia artificial que representa agresiones y asesinatos ficticios de periodistas críticos. El episodio reabre el debate sobre la hostilidad política hacia la prensa y el uso de contenidos sintéticos.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700312/milei-difunde-video-ia-golpea-mata-reconocidos-periodistas-argentinos.html",
+      "type": "América Latina · Libertad de prensa",
+      "author": "Agencias",
+      "original_section": "Internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Milei difunde un vídeo de IA en el que golpea y mata a reconocidos periodistas argentinos",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700312/milei-difunde-video-ia-golpea-mata-reconocidos-periodistas-argentinos.html",
+          "published_at": "4 dic 2026",
+          "author": "Agencias",
+          "original_section": "Internacional"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "economia",
+      "title": "Aena refuerza la dirección de El Prat para ejecutar la ampliación",
+      "summary": "El gestor aeroportuario crea una dirección de Inversiones centrada en el desarrollo de infraestructuras y prevé destinar 1.760 millones de euros al aeropuerto de Barcelona entre 2027 y 2031.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 14:35",
+      "url": "https://www.lavanguardia.com/dinero/20261204/11701046/aena-refuerza-direccion-prat-ejecutar-ampliacion.html",
+      "type": "Empresas · Infraestructuras",
+      "author": "Maite Gutiérrez",
+      "original_section": "Dinero",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Aena refuerza la dirección de El Prat para ejecutar la ampliación",
+          "url": "https://www.lavanguardia.com/dinero/20261204/11701046/aena-refuerza-direccion-prat-ejecutar-ampliacion.html",
+          "published_at": "4 dic 2026 · 14:35",
+          "author": "Maite Gutiérrez",
+          "original_section": "Dinero"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "economia",
+      "title": "Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+      "summary": "El máximo responsable de Nvidia compareció ante el Senado estadounidense y afirmó que desconocía que Donald Trump tuviera participaciones en la compañía. La comparecencia se produce en plena discusión sobre la relación entre el poder político y las grandes tecnológicas.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
+      "type": "Empresas · Tecnología",
+      "author": "Francesc Peirón",
+      "original_section": "Economía",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+          "url": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
+          "published_at": "3 dic 2026",
+          "author": "Francesc Peirón",
+          "original_section": "Economía"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/02/28/67c20ff281a78.r_d.2685-1494-2270.jpeg",
+      "image_alt": "Jensen Huang durante una intervención pública; imagen ilustrativa",
+      "image_credit": "La Vanguardia",
+      "image_note": "Fotografía ilustrativa de archivo del directivo.",
+      "image_is_illustrative": true,
+      "featured": false
+    },
+    {
+      "section": "economia",
+      "title": "Nvidia impulsa su presencia en Barcelona con el BSC",
+      "summary": "La compañía tecnológica refuerza su relación con el Barcelona Supercomputing Center, una alianza que apunta al papel de Barcelona en el desarrollo de infraestructuras de computación e inteligencia artificial.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/dinero/20261203/11700281/nvidia-impulsa-presencia-barcelona-bsc.html",
+      "type": "Empresas · Tecnología",
+      "author": "Blanca Gispert",
+      "original_section": "Dinero",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Nvidia impulsa su presencia en Barcelona con el BSC",
+          "url": "https://www.lavanguardia.com/dinero/20261203/11700281/nvidia-impulsa-presencia-barcelona-bsc.html",
+          "published_at": "3 dic 2026",
+          "author": "Blanca Gispert",
+          "original_section": "Dinero"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "economia",
+      "title": "Fainé recibe la Medalla d’Or destacando su “compromiso con La Caixa y el país”",
+      "summary": "El presidente de la Fundación La Caixa y de Criteria recibe la distinción de la Generalitat de manos de Salvador Illa y reivindica su vinculación con la entidad y con Catalunya.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/economia/20261203/11700334/faine-recibe-medalla-d-or-destacando-compromiso-caixa-pais.html",
+      "type": "Empresas · Finanzas",
+      "author": "La Vanguardia",
+      "original_section": "Economía",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Fainé recibe la Medalla d’Or destacando su “compromiso con La Caixa y el país”",
+          "url": "https://www.lavanguardia.com/economia/20261203/11700334/faine-recibe-medalla-d-or-destacando-compromiso-caixa-pais.html",
+          "published_at": "3 dic 2026",
+          "author": "La Vanguardia",
+          "original_section": "Economía"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "Ocho grandes tecnológicas urgen en un inusual comunicado conjunto a migrar hacia el cifrado poscuántico “lo antes posible”",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle reclaman acelerar la transición hacia sistemas criptográficos resistentes a futuros ordenadores cuánticos. El comunicado sostiene que no existe una amenaza inmediata, pero advierte de que los plazos de preparación se acortan.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026 · 06:49; actualización 19:02",
+      "url": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html",
+      "type": "Sociedad · Tecnología y ciberseguridad",
+      "author": "Francesc Bracero",
+      "original_section": "Sociedad",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Ocho grandes tecnológicas urgen en un inusual comunicado conjunto a migrar hacia el cifrado poscuántico “lo antes posible”",
+          "url": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html",
+          "published_at": "3 dic 2026 · 06:49",
+          "author": "Francesc Bracero",
+          "original_section": "Sociedad"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "¿Cuánto cuesta comer sano? Una pareja con dos hijos de 6 y 10 años, unos 1.000 euros mensuales",
+      "summary": "Un estudio de Acción contra el Hambre calcula que una familia de cuatro miembros necesita unos 1.036 euros al mes para mantener una alimentación saludable. En hogares situados en el umbral de pobreza, la cesta puede absorber alrededor del 40% de los ingresos y llegar al 60% en situaciones de pobreza severa.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026 · 06:05",
+      "url": "https://www.lavanguardia.com/vida/20261204/11700192/cuesta-comer-sano-pareja-dos-hijos-6-10-anos-1-000-euros-mensuales.html",
+      "type": "Sociedad · Coste de vida y alimentación",
+      "author": "Celeste López",
+      "original_section": "Sociedad",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "¿Cuánto cuesta comer sano? Una pareja con dos hijos de 6 y 10 años, unos 1.000 euros mensuales",
+          "url": "https://www.lavanguardia.com/vida/20261204/11700192/cuesta-comer-sano-pareja-dos-hijos-6-10-anos-1-000-euros-mensuales.html",
+          "published_at": "4 dic 2026 · 06:05",
+          "author": "Celeste López",
+          "original_section": "Sociedad"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "Récord en las listas de espera, con casi 900.000 pacientes pendientes de una operación",
+      "summary": "Los datos del Ministerio de Sanidad sitúan cerca de 900.000 a los pacientes pendientes de una intervención quirúrgica y en 4,8 millones a quienes esperan una primera consulta con un especialista. La información retrata la presión persistente sobre la sanidad pública.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026 · 13:29; actualización 4 dic 13:15",
+      "url": "https://www.lavanguardia.com/vida/20261203/11699968/record-listas-espera-900-000-pacientes-esperando-operacion.html",
+      "type": "Sociedad · Sanidad",
+      "author": "Antoni López Tovar",
+      "original_section": "Sociedad",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Récord en las listas de espera, con casi 900.000 pacientes pendientes de una operación",
+          "url": "https://www.lavanguardia.com/vida/20261203/11699968/record-listas-espera-900-000-pacientes-esperando-operacion.html",
+          "published_at": "3 dic 2026 · actualización 4 dic 13:15",
+          "author": "Antoni López Tovar",
+          "original_section": "Sociedad"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "El 'boom' de la FP: crecen los alumnos un 50 % en una década, pero preocupa el relevo generacional",
+      "summary": "Un análisis de CaixaBank Dualiza y Orkestra constata el fuerte crecimiento de la Formación Profesional durante la última década, pero advierte de la falta de relevo generacional y de la necesidad de aumentar la presencia femenina en las ramas técnicas e industriales.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026 · 12:01",
+      "url": "https://www.lavanguardia.com/vida/20261203/11699706/boom-fp-millon-alumnos-relevo-generacional.html",
+      "type": "Sociedad · Educación",
+      "author": "Lorena Ferro",
+      "original_section": "Sociedad",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El 'boom' de la FP: crecen los alumnos un 50 % en una década, pero preocupa el relevo generacional",
+          "url": "https://www.lavanguardia.com/vida/20261203/11699706/boom-fp-millon-alumnos-relevo-generacional.html",
+          "published_at": "3 dic 2026 · 12:01",
+          "author": "Lorena Ferro",
+          "original_section": "Sociedad"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "Una mujer de Madrid con un tumor en el tórax, operada desde China con un brazo robótico",
+      "summary": "La intervención se realizó mediante cirugía robótica a distancia, con un equipo médico en China que operó a una paciente en Madrid. El caso ilustra los avances y las posibilidades de la telecirugía, así como sus exigencias técnicas.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/ciencia/20261203/11700284/mujer-madrid-tumor-torax-operada-china-brazo-robotico.html",
+      "type": "Sociedad · Ciencia y salud",
+      "author": "Josep Corbella",
+      "original_section": "Ciencia",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Una mujer de Madrid con un tumor en el tórax, operada desde China con un brazo robótico",
+          "url": "https://www.lavanguardia.com/ciencia/20261203/11700284/mujer-madrid-tumor-torax-operada-china-brazo-robotico.html",
+          "published_at": "3 dic 2026",
+          "author": "Josep Corbella",
+          "original_section": "Ciencia"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "La gonorrea podría tratarse sin inyecciones gracias a un nuevo antibiótico oral",
+      "summary": "La investigación sobre un nuevo tratamiento por vía oral abre una posible alternativa a las inyecciones utilizadas hasta ahora frente a la gonorrea. La noticia se centra en el avance terapéutico y en su potencial aplicación clínica.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/vida/salud/20261204/11698351/gonorrea-tratarse-inyecciones-gracias-nuevo-antibiotico-oral.html",
+      "type": "Sociedad · Salud",
+      "author": "Aitana Palomar S.",
+      "original_section": "Sociedad",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La gonorrea podría tratarse sin inyecciones gracias a un nuevo antibiótico oral",
+          "url": "https://www.lavanguardia.com/vida/salud/20261204/11698351/gonorrea-tratarse-inyecciones-gracias-nuevo-antibiotico-oral.html",
+          "published_at": "4 dic 2026",
+          "author": "Aitana Palomar S.",
+          "original_section": "Sociedad"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "Más de 50.000 especies están amenazadas de extinción por primera vez en la historia",
+      "summary": "La evaluación recogida por La Vanguardia alerta de que el número de especies amenazadas supera por primera vez las 50.000. El dato refleja la aceleración de la pérdida de biodiversidad y la presión sobre los ecosistemas.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/vida/20261203/11700087/mas-50-000-especies-amenazadas-extincion-tierra-servimedia20261203.html",
+      "type": "Sociedad · Medio ambiente",
+      "author": "Maria Guarinos",
+      "original_section": "Sociedad",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Más de 50.000 especies están amenazadas de extinción por primera vez en la historia",
+          "url": "https://www.lavanguardia.com/vida/20261203/11700087/mas-50-000-especies-amenazadas-extincion-tierra-servimedia20261203.html",
+          "published_at": "3 dic 2026",
+          "author": "Maria Guarinos",
+          "original_section": "Sociedad"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "title": "El calentamiento global supera una nueva frontera: 13 días consecutivos por encima de los 2°C",
+      "summary": "La pieza alerta de una nueva secuencia de temperaturas globales por encima del umbral de 2°C respecto a los niveles preindustriales. El dato intensifica la preocupación por la velocidad del calentamiento y sus efectos climáticos.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/natural/20261203/11699974/calentamiento-global-supera-nueva-frontera-13-dias-consecutivos-encima-2-c.html",
+      "type": "Sociedad · Clima",
+      "author": "Emili Mora Núñez",
+      "original_section": "Natural",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El calentamiento global supera una nueva frontera: 13 días consecutivos por encima de los 2°C",
+          "url": "https://www.lavanguardia.com/natural/20261203/11699974/calentamiento-global-supera-nueva-frontera-13-dias-consecutivos-encima-2-c.html",
+          "published_at": "3 dic 2026",
+          "author": "Emili Mora Núñez",
+          "original_section": "Natural"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "valencia",
+      "title": "Sindicatos educativos que sostuvieron la huelga en Valencia salen reforzados de las elecciones sindicales",
+      "summary": "Las organizaciones que respaldaron la huelga educativa en la Comunitat Valenciana mejoran su representación en las elecciones sindicales. El resultado mide el respaldo del profesorado a los sindicatos tras el conflicto laboral.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/local/valencia/20261204/11700778/sindicatos-educativos-sostuvieron-huelga-valencia-salen-reforzados-elecciones-sindicales.html",
+      "type": "Comunitat Valenciana · Educación",
+      "author": "Agencias",
+      "original_section": "Sociedad / Comunitat Valenciana",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Sindicatos educativos que sostuvieron la huelga en Valencia salen reforzados de las elecciones sindicales",
+          "url": "https://www.lavanguardia.com/local/valencia/20261204/11700778/sindicatos-educativos-sostuvieron-huelga-valencia-salen-reforzados-elecciones-sindicales.html",
+          "published_at": "4 dic 2026",
+          "author": "Agencias",
+          "original_section": "Comunitat Valenciana"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "Las Sor Juana conquistan la FIL de Guadalajara",
+      "summary": "Once escritoras galardonadas con el premio Sor Juana Inés de la Cruz se reunieron en la Feria Internacional del Libro de Guadalajara para leer fragmentos de sus obras y conversar sobre literatura. El encuentro reunió voces de distintos países y generaciones.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 14:34",
+      "url": "https://elpais.com/mexico/2026-12-04/las-sor-juana-conquistan-la-fil-de-guadalajara.html",
+      "type": "Libros · Feria Internacional del Libro de Guadalajara",
+      "author": "Elena San José",
+      "original_section": "Libros",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Las Sor Juana conquistan la FIL de Guadalajara",
+          "url": "https://elpais.com/mexico/2026-12-04/las-sor-juana-conquistan-la-fil-de-guadalajara.html",
+          "published_at": "4 dic 2026 · 14:34",
+          "author": "Elena San José",
+          "original_section": "Libros"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "Video | Leer contra el racismo: los apuntes de tres escritores latinoamericanos en la FIL",
+      "summary": "Eliana Alves Cruz, Frank Báez y Sergio Gutiérrez Negrón reflexionan sobre el papel de la lectura y la escritura frente al racismo durante la Feria Internacional del Libro de Guadalajara.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 10:30",
+      "url": "https://elpais.com/america/2026-12-04/video-leer-contra-el-racismo-los-apuntes-de-tres-escritores-latinoamericanos-en-la-fil.html?autoplay=1",
+      "type": "Libros · Vídeo",
+      "author": "Gladys Serrano / Paulina Estrada",
+      "original_section": "Libros",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Video | Leer contra el racismo: los apuntes de tres escritores latinoamericanos en la FIL",
+          "url": "https://elpais.com/america/2026-12-04/video-leer-contra-el-racismo-los-apuntes-de-tres-escritores-latinoamericanos-en-la-fil.html?autoplay=1",
+          "published_at": "4 dic 2026 · 10:30",
+          "author": "Gladys Serrano / Paulina Estrada",
+          "original_section": "Libros"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "Rebecca F. Kuang, la autora superventas que deslumbró a la FIL Guadalajara con su genialidad y su generosidad",
+      "summary": "La escritora y académica china-estadounidense presentó su novela más reciente, ‘Taipei Story’, ante un auditorio lleno de jóvenes en la Feria Internacional del Libro de Guadalajara.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 10:30",
+      "url": "https://elpais.com/mexico/2026-12-04/rebecca-f-kuang-la-autora-superventas-que-deslumbro-a-la-fil-guadalajara-con-su-genialidad-y-su-generosidad.html",
+      "type": "Libros · Autores",
+      "author": "Erika Rosete",
+      "original_section": "Libros",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Rebecca F. Kuang, la autora superventas que deslumbró a la FIL Guadalajara con su genialidad y su generosidad",
+          "url": "https://elpais.com/mexico/2026-12-04/rebecca-f-kuang-la-autora-superventas-que-deslumbro-a-la-fil-guadalajara-con-su-genialidad-y-su-generosidad.html",
+          "published_at": "4 dic 2026 · 10:30",
+          "author": "Erika Rosete",
+          "original_section": "Libros"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "De cómo los tecnócratas robaron el conocimiento custodiado en las bibliotecas",
+      "summary": "La crítica de ‘La revuelta de los copistas’, de Xavier Nueno, aborda la historia del saqueo y la gestión del conocimiento a lo largo de los últimos dos siglos y el papel que desempeña la inteligencia artificial en esa transformación.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:30",
+      "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html",
+      "type": "Libros · Crítica / ensayo",
+      "author": "Juan Arnau",
+      "original_section": "Babelia",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "De cómo los tecnócratas robaron el conocimiento custodiado en las bibliotecas",
+          "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html",
+          "published_at": "4 dic 2026 · 05:30",
+          "author": "Juan Arnau",
+          "original_section": "Babelia"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "'El hechizo del frío', de Max Leonard",
+      "summary": "La Vanguardia presenta el libro de Max Leonard, una obra centrada en el hielo y el frío. La pieza se incorpora como novedad editorial de la sección de Libros.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261204/11700607/max-leonard-frio-ensayo-hielo-avance.html",
+      "type": "Libros · Novedad editorial",
+      "author": "Max Leonard",
+      "original_section": "Cultura / Libros",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "'El hechizo del frío', de Max Leonard",
+          "url": "https://www.lavanguardia.com/cultura/20261204/11700607/max-leonard-frio-ensayo-hielo-avance.html",
+          "published_at": "4 dic 2026",
+          "author": "Max Leonard",
+          "original_section": "Cultura / Libros"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "La editorial de Houellebecq suspende su próximo libro tras una denuncia de agresión sexual",
+      "summary": "La editorial Flammarion ha suspendido la publicación del próximo libro de Michel Houellebecq después de una denuncia de agresión sexual. La decisión afecta al calendario editorial del escritor francés.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11700161/flammarion-houellebecq-suspende-proximo-libro-denuncia-agresion-sexual-thalasso.html",
+      "type": "Libros · Industria editorial",
+      "author": "Lara Gómez Ruiz",
+      "original_section": "Cultura / Libros",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La editorial de Houellebecq suspende su próximo libro tras una denuncia de agresión sexual",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11700161/flammarion-houellebecq-suspende-proximo-libro-denuncia-agresion-sexual-thalasso.html",
+          "published_at": "3 dic 2026",
+          "author": "Lara Gómez Ruiz",
+          "original_section": "Cultura / Libros"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Libros",
+      "title": "El Sacamantecas, el primer asesino en serie de España, llega al cómic: “Es importante honrar a las víctimas”",
+      "summary": "Una novela gráfica recupera el caso histórico del Sacamantecas y plantea cómo narrar un episodio criminal sin perder de vista a las víctimas. La pieza aborda el tratamiento del crimen real desde el cómic.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11696882/sacamantecas-primer-asesino-serie-espana-comic.html",
+      "type": "Libros · Cómic",
+      "author": "Flavia Monasterio Suárez",
+      "original_section": "Cultura / Libros",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El Sacamantecas, el primer asesino en serie de España, llega al cómic: “Es importante honrar a las víctimas”",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11696882/sacamantecas-primer-asesino-serie-espana-comic.html",
+          "published_at": "3 dic 2026",
+          "author": "Flavia Monasterio Suárez",
+          "original_section": "Cultura / Libros"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "cultura",
+      "subsection": "Cine",
+      "title": "'Fatherland' (★★★★✩), un cineasta modélico y otros estrenos de la semana",
+      "summary": "La crítica de La Vanguardia repasa ‘Fatherland’ y otros estrenos de la semana, entre ellos ‘Club Kid’, ‘Burundanga’, ‘I Want Your Sex’, ‘Noche de paz 2’, ‘Primavera’ y ‘Trinidad’.",
+      "source": "La Vanguardia · EL PAÍS",
+      "published_at": "4 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/cultura/20261204/11699789/fatherland-cineasta-modelico-otros-estrenos-semana.html",
+      "type": "Cine · Crítica",
+      "author": "Jordi Batlle Caminal, Philipp Engel y Salvador Llopart",
+      "original_section": "Cultura / Cine",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "'Fatherland' (★★★★✩), un cineasta modélico y otros estrenos de la semana",
+          "url": "https://www.lavanguardia.com/cultura/20261204/11699789/fatherland-cineasta-modelico-otros-estrenos-semana.html",
+          "published_at": "4 dic 2026 · 06:00",
+          "author": "Jordi Batlle Caminal, Philipp Engel y Salvador Llopart",
+          "original_section": "Cultura / Cine"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "‘Fatherland’: Pawlikowski es el mejor director. Perdón, el que más me gusta",
+          "url": "https://elpais.com/cultura/cine/2026-12-04/fatherland-pawlikowski-es-el-mejor-director-perdon-el-que-mas-me-gusta.html",
+          "published_at": "4 dic 2026 · 05:30",
+          "author": "Carlos Boyero",
+          "original_section": "Cine"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Cine",
+      "title": "Diez años de fiesta después, la vida llama a la puerta en ‘Club kid’",
+      "summary": "La crítica aborda la película ‘Club Kid’, una historia sobre el paso a la adultez y la transformación de una vida marcada por la fiesta. El filme también aparece en la cobertura cultural de EL PAÍS.",
+      "source": "La Vanguardia · EL PAÍS",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/cine/20261204/11697874/diez-anos-fiesta-vida-llama-puerta-club-kid.html",
+      "type": "Cine · Crítica",
+      "author": "Camila Beraldi",
+      "original_section": "Cultura / Cine",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Diez años de fiesta después, la vida llama a la puerta en ‘Club kid’",
+          "url": "https://www.lavanguardia.com/cultura/cine/20261204/11697874/diez-anos-fiesta-vida-llama-puerta-club-kid.html",
+          "published_at": "4 dic 2026",
+          "author": "Camila Beraldi",
+          "original_section": "Cultura / Cine"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "‘Club Kid’: por qué todos lloran con la película sobre un fiestero transformado en padre ejemplar",
+          "url": "https://elpais.com/cultura/cine/2026-12-04/club-kid-por-que-todos-lloran-con-la-pelicula-sobre-un-fiestero-transformado-en-padre-ejemplar.html",
+          "published_at": "4 dic 2026 · 05:30",
+          "author": "Noelia Ramírez",
+          "original_section": "Cine"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Cine",
+      "title": "Jordan Firstman: “Hay gente que nunca encuentra su lugar en el mundo y aun así puede llevar una vida feliz”",
+      "summary": "El cineasta y cómico habla sobre ‘Club Kid’, su debut como director, una película que explora la adultez milenial, la identidad y la búsqueda de un lugar propio.",
+      "source": "La Vanguardia",
+      "published_at": "4 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261204/11697397/jordan-firstman-club-kid-hay-gente-nunca-encuentra-lugar-mundo-aun-asi-llevar-vida-feliz.html",
+      "type": "Cine · Entrevista",
+      "author": "Astrid Meseguer",
+      "original_section": "Cultura / Cine",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Jordan Firstman: “Hay gente que nunca encuentra su lugar en el mundo y aun así puede llevar una vida feliz”",
+          "url": "https://www.lavanguardia.com/cultura/20261204/11697397/jordan-firstman-club-kid-hay-gente-nunca-encuentra-lugar-mundo-aun-asi-llevar-vida-feliz.html",
+          "published_at": "4 dic 2026",
+          "author": "Astrid Meseguer",
+          "original_section": "Cultura / Cine"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Cine",
+      "title": "La montadora Teresa Font, premio Gaudí de Honor 2027",
+      "summary": "La Academia del Cine Catalán reconoce la trayectoria de la montadora Teresa Font con el Gaudí de Honor de 2027.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11699870/montadora-teresa-font-premio-gaudi-honor-2027.html",
+      "type": "Cine · Premios",
+      "author": "Astrid Meseguer",
+      "original_section": "Cultura / Cine",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La montadora Teresa Font, premio Gaudí de Honor 2027",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11699870/montadora-teresa-font-premio-gaudi-honor-2027.html",
+          "published_at": "3 dic 2026",
+          "author": "Astrid Meseguer",
+          "original_section": "Cultura / Cine"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Cine",
+      "title": "Arantxa Echevarría rueda un filme inspirado en la historia de Soraya Nárez, una joven expulsada de los Testigos de Jehová",
+      "summary": "La cineasta prepara una película inspirada en la historia de una joven que fue expulsada de los Testigos de Jehová, un proyecto que lleva al cine un conflicto personal y religioso.",
+      "source": "La Vanguardia",
+      "published_at": "2 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261202/11698999/arantxa-echevarria-rueda-filme-inspirado-historia-soraya-narez-joven-expulsada-testigos-jehova.html",
+      "type": "Cine · Rodajes",
+      "author": "Flavia Monasterio Suárez",
+      "original_section": "Cultura / Cine",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Arantxa Echevarría rueda un filme inspirado en la historia de Soraya Nárez, una joven expulsada de los Testigos de Jehová",
+          "url": "https://www.lavanguardia.com/cultura/20261202/11698999/arantxa-echevarria-rueda-filme-inspirado-historia-soraya-narez-joven-expulsada-testigos-jehova.html",
+          "published_at": "2 dic 2026",
+          "author": "Flavia Monasterio Suárez",
+          "original_section": "Cultura / Cine"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "Cine",
+      "title": "'Zoma', un drama judicial sobre la inteligencia artificial, inaugurará la Berlinale",
+      "summary": "La película ‘Zoma’, centrada en un drama judicial relacionado con la inteligencia artificial, abrirá la próxima edición de la Berlinale.",
+      "source": "La Vanguardia",
+      "published_at": "2 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261202/11698941/zoma-drama-judicial-sobre-inteligencia-artificial-inaugurara-berlinale.html",
+      "type": "Cine · Festivales",
+      "author": "La Vanguardia",
+      "original_section": "Cultura / Cine",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "'Zoma', un drama judicial sobre la inteligencia artificial, inaugurará la Berlinale",
+          "url": "https://www.lavanguardia.com/cultura/20261202/11698941/zoma-drama-judicial-sobre-inteligencia-artificial-inaugurara-berlinale.html",
+          "published_at": "2 dic 2026",
+          "author": "La Vanguardia",
+          "original_section": "Cultura / Cine"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "mas_cultura",
+      "title": "Juan Luis Cebrián e Inés Fernández-Ordóñez se disputan la dirección de la Real Academia",
+      "summary": "El pleno de la Real Academia Española no concedió mayoría absoluta a ninguno de los dos aspirantes a la dirección. La institución volverá a votar el 10 de diciembre para resolver la sucesión de Santiago Muñoz Machado.",
+      "source": "La Vanguardia · EL PAÍS",
+      "published_at": "3 dic 2026 · actualización 4 dic 07:17",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11700308/juan-luis-cebrian-e-ines-fernandez-ordonez-disputan-direccion-real-academia.html",
+      "type": "Más Cultura · Instituciones culturales",
+      "author": "Julio Hurtado",
+      "original_section": "Cultura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Juan Luis Cebrián e Inés Fernández-Ordóñez se disputan la dirección de la Real Academia",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11700308/juan-luis-cebrian-e-ines-fernandez-ordonez-disputan-direccion-real-academia.html",
+          "published_at": "3 dic 2026 · actualización 4 dic 07:17",
+          "author": "Julio Hurtado",
+          "original_section": "Cultura"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la semana que viene la dirección de la RAE al no alcanzarse una mayoría en la primera votación",
+          "url": "https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html",
+          "published_at": "3 dic 2026 · 20:10",
+          "author": "Jorge Morla",
+          "original_section": "Cultura"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "mas_cultura",
+      "title": "Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine, entre los grandes nombres del GuitarBCN",
+      "summary": "El festival anuncia 47 conciertos con 45 artistas para su próxima edición, con nombres como Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine. La programación combina grandes recintos y salas pequeñas y medianas, con especial atención al talento local.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026 · 18:52; actualización 19:52",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11700264/kiko-veneno-toquinho-fito-fitipaldis-benjamin-clementine-grandes-nombres-guitar-bcn.html",
+      "type": "Más Cultura · Música",
+      "author": "Francesc Bombí-Vilaseca",
+      "original_section": "Cultura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Kiko Veneno, Toquinho, Fito & Fitipaldis y Benjamin Clementine, entre los grandes nombres del GuitarBCN",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11700264/kiko-veneno-toquinho-fito-fitipaldis-benjamin-clementine-grandes-nombres-guitar-bcn.html",
+          "published_at": "3 dic 2026 · 18:52; actualización 19:52",
+          "author": "Francesc Bombí-Vilaseca",
+          "original_section": "Cultura"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "mas_cultura",
+      "title": "Aragón desmiente la “preocupación” del MNAC: “conocían como se tenía que llevar a cabo ese transporte”",
+      "summary": "El Gobierno aragonés contradice la versión del Museu Nacional d’Art de Catalunya sobre el traslado de las pinturas de Sijena y sostiene que el museo conocía cómo debía realizarse la operación.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11699980/aragon-desmiente-preocupacion-mnac-conocian-tenia-llevar-cabo-ese-transporte.html",
+      "type": "Más Cultura · Patrimonio",
+      "author": "Ismael Arana",
+      "original_section": "Cultura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Aragón desmiente la “preocupación” del MNAC: “conocían como se tenía que llevar a cabo ese transporte”",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11699980/aragon-desmiente-preocupacion-mnac-conocian-tenia-llevar-cabo-ese-transporte.html",
+          "published_at": "3 dic 2026",
+          "author": "Ismael Arana",
+          "original_section": "Cultura"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "mas_cultura",
+      "title": "Javier Cámara, la Needcompany y Romeo Castellucci ponen la guinda a Temporada Alta",
+      "summary": "La programación de Temporada Alta reúne propuestas escénicas de Javier Cámara, Needcompany y Romeo Castellucci en el tramo final del festival.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11700000/needcompany-castellucci-javier-camara-temporada-alta.html",
+      "type": "Más Cultura · Teatro",
+      "author": "Magí Camps",
+      "original_section": "Cultura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Javier Cámara, la Needcompany y Romeo Castellucci ponen la guinda a Temporada Alta",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11700000/needcompany-castellucci-javier-camara-temporada-alta.html",
+          "published_at": "3 dic 2026",
+          "author": "Magí Camps",
+          "original_section": "Cultura"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "cultura",
+      "subsection": "mas_cultura",
+      "title": "Barry B, cantante: “No puedes ser toda la vida como eres con veinte años, a no ser que quieras palmar”",
+      "summary": "El músico reflexiona sobre el paso del tiempo, la identidad y los cambios personales en una entrevista centrada en su trayectoria y su evolución artística.",
+      "source": "La Vanguardia",
+      "published_at": "3 dic 2026",
+      "url": "https://www.lavanguardia.com/cultura/20261203/11697420/barry-b-cantante-puedes-toda-vida-veinte-anos-quieras-palmar.html",
+      "type": "Más Cultura · Entrevista",
+      "author": "Guillermo Le Monnier",
+      "original_section": "Cultura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Barry B, cantante: “No puedes ser toda la vida como eres con veinte años, a no ser que quieras palmar”",
+          "url": "https://www.lavanguardia.com/cultura/20261203/11697420/barry-b-cantante-puedes-toda-vida-veinte-anos-quieras-palmar.html",
+          "published_at": "3 dic 2026",
+          "author": "Guillermo Le Monnier",
+          "original_section": "Cultura"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "valencia",
+      "featured": true,
+      "title": "El Consell autoriza el convenio con el Gobierno para invertir en vivienda 798 millones hasta 2030",
+      "summary": "La Generalitat ha autorizado la ejecución del Plan Estatal de Vivienda 2026-2030 en la Comunitat Valenciana, con una dotación de 798 millones financiada en un 40% por el Consell y un 60% por el Estado. El reparto prevé destinar el 40% a vivienda social y asequible, el 30% a rehabilitación y renovación urbana y el 30% a ayudas de acceso y emancipación juvenil. Incluye más de 66 millones para alquiler en 2026, 25 millones para alquiler joven y 15 millones para compra por jóvenes. La Comunitat recibirá el 11,4% de los recursos estatales territorializados.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 14:21",
+      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html",
+      "type": "Comunitat Valenciana · Vivienda · Política pública",
+      "author": "El País",
+      "original_section": "Comunidad Valenciana / Vivienda",
+      "image": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888&width=414",
+      "image_alt": "Viviendas en construcción",
+      "image_credit": "Jaime Villanueva",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Consell autoriza el convenio con el Gobierno para invertir en vivienda 798 millones hasta 2030",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html",
+          "published_at": "4 dic 2026 · 14:21",
+          "author": "El País",
+          "original_section": "Comunidad Valenciana / Vivienda"
+        }
+      ]
+    },
+    {
+      "section": "valencia",
+      "title": "Presidencia movilizó a Emergencias para que el jefe de gabinete de Mazón acudiera a una misteriosa visita en plena dana",
+      "summary": "Un audio incorporado a la causa judicial de la dana refleja que personal de Presidencia pidió al servicio autonómico de Emergencias que buscara una ruta para que José Manuel Cuenca, jefe de gabinete de Carlos Mazón, pudiera desplazarse hacia Xàtiva durante la alerta roja. La petición habría llegado a través del entonces secretario autonómico de Emergencias, Emilio Argüeso. La información sitúa la llamada en una jornada en la que las comunicaciones y los desplazamientos ya estaban afectados por las inundaciones.",
+      "source": "elDiario.es",
+      "published_at": "3 dic 2026 · 23:01",
+      "url": "https://www.eldiario.es/comunitat-valenciana/val/presidencia-mobilitzar-emergencies-perque-cap-gabinet-mazon-acudira-misteriosa-visita-enmig-dana_1_13715355.html",
+      "type": "Comunitat Valenciana · Dana · Investigación judicial",
+      "author": "Lucas Marco",
+      "original_section": "Comunitat Valenciana",
+      "image": "https://static.eldiario.es/clip/c7fc58be-34ea-4281-b52d-f5f1d229e50c_16-9-discover-aspect-ratio_default_0_x650y316.jpg",
+      "image_alt": "Carlos Mazón acompañado por su jefe de gabinete durante un homenaje a las víctimas de la dana",
+      "image_credit": "Eduardo Manzana / Europa Press",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "title": "Presidencia movilizó a Emergencias para que el jefe de gabinete de Mazón acudiera a una misteriosa visita en plena dana",
+          "url": "https://www.eldiario.es/comunitat-valenciana/val/presidencia-mobilitzar-emergencies-perque-cap-gabinet-mazon-acudira-misteriosa-visita-enmig-dana_1_13715355.html",
+          "published_at": "3 dic 2026 · 23:01",
+          "author": "Lucas Marco",
+          "original_section": "Comunitat Valenciana"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "valencia",
+      "title": "Así cambiaron PP y Vox la ley para controlar la televisión pública valenciana: sin mayoría cualificada y sin examen al director",
+      "summary": "El análisis reconstruye la reforma de À Punt impulsada por PP y Vox desde su llegada al Consell. La modificación sustituyó la Corporació Valenciana de Mitjans de Comunicació por una sociedad anónima dependiente de Presidencia, redujo los mecanismos de supervisión editorial y permitió que el director general fuera designado directamente por el president, sin concurso de méritos ni examen parlamentario. La información recoge además las críticas de trabajadores por presuntas injerencias y manipulación en los informativos.",
+      "source": "elDiario.es",
+      "published_at": "3 dic 2026 · 21:58 · actualizado 4 dic 2026 · 12:15",
+      "url": "https://www.eldiario.es/comunitat-valenciana/politica/cambiaron-pp-vox-ley-controlar-television-publica-valenciana-mayoria-cualificada-examen-director_1_13710466.amp.html",
+      "type": "Comunitat Valenciana · Política · Medios públicos",
+      "author": "Laura Martínez",
+      "original_section": "Comunitat Valenciana / Política",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "title": "Así cambiaron PP y Vox la ley para controlar la televisión pública valenciana: sin mayoría cualificada y sin examen al director",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/cambiaron-pp-vox-ley-controlar-television-publica-valenciana-mayoria-cualificada-examen-director_1_13710466.amp.html",
+          "published_at": "3 dic 2026 · 21:58 · actualizado 4 dic 2026 · 12:15",
+          "author": "Laura Martínez",
+          "original_section": "Comunitat Valenciana / Política"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "valencia",
+      "title": "València gana la Capitalidad Europea de la Innovación 2027 entre más de 20 ciudades",
+      "summary": "València ha sido elegida Capital Europea de la Innovación 2027 en los iCapital Awards, por delante de Madrid y Montpellier. La candidatura destaca un ecosistema de más de 1.600 startups y el proyecto del Sandbox Urbano, que permite probar soluciones innovadoras en espacios y servicios de la ciudad. El reconocimiento está dotado con un millón de euros y busca reforzar la proyección internacional del tejido innovador valenciano.",
+      "source": "elDiario.es",
+      "published_at": "3 dic 2026 · 18:22",
+      "url": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-gana-capitalidad-europea-innovacion-2027-20-ciudades_1_13715264.html",
+      "type": "Comunitat Valenciana · Innovación · València",
+      "author": "EFE",
+      "original_section": "Comunitat Valenciana / València",
+      "image": "https://static.eldiario.es/clip/96674a1b-76a3-403a-a315-453815ff870e_16-9-discover-aspect-ratio_default_0.jpg",
+      "image_alt": "Imagen de archivo del Ayuntamiento de València y su candidatura",
+      "image_credit": "elDiario.es",
+      "coverage": [
+        {
+          "source": "elDiario.es",
+          "title": "València gana la Capitalidad Europea de la Innovación 2027 entre más de 20 ciudades",
+          "url": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-gana-capitalidad-europea-innovacion-2027-20-ciudades_1_13715264.html",
+          "published_at": "3 dic 2026 · 18:22",
+          "author": "EFE",
+          "original_section": "Comunitat Valenciana / València"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "section": "valencia",
+      "title": "Carolina Durante, Maldita Nerea y Juan Magán se suman al Bigsound de Torrent",
+      "summary": "El festival Bigsound incorpora nuevos nombres a su cartel para la próxima edición en Torrent. La información disponible en el listado territorial permite confirmar el anuncio y su vinculación con la programación musical valenciana, pero no se ha podido consultar el texto íntegro del artículo original.",
+      "source": "Levante-EMV",
+      "published_at": "4 dic 2026",
+      "url": "https://www.levante-emv.com/cultura/2026/12/04/festival-bigsound-incorpora-carolina-durante-137173143.html",
+      "type": "Comunitat Valenciana · Cultura · Música",
+      "original_section": "Cultura",
+      "coverage": [
+        {
+          "source": "Levante-EMV",
+          "title": "Carolina Durante, Maldita Nerea y Juan Magán se suman al Bigsound de Torrent",
+          "url": "https://www.levante-emv.com/cultura/2026/12/04/festival-bigsound-incorpora-carolina-durante-137173143.html",
+          "published_at": "4 dic 2026"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "valencia",
+      "title": "Transformar la manera de aprender: el Colegio Santa Ana de Villalonga se convierte en un hospital",
+      "summary": "El centro educativo de Villalonga ha desarrollado una iniciativa que convierte sus espacios en un entorno de aprendizaje basado en la simulación de un hospital. El titular y su publicación local están identificados, pero el artículo original no ha podido abrirse para ampliar los detalles.",
+      "source": "Levante-EMV",
+      "published_at": "4 dic 2026",
+      "url": "https://www.levante-emv.com/safor/2026/12/04/transformar-manera-aprender-colegio-santa-137175382.html",
+      "type": "Comunitat Valenciana · Educación · La Safor",
+      "original_section": "La Safor",
+      "coverage": [
+        {
+          "source": "Levante-EMV",
+          "title": "Transformar la manera de aprender: el Colegio Santa Ana de Villalonga se convierte en un hospital",
+          "url": "https://www.levante-emv.com/safor/2026/12/04/transformar-manera-aprender-colegio-santa-137175382.html",
+          "published_at": "4 dic 2026"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "valencia",
+      "title": "El peso de la deuda heredada en Cullera: la liquidación de 23,2 millones en doce años aún deja 11,3 pendientes de pago a los bancos",
+      "summary": "La información aborda la evolución de la deuda municipal de Cullera: pese a haber liquidado 23,2 millones de euros en doce años, el Ayuntamiento todavía mantiene 11,3 millones pendientes con las entidades bancarias. No se ha podido consultar el artículo completo para verificar el calendario y el detalle financiero.",
+      "source": "Levante-EMV",
+      "published_at": "4 dic 2026",
+      "url": "https://www.levante-emv.com/ribera/2026/12/04/peso-deuda-heredada-cullera-liquidacion-23-2-millones-deja-11-3-pendiente-bancos-137174874.html",
+      "type": "Comunitat Valenciana · Economía · Administración local",
+      "original_section": "La Ribera",
+      "coverage": [
+        {
+          "source": "Levante-EMV",
+          "title": "El peso de la deuda heredada en Cullera: la liquidación de 23,2 millones en doce años aún deja 11,3 pendientes de pago a los bancos",
+          "url": "https://www.levante-emv.com/ribera/2026/12/04/peso-deuda-heredada-cullera-liquidacion-23-2-millones-deja-11-3-pendiente-bancos-137174874.html",
+          "published_at": "4 dic 2026"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "valencia",
+      "title": "FAES y Caixa Popular firman un convenio que contempla ventajas financieras y servicios especializados a las empresas de la Safor",
+      "summary": "La Fundación de Asistencia a Empresas de la Safor y Caixa Popular han suscrito un acuerdo de colaboración que prevé condiciones financieras y servicios especializados para compañías de la comarca. El detalle de las ventajas y el alcance del convenio no se ha podido verificar en el artículo original.",
+      "source": "Levante-EMV",
+      "published_at": "4 dic 2026",
+      "url": "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html",
+      "type": "Comunitat Valenciana · Economía · Empresas",
+      "original_section": "La Safor",
+      "coverage": [
+        {
+          "source": "Levante-EMV",
+          "title": "FAES y Caixa Popular firman un convenio que contempla ventajas financieras y servicios especializados a las empresas de la Safor",
+          "url": "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html",
+          "published_at": "4 dic 2026"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "section": "espana",
+      "featured": false,
       "title": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
       "summary": "El Tribunal Supremo ha rechazado la querella de Vox contra el presidente del Gobierno en funciones, Pedro Sánchez, y el ministro Félix Bolaños, al considerar que se limitaba a reproducir parcialmente un informe policial remitido a otro órgano judicial. La resolución no impide que el partido acuda al juez que instruye el caso Leire Díez. En paralelo, Santiago Pedraz ha prorrogado seis meses la investigación, hasta el 10 de junio de 2027.",
       "source": "EL PAÍS",
@@ -26,7 +1681,7 @@
     },
     {
       "section": "internacional",
-      "featured": true,
+      "featured": false,
       "title": "Zelenski insta a EE UU a entregar los misiles Patriot prometidos para defender Ucrania",
       "summary": "El presidente ucraniano ha vuelto a reclamar a Washington la entrega de interceptores Patriot ante la continuidad de los ataques rusos. Kiev sostiene que algunos paquetes acordados siguen pendientes de autorización del Pentágono, mientras la OTAN atribuye los retrasos a la escasez de unidades. La disputa evidencia las dificultades para sostener el suministro de sistemas antiaéreos esenciales para la defensa frente a misiles balísticos.",
       "source": "EL PAÍS",
@@ -46,76 +1701,8 @@
       ]
     },
     {
-      "section": "internacional",
-      "featured": true,
-      "title": "Edmundo González Urrutia regresa a Venezuela tras dos años de exilio en España",
-      "summary": "El excandidato presidencial opositor ha regresado a Caracas, donde ha sido recibido por María Corina Machado y cientos de seguidores. Su vuelta abre una nueva etapa para la oposición venezolana tras dos años de exilio en España, en un contexto marcado por la disputa sobre la legitimidad política y el futuro institucional del país.",
-      "source": "EL PAÍS",
-      "published_at": "4 dic 2026 · 04:09",
-      "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
-      "type": "Venezuela · Oposición",
-      "image": "https://imagenes.elpais.com/resizer/v2/3Z3TG34H7BICLDIW7WKZ5BXZRQ.jpg?auth=3810f50e65b0c3eae70b4b1b5707b4cef2d9cddd7112ff9849ec11355a651709&height=233&smart=true&width=414",
-      "image_alt": "Imagen de la llegada de Edmundo González Urrutia a Venezuela",
-      "image_credit": "EL PAÍS",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
-          "published_at": "4 dic 2026 · 04:09",
-          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html"
-        }
-      ]
-    },
-    {
-      "section": "internacional",
-      "featured": true,
-      "title": "Una explosión accidental en un centro de investigación nuclear ruso deja al menos cinco muertos",
-      "summary": "Una explosión calificada de accidental en un centro de investigación nuclear de Rusia ha causado al menos cinco muertos, según la información publicada por EL PAÍS. El suceso vuelve a situar bajo atención las condiciones de seguridad de instalaciones científicas estratégicas; la información disponible atribuye el origen a un incidente accidental y no a un ataque.",
-      "source": "EL PAÍS · La Vanguardia",
-      "published_at": "4 dic 2026 · EL PAÍS, 14:18",
-      "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
-      "type": "Rusia · Suceso",
-      "image": "https://imagenes.elpais.com/resizer/v2/GOXWWLOKKJNBDNHCOO5QUOZNG4.jpg?auth=791e4a1fa5e76ad6aeeb9d814943f601e49b77e58abd0d1b7ad6d48c295f1416&width=414",
-      "image_alt": "Imagen principal de la información sobre la explosión en el centro de investigación ruso",
-      "image_credit": "EL PAÍS",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
-          "published_at": "4 dic 2026 · 14:18",
-          "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html"
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Una explosión de pólvora deja cinco muertos en un centro de investigación nuclear ruso",
-          "url": "https://www.lavanguardia.com/internacional"
-        }
-      ]
-    },
-    {
       "section": "economia",
-      "featured": true,
-      "title": "La OCDE alerta de que España incumplirá la senda de gasto pactada con Bruselas en 2026 y 2027",
-      "summary": "La OCDE prevé que el gasto público español supere los límites acordados con la UE durante 2026 y 2027 por la falta de medidas para contenerlo. La organización mantiene en el 2,6% su previsión de crecimiento del PIB para 2026 y eleva al 3,8% la estimación de inflación. El organismo atribuye la reducción prevista del déficit al crecimiento de los ingresos y a la retirada de ayudas energéticas, más que a un ajuste estructural del gasto.",
-      "source": "EL PAÍS",
-      "published_at": "4 dic 2026 · 11:26",
-      "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
-      "type": "Macroeconomía · Política fiscal",
-      "image": "https://imagenes.elpais.com/resizer/v2/4RIAYTR3XRFA7FHWPZUWXNBW2M.jpg?auth=b342004bce5462b43e4b08621c52ab317234ee96b3f350651286031ee11a3356&height=311&smart=true&width=414",
-      "image_alt": "Fotografía que acompaña el análisis de las previsiones económicas de la OCDE",
-      "image_credit": "EL PAÍS",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
-          "published_at": "4 dic 2026 · 11:26",
-          "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html"
-        }
-      ]
-    },
-    {
-      "section": "economia",
-      "featured": true,
+      "featured": false,
       "title": "La vivienda sube un 11,9% interanual mientras las ejecuciones hipotecarias alcanzan su nivel más alto en diez años",
       "summary": "El precio de la vivienda libre aumentó un 11,9% en el tercer trimestre de 2026 respecto al mismo periodo del año anterior. La vivienda usada se encareció un 12,1% y la nueva un 10,4%. En paralelo, las ejecuciones hipotecarias sobre viviendas habituales crecieron un 15,8% interanual y alcanzaron la cifra más alta para un tercer trimestre desde 2016, según los datos del INE.",
       "source": "EL PAÍS · INE",
@@ -135,35 +1722,8 @@
       ]
     },
     {
-      "section": "valencia",
-      "featured": true,
-      "title": "El Consell autoriza un plan de vivienda de 798 millones hasta 2030, financiado con el Gobierno",
-      "summary": "La Generalitat ha autorizado el convenio para ejecutar el Plan Estatal de Vivienda 2026-2030 en la Comunitat Valenciana, dotado con 798 millones de euros: el 40% lo aportará el Consell y el 60% el Estado. El acuerdo reserva el 40% a vivienda social y asequible, el 30% a rehabilitación y renovación urbana y rural y el 30% a ayudas de acceso y emancipación. Incluye más de 66 millones para alquiler en 2026, 25 millones para alquiler joven y 15 millones para compra por jóvenes.",
-      "source": "EL PAÍS",
-      "published_at": "4 dic 2026 · 14:21",
-      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html",
-      "type": "Política autonómica · Vivienda · Presupuestos",
-      "image": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888&width=414",
-      "image_alt": "Viviendas en construcción",
-      "image_credit": "Jaime Villanueva / EL PAÍS",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "El Consell autoriza el convenio con el Gobierno para invertir en vivienda 798 millones hasta 2030",
-          "published_at": "4 dic 2026 · 14:21",
-          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html"
-        },
-        {
-          "source": "Europa Press",
-          "title": "Llorca hablará de los 'problemas reales' y los intereses de los valencianos en la primera sesión de control tras el 29N",
-          "published_at": "4 dic 2026 · 10:38",
-          "url": "https://www.europapress.es/comunitat-valenciana/noticia-llorca-hablara-problemas-reales-intereses-valencianos-primera-sesion-control-29n-20261204103844.html"
-        }
-      ]
-    },
-    {
       "section": "cultura",
-      "featured": true,
+      "featured": false,
       "title": "‘Fatherland’: Pawlikowski vuelve a la Alemania devastada de posguerra en su nueva película",
       "summary": "La crítica de Carlos Boyero reconoce en la película el sello visual y narrativo de Paweł Pawlikowski, aunque admite que no alcanza la fascinación que le produjeron Ida y Cold War. El filme, de 89 minutos, sigue a Thomas Mann y a su hija Erika en un recorrido por una Alemania devastada y dividida en 1949, mientras las autoridades de ambos bloques tratan de apropiarse del prestigio del escritor.",
       "source": "EL PAÍS",
@@ -184,28 +1744,7 @@
     },
     {
       "section": "cultura",
-      "featured": true,
-      "title": "Xavier Nueno reconstruye el saqueo del conocimiento en las bibliotecas en ‘La revuelta de los copistas’",
-      "summary": "La crítica de Juan Arnau aborda el ensayo de Xavier Nueno, distinguido con el Premio Anagrama de Ensayo. El libro recorre el expolio del saber custodiado en las bibliotecas durante los dos últimos siglos y examina cómo ese proceso se ha acelerado con la llegada de la inteligencia artificial.",
-      "source": "EL PAÍS · Babelia",
-      "published_at": "4 dic 2026 · 05:30",
-      "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html",
-      "type": "Libros · Crítica / ensayo",
-      "image": "https://imagenes.elpais.com/resizer/v2/43LHNTX27BG3PDXDMTUPZLZAJI.jpg?auth=d4e0865f48384d5c2c3ef7100362e295e3a4a37d47f565ede28634babaa1e7c8&height=311&smart=true&width=414",
-      "image_alt": "Imagen que acompaña la crítica del ensayo La revuelta de los copistas",
-      "image_credit": "EL PAÍS",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "De cómo los tecnócratas robaron el conocimiento custodiado en las bibliotecas",
-          "published_at": "4 dic 2026 · 05:30",
-          "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html"
-        }
-      ]
-    },
-    {
-      "section": "cultura",
-      "featured": true,
+      "featured": false,
       "title": "‘Primavera’ recupera la figura de Vivaldi y la música como refugio para mujeres marginadas",
       "summary": "La crítica de Javier Ocaña sitúa la película de Damiano Michieletto en la Venecia del siglo XVIII y en la segunda etapa de Vivaldi, cuando el compositor regresó al orfanato en el que había comenzado a crear. La cinta combina el retrato del músico con la historia de mujeres marginadas que encuentran en la música una vía de esperanza.",
       "source": "EL PAÍS",
@@ -225,62 +1764,45 @@
       ]
     }
   ],
-  "analysis": "La jornada está dominada en España por la transición política abierta tras las elecciones generales del 29-N: el rechazo del Supremo a la querella de Vox contra Pedro Sánchez y Félix Bolaños convive con la reorganización del PSOE y las negociaciones entre PP y Vox para formar Gobierno. En la economía, la OCDE advierte de que España se desviará de la senda de gasto pactada con Bruselas en 2026 y 2027, pese a mantener una previsión de crecimiento del 2,6%. La vivienda ofrece otro indicador de tensión: los precios suben un 11,9% interanual y las ejecuciones hipotecarias alcanzan un máximo de diez años para un tercer trimestre.\n\nEn la Comunitat Valenciana, el principal asunto localizado en la revisión de hoy es el convenio de 798 millones para ejecutar el Plan Estatal de Vivienda hasta 2030. La agenda política autonómica mira también a la próxima sesión de control de Les Corts, en la que Juanfran Pérez Llorca responderá sobre financiación, infraestructuras, sanidad y el cumplimiento de los compromisos de investidura. La cobertura de Las Provincias y Levante-EMV no ha podido recuperarse de forma estable desde sus subsecciones, por lo que esta edición no debe interpretarse como un inventario completo de esas cabeceras.\n\nEn el exterior, Ucrania reclama a Estados Unidos la entrega de interceptores Patriot mientras la OTAN atribuye los retrasos a la escasez de unidades. Venezuela vive el regreso de Edmundo González Urrutia tras dos años de exilio. En cultura, la cartelera del puente incorpora nuevas críticas a Fatherland y Primavera, mientras Babelia destaca el ensayo de Xavier Nueno sobre la transmisión y el expolio del conocimiento.",
+  "analysis": "EL CICLO POLÍTICO POSTELECTORAL SE ABRE EN VARIOS FRENTES\\n\\nEl PP y Vox negocian las condiciones de un nuevo Gobierno mientras el PSOE organiza su transición interna con una gestora territorial. La salida de Ione Belarra añade un movimiento propio en Podemos. En paralelo, la Fiscalía abre diligencias sobre los pagos de la defensa de Koldo García y la discusión postelectoral sigue con las denuncias sobre Melilla. La portada de El Confidencial también apunta a la prórroga de las ayudas a los carburantes: por su foco en la relación entre partidos y Gobierno, se clasifica en España, no en Economía.\\n\\nUNA AGENDA INTERNACIONAL QUE VA DEL LÍBANO AL INDO-PACÍFICO\\n\\nLas tensiones en Oriente Medio se intensifican con la movilización de Hizbulah en Beirut y el nuevo golpe hutí en Riad. La cobertura europea gira en torno a la seguridad continental y la disuasión nuclear francesa, mientras La Vanguardia incorpora conflictos y crisis en Papúa Occidental y Kenia. En América Latina, el vídeo difundido por Javier Milei vuelve a situar la relación entre poder político y prensa en el centro del debate.\\n\\nECONOMÍA: INFLACIÓN, VIVIENDA, INFRAESTRUCTURAS Y TECNOLOGÍA\\n\\nEl diagnóstico de la OCDE sobre la senda fiscal española se completa con sus previsiones de inflación. La presión residencial aparece en el repunte de las ejecuciones hipotecarias; Aena prepara inversiones para El Prat y Nvidia amplía su presencia en Barcelona. En la portada de El Confidencial, los contenidos sobre banca, empresas, empleo y mercados se clasifican aquí por su objeto económico, aunque el medio los presente en una portada general.\\n\\nSOCIEDAD: SANIDAD, EDUCACIÓN, COSTE DE VIDA Y CLIMA\\n\\nLas listas de espera sanitarias, el coste de una alimentación saludable y el crecimiento de la Formación Profesional muestran distintas dimensiones de la presión sobre los servicios y los hogares. La agenda científica y tecnológica incorpora la transición al cifrado poscuántico, la cirugía robótica y los nuevos tratamientos, junto con alertas sobre biodiversidad y calentamiento global.\\n\\nCULTURA EN TRES ÁMBITOS: LIBROS, CINE Y MÁS CULTURA\\n\\nLa FIL de Guadalajara concentra varias piezas literarias sobre escritoras, autores jóvenes y novedades editoriales. En cine, las críticas de Fatherland y Club Kid conviven con noticias de rodajes y premios. La sección Más Cultura recoge el relevo en la RAE, la música, el teatro y el patrimonio.\n\nACTUALIZACIÓN EDITORIAL: se recupera íntegramente el inventario de 78 noticias de la edición anterior y se añaden cinco piezas verificadas que no figuraban en él. Las diez piezas de la revisión breve se han contrastado con el inventario previo y solo se incorporan las cinco URLs realmente nuevas; las coberturas repetidas no se duplican.",
   "archive": [
     {
       "date": "4 diciembre 2026",
-      "title": "Edición del día · 78 noticias",
-      "url": "./data/archive/2026-12-04.json"
+      "title": "Edición revisada · 83 noticias",
+      "url": "./data/archive/2026-12-04-3.json"
     },
     {
       "date": "4 diciembre 2026",
-      "title": "Nueva edición desde cero · 9 noticias",
-      "url": "./data/archive/2026-12-04-2.json"
-    },
-    {
-      "date": "4 diciembre 2026",
-      "title": "Edición del día · 78 noticias",
+      "title": "Edición anterior · 78 noticias",
       "url": "./data/archive/2026-12-04.json"
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T16:30:00+01:00",
-    "total_stories": 10,
+    "checked_at": "2026-12-04T16:45:00+01:00",
+    "total_stories": 83,
     "stories_by_section": {
-      "espana": 1,
-      "internacional": 3,
-      "economia": 2,
-      "valencia": 1,
-      "cultura": 3
+      "espana": 18,
+      "internacional": 23,
+      "economia": 9,
+      "valencia": 12,
+      "cultura": 21
     },
-    "methodology": "Edición reconstruida desde cero a partir de una nueva revisión de las secciones y portadas consultadas el 4 de diciembre. Se seleccionan piezas actuales verificadas, se agrupan coberturas del mismo asunto y se redactan síntesis basadas en los textos abiertos. No se reutiliza el inventario de noticias de la edición anterior. La selección es provisional y no equivale a una revisión exhaustiva de todas las cabeceras, por las limitaciones de acceso registradas.",
+    "methodology": "Se restituye el inventario completo de 78 noticias de la edición anterior, que se conserva como base, y se contrasta con la nueva revisión de diez piezas. Se incorporan únicamente cinco noticias con URL distinta y no presentes en el inventario previo; se descartan cinco por duplicar enlaces ya incluidos. Se mantienen los metadatos y la selección destacada anteriores. La revisión de fuentes de la edición nueva tiene las limitaciones de acceso consignadas: Las Provincias, Levante-EMV, EL MUNDO y El Confidencial no pudieron verificarse completamente.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
+          "https://elpais.com/",
           "https://elpais.com/espana/",
+          "https://elpais.com/espana/comunidad-valenciana/",
           "https://elpais.com/internacional/",
           "https://elpais.com/economia/",
           "https://elpais.com/sociedad/",
-          "https://elpais.com/espana/comunidad-valenciana/",
-          "https://elpais.com/cultura/",
+          "https://elpais.com/noticias/libros/",
           "https://elpais.com/cultura/cine/",
-          "https://elpais.com/noticias/libros/"
+          "https://elpais.com/cultura/"
         ],
-        "status": "Portadas de Internacional, Economía, Sociedad y Cultura consultadas. Se abrieron las piezas seleccionadas y se verificaron sus textos, fechas y fotografías principales."
-      },
-      {
-        "publisher": "La Vanguardia",
-        "urls": [
-          "https://www.lavanguardia.com/internacional",
-          "https://www.lavanguardia.com/politica",
-          "https://www.lavanguardia.com/economia",
-          "https://www.lavanguardia.com/local/valencia",
-          "https://www.lavanguardia.com/cultura",
-          "https://www.lavanguardia.com/cultura/libros",
-          "https://www.lavanguardia.com/cultura/cine"
-        ],
-        "status": "Portada internacional consultada; sus titulares se usaron para contraste temático. No se completó el rastreo de todas las secciones."
+        "status": "Portada y secciones consultadas; se mantiene la noticia del convenio de vivienda de 798 millones. No se ha completado toda la paginación."
       },
       {
         "publisher": "EL MUNDO",
@@ -289,128 +1811,290 @@
           "https://www.elmundo.es/espana.html",
           "https://www.elmundo.es/internacional.html",
           "https://www.elmundo.es/economia.html",
+          "https://www.elmundo.es/la-lectura.html",
+          "https://www.elmundo.es/cultura/literatura.html",
+          "https://www.elmundo.es/cultura/cine.html",
+          "https://www.elmundo.es/cultura.html",
           "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
         ],
-        "status": "No se ha podido verificar el contenido de las secciones ni recuperar el RSS en esta edición."
+        "status": "No se pudo recuperar el contenido de las páginas ni el RSS durante esta revisión; se registra como limitación."
+      },
+      {
+        "publisher": "La Vanguardia",
+        "urls": [
+          "https://www.lavanguardia.com/politica",
+          "https://www.lavanguardia.com/internacional",
+          "https://www.lavanguardia.com/economia",
+          "https://www.lavanguardia.com/vida",
+          "https://www.lavanguardia.com/local/valencia",
+          "https://www.lavanguardia.com/cultura",
+          "https://www.lavanguardia.com/cultura/libros",
+          "https://www.lavanguardia.com/cultura/cine"
+        ],
+        "status": "Secciones y portada de papel del 4 de diciembre revisadas. Se conserva la selección ya incluida; los listados digitales muestran mezcla de piezas de fechas anteriores."
       },
       {
         "publisher": "El Confidencial",
         "urls": [
           "https://www.elconfidencial.com/",
+          "https://www.elconfidencial.com/espana/comunidad-valenciana/",
           "https://www.elconfidencial.com/mundo/",
-          "https://www.elconfidencial.com/espana/comunidad-valenciana/"
+          "https://www.elconfidencial.com/cultura/",
+          "https://www.elconfidencial.com/cultura/cine/"
         ],
-        "status": "Acceso directo no recuperado en esta revisión; no se atribuyen piezas no verificadas."
+        "status": "Acceso directo bloqueado en la consulta web. La sección territorial no ha ofrecido un listado actual verificable."
       },
       {
         "publisher": "Levante-EMV",
         "urls": [
           "https://www.levante-emv.com/",
+          "https://www.xn--periodicosespaa-crb.com/regional/valenciana",
+          "https://www.levante-emv.com/cultura/2026/12/04/festival-bigsound-incorpora-carolina-durante-137173143.html",
+          "https://www.levante-emv.com/safor/2026/12/04/transformar-manera-aprender-colegio-santa-137175382.html",
+          "https://www.levante-emv.com/ribera/2026/12/04/peso-deuda-heredada-cullera-liquidacion-23-2-millones-deja-11-3-pendiente-bancos-137174874.html",
+          "https://www.levante-emv.com/safor/2026/12/04/faes-caixa-popular-firman-convenio-137174808.html",
           "https://www.levante-emv.com/comunitat-valenciana/",
           "https://www.levante-emv.com/valencia/"
         ],
-        "status": "Las subsecciones figuran entre las fuentes fijas, pero el acceso automatizado ha quedado bloqueado por robots.txt. No se han inventado titulares ni enlaces."
+        "status": "Portada territorial y listado del agregador consultados. Cuatro artículos del 4 de diciembre conservados con URL original directa; la apertura de los artículos de Levante falla, por lo que las síntesis se limitan a lo que puede sostener el titular. Se excluyeron titulares generales, duplicados y piezas sin foco valenciano. Se añaden como fuentes fijas para próximas revisiones Comunitat Valenciana y Valencia; su incorporación al listado no implica que se hayan verificado hoy."
       },
       {
         "publisher": "Las Provincias",
         "urls": [
           "https://www.lasprovincias.es/",
+          "https://www.xn--periodicosespaa-crb.com/regional/valenciana",
+          "https://teapaw.org/lasprovincias",
           "https://www.lasprovincias.es/valencia-ciudad/",
           "https://www.lasprovincias.es/politica/",
           "https://www.lasprovincias.es/comunit/"
         ],
-        "status": "Las subsecciones figuran entre las fuentes fijas, pero el acceso automatizado ha quedado bloqueado por robots.txt. No se han inventado titulares ni enlaces."
+        "status": "Se revisó el índice de titulares del 4 de diciembre y el flujo público de la cabecera. Se identificaron piezas territoriales sobre apartamentos turísticos, innovación, FP, Egevasa, Sagunt, Mestalla, la ley antivapeo, la huelga educativa y sucesos; sin embargo, el agregador no proporciona enlaces originales verificables para todas y el espejo de portada devuelve contenido antiguo. No se inventan URL. Los enlaces accesibles a contenido comercial de afiliación se excluyeron por no ser noticias editoriales. Se añaden como fuentes fijas para próximas revisiones las secciones Valencia ciudad, Política y Comunitat; su incorporación al listado no implica que se hayan verificado hoy."
       },
       {
-        "publisher": "Europa Press",
+        "publisher": "elDiario.es",
         "urls": [
-          "https://www.europapress.es/comunitat-valenciana/"
+          "https://www.eldiario.es/adelanto/4-de-diciembre-de-2026/",
+          "https://www.eldiario.es/comunitat-valenciana/",
+          "https://www.eldiario.es/comunitat-valenciana/valencia/"
         ],
-        "status": "Se verificó la información sobre la sesión de control de Les Corts y la agenda de la próxima semana."
-      },
-      {
-        "publisher": "ICAA · Ministerio de Cultura",
-        "urls": [
-          "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
-        ],
-        "status": "Calendario de estrenos futuros revisado; se incorporan únicamente fechas concretas publicadas por el ICAA."
+        "status": "Portada del 4 de diciembre y sección territorial consultadas; se mantienen las tres piezas territoriales ya incorporadas. La portada incluye más artículos, pero no se completó el rastreo de todos sus enlaces."
       }
     ],
+    "el_confidencial_homepage_classification": {
+      "espana": [
+        {
+          "title": "El PP se quejará a la Junta Electoral por “anomalías” en Melilla y no descarta denunciar",
+          "status": "Asunto ya incluido en España; titular de portada detectado, enlace directo de EC no recuperado."
+        },
+        {
+          "title": "El PSOE diseña su gestora con una lista compuesta por doce mujeres y diez hombres con Torró y Armengol",
+          "status": "Asunto ya incluido en España; titular de portada detectado, enlace directo de EC no recuperado."
+        },
+        {
+          "title": "Belarra deja el liderazgo de Podemos y convoca una asamblea en marzo",
+          "status": "Clasificado en España; enlace directo de EC no recuperado."
+        },
+        {
+          "title": "El PP espera que el Gobierno en funciones le consulte la prórroga del paquete de ayudas a los carburantes",
+          "status": "Clasificado en España por su foco en la relación política entre PP y Gobierno; enlace directo no recuperado."
+        },
+        {
+          "title": "Juanma Lorente, abogado, sobre lo que cambia en los permisos por fallecimiento y por nacimiento tras el nuevo real decreto-ley",
+          "status": "Clasificado en España por su foco normativo; enlace directo no recuperado."
+        }
+      ],
+      "economia": [
+        {
+          "title": "Luis Alberto Fabra, economista: “En aquel momento hubo burbuja inmobiliaria y burbuja financiera. Ahora no hay burbuja financiera. Los niveles de deuda de los ciudadanos son mucho más razonables”",
+          "status": "Clasificado en Economía; enlace directo no recuperado."
+        },
+        {
+          "title": "Caixa Geral irrumpe en la puja por el negocio portugués de Cetelem y será rival de CaixaBank",
+          "status": "Clasificado en Economía · Empresas; enlace directo no recuperado."
+        },
+        {
+          "title": "Precio de la luz hoy, viernes 4 de diciembre: las horas más baratas y las más caras",
+          "status": "Clasificado en Economía/servicios, pero excluido del inventario editorial por ser una pieza de servicio diaria; enlace directo no recuperado."
+        },
+        {
+          "title": "El BOE lo confirma: las ofertas de trabajo en portales de empleo deberán incluir lo que vas a cobrar",
+          "status": "Clasificado en Economía · Empleo; titular promocionado en portada, enlace directo no recuperado."
+        }
+      ]
+    },
     "limitations": [
-      "EL MUNDO y su RSS no se pudieron recuperar en esta revisión.",
-      "El Confidencial no ofreció acceso directo verificable.",
-      "Las Provincias y Levante-EMV: las subsecciones indicadas están bloqueadas por robots.txt en la consulta automatizada; por ello falta su cobertura de hoy.",
-      "La revisión de las secciones de La Vanguardia no fue exhaustiva; se utilizó su portada internacional para contraste.",
-      "No se completó la paginación de todas las secciones de EL PAÍS.",
-      "La selección tiene nueve noticias verificadas; no se fuerza una cuota de seis por sección cuando el inventario comprobado no permite justificarla."
+      "El Mundo y su RSS de España no se pudieron recuperar; su cobertura no puede considerarse completa.",
+      "El Confidencial no ofreció acceso directo verificable a las secciones general y territorial.",
+      "Levante-EMV: se recuperaron cuatro enlaces originales mediante el agregador, pero sus páginas de artículo no abrieron; las síntesis se mantienen prudentes.",
+      "Las Provincias: se identificaron múltiples titulares valencianos del 4 de diciembre, pero no se pudo recuperar de forma fiable la URL canónica de la mayoría. No se han inventado enlaces; no se puede afirmar que su cobertura esté completa.",
+      "Las imágenes ilustrativas están permitidas por el nuevo criterio, pero no se deben improvisar URL ni usar imágenes protegidas sin permiso. Las piezas sin fotografía siguen pendientes de una imagen temática utilizable.",
+      "No se agotó la paginación de todas las secciones de EL PAÍS, La Vanguardia ni elDiario.es.",
+      "La revisión complementaria de esta edición breve no sustituye el inventario de las 78 noticias anteriores; se ha integrado como ampliación de cinco piezas únicas. Las Provincias y Levante-EMV continúan sin acceso automatizado verificable en esta ejecución."
     ],
-    "images_filled_this_update": 9,
-    "image_status": "9 de 9 noticias llevan fotografía principal vinculada a las piezas de EL PAÍS; las URLs de imagen se han recuperado de las páginas de los artículos. Créditos y notas de imagen se conservan en cada noticia.",
-    "editorial_priority_valencia": "Prioridad de seguimiento: política autonómica y local y economía valenciana. En esta edición, la noticia territorial verificada se concentra en el convenio de vivienda de 798 millones; la revisión de Las Provincias y Levante-EMV quedó bloqueada."
+    "images_filled_this_update": 5,
+    "image_status": "29 de 83 noticias tienen fotografía registrada; se conserva el estado de imágenes del inventario anterior y se incorporan las fotografías de las cinco nuevas piezas. Las noticias sin imagen siguen pendientes de completar.",
+    "editorial_priority_valencia": "Prioridad de seguimiento: política autonómica/local y economía valenciana. Se conserva el inventario territorial anterior y se incorpora la actualización del convenio de vivienda de 798 millones cuando no estaba ya presente."
   },
   "film_releases": [
     {
+      "title": "Trinidad",
+      "release_date": "2026-12-04",
+      "genre": "Acción · Aventura",
+      "director": "Laura Alvea y José F. Ortuño",
+      "cast": "Gabriela Andrada, Paz Vega y Karla Sofía Gascón",
+      "synopsis": "Una joven española llega al Salvaje Oeste y, tras ser acusada injustamente, se convierte en fugitiva y lidera una banda en busca de justicia.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Club Kid",
+      "release_date": "2026-12-04",
+      "genre": "Comedia dramática",
+      "director": "Jordan Firstman",
+      "cast": "Jordan Firstman, Reggie Absolom y Diego Calva",
+      "synopsis": "La vida de un veterano promotor nocturno cambia cuando descubre que tiene un hijo de diez años y debe decidir si asume su nueva responsabilidad.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Fatherland",
+      "release_date": "2026-12-04",
+      "genre": "Drama",
+      "director": "Paweł Pawlikowski",
+      "cast": "Sandra Hüller, Hanns Zischler y August Diehl",
+      "synopsis": "En 1949, Thomas Mann regresa a Alemania junto a su hija Erika y recorre un país devastado y dividido tras la guerra.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Desposados",
+      "release_date": "2026-12-04",
+      "genre": "Comedia",
+      "director": "Vicente Villanueva",
+      "cast": "Pablo Chiapella, Patricia Conde y Elia Galera",
+      "synopsis": "Cuatro matrimonios descubren que sus bodas han quedado anuladas porque el sacerdote que los casó era un impostor.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Burundanga",
+      "release_date": "2026-12-04",
+      "genre": "Comedia · Romance",
+      "director": "José Corbacho",
+      "cast": "Adriana Torrebejano, Carol Rovira y Marcel Borràs",
+      "synopsis": "Una mujer embarazada administra burundanga a su pareja para conocer sus verdaderos sentimientos y descubre un secreto inesperado.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Primavera",
+      "release_date": "2026-12-04",
+      "genre": "Biopic · Drama histórico · Música",
+      "director": "Damiano Michieletto",
+      "cast": "Tecla Insolia, Michele Riondino y Fabrizia Sacchi",
+      "synopsis": "En la Venecia del siglo XVIII, una joven violinista conoce a Vivaldi en el orfanato donde vive y encuentra en la música una forma de cambiar su destino.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Crawlers (Arácnidos)",
+      "release_date": "2026-12-04",
+      "genre": "Terror · Suspense",
+      "director": "Ángel Gómez Hernández",
+      "cast": "Chris Rogers, Matilda Lutz y Gregg Sulkin",
+      "synopsis": "Una muerte en un complejo residencial precede a una infestación de arañas que deja atrapados a sus habitantes.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Momonsters. La película de Navidad",
+      "release_date": "2026-12-04",
+      "genre": "Animación · Familiar",
+      "director": "Javier Martínez y Christian Garnez",
+      "cast": "",
+      "synopsis": "Los Momonsters viajan a Laponia para visitar a Papá Noel, pero la aventura navideña se complica cuando las nuevas criaturas se vuelven difíciles de controlar.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Noche de paz 2",
+      "release_date": "2026-12-04",
+      "genre": "Acción · Comedia",
+      "director": "Tommy Wirkola",
+      "cast": "David Harbour, Kristen Bell y Jared Harris",
+      "synopsis": "Papá Noel se enfrenta a una nueva amenaza que pone a prueba sus poderes y su capacidad para proteger la Navidad.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "I Want Your Sex",
+      "release_date": "2026-12-04",
+      "genre": "Comedia · Suspense",
+      "director": "Gregg Araki",
+      "cast": "Olivia Wilde, Cooper Hoffman y Mason Gooding",
+      "synopsis": "Un joven consigue trabajo con una artista reconocida que lo convierte en su musa y lo introduce en una relación marcada por el poder y la obsesión.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "La banda de Rafadan: Capadòcia",
+      "release_date": "2026-12-04",
+      "genre": "Animación · Aventura",
+      "director": "",
+      "cast": "",
+      "synopsis": "Durante una competición de acertijos en Capadocia, una pandilla descubre una reliquia legendaria y debe protegerla de unos agentes secretos.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "El Blasco",
+      "release_date": "2026-12-04",
+      "genre": "Documental",
+      "director": "Nacho Sánchez Quevedo",
+      "cast": "",
+      "synopsis": "Documental sobre la organización vecinal y la solidaridad desplegada en Benetússer durante las inundaciones de octubre de 2024.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
+      "title": "Forqué. El oficio de hacer cine",
+      "release_date": "2026-12-04",
+      "genre": "Documental",
+      "director": "Gaizka Urresti y Rafael Maluenda",
+      "cast": "",
+      "synopsis": "Un documental que reivindica la trayectoria del cineasta José María Forqué y su influencia en el cine popular español.",
+      "source": "SensaCine",
+      "source_url": "https://www.sensacine.com/peliculas/estrenos/es/"
+    },
+    {
       "title": "2+2",
       "release_date": "2026-12-11",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film613750.html",
-      "director": "Gracia Querejeta",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film613750.html"
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
     },
     {
       "title": "Jasmine & Jambo",
       "release_date": "2026-12-11",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film973660.html",
-      "director": "Sílvia Cortés",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film973660.html"
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
     },
     {
       "title": "Kiro",
       "release_date": "2026-12-11",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/cat_upc_th_es.html",
-      "director": "María Yáñez"
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
     },
     {
       "title": "Lejos de los árboles",
       "release_date": "2026-12-11",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film385436.html",
-      "director": "Meritxell Colell",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film385436.html"
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
     },
     {
       "title": "Salen las lobas",
       "release_date": "2026-12-11",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film837486.html",
-      "director": "Claudia Estrada Tarascó",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film837486.html"
-    },
-    {
-      "title": "Sucederá esta noche",
-      "release_date": "2026-12-25",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film822886.html",
-      "director": "Nanni Moretti",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film822886.html"
-    },
-    {
-      "title": "Perfectos conocidos",
-      "release_date": "2027-01-01",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film826748.html",
-      "director": "Javier Fesser",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film826748.html"
-    },
-    {
-      "title": "Vaya tropa",
-      "release_date": "2027-01-01",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film862985.html",
-      "director": "Curro Velázquez",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film862985.html"
+      "source": "ICAA · Ministerio de Cultura",
+      "source_url": "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
     }
   ]
 }
