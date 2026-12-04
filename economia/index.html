@@ -19,6 +19,6 @@ function card(s){
 }
 let stories=[];
 async function load(){const r=await fetch('../data/edition.json?t='+Date.now(),{cache:'no-store'});const d=await r.json();stories=(d.stories||[]).filter(s=>s.section===section);document.getElementById('date').textContent=d.date?new Date(d.date+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}):'';document.getElementById('edition-label').textContent=d.edition_label||'';document.getElementById('count').textContent=stories.length+' noticias';draw()}
-function draw(){const q=document.getElementById('search').value.toLocaleLowerCase('es');const a=stories.filter(s=>(s.title+' '+s.summary+' '+s.source).toLocaleLowerCase('es').includes(q));document.getElementById('stories').innerHTML=a.map(card).join('')||'<div class="empty">No hay noticias que coincidan con la búsqueda.</div>'}
+function draw(){const q=document.getElementById('search').value.toLocaleLowerCase('es');const a=stories.filter(s=>(s.title+' '+s.summary+' '+s.source).toLocaleLowerCase('es').includes(q)).sort((x,y)=>Number(!!y.featured)-Number(!!x.featured));document.getElementById('stories').innerHTML=a.map(card).join('')||'<div class="empty">No hay noticias que coincidan con la búsqueda.</div>'}
 document.getElementById('search').addEventListener('input',draw);document.getElementById('reload').addEventListener('click',load);load();
 </script></body></html>
