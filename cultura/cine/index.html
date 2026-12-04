@@ -10,13 +10,15 @@ function card(s){
  const primary=coverage.find(c=>c.url&&c.url===s.url)||coverage[0]||null;
  const mainUrl=s.url||(primary&&primary.url)||'#';
  const mainSource=(primary&&primary.source)||s.source||'Fuente';
+ const mainAuthor=(primary&&primary.author)||s.author||'';
+ const byline=mainSource+(mainAuthor?' · '+mainAuthor:'');
  const seen=new Set([primary&&primary.url].filter(Boolean));
  const secondary=coverage.filter(c=>c.url&&c.url!==mainUrl&&!seen.has(c.url)&&seen.add(c.url));
  const photo=s.image?'<img loading="lazy" src="'+esc(s.image)+'" alt="'+esc(s.image_alt||s.title)+'">':'';
  const list=secondary.length
-  ? '<ul class="coverage-list">'+secondary.map(c=>'<li><a href="'+esc(c.url)+'">'+esc(c.title||c.source||'Ver noticia')+'</a></li>').join('')+'</ul>'
+  ? '<ul class="coverage-list">'+secondary.map(c=>'<li><a href="'+esc(c.url)+'">'+esc((c.source?c.source+(c.author?' · '+c.author:'')+' — ':'')+(c.title||'Ver noticia'))+'</a></li>').join('')+'</ul>'
   : '';
- return '<article class="story">'+photo+'<h3><a class="main-story-link" href="'+esc(mainUrl)+'">'+esc(s.title)+'</a></h3><div class="main-story-source">'+esc(mainSource)+'</div>'+list+'</article>';
+ return '<article class="story">'+photo+'<h3><a class="main-story-link" href="'+esc(mainUrl)+'">'+esc(s.title)+'</a></h3><div class="main-story-source">'+esc(byline)+'</div>'+list+'</article>';
 }
 let stories=[];let releases=[];let editionDate="";
 function subsectionOf(s){const v=String(s.subsection||'mas_cultura').toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[ -]/g,'_');if(v==='libros')return 'libros';if(v==='cine')return 'cine';return 'mas_cultura'}
