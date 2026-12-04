@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "15:20",
+  "updated_at": "15:25",
   "edition_label": "Edición ampliada · 4 de diciembre de 2026",
   "stories": [
     {
@@ -364,13 +364,50 @@
       "published_at": "4 dic 2026 · 11:41",
       "url": "https://elpais.com/internacional/2026-12-04/video-elecciones-en-espana-se-afianza-la-ultraderecha-en-la-ue.html",
       "type": "Unión Europea · Análisis político"
+    },
+    {
+      "section": "internacional",
+      "featured": true,
+      "title": "El independentismo avanza en Taiwán",
+      "summary": "La mejora del Partido Democrático Progresista en las elecciones municipales refuerza al presidente Lai Ching-te y despeja su camino hacia la reelección en 2028. El resultado supone un revés para Pekín, aunque el Kuomintang conserva Taipéi y Nuevo Taipéi. El análisis de Georgina Higueras conecta la política local con la pugna estratégica entre China y la isla.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html",
+      "type": "Asia · Taiwán · China"
+    },
+    {
+      "section": "internacional",
+      "title": "Estados Unidos detiene al corresponsal de uno de los principales canales del Kremlin",
+      "summary": "La detención en Estados Unidos del corresponsal de la televisión estatal rusa Piervy Kanal ha abierto un nuevo choque diplomático entre Washington y Moscú. Rusia exige su liberación y denuncia cargos que considera inverosímiles, mientras las autoridades estadounidenses sostienen que el periodista incumplió la legislación del país.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 12:51",
+      "url": "https://elpais.com/internacional/2026-12-03/estados-unidos-detiene-al-corresponsal-de-uno-de-los-principales-canales-del-kremlin.html",
+      "type": "Estados Unidos · Rusia · Libertad de prensa"
+    },
+    {
+      "section": "internacional",
+      "title": "Le Pen cuestiona la alianza francoalemana y apuesta por una minoría de bloqueo para cambiar la UE",
+      "summary": "La líder de la extrema derecha francesa rechaza lo que considera un “chantaje” de Berlín y plantea construir una minoría de bloqueo para modificar la orientación de la Unión Europea si llega al Elíseo el próximo año. La posición anticipa un posible choque con Alemania sobre el futuro institucional y político de la UE.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 17:03",
+      "url": "https://elpais.com/internacional/2026-12-03/le-pen-cuestiona-alianza-franco-alemana-y-apuesta-por-una-minoria-de-bloqueo-para-cambiar-la-ue.html",
+      "type": "Europa · Francia · Unión Europea"
+    },
+    {
+      "section": "internacional",
+      "title": "El laberinto judicial de Sarkozy: el expresidente francés tiene dos condenas firmes y tres procesos pendientes",
+      "summary": "El expresidente francés acumula dos condenas firmes y tres procedimientos judiciales pendientes. El reportaje repasa además otras investigaciones en las que ha sido exculpado o ha comparecido como testigo, y reconstruye el prolongado recorrido judicial de Nicolas Sarkozy.",
+      "source": "EL PAÍS",
+      "published_at": "3 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-03/el-laberinto-judicial-de-nicolas-sarkozy.html",
+      "type": "Europa · Francia · Justicia"
     }
   ],
   "analysis": "PP Y VOX ABREN LA NEGOCIACIÓN MIENTRAS EL PSOE ORGANIZA LA TRANSICIÓN\nLas conversaciones para formar Gobierno avanzan con discreción y con los Presupuestos como uno de los ejes del pacto. En paralelo, el PSOE ha acordado una gestora de 22 miembros con representación territorial. La disputa sobre las presuntas anomalías electorales en Melilla añade un frente postelectoral que, por ahora, se mueve en el terreno de las denuncias políticas y no de irregularidades acreditadas.\n\nUNA AGENDA INTERNACIONAL MUCHO MÁS AMPLIA: EUROPA, RUSIA Y AMÉRICA LATINA\nLa portada internacional de EL PAÍS combina la política migratoria italiana —un contraste útil con la propuesta de “remigración” de Vox— con el impacto de un atentado racista en Francia, las dificultades de movilidad de los rusos por el cierre de fronteras y la cifra récord de exportaciones alemanas de armas a Israel. También destacan la explosión accidental en un centro de investigación nuclear ruso y la devolución a Guayana de restos indígenas exhibidos en zoos humanos. En América Latina, el regreso de Edmundo González a Venezuela y el ultimátum brasileño a sus socios de Mercosur apuntan a dos procesos políticos distintos. La falsa conversación atribuida a Macron y Burnham completa el cuadro de tensión informativa en torno a Ucrania.\n\nLA AGENDA VALENCIANA: REPRESENTACIÓN, PARTIDO Y CONDICIONES DE VIDA\nCompromís busca aliados para constituir grupo propio en el Congreso y el PSPV provincial debate el calendario de su sucesión. Los datos de renta y pobreza muestran diferencias entre Alicante, Castellón y Valencia. En paralelo, el operativo del Med Emre y la huelga de El Prat concentran la atención sobre transporte, actividad económica y riesgos ambientales.\n\nECONOMÍA, VIVIENDA Y CULTURA\nLa OCDE alerta de desviaciones en la senda fiscal española; La Vanguardia recoge el aumento de las ejecuciones hipotecarias y las perspectivas favorables del sector hotelero para 2027. En cultura, la selección de 26 autores jóvenes por la FIL de Guadalajara ofrece una fotografía de nuevas voces de la literatura en español.",
   "archive": [
     {
       "date": "4 diciembre 2026",
-      "title": "Edición ampliada · 23 noticias",
+      "title": "Edición ampliada · 27 noticias",
       "url": "./data/archive/2026-12-04.json"
     }
   ]
