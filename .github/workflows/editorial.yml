@@ -19,7 +19,7 @@ jobs:
         id: schedule
         run: |
           HOUR=$(TZ=Europe/Madrid date +%H)
-          if [ "\${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOUR" = "08" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$HOUR" = "08" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
@@ -35,7 +35,7 @@ jobs:
       - name: Generate the full editorial edition
         if: steps.schedule.outputs.run == 'true'
         env:
-          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-6.1-sol
         run: python scripts/build_edition.py
       - name: Commit edition and archive
