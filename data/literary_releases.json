@@ -95,7 +95,8 @@
       ],
       "added_at": "2026-12-04",
       "cover_url": "https://www.infobae.com/resizer/v2/AMFXQZKSBZFIVEP3U46JBAOZPE.jpg?auth=192b2844f1d869f911f78c6c25a5d8d7726420da63a90ef02909c2836179b08f&height=630&quality=85&smart=true&width=1200",
-      "cover_alt": "Cubierta española de El hombre que solo escribía en los aviones, de Pedro Almodóvar"
+      "cover_alt": "Cubierta española de El hombre que solo escribía en los aviones, de Pedro Almodóvar",
+      "cover_source": "https://www.casadellibro.com/libro-el-hombre-que-solo-escribia-en-los-aviones/9791387740566/18257408"
     },
     {
       "id": "la-madre-de-la-novia-alba-quintas-2026",
@@ -471,7 +472,10 @@
           "date": "2026-10-01"
         }
       ],
-      "added_at": "2026-12-04"
+      "added_at": "2026-12-04",
+      "cover_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/3b6e8994-ba93-476a-bd82-d0aebb3c086a/d_295_510/portada_el-hervidero_simon-sebag-montefiore_202606301711.webp",
+      "cover_alt": "Cubierta de El hervidero, de Simon Sebag Montefiore",
+      "cover_source": "https://www.planetadelibros.com/libro-el-hervidero/458830"
     }
   ],
   "last_catalog_update": "2026-12-04",
