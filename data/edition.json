@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "20:55",
-  "edition_label": "Edición completa · viernes 4 de diciembre · DOGV incorporado",
+  "updated_at": "22:59",
+  "edition_label": "Edición de noche · viernes 4 de diciembre · 94 noticias",
   "stories": [
     {
       "section": "espana",
@@ -9,7 +9,7 @@
       "featured": true,
       "title": "La Fiscalía abre una investigación sobre los pagos de Okdiario a la defensa de Koldo García",
       "summary": "La Fiscalía Provincial de Madrid ha abierto diligencias preprocesales tras la denuncia del PSOE contra el PP, su abogado Alberto Durán, Okdiario y Eduardo Inda. La investigación debe aclarar si los pagos de 242.000 euros de la editora del medio a la defensa de Koldo García respondían a derechos editoriales o a un posible ofrecimiento de dinero a cambio de información contra el Gobierno. Durán niega la acusación y Feijóo rechaza que el PP actuara con autorización.",
-      "source": "EL PAÍS · EFE · elDiario.es · Cadena SER",
+      "source": "EL PAÍS · EFE · elDiario.es · Cadena SER · La Vanguardia",
       "author": "Irene Dorta",
       "published_at": "4 dic 2026 · EL PAÍS, 14:15; Cadena SER, 14:53",
       "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html",
@@ -28,6 +28,14 @@
           "title": "El PSOE pide a la Justicia que investigue 'hasta el final' los pagos de OkDiario al abogado de Koldo García y exige explicaciones a Feijóo",
           "published_at": "4 dic 2026 · 14:53",
           "url": "https://cadenaser.com/actualidad/politica/"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "La Fiscalía abre una investigación al PP y a Ok Diario por el pago de la defensa de Koldo García",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700965/fiscalia-abre-investigacion-pp-ok-diario-pago-defensa-koldo-garcia.html",
+          "published_at": "4 dic 2026 · 13:34",
+          "author": "Carlota Guindal",
+          "original_section": "Política"
         }
       ],
       "image": "",
@@ -70,7 +78,7 @@
       "importance": "principal",
       "featured": true,
       "title": "Edmundo González Urrutia regresa a Venezuela tras más de dos años de exilio",
-      "summary": "El dirigente opositor ha aterrizado en Caracas y no ha sido detenido, pese a la recompensa anunciada por las autoridades. Su regreso se produce en plena negociación entre la oposición y el Gobierno encabezado por Delcy Rodríguez, y abre una nueva fase de incertidumbre política.",
+      "summary": "El dirigente opositor ha regresado a Caracas tras más de dos años de exilio en España y no ha sido detenido, pese a la recompensa anunciada por las autoridades. Su regreso se produce en plena negociación entre la oposición y el Gobierno de Delcy Rodríguez y abre una nueva fase de incertidumbre política.",
       "source": "Euronews · EL PAÍS · La Vanguardia",
       "author": "Juan Carlos De Santos Pascual",
       "published_at": "4 dic 2026 · Euronews, 18:00",
@@ -83,6 +91,24 @@
           "title": "Euronews Hoy | Las noticias del 4 de diciembre: Un incendio nuclear en Rusia y el regreso de González Urrutia",
           "published_at": "4 dic 2026 · 18:00",
           "url": "https://es.euronews.com/2026/12/04/euronews-hoy-noticias-4-diciembre-incendio-nuclear-rusia-regreso-edmundo"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+          "published_at": "4 dic 2026 · 04:09",
+          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
+          "published_at": "4 dic 2026",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html"
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje",
+          "published_at": "4 dic 2026 · 01:44",
+          "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html"
         }
       ],
       "image": "",
@@ -124,45 +150,27 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "El escrutinio del voto exterior puede mover escaños en varias provincias, incluida Valencia",
-      "summary": "El escrutinio general de las elecciones del 29-N ha comenzado con el recuento del voto CERA. En Valencia, Compromís-Front Valencià se encuentra a 1.558 votos de arrebatar un diputado al PSOE, según los resultados provisionales y los datos recogidos por RTVE. El recuento puede prolongarse hasta el 7 de diciembre.",
-      "source": "RTVE",
-      "author": "María Navarro Sorolla · Mario Pérez Galindo",
-      "published_at": "4 dic 2026 · 17:55",
-      "url": "https://www.rtve.es/noticias/20261204/elecciones-2026-recuento-voto-cera-provincias-escanos/17345545.shtml",
+      "title": "El voto CERA cambia un escaño en A Coruña y mantiene en juego el de Valencia",
+      "summary": "El recuento exterior ha dado al PSOE el último escaño de A Coruña, que pierde el BNG, y no ha alterado los diputados de Vox. En Valencia sigue en juego el último representante: Compromís-Front Valencià necesita 1.558 votos para arrebatárselo al PSOE. El escrutinio general puede prolongarse hasta el 7 de diciembre.",
+      "source": "EL PAÍS · RTVE",
+      "author": "Pierre Lomba · María Navarro Sorolla · Mario Pérez Galindo",
+      "published_at": "4 dic 2026 · RTVE, 17:55; EL PAÍS, actualización 22:38",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-voto-de-los-residentes-en-el-extranjero-no-mueve-el-resultado-electoral-de-vox-del-29-n.html",
       "type": "Elecciones · Escrutinio",
       "coverage": [
+        {
+          "source": "EL PAÍS",
+          "author": "Pierre Lomba",
+          "title": "El Partido Socialista arrebata a BNG su último escaño en A Coruña tras el recuento del voto en el extranjero",
+          "published_at": "4 dic 2026 · 21:05; actualización 22:38",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-voto-de-los-residentes-en-el-extranjero-no-mueve-el-resultado-electoral-de-vox-del-29-n.html"
+        },
         {
           "source": "RTVE",
           "author": "María Navarro Sorolla · Mario Pérez Galindo",
           "title": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
           "published_at": "4 dic 2026 · 17:55",
           "url": "https://www.rtve.es/noticias/20261204/elecciones-2026-recuento-voto-cera-provincias-escanos/17345545.shtml"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Pendiente de recuperar fotografía original o ilustrativa con procedencia y licencia verificables."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La ocupación hotelera de València alcanza el 84% para el puente de diciembre por la Maratón",
-      "summary": "Los hoteles de València tienen reservadas cerca del 84% de sus plazas para el puente de la Constitución, coincidiendo con la Maratón. La ocupación media en la Comunitat Valenciana se aproxima al 79%, según Hosbec.",
-      "source": "À Punt",
-      "author": "À Punt NTC",
-      "published_at": "4 dic 2026 · 12:59",
-      "url": "https://www.apuntmedia.es/noticies/economia/marato-estira-l-ocupacio-hotelera-valencia-te-84-llits-reservats-pont_1_1913631.html",
-      "type": "Economía valenciana · Turismo",
-      "coverage": [
-        {
-          "source": "À Punt",
-          "author": "À Punt NTC",
-          "title": "La Marató estira l’ocupació hotelera: València té el 84% dels llits reservats per al pont",
-          "published_at": "4 dic 2026 · 12:59",
-          "url": "https://www.apuntmedia.es/noticies/economia/marato-estira-l-ocupacio-hotelera-valencia-te-84-llits-reservats-pont_1_1913631.html"
         }
       ],
       "image": "",
@@ -384,7 +392,8 @@
         "PP y Vox han acordado negociar a puerta cerrada, ocultar la identidad de sus equipos y centralizar la comunicación de los acuerdos.",
         "El PP quiere un pacto de legislatura con compromisos presupuestarios y aspira a que Vox entre en el Consejo de Ministros.",
         "Abascal prefiere cerrar primero el programa y preservar autonomía para su partido; la investidura se calcula para la tercera semana de enero."
-      ]
+      ],
+      "importance": "principal"
     },
     {
       "section": "espana",
@@ -411,7 +420,8 @@
           "published_at": "4 dic 2026",
           "url": "https://elpais.com/?45142690.shtml=true"
         }
-      ]
+      ],
+      "importance": "principal"
     },
     {
       "section": "espana",
@@ -438,7 +448,8 @@
           "url": "https://www.lavanguardia.com/politica/20261204/11701010/pp-llevara-junta-electoral-anomalias-melilla-elecciones-29-n.html"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
@@ -462,7 +473,8 @@
           "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-04/que-hay-detras-de-la-peticion-de-la-uco-contra-pedro-sanchez.html"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -497,55 +509,15 @@
           "author": "Gonzalo Aragonés",
           "original_section": "Internacional"
         }
-      ]
-    },
-    {
-      "section": "internacional",
-      "featured": false,
-      "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
-      "summary": "El excandidato presidencial opositor ha regresado a Venezuela tras más de dos años de exilio en España. María Corina Machado lo ha recibido en el aeropuerto de Caracas ante cientos de seguidores. El regreso abre una nueva fase para la oposición y plantea interrogantes sobre el papel que podrá desempeñar González en el escenario político venezolano.",
-      "source": "EL PAÍS · La Vanguardia · EL MUNDO",
-      "published_at": "4 dic 2026",
-      "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
-      "type": "Venezuela · Oposición",
-      "image": "https://www.lavanguardia.com/files/image_449_464/files/fp/uploads/2026/12/04/6b125c64d24ba.r_d.2788-1882.jpeg",
-      "image_alt": "Edmundo González y María Corina Machado rodeados de simpatizantes a su llegada a Venezuela",
-      "image_credit": "Leonardo Fernández Viloria / Reuters",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
-          "published_at": "4 dic 2026 · 04:09",
-          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html"
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
-          "published_at": "4 dic 2026",
-          "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html"
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje",
-          "published_at": "4 dic 2026 · 01:44",
-          "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html"
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Baño de masas en la llegada de Edmundo González Urrutia a Venezuela",
-          "url": "https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html",
-          "published_at": "4 dic 2026",
-          "author": "Agencias",
-          "original_section": "Internacional"
-        }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "economia",
       "featured": false,
       "title": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
-      "summary": "La organización calcula que el gasto público neto español superará la senda pactada con la UE en 2026 y 2027, pese a que mantiene en el 2,6% su previsión de crecimiento para este año. También eleva al 3,8% la estimación de inflación. La OCDE atribuye la mejora del déficit sobre todo al crecimiento de los ingresos y a la retirada de ayudas, no a una contención adicional del gasto.",
-      "source": "EL PAÍS",
+      "summary": "La OCDE prevé que España incumpla la senda de gasto neto pactada con Bruselas en 2026 y 2027 por la falta de medidas de contención. Mantiene un crecimiento del 2,6% para 2026 y del 1,9% para 2027, pero eleva la inflación prevista al 3,8% este año. El crecimiento se mantiene por encima de la media europea, aunque el organismo reclama ajustes fiscales.",
+      "source": "EL PAÍS · RTVE · OCDE",
       "published_at": "4 dic 2026 · 11:26",
       "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
       "type": "Economía · Previsiones de la OCDE",
@@ -560,8 +532,15 @@
           "published_at": "4 dic 2026",
           "author": "Piergiorgio M. Sandri",
           "original_section": "Economía"
+        },
+        {
+          "source": "RTVE · OCDE",
+          "title": "La OCDE mejora al 1,9% su previsión de crecimiento para España en 2027, pero eleva la inflación",
+          "published_at": "4 dic 2026 · 11:00",
+          "url": "https://www.rtve.es/noticias/20261204/ocde-mejora-prevision-crecimiento-espana-2027-mantiene-alta-inflacion/17344106.shtml"
         }
-      ]
+      ],
+      "importance": "relevante"
     },
     {
       "section": "economia",
@@ -574,20 +553,8 @@
       "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/11/12/69145056525ce.jpeg",
       "image_alt": "Jorge Marichal, presidente de la Confederación Española de Hoteles y Alojamientos Turísticos",
       "image_credit": "Europa Press / La Vanguardia",
-      "featured": false
-    },
-    {
-      "section": "economia",
-      "title": "Las ejecuciones hipotecarias por impago de la vivienda crecieron un 16% en el trimestre marcado por las protestas",
-      "summary": "Las ejecuciones hipotecarias sobre vivienda habitual alcanzaron las 2.386 en el tercer trimestre, un 16% más que un año antes y la cifra más alta para ese periodo desde 2016. La información advierte de que no todos los procedimientos terminan en desahucio y relaciona el dato con el debate sobre la vivienda y la protección de los hogares.",
-      "source": "La Vanguardia",
-      "published_at": "4 dic 2026 · 09:48; actualización 10:38",
-      "url": "https://www.lavanguardia.com/economia/20261204/11700691/ejecuciones-hipotecarias-impago-vivienda-crecieron-16-trimestre-marcado-protestas.html",
-      "type": "Vivienda · Indicadores",
-      "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/09/30/6abce6a886766.jpeg",
-      "image_alt": "Una persona sin hogar en una calle de Barcelona",
-      "image_credit": "La Vanguardia",
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -600,7 +567,8 @@
       "type": "Comunitat Valenciana · Política",
       "image": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2025/07/22/687f8831a2542.jpeg",
       "image_alt": "La diputada de Compromís en el Congreso, Águeda Micó",
-      "image_credit": "Jesús Hellín / Europa Press"
+      "image_credit": "Jesús Hellín / Europa Press",
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -613,7 +581,8 @@
       "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/04/6b12839653e93.r_d.1017-941-5859.jpeg",
       "image_alt": "Reunión de la dirección provincial del PSPV de Valencia",
       "image_credit": "PSPV",
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -626,20 +595,31 @@
       "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/02/03/6981d352996d8.r_d.796-549.jpeg",
       "image_alt": "Una persona sin hogar en las calles del centro de València",
       "image_credit": "Compromís x València",
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
-      "title": "Precaución y cautela con el buque 'Med Emre' en el puerto de Cartagena ante la extracción de las 7.000 toneladas de gasóleo",
-      "summary": "El petrolero siniestrado cerca de Eivissa ha llegado al fondeadero de Cartagena y ha comenzado la maniobra para entrar y quedar amarrado en Escombreras, donde se inspeccionará el casco antes de extraer la carga. El operativo reúne a más de 150 profesionales y una quincena de embarcaciones; las autoridades aseguran que hasta el momento no se ha producido ningún vertido.",
-      "source": "La Vanguardia",
-      "published_at": "4 dic 2026 · 08:17; actualización 11:53",
-      "url": "https://www.lavanguardia.com/vida/20261204/11700648/comienza-operacion-entrada-amarre-buque-med-emre-puerto-cartagena.html",
+      "title": "El buque Med Emre queda amarrado en Cartagena sin fugas y con las barreras anticontaminación desplegadas",
+      "summary": "El petrolero semihundido ha quedado amarrado en la dársena de Escombreras tras una operación que concluyó sin daños estructurales ni vertidos. Se mantienen las barreras preventivas y el plan de protección; este sábado comenzará una inspección más profunda antes de preparar la descarga de sus 7.000 toneladas de gasóleo.",
+      "source": "RTVE · La Vanguardia",
+      "published_at": "4 dic 2026 · RTVE, actualización 21:08; La Vanguardia, actualización 11:53",
+      "url": "https://www.rtve.es/noticias/20261204/barco-med-emre-cartagena-directo-hoy-video-cronica/17343996.shtml",
       "type": "Medio ambiente · Emergencias marítimas",
       "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b126f2d01c40.r_d.1879-902.jpeg",
       "image_alt": "El petrolero Med Emre y los buques de apoyo frente a Cartagena",
       "image_credit": "Marcial Guillén / EFE",
-      "featured": false
+      "featured": false,
+      "coverage": [
+        {
+          "source": "RTVE",
+          "author": "Diego Álvarez Patilla · Samuel A. Pilar",
+          "title": "El barco Med Emre amarra en la dársena de Escombreras del puerto de Cartagena",
+          "published_at": "4 dic 2026 · actualización 21:08",
+          "url": "https://www.rtve.es/noticias/20261204/barco-med-emre-cartagena-directo-hoy-video-cronica/17343996.shtml"
+        }
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "economia",
@@ -652,7 +632,8 @@
       "image": "https://www.lavanguardia.com/files/content_image_mobile_filter/files/fp/uploads/2026/12/04/6b127954ccff5.r_d.815-501.jpeg",
       "image_alt": "Pasajeros acumulados ante los controles de seguridad del aeropuerto de El Prat",
       "image_credit": "La Vanguardia",
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -666,7 +647,8 @@
       "image": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/03/6b11905196385.r_d.2000-1333-3000.jpeg",
       "image_alt": "Los escritores seleccionados por la Feria Internacional del Libro de Guadalajara",
       "image_credit": "Ignacio Rodríguez / La Vanguardia",
-      "subsection": "Libros"
+      "subsection": "Libros",
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -676,7 +658,8 @@
       "source": "EL PAÍS",
       "published_at": "4 dic 2026 · 05:45",
       "url": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
-      "type": "Europa · Italia · Inmigración"
+      "type": "Europa · Italia · Inmigración",
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -686,7 +669,8 @@
       "source": "EL PAÍS",
       "published_at": "4 dic 2026 · 05:45",
       "url": "https://elpais.com/internacional/2026-12-04/ley-del-silencio-y-del-miedo-en-trappes-nunca-pensamos-que-podriamos-ser-el-foco-de-un-ataque-racista.html",
-      "type": "Europa · Francia · Racismo"
+      "type": "Europa · Francia · Racismo",
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -701,7 +685,8 @@
       "image_credit": "The Wall Street Journal",
       "image_note": "Fotografía de archivo del tráfico aéreo ruso; ilustrativa.",
       "image_is_illustrative": true,
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -711,7 +696,8 @@
       "source": "EL PAÍS",
       "published_at": "4 dic 2026 · 12:27",
       "url": "https://elpais.com/internacional/2026-12-04/alemania-exporta-una-cifra-record-de-armas-a-israel-en-2026.html",
-      "type": "Europa · Alemania · Oriente Próximo"
+      "type": "Europa · Alemania · Oriente Próximo",
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -731,7 +717,8 @@
           "author": "Gonzalo Aragonés",
           "original_section": "Internacional"
         }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -741,7 +728,8 @@
       "published_at": "4 dic 2026 · 11:59",
       "url": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html",
       "type": "Francia · Guayana · Memoria colonial",
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -751,7 +739,8 @@
       "published_at": "4 dic 2026 · 11:41",
       "url": "https://elpais.com/internacional/2026-12-04/video-elecciones-en-espana-se-afianza-la-ultraderecha-en-la-ue.html",
       "type": "Unión Europea · Análisis político",
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -766,7 +755,8 @@
       "image_alt": "Manifestantes en una concentración política en Taiwán; imagen ilustrativa",
       "image_credit": "Newtalk / Yahoo News",
       "image_note": "Fotografía ilustrativa de una movilización política en Taiwán.",
-      "image_is_illustrative": true
+      "image_is_illustrative": true,
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
@@ -801,34 +791,8 @@
       "image_credit": "Claudio Álvarez / EL PAÍS",
       "image_note": "Imagen ilustrativa de un acto de Podemos; no documenta el anuncio de la convocatoria.",
       "image_is_illustrative": true,
-      "featured": false
-    },
-    {
-      "section": "espana",
-      "title": "La Fiscalía abre una investigación al PP y a Ok Diario por el pago de la defensa de Koldo García",
-      "summary": "La Fiscalía ha abierto diligencias tras la denuncia del PSOE sobre los pagos a la abogada Leticia de la Hoz, que ejerce la defensa de Koldo García. La información sitúa el foco en el origen y la justificación de esos pagos y en el alcance de la investigación del ministerio público.",
-      "source": "La Vanguardia",
-      "published_at": "4 dic 2026 · 13:34; actualización 14:21",
-      "url": "https://www.lavanguardia.com/politica/20261204/11700965/fiscalia-abre-investigacion-pp-ok-diario-pago-defensa-koldo-garcia.html",
-      "type": "Justicia · Caso Koldo",
-      "author": "Carlota Guindal",
-      "original_section": "Política",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "La Fiscalía abre una investigación al PP y a Ok Diario por el pago de la defensa de Koldo García",
-          "url": "https://www.lavanguardia.com/politica/20261204/11700965/fiscalia-abre-investigacion-pp-ok-diario-pago-defensa-koldo-garcia.html",
-          "published_at": "4 dic 2026 · 13:34",
-          "author": "Carlota Guindal",
-          "original_section": "Política"
-        }
-      ],
-      "image": "https://imagenes.elpais.com/resizer/v2/DJ75DM7Y5RFQXKCMOMDEY5UCOI.jpg?auth=f81818bc381f6666df46673d0258cd82bc71a1121c8c5c7a300ae05999a2e025&height=1470&smart=true&width=1960",
-      "image_alt": "Koldo García a su llegada al Tribunal Supremo en una imagen de archivo",
-      "image_credit": "EL PAÍS",
-      "image_note": "Fotografía de archivo del protagonista, no documenta la apertura de la investigación.",
-      "image_is_illustrative": true,
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -850,7 +814,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -872,7 +837,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -894,7 +860,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -916,7 +883,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -938,7 +906,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -960,7 +929,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -982,7 +952,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "internacional",
@@ -1004,7 +975,8 @@
           "original_section": "Internacional"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "economia",
@@ -1026,7 +998,8 @@
           "original_section": "Dinero"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
@@ -1048,7 +1021,8 @@
           "original_section": "Sociedad"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
@@ -1070,7 +1044,8 @@
           "original_section": "Sociedad"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1096,7 +1071,8 @@
           "url": "https://www.lavanguardia.com/local/valencia/20261204/11700778/sindicatos-educativos-sostuvieron-huelga-valencia-salen-reforzados-elecciones-sindicales.html"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1119,7 +1095,8 @@
           "original_section": "Libros"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1142,7 +1119,8 @@
           "original_section": "Libros"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1165,7 +1143,8 @@
           "original_section": "Libros"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1188,7 +1167,8 @@
           "original_section": "Babelia"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1211,7 +1191,8 @@
           "original_section": "Cultura / Libros"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1242,7 +1223,8 @@
           "original_section": "Cine"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1273,7 +1255,8 @@
           "original_section": "Cine"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1296,7 +1279,8 @@
           "original_section": "Cultura / Cine"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1321,7 +1305,8 @@
           "author": "El País",
           "original_section": "Comunidad Valenciana / Vivienda"
         }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1343,7 +1328,8 @@
           "original_section": "Comunitat Valenciana / Política"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1362,7 +1348,8 @@
           "published_at": "4 dic 2026"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1381,7 +1368,8 @@
           "published_at": "4 dic 2026"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1400,7 +1388,8 @@
           "published_at": "4 dic 2026"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1419,28 +1408,32 @@
           "published_at": "4 dic 2026"
         }
       ],
-      "featured": false
+      "featured": false,
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
       "featured": false,
-      "title": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
-      "summary": "El Tribunal Supremo ha rechazado la querella de Vox contra el presidente del Gobierno en funciones, Pedro Sánchez, y el ministro Félix Bolaños, al considerar que se limitaba a reproducir parcialmente un informe policial remitido a otro órgano judicial. La resolución no impide que el partido acuda al juez que instruye el caso Leire Díez. En paralelo, Santiago Pedraz ha prorrogado seis meses la investigación, hasta el 10 de junio de 2027.",
-      "source": "EL PAÍS",
-      "published_at": "4 dic 2026 · actualización 15:00",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-      "type": "Política · Justicia · Elecciones",
+      "title": "Pedraz prorroga hasta junio de 2027 la investigación sobre las cloacas del PSOE",
+      "summary": "El juez de la Audiencia Nacional Santiago Pedraz ha ampliado seis meses, hasta el 10 de junio de 2027, la investigación sobre las presuntas cloacas del PSOE. Justifica la prórroga por la complejidad de la causa, las diligencias pendientes y la gravedad de los hechos investigados.",
+      "source": "laSexta",
+      "published_at": "4 dic 2026 · 16:30",
+      "url": "https://www.lasexta.com/elecciones/generales/ultima-hora-politica-elecciones-generales-directo-jose-felix-tezanos-dimite-como-presidente-cis_202612026b10034a50b7057c6d1baed2.html",
+      "type": "Tribunales · Investigación",
       "image": "https://imagenes.elpais.com/resizer/v2/YRUVHZMHDRFXRO4UA5OB4VMPG4.JPG?auth=4f9045258052dec8db379fa0f08583e9fef8d547293a9dc65cd02a6bbf24f6c9&width=414",
       "image_alt": "Santiago Abascal, en la fotografía principal de la información sobre la querella de Vox",
       "image_credit": "Susana Vera / Reuters / EL PAÍS",
       "coverage": [
         {
-          "source": "EL PAÍS",
-          "title": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
-          "published_at": "4 dic 2026 · 13:50",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/reacciones-tras-las-elecciones-generales-29n-en-directo.html"
+          "source": "laSexta",
+          "author": "María del Mar González · Cristina Gómez · Ana Roca",
+          "title": "El juez Pedraz prorroga seis meses más la causa por las cloacas del PSOE, hasta junio de 2027",
+          "published_at": "4 dic 2026 · 16:30",
+          "url": "https://www.lasexta.com/elecciones/generales/ultima-hora-politica-elecciones-generales-directo-jose-felix-tezanos-dimite-como-presidente-cis_202612026b10034a50b7057c6d1baed2.html"
         }
-      ]
+      ],
+      "author": "María del Mar González · Cristina Gómez · Ana Roca",
+      "importance": "relevante"
     },
     {
       "section": "internacional",
@@ -1461,13 +1454,14 @@
           "published_at": "4 dic 2026 · 13:19",
           "url": "https://elpais.com/internacional/2026-12-04/zelenski-insta-a-ee-uu-a-entregar-los-misiles-antiaereos-patriot-que-prometio-para-defender-a-ucrania-de-los-ataques-rusos.html"
         }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "economia",
       "featured": false,
-      "title": "La vivienda sube un 11,9% interanual mientras las ejecuciones hipotecarias alcanzan su nivel más alto en diez años",
-      "summary": "El precio de la vivienda libre aumentó un 11,9% en el tercer trimestre de 2026 respecto al mismo periodo del año anterior. La vivienda usada se encareció un 12,1% y la nueva un 10,4%. En paralelo, las ejecuciones hipotecarias sobre viviendas habituales crecieron un 15,8% interanual y alcanzaron la cifra más alta para un tercer trimestre desde 2016, según los datos del INE.",
+      "title": "La vivienda sube un 11,9% y las ejecuciones hipotecarias alcanzan su nivel más alto en diez años",
+      "summary": "El precio de la vivienda libre aumentó un 11,9% interanual en el tercer trimestre de 2026. A la vez, las ejecuciones hipotecarias sobre viviendas habituales crecieron alrededor de un 16% y alcanzaron el nivel más alto para un tercer trimestre desde 2016, según el INE.",
       "source": "EL PAÍS · INE",
       "published_at": "4 dic 2026 · 10:33",
       "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
@@ -1482,7 +1476,8 @@
           "published_at": "4 dic 2026 · 10:33",
           "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html"
         }
-      ]
+      ],
+      "importance": "relevante"
     },
     {
       "section": "cultura",
@@ -1503,7 +1498,8 @@
           "published_at": "4 dic 2026 · 05:30",
           "url": "https://elpais.com/cultura/cine/2026-12-04/fatherland-pawlikowski-es-el-mejor-director-perdon-el-que-mas-me-gusta.html"
         }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "cultura",
@@ -1524,7 +1520,8 @@
           "published_at": "4 dic 2026 · 05:30",
           "url": "https://elpais.com/cultura/cine/2026-12-04/primavera-vivaldi-y-su-musica-dan-esperanza-a-las-mujeres-marginadas.html"
         }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
@@ -1545,7 +1542,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "relevante"
     },
     {
       "section": "internacional",
@@ -1566,7 +1564,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "relevante"
     },
     {
       "section": "internacional",
@@ -1587,28 +1586,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
-    },
-    {
-      "section": "economia",
-      "title": "La OCDE mejora al 1,9% su previsión de crecimiento para España en 2027, pero eleva la inflación",
-      "summary": "El organismo prevé que la economía española crezca un 2,6% en 2026 y un 1,9% en 2027. Al mismo tiempo, eleva la inflación media al 3,8% este año y al 3,4% en 2027, y calcula que la deuda pública bajará al 95,2% del PIB en 2028.",
-      "source": "RTVE · OCDE",
-      "published_at": "4 dic 2026 · 11:00",
-      "url": "https://www.rtve.es/noticias/20261204/ocde-mejora-prevision-crecimiento-espana-2027-mantiene-alta-inflacion/17344106.shtml",
-      "type": "Macroeconomía",
-      "featured": true,
-      "coverage": [
-        {
-          "source": "RTVE · OCDE",
-          "title": "La OCDE mejora al 1,9% su previsión de crecimiento para España en 2027, pero eleva la inflación",
-          "published_at": "4 dic 2026 · 11:00",
-          "url": "https://www.rtve.es/noticias/20261204/ocde-mejora-prevision-crecimiento-espana-2027-mantiene-alta-inflacion/17344106.shtml"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "relevante"
     },
     {
       "section": "economia",
@@ -1629,7 +1608,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1650,7 +1630,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "relevante"
     },
     {
       "section": "valencia",
@@ -1671,7 +1652,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1692,7 +1674,8 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "relevante"
     },
     {
       "section": "valencia",
@@ -1713,12 +1696,13 @@
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
-      "title": "Los hoteles valencianos rozan el 80% de ocupación para el puente de diciembre",
-      "summary": "La ocupación confirmada alcanza el 78,7% de las plazas hoteleras de la Comunitat Valenciana para el puente, según BigDataHOSBEC. València registra un 83,9% de reservas y Benidorm un 82,4%, con predominio de la demanda nacional y margen para las reservas de última hora.",
+      "title": "Los hoteles valencianos rozan el 80% de ocupación para el puente y València alcanza el 84%",
+      "summary": "La ocupación confirmada alcanza el 78,7% de las plazas hoteleras de la Comunitat Valenciana para el puente, según HOSBEC. València registra un 83,9% de reservas y Benidorm un 82,4%, con predominio de la demanda nacional y margen para reservas de última hora.",
       "source": "Valencia Plaza · HOSBEC",
       "published_at": "4 dic 2026 · 12:47",
       "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-ocupacion-hotelera-en-la-comunitat-valenciana-roza-el-80-en-el-puente-de-la-constitucion",
@@ -1730,11 +1714,19 @@
           "title": "Los hoteles valencianos rozan el 80% de ocupación para el puente de diciembre",
           "published_at": "4 dic 2026 · 12:47",
           "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-ocupacion-hotelera-en-la-comunitat-valenciana-roza-el-80-en-el-puente-de-la-constitucion"
+        },
+        {
+          "source": "À Punt",
+          "author": "À Punt NTC",
+          "title": "La Marató estira l’ocupació hotelera: València té el 84% dels llits reservats per al pont",
+          "published_at": "4 dic 2026 · 12:59",
+          "url": "https://www.apuntmedia.es/noticies/economia/marato-estira-l-ocupacio-hotelera-valencia-te-84-llits-reservats-pont_1_1913631.html"
         }
       ],
       "image": "",
       "image_alt": "",
-      "image_credit": ""
+      "image_credit": "",
+      "importance": "seguimiento"
     },
     {
       "section": "valencia",
@@ -1766,7 +1758,8 @@
           "published_at": "3 dic 2026 · 11:28",
           "url": "https://cadenaser.com/comunitat-valenciana/2026/12/03/valencia-es-elegida-capital-europea-de-la-innovacion-2027-radio-valencia/"
         }
-      ]
+      ],
+      "importance": "relevante"
     },
     {
       "section": "valencia",
@@ -1790,25 +1783,39 @@
           "published_at": "4 dic 2026 · 12:02",
           "url": "https://www.europapress.es/comunitat-valenciana/noticia-perez-llorca-descarta-grandes-cambios-consell-salida-camarero-senado-20261204120201.html"
         }
-      ]
+      ],
+      "importance": "seguimiento"
     },
     {
       "section": "espana",
-      "importance": "seguimiento",
+      "importance": "relevante",
       "featured": false,
-      "title": "Más de 400 personas llegan a El Hierro en cinco cayucos",
-      "summary": "Cinco embarcaciones han llegado a El Hierro este viernes con 411 personas, entre ellas menores y una mujer embarazada, según los datos difundidos por EFE. La jornada se enmarca en un repunte de las llegadas a Canarias.",
-      "source": "EFE",
-      "author": "EFE",
-      "published_at": "4 dic 2026",
-      "url": "https://efe.com/",
+      "title": "Siete cayucos con 633 migrantes llegan a Canarias en una jornada de intensa actividad en la ruta atlántica",
+      "summary": "Siete embarcaciones han llegado este viernes al archipiélago con **633 personas**: seis desembarcaron en El Hierro y una, con 61 ocupantes, fue trasladada a Tenerife. El recuento de la jornada incluye 18 menores y una mujer embarazada entre las llegadas a El Hierro. Para el sábado hay 280 plazas reservadas para traslados desde la isla.",
+      "source": "EL PAÍS · EFE · Europa Press",
+      "author": "Guillermo Vega · EFE",
+      "published_at": "4 dic 2026 · EFE, 14:00; EL PAÍS, actualización 21:44",
+      "url": "https://elpais.com/espana/2026-12-04/la-ruta-canaria-mantiene-la-presion-con-la-llegada-de-siete-cayucos-con-633-migrantes-a-bordo-a-las-islas.html",
       "type": "Sociedad · Inmigración",
       "coverage": [
+        {
+          "source": "EL PAÍS",
+          "author": "Guillermo Vega",
+          "title": "La ruta canaria mantiene la presión con la llegada de siete cayucos con 633 migrantes a bordo a las islas",
+          "published_at": "4 dic 2026 · 21:44",
+          "url": "https://elpais.com/espana/2026-12-04/la-ruta-canaria-mantiene-la-presion-con-la-llegada-de-siete-cayucos-con-633-migrantes-a-bordo-a-las-islas.html"
+        },
         {
           "source": "EFE",
           "title": "Ascienden a 411 las personas llegadas a El Hierro en cinco cayucos este viernes",
           "published_at": "4 dic 2026",
-          "url": "https://efe.com/"
+          "url": "https://efe.com/canarias/2026-12-04/ascienden-a-411-las-personas-llegadas-a-el-hierro-en-cinco-cayucos-este-viernes/"
+        },
+        {
+          "source": "Europa Press",
+          "title": "Ascienden a 472 las personas migrantes que llegan este viernes a Canarias en seis embarcaciones irregulares",
+          "published_at": "4 dic 2026 · actualización 14:36",
+          "url": "https://www.europapress.es/islas-canarias/noticia-ascienden-472-personas-migrantes-llegan-viernes-canarias-seis-embarcaciones-irregulares-20261204143258.html"
         }
       ],
       "image": "",
@@ -2018,10 +2025,285 @@
       "image": "",
       "image_alt": "",
       "image_credit": ""
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": true,
+      "title": "La Audiencia Nacional rechaza pedir a Arabia Saudí datos sobre las joyas de Zapatero",
+      "summary": "La Sala de lo Penal confirma que no se enviará una comisión rogatoria a Arabia Saudí para comprobar el origen de las joyas incautadas al expresidente. Los magistrados consideran «extraño y hasta cierto punto incomprensible» que más de 60 piezas no figuren en el acta de regalos de Patrimonio Nacional. La decisión se enmarca en el caso Plus Ultra y no resuelve el fondo de la investigación.",
+      "source": "EFE · elDiario.es · Cadena SER",
+      "author": "EFE · Alberto Pozas",
+      "published_at": "4 dic 2026 · EFE; elDiario.es, 16:31",
+      "url": "https://efe.com/espana/2026-12-04/audiencia-nacional-joyas-zapatero-patrimonio/",
+      "type": "Tribunales · Caso Plus Ultra",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "La Audiencia Nacional ve «extraño» que las joyas de Zapatero no figuren en el acta de Patrimonio",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/espana/2026-12-04/audiencia-nacional-joyas-zapatero-patrimonio/"
+        },
+        {
+          "source": "elDiario.es",
+          "author": "Alberto Pozas",
+          "title": "La Audiencia Nacional cierra la puerta a preguntar a Arabia Saudí por las joyas de Zapatero",
+          "published_at": "4 dic 2026 · 16:31",
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-cierra-puerta-preguntar-arabia-saudi-joyas-zapatero_1_13717835.html"
+        },
+        {
+          "source": "Cadena SER",
+          "title": "La Audiencia Nacional ve 'inútil' preguntar a Arabia Saudí sobre las joyas de Zapatero",
+          "published_at": "4 dic 2026",
+          "url": "https://cadenaser.com/nacional/2026/12/04/la-audiencia-nacional-ve-inutil-preguntar-a-arabia-saudi-sobre-las-joyas-de-zapatero-cadena-ser/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Supremo permite a propietarios de apartamentos turísticos en Canarias alquilar por su cuenta",
+      "summary": "El Tribunal Supremo considera contraria al Derecho de la UE la obligación de ceder todos los apartamentos de determinados complejos turísticos a una única empresa explotadora. La doctrina se limita a complejos homogéneos de apartamentos extrahoteleros: no alcanza a complejos mixtos con hoteles ni al uso residencial. Los expedientes individuales deberán recurrirse ante los tribunales.",
+      "source": "EL PAÍS",
+      "author": "Guillermo Vega",
+      "published_at": "4 dic 2026 · 18:54",
+      "url": "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html",
+      "type": "Tribunales · Turismo y vivienda",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "author": "Guillermo Vega",
+          "title": "El Supremo abre la puerta a que los particulares alquilen por su cuenta sus apartamentos en complejos turísticos en Canarias",
+          "published_at": "4 dic 2026 · 18:54",
+          "url": "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": true,
+      "title": "Las dudas sobre la rentabilidad de la inteligencia artificial golpean a Nvidia y OpenAI",
+      "summary": "OpenAI no habría alcanzado sus objetivos internos de ingresos del cuarto trimestre: cerró noviembre con unos **50.000 millones de dólares anualizados**, casi un 20% por debajo de la meta. Nvidia llegó a caer cerca del **10%** ante la incertidumbre sobre su informe a la SEC y las dudas del mercado sobre el negocio de la IA. La corrección se extendió a otros valores tecnológicos.",
+      "source": "EL PAÍS · Cinco Días",
+      "author": "Santiago Millán · Carlos Méndez",
+      "published_at": "4 dic 2026 · EL PAÍS, actualización 18:15; Cinco Días, 18:44",
+      "url": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
+      "type": "Tecnología · Mercados",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "author": "Santiago Millán",
+          "title": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
+          "published_at": "4 dic 2026 · actualización 18:15",
+          "url": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html"
+        },
+        {
+          "source": "EL PAÍS",
+          "author": "Santiago Millán",
+          "title": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
+          "published_at": "4 dic 2026 · actualización 17:31",
+          "url": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html"
+        },
+        {
+          "source": "Cinco Días",
+          "author": "Carlos Méndez",
+          "title": "La caída de las tecnológicas estropea la semana de Wall Street",
+          "published_at": "4 dic 2026 · 18:44",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El BEI y el ICO impulsan dos fondos europeos de seguridad y defensa con al menos 500 millones",
+      "summary": "El Banco Europeo de Inversiones, el ICO y otras cuatro entidades públicas de promoción europeas han firmado una carta de intenciones para aportar al menos **500 millones de euros** a dos fondos especializados en infraestructuras de seguridad y defensa. La inversión aún está sujeta a diligencia debida y a la captación mínima de cada fondo; el primero podría lanzarse a comienzos de 2027.",
+      "source": "Cinco Días",
+      "author": "Santiago Millán",
+      "published_at": "4 dic 2026 · actualización 17:09",
+      "url": "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html",
+      "type": "Economía · Defensa e inversión",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "author": "Santiago Millán",
+          "title": "El BEI, el ICO y otras entidades públicas europeas invertirán 500 millones en dos fondos de seguridad y defensa",
+          "published_at": "4 dic 2026 · 17:09",
+          "url": "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": true,
+      "title": "La Fiscalía pide cinco años de cárcel para los tres acusados por el accidente del castillo hinchable de Mislata",
+      "summary": "El Ministerio Público solicita cinco años de prisión para los dos responsables de la atracción y el ingeniero por dos homicidios por imprudencia grave y profesional. Para el técnico pide además **un año y nueve meses** por presunta falsedad documental, al certificar una inspección que, según la acusación, no realizó. El accidente ocurrió en enero de 2022.",
+      "source": "Europa Press · EL PAÍS · Cadena SER",
+      "author": "Europa Press",
+      "published_at": "4 dic 2026 · Europa Press, 18:47",
+      "url": "https://www.europapress.es/valencia/noticia-fiscalia-demana-cinc-anys-preso-per-als-amos-lunflable-qual-van-morir-dos-xiquetes-mislata-20261204184737.html",
+      "type": "Tribunales · Sucesos",
+      "coverage": [
+        {
+          "source": "Europa Press",
+          "title": "Fiscalia demana cinc anys de presó per als amos de l'unflable en el qual van morir dos xiquetes a Mislata",
+          "published_at": "4 dic 2026 · 18:47",
+          "url": "https://www.europapress.es/valencia/noticia-fiscalia-demana-cinc-anys-preso-per-als-amos-lunflable-qual-van-morir-dos-xiquetes-mislata-20261204184737.html"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "La Fiscalía pide cinco años de cárcel para los dueños del hinchable en el que murieron dos niñas en Mislata",
+          "published_at": "4 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html"
+        },
+        {
+          "source": "Cadena SER",
+          "title": "La Fiscalía pide cinco años de cárcel para los propietarios del castillo hinchable de Mislata donde murieron dos niñas",
+          "published_at": "4 dic 2026",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-propietarios-del-castillo-hinchable-de-mislata-donde-murieron-dos-ninas-radio-valencia/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "València licita por 973.000 euros la reforma del cruce de Blasco Ibáñez y Cardenal Benlloch",
+      "summary": "El Ayuntamiento transformará la rotonda dividida en una glorieta circular para ordenar el tráfico y mejorar la seguridad de peatones y ciclistas. Por el cruce pasan unos **38.000 vehículos diarios** y se registraron **153 accidentes entre 2019 y 2023**. El contrato parte de 973.082 euros y prevé seis meses de obras.",
+      "source": "Ayuntamiento de València · Cadena SER",
+      "author": "",
+      "published_at": "4 dic 2026",
+      "url": "https://www.valencia.es/cas/actualidad/-/content/remodelaci%C3%B3n-intersecci%C3%B3n-blasco-ib%C3%A1%C3%B1ez-cardenal-benlloch-val%C3%A8ncia",
+      "type": "València · Movilidad y seguridad vial",
+      "coverage": [
+        {
+          "source": "Ayuntamiento de València",
+          "title": "Salen a licitación las obras de remodelación de la intersección entre las avenidas de Blasco Ibáñez y del Cardenal Benlloch por un millón de euros",
+          "published_at": "4 dic 2026",
+          "url": "https://www.valencia.es/cas/actualidad/-/content/remodelaci%C3%B3n-intersecci%C3%B3n-blasco-ib%C3%A1%C3%B1ez-cardenal-benlloch-val%C3%A8ncia"
+        },
+        {
+          "source": "Cadena SER",
+          "title": "Aprobada la remodelación del peligroso cruce de Blasco Ibáñez con Cardenal Benlloch",
+          "published_at": "4 dic 2026",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/aprobada-la-remodelacion-del-peligroso-cruce-de-blasco-ibanez-con-cardenal-benlloch-radio-valencia/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Ayuntamiento licita por 481.418 euros la dirección de las obras del auditorio de Benicalap",
+      "summary": "El contrato tendrá una duración prevista de **19 meses** y se suma a la construcción del edificio, presupuestada en unos ocho millones de euros. El auditorio, con una sala de **425 plazas**, será sede de la Banda Sinfónica Municipal y dará espacio a las sociedades musicales y asociaciones vecinales del barrio.",
+      "source": "Ayuntamiento de València · Cadena SER",
+      "author": "",
+      "published_at": "4 dic 2026",
+      "url": "https://www.valencia.es/cas/actualidad/-/content/obras-nuevo-auditorio-de-benicalap",
+      "type": "València · Cultura e infraestructuras",
+      "coverage": [
+        {
+          "source": "Ayuntamiento de València",
+          "title": "La Junta de Gobierno abre el proceso para contratar la dirección de obras del nuevo auditorio de Benicalap por un importe de 480.000 euros",
+          "published_at": "4 dic 2026",
+          "url": "https://www.valencia.es/cas/actualidad/-/content/obras-nuevo-auditorio-de-benicalap"
+        },
+        {
+          "source": "Cadena SER",
+          "title": "Aprobada la remodelación del peligroso cruce de Blasco Ibáñez con Cardenal Benlloch",
+          "published_at": "4 dic 2026",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/aprobada-la-remodelacion-del-peligroso-cruce-de-blasco-ibanez-con-cardenal-benlloch-radio-valencia/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "València licita por tres millones la renovación del alumbrado en barrios y pedanías",
+      "summary": "El plan sustituirá **770 puntos de luz antiguos por 1.057 nuevas farolas y luminarias LED**, 287 más que ahora, y renovará cableado e instalaciones. Afecta a diez ámbitos de la ciudad, entre ellos Patraix, l’Olivereta, Algirós, Benimaclet, Russafa, la Punta, Marxalenes y Beteró. Los contratos prevén cinco meses de ejecución y las obras se realizarán en 2027.",
+      "source": "Ayuntamiento de València",
+      "author": "",
+      "published_at": "4 dic 2026",
+      "url": "https://www.valencia.es/cas/actualidad/-/content/mejora-alumbrado-barrios-y-pedan%C3%ADas-val%C3%A8ncia",
+      "type": "València · Barrios e infraestructuras",
+      "coverage": [
+        {
+          "source": "Ayuntamiento de València",
+          "title": "El Ayuntamiento saca a licitación un conjunto de proyectos de mejora del alumbrado urbano por importe de 3 millones €",
+          "published_at": "4 dic 2026",
+          "url": "https://www.valencia.es/cas/actualidad/-/content/mejora-alumbrado-barrios-y-pedan%C3%ADas-val%C3%A8ncia"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Policía detiene a 56 personas por robos a mayores con el método del abrazo cariñoso",
+      "summary": "La operación contra una red itinerante se ha saldado con **56 detenidos** en España y Rumanía; dos fueron arrestados en Sagunto. La investigación atribuye al grupo 148 delitos contra el patrimonio y 25 de los arrestados han ingresado en prisión. Las víctimas eran principalmente personas mayores o con discapacidad.",
+      "source": "EFE",
+      "author": "EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/espana/2026-12-04/detenidos-red-robos-metodo-abrazo-carinoso/",
+      "type": "Sucesos · Crimen organizado",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "Detenidas 56 personas de una red que cometía robos por el método del ‘abrazo cariñoso’",
+          "published_at": "4 dic 2026",
+          "url": "https://efe.com/espana/2026-12-04/detenidos-red-robos-metodo-abrazo-carinoso/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Imagen no incorporada en esta actualización: no se ha verificado una fotografía reutilizable con crédito y procedencia."
     }
   ],
-  "analysis": "## España\nLa actualidad política está dominada por el inicio de la negociación entre PP y Vox tras las elecciones del 29-N y por la crisis interna del PSOE. El proceso se ha diseñado con un nivel de opacidad inusual: equipos no identificados, reuniones no comunicadas y un mando único de comunicación. En paralelo, la investigación del caso Leire Díez mantiene abierto el frente judicial y político, aunque el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa agenda autonómica combina el primer balance de Juanfran Pérez Llorca, la negociación estatal de la vivienda y la aplicación de la subida salarial del personal público. La extensión de los avales del IVF hasta los 50 años y el convenio de 798 millones para vivienda son decisiones de impacto directo; la sesión de control de Les Corts servirá para medir las tensiones entre los socios del Consell y la oposición.\n\n## Internacional\nLa guerra de Ucrania sigue condicionando la seguridad europea: los ataques rusos contra la red energética, la presión diplomática sobre Moscú y el debate sobre la participación europea en futuras negociaciones se cruzan con la disputa por las sanciones y la flota fantasma. El informe anual de GEOPOL 21 aporta un marco de lectura sobre el peso creciente de los bloqueos navales, los chips y las infraestructuras críticas como instrumentos de poder.\n\n## Economía y sociedad\nLa OCDE dibuja una economía española que mantiene un crecimiento superior al de buena parte de Europa, pero con inflación más persistente de lo previsto. Los datos de vivienda y ejecuciones hipotecarias muestran, al mismo tiempo, la tensión que soportan los hogares y la dificultad de acceso a la vivienda.\n\n## Cultura\nLa Feria Internacional del Libro de Guadalajara concentra buena parte de la actualidad literaria, mientras el cine de estreno deja dos títulos destacados, Fatherland y Primavera. La elección pendiente de la dirección de la RAE y los movimientos editoriales alrededor de Michel Houellebecq completan la agenda cultural.",
+  "analysis": "## España\nLa noche deja dos novedades judiciales de interés: la Audiencia Nacional ha rechazado pedir a Arabia Saudí información sobre las joyas de José Luis Rodríguez Zapatero y el juez Pedraz ha prorrogado hasta junio de 2027 la investigación sobre las presuntas cloacas del PSOE. La Fiscalía también ha pedido penas de prisión para los acusados por el accidente del castillo hinchable de Mislata. En política, PP y Vox han iniciado la negociación para formar Gobierno y el PSOE prepara una gestora presidida por Francina Armengol.\n\n## Comunitat Valenciana\nLa agenda local incorpora nuevas licitaciones municipales: la reforma del cruce de Blasco Ibáñez y Cardenal Benlloch, la dirección de obra del auditorio de Benicalap y la renovación del alumbrado en barrios y pedanías. Sigue siendo relevante la subida salarial del personal de la Generalitat y la ampliación de los avales de vivienda. El recuento CERA ha cambiado un escaño en A Coruña, mientras el último de Valencia continúa en juego.\n\n## Internacional\nEdmundo González Urrutia ha regresado a Venezuela tras más de dos años de exilio. Continúan los ataques rusos contra infraestructuras energéticas ucranianas y la tensión en torno a la seguridad europea. La jornada también ha estado marcada por el incendio en un centro ruso de investigación nuclear y por la reunión europea sobre la flota fantasma rusa.\n\n## Economía y sociedad\nLas dudas sobre el rendimiento económico de la inteligencia artificial han golpeado a Nvidia y han reabierto interrogantes sobre los ingresos y la financiación de OpenAI. El Supremo ha cuestionado una norma canaria que obligaba a los propietarios de ciertos apartamentos turísticos a ceder su gestión a una única empresa. En paralelo, entidades públicas europeas preparan fondos de al menos 500 millones para infraestructuras de seguridad y defensa.\n\n## Cultura\nLa actualidad cultural sigue marcada por la Feria Internacional del Libro de Guadalajara, los estrenos cinematográficos del puente y la agenda musical valenciana, con el anuncio del concierto de Nick Cave en el Palau de les Arts en septiembre de 2027.",
   "archive": [
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición de noche · 94 noticias",
+      "url": "./data/archive/2026-12-04-7.json"
+    },
     {
       "date": "4 diciembre 2026",
       "title": "Edición completa · DOGV incorporado · 90 noticias",
@@ -2049,17 +2331,17 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-04T19:38:00+01:00",
-    "total_stories": 90,
+    "checked_at": "2026-12-04T22:59:00+01:00",
+    "total_stories": 94,
     "stories_by_section": {
-      "espana": 15,
-      "valencia": 21,
-      "internacional": 25,
-      "economia": 11,
+      "espana": 16,
+      "valencia": 24,
+      "internacional": 24,
+      "economia": 12,
       "cultura": 12,
       "dogv": 6
     },
-    "methodology": "Edición reconstruida el 4 de diciembre de 2026 a las 19:38 (hora peninsular). Se ha partido del inventario de la edición previa, conservando las piezas publicadas o actualizadas hoy, y se han añadido noticias localizadas en búsquedas y portadas de EFE, RTVE, EL PAÍS, La Vanguardia, À Punt, Euronews, The Guardian, Sky News y Cinco Días. Se han agrupado coberturas del mismo asunto cuando se han podido verificar y se ha asignado importance a cada dossier. El inventario no puede calificarse de exhaustivo respecto de todas las cabeceras porque existen bloqueos de acceso y limitaciones de indexación.",
+    "methodology": "Edición nocturna del 4 de diciembre de 2026, cerrada a las 22:59 (hora peninsular). Se ha actualizado la edición previa con las noticias de cierre y las últimas actualizaciones verificables del día, se han agrupado coberturas repetidas y se han corregido varios duplicados. Se han revisado noticias de tribunales, política, economía, Comunitat Valenciana e internacional en EL PAÍS, RTVE, EFE, Europa Press, Cinco Días, Cadena SER, Valencia Plaza y páginas oficiales del Ayuntamiento de València. Se ha conservado el análisis DOGV y los estrenos de cine sin cambios: no se ha publicado un nuevo número del DOGV en esta actualización nocturna y hoy no es lunes.",
     "sources": [
       {
         "publisher": "EL PAÍS",
@@ -2067,9 +2349,15 @@
           "https://elpais.com/espana/",
           "https://elpais.com/internacional/",
           "https://elpais.com/economia/",
-          "https://elpais.com/noticias/cultura/"
+          "https://elpais.com/noticias/cultura/",
+          "https://elpais.com/espana/elecciones-generales/2026-12-04/el-voto-de-los-residentes-en-el-extranjero-no-mueve-el-resultado-electoral-de-vox-del-29-n.html",
+          "https://elpais.com/espana/2026-12-04/la-ruta-canaria-mantiene-la-presion-con-la-llegada-de-siete-cayucos-con-633-migrantes-a-bordo-a-las-islas.html",
+          "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html",
+          "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html",
+          "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
+          "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html"
         ],
-        "status": "Se han consultado listados y artículos individuales del día; no se ha agotado toda la paginación."
+        "status": "Se han consultado artículos individuales y actualizaciones de tarde-noche, incluidas las publicadas entre las 18:00 y las 22:38."
       },
       {
         "publisher": "La Vanguardia",
@@ -2088,16 +2376,21 @@
           "https://efe.com/espana/",
           "https://efe.com/comunidad-valenciana/",
           "https://efe.com/economia/",
-          "https://efe.com/portada-espana/"
+          "https://efe.com/portada-espana/",
+          "https://efe.com/espana/2026-12-04/audiencia-nacional-joyas-zapatero-patrimonio/",
+          "https://efe.com/espana/2026-12-04/detenidos-red-robos-metodo-abrazo-carinoso/",
+          "https://efe.com/canarias/2026-12-04/ascienden-a-411-las-personas-llegadas-a-el-hierro-en-cinco-cayucos-este-viernes/"
         ],
-        "status": "Portadas y listados temáticos consultados; se han añadido piezas del día con enlaces directos cuando estaban disponibles."
+        "status": "Se han consultado artículos individuales del día sobre tribunales, sucesos y migración."
       },
       {
         "publisher": "RTVE",
         "urls": [
-          "https://www.rtve.es/noticias/"
+          "https://www.rtve.es/noticias/",
+          "https://www.rtve.es/noticias/20261204/barco-med-emre-cartagena-directo-hoy-video-cronica/17343996.shtml",
+          "https://www.rtve.es/noticias/20261204/elecciones-2026-recuento-voto-cera-provincias-escanos/17345545.shtml"
         ],
-        "status": "Se han consultado piezas electorales y políticas del día."
+        "status": "Se han comprobado actualizaciones de noche del buque Med Emre y del escrutinio del voto CERA."
       },
       {
         "publisher": "À Punt",
@@ -2141,18 +2434,46 @@
       {
         "publisher": "Cinco Días",
         "urls": [
-          "https://cincodias.elpais.com/hemeroteca/2026-12-04/"
+          "https://cincodias.elpais.com/hemeroteca/2026-12-04/",
+          "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html",
+          "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html"
         ],
-        "status": "Se han consultado noticias de economía y mercados del día."
+        "status": "Se han revisado las informaciones de tarde sobre fondos europeos de defensa y corrección de los mercados tecnológicos."
+      },
+      {
+        "publisher": "Ayuntamiento de València",
+        "urls": [
+          "https://www.valencia.es/cas/actualidad/-/content/remodelaci%C3%B3n-intersecci%C3%B3n-blasco-ib%C3%A1%C3%B1ez-cardenal-benlloch-val%C3%A8ncia",
+          "https://www.valencia.es/cas/actualidad/-/content/obras-nuevo-auditorio-de-benicalap",
+          "https://www.valencia.es/cas/actualidad/-/content/mejora-alumbrado-barrios-y-pedan%C3%ADas-val%C3%A8ncia"
+        ],
+        "status": "Se han consultado las tres publicaciones municipales del 4 de diciembre con detalles de presupuesto, alcance y calendario."
+      },
+      {
+        "publisher": "Europa Press",
+        "urls": [
+          "https://www.europapress.es/valencia/noticia-fiscalia-demana-cinc-anys-preso-per-als-amos-lunflable-qual-van-morir-dos-xiquetes-mislata-20261204184737.html",
+          "https://www.europapress.es/islas-canarias/noticia-ascienden-472-personas-migrantes-llegan-viernes-canarias-seis-embarcaciones-irregulares-20261204143258.html"
+        ],
+        "status": "Se han consultado informaciones directas del día sobre la causa de Mislata y las llegadas migratorias a Canarias."
+      },
+      {
+        "publisher": "Cadena SER",
+        "urls": [
+          "https://cadenaser.com/comunitat-valenciana/2026/12/04/aprobada-la-remodelacion-del-peligroso-cruce-de-blasco-ibanez-con-cardenal-benlloch-radio-valencia/",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-propietarios-del-castillo-hinchable-de-mislata-donde-murieron-dos-ninas-radio-valencia/"
+        ],
+        "status": "Se han consultado informaciones locales del día sobre movilidad y la causa judicial de Mislata."
       }
     ],
     "limitations": [
       "No ha sido posible vaciar íntegramente Levante-EMV ni Las Provincias por bloqueo automatizado; tampoco verificar la revisión completa de El Mundo y El Confidencial.",
       "La selección se ha ampliado con búsquedas por secciones y portadas, pero no puede garantizarse que incluya absolutamente todas las piezas publicadas hoy por todos los medios.",
       "Algunas URLs de agencias y portadas conducen a listados temáticos en vez de fichas individuales; se han mantenido cuando el buscador no ofrecía una URL individual verificable.",
-      "Las noticias nuevas incorporadas en esta actualización no tienen fotografía verificada. Se deja el campo image vacío en vez de inventar URLs, créditos o licencias. Debe completarse la búsqueda de imágenes antes de dar por cerrada la edición."
+      "La revisión de Las Provincias y Levante-EMV sigue limitada por bloqueos de acceso; se han podido localizar algunas referencias mediante buscadores, pero no se afirma haber recorrido íntegramente sus portadas.",
+      "Las nuevas noticias incorporadas en la edición nocturna no llevan fotografía porque no se ha verificado para todas una imagen original reutilizable con crédito y procedencia. No se han inventado imágenes ni enlaces."
     ],
-    "image_status": "Las noticias previas conservan las imágenes ya registradas. Las piezas añadidas en esta actualización quedan pendientes de fotografía original o ilustrativa con procedencia y licencia verificables.",
+    "image_status": "Las noticias añadidas en la edición nocturna quedan sin fotografía cuando no se ha podido verificar una imagen original reutilizable y su crédito. Se mantienen las imágenes previas que ya estaban registradas.",
     "images_filled_this_update": 0,
     "dogv": {
       "checked_at": "2026-12-04T20:45:00+01:00",
