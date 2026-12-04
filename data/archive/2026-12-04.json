@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "14:18",
+  "edition_label": "Primera edición · 14:18",
+  "stories": [
+    {
+      "section": "espana",
+      "title": "PP y Vox negocian a puerta cerrada un pacto para investir a Feijóo en enero",
+      "summary": "Alberto Núñez Feijóo y Santiago Abascal han acordado mantener en secreto los equipos y las reuniones, centralizar la comunicación y tratar de cerrar un pacto durante diciembre. El calendario que maneja el PP apunta a una investidura a mediados de enero; la fórmula de Gobierno y el reparto de responsabilidades siguen abiertos.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
+      "type": "Información"
+    },
+    {
+      "section": "espana",
+      "title": "Anticorrupción pide escuchar a Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez",
+      "summary": "La Fiscalía solicita al juez Santiago Pedraz que tome declaración a los tres investigados antes de valorar si procede elevar al Tribunal Supremo una exposición razonada sobre el presidente del Gobierno en funciones. Anticorrupción considera prematuro dar ese paso y reclama indicios suficientes, objetivos y concretos. Sánchez no está imputado.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-evita-precipitaciones.html",
+      "type": "Información"
+    },
+    {
+      "section": "valencia",
+      "title": "STEPV amplía su mayoría absoluta y UGT duplica su representación entre los docentes valencianos",
+      "summary": "El sindicato obtiene 111 de los 191 representantes en las elecciones celebradas el jueves, según el recuento provisional. ANPE logra 30 delegados; CSIF y UGT, 17 cada uno, y CCOO, 16. El resultado se produce tras meses de conflicto y con negociaciones pendientes con la Conselleria de Educación.",
+      "source": "Cadena SER",
+      "published_at": "4 dic 2026 · 06:00",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/stepv-refuerza-su-mayoria-absoluta-y-ugt-duplica-su-representacion-en-las-elecciones-sindicales-docentes-valencianas-radio-valencia/",
+      "type": "Información"
+    },
+    {
+      "section": "valencia",
+      "title": "Los afectados por Caravanas Osito acudirán a Expo Camper para reclamar a las marcas",
+      "summary": "La plataforma, que agrupa a 89 familias que aseguran haber pagado casi cinco millones de euros por vehículos no entregados, prepara una protesta pacífica en Madrid. Los afectados quieren que respondan también las marcas que recomendaron al distribuidor. La causa judicial por la presunta estafa sigue su curso.",
+      "source": "Cadena SER",
+      "published_at": "4 dic 2026 · 11:33",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/04/un-grupo-de-afectados-por-la-presunta-estafa-de-caravanas-osito-acudira-este-fin-de-semana-a-la-feria-expo-camper-de-madrid-radio-valencia/",
+      "type": "Información"
+    },
+    {
+      "section": "internacional",
+      "title": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
+      "summary": "El excandidato presidencial aterrizó en Caracas y fue recibido por María Corina Machado y simpatizantes opositores. Su regreso se produce tras la captura de Nicolás Maduro por fuerzas estadounidenses en enero y en medio de conversaciones sobre el futuro político del país. La oposición reclama elecciones presidenciales en 2027.",
+      "source": "EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/mundo/2026-12-04/edmundo-gonzalez-regresa-venezuela-exilio/",
+      "type": "Información"
+    },
+    {
+      "section": "internacional",
+      "title": "Trump y Putin preparan un nuevo contacto sobre Ucrania tras coordinar posiciones con Europa",
+      "summary": "Donald Trump ha hablado con dirigentes europeos, entre ellos los de Francia, Alemania y Ucrania, antes de su reunión prevista con Vladímir Putin. Los líderes europeos trataron de fijar una posición común sobre el final de la guerra y las garantías para Kiev. El resultado del encuentro puede marcar el margen de negociación de Ucrania.",
+      "source": "Council on Foreign Relations",
+      "published_at": "4 dic 2026",
+      "url": "https://link.cfr.org/public/41134815",
+      "type": "Contexto internacional"
+    },
+    {
+      "section": "economia",
+      "title": "El precio de la vivienda sube un 11,9% interanual y encadena once años y medio de alzas",
+      "summary": "El Índice de Precios de Vivienda del INE refleja un aumento del 11,9% entre el tercer trimestre de 2025 y el mismo periodo de 2026. La vivienda usada se encareció un 12,1% y la nueva un 10,4%; en comparación con el trimestre anterior, el avance fue del 2,7%.",
+      "source": "Instituto Nacional de Estadística",
+      "published_at": "4 dic 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
+      "type": "Dato oficial"
+    },
+    {
+      "section": "economia",
+      "title": "La OCDE advierte de que España se desviará de la senda de gasto pactada con Bruselas",
+      "summary": "La organización prevé que el gasto público neto supere los compromisos fiscales europeos en 2026 y 2027 por la falta de medidas de contención. Mantiene el crecimiento español de 2026 en el 2,6% y eleva su previsión de inflación al 3,8%. El debate fiscal se trasladará al próximo Gobierno.",
+      "source": "EL PAÍS",
+      "published_at": "4 dic 2026",
+      "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
+      "type": "Análisis económico"
+    },
+    {
+      "section": "cultura",
+      "title": "El MACA y el IVAM conmemoran el 150 aniversario de Julio González con una exposición",
+      "summary": "La muestra 'Julio González: Tiempo y memoria' abre este 4 de diciembre en el Museo de Arte Contemporáneo de Alicante. Reúne obras y préstamos de varias instituciones y revisa el papel pionero del escultor en la transformación de la escultura del siglo XX. Podrá visitarse hasta el 11 de abril de 2027.",
+      "source": "MACA · Museo de Arte Contemporáneo de Alicante",
+      "published_at": "4 dic 2026",
+      "url": "https://maca-alicante.es/exposiciones/julio-gonzalez-tiempo-y-memoria",
+      "type": "Cultura"
+    }
+  ],
+  "analysis": "EL CAMBIO DE CICLO, TODAVÍA SIN GOBIERNO\nLas elecciones del 29-N han abierto una transición política, pero no han resuelto todavía cómo se traducirá la mayoría en poder. El PP necesita a Vox para la investidura y ambos intentan negociar con rapidez y sin exposición pública. La incógnita no es solo el reparto de ministerios: también lo es el contenido del acuerdo y hasta dónde llegará la influencia de Vox en la agenda del Ejecutivo.\n\nLA INVESTIGACIÓN JUDICIAL Y EL LÍMITE ENTRE INDICIO Y RESPONSABILIDAD\nEl informe de la UCO ha elevado la presión sobre Pedro Sánchez en el caso Leire, pero la respuesta de Anticorrupción introduce una fase de comprobación previa. La Fiscalía quiere escuchar a los principales investigados antes de decidir si hay base suficiente para acudir al Supremo. Conviene no confundir las hipótesis policiales con una imputación: el presidente en funciones no está investigado formalmente en esta causa.\n\nDOS ASUNTOS QUE CONDICIONAN LA AGENDA VALENCIANA\nEn la Comunitat, el resultado sindical docente refuerza la posición negociadora de STEPV y muestra el crecimiento de UGT después de un curso de conflicto. En paralelo, el caso de Caravanas Osito vuelve a poner el foco en la protección de consumidores ante distribuidores que operan como intermediarios recomendados por marcas. Son dos noticias distintas, pero ambas apuntan a la relación entre instituciones, organizaciones y ciudadanos.\n\nLA ECONOMÍA DESDE EL BOLSILLO Y DESDE BRUSELAS\nLa vivienda mantiene subidas de dos dígitos, un dato especialmente relevante para jóvenes y hogares que buscan comprar o alquilar. Al mismo tiempo, la OCDE advierte de que España se apartará de la senda de gasto pactada con la UE. El próximo Gobierno heredará así una doble presión: mejorar el acceso a la vivienda y ordenar las cuentas públicas sin frenar el crecimiento.\n\nEN EL RADAR INTERNACIONAL\nEl regreso de Edmundo González es una imagen de alto valor simbólico, pero no equivale por sí mismo a una transición democrática consolidada. Habrá que observar si puede ejercer actividad política sin obstáculos, qué garantías ofrece el poder interino y si se concreta un calendario electoral. En Ucrania, la coordinación entre Washington y las capitales europeas antes del contacto Trump-Putin permitirá medir hasta qué punto Europa logra influir en una negociación que afecta directamente a su seguridad.",
+  "archive": [
+    {
+      "date": "4 diciembre 2026",
+      "title": "Primera edición: el relevo político en España y la agenda valenciana",
+      "url": "./data/archive/2026-12-04.json"
+    }
+  ]
+}
