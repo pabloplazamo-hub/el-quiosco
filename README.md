@@ -37,3 +37,22 @@ La edición se genera mediante la API de OpenAI y se guarda en `data/edition.jso
 
 ## Sitio
 https://pabloplazamo-hub.github.io/el-quiosco/
+
+
+## Sección DOGV — análisis diario
+
+La edición diaria incorpora una sección fija e independiente llamada **DOGV**, dedicada al análisis periodístico del *Diari Oficial de la Generalitat Valenciana*. No es un mero resumen de anuncios ni una reproducción de sumarios: hay que consultar el DOGV publicado en la fecha local de la edición y examinar el contenido de las disposiciones y sus anexos.
+
+La sección debe:
+- Seleccionar las disposiciones con mayor relevancia pública, política, institucional, económica o social, sin imponer una cuota ni un máximo artificial.
+- Explicar con claridad qué aprueba, modifica, regula, convoca o resuelve cada disposición; qué cambia respecto de la situación anterior y desde cuándo produce efectos.
+- Identificar las administraciones, organismos, empresas públicas, municipios, sectores, colectivos y personas afectadas.
+- Analizar las consecuencias prácticas, presupuestarias, jurídicas y políticas cuando puedan acreditarse, distinguiendo siempre los hechos del contexto y de la interpretación.
+- Revisar especialmente decretos, leyes, órdenes, resoluciones, convocatorias, subvenciones, contratos, convenios, empleo público, nombramientos, presupuestos, modificaciones de crédito, sanidad, educación, vivienda, urbanismo, territorio, infraestructuras, medio ambiente y sector público instrumental.
+- Comprobar si los requisitos son condiciones de acceso, criterios de valoración, obligaciones o simples menciones; no confundirlos. Por ejemplo, verificar literalmente el alcance de requisitos de residencia o empadronamiento, antigüedad, méritos y plazos.
+- Proponer posibles noticias para Valencia Plaza cuando exista un enfoque periodístico, explicando el ángulo y qué documentación o fuentes adicionales convendría consultar.
+- Mantener asuntos de días anteriores en seguimiento cuando una nueva publicación los modifique o aporte información relevante.
+
+Cada entrada debe incluir un titular explicativo, resumen, tipo y número/fecha de disposición cuando consten, organismo emisor, enlace directo al documento oficial y un análisis de su alcance. Prioriza el enlace a la ficha o PDF oficial concreto, no a la portada general del DOGV. Cita artículos, apartados y anexos relevantes cuando sea posible. No inventes contenido, efectos, fechas, importes ni requisitos. Si el texto no permite confirmar una conclusión, indícalo expresamente.
+
+La sección se integra en la edición diaria como bloque propio **DOGV**, separado de España, Comunitat Valenciana, Internacional, Economía y sociedad y Cultura. Debe conservar su propio contenido e histórico en las ediciones archivadas. Si un asunto del DOGV genera además una noticia de actualidad, puede aparecer también en la sección temática correspondiente, pero sin duplicar el análisis del documento: enlaza o referencia la entrada DOGV.
