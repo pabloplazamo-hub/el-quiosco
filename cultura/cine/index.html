@@ -14,9 +14,9 @@ function card(s){
  const secondary=coverage.filter(c=>c.url&&c.url!==mainUrl&&!seen.has(c.url)&&seen.add(c.url));
  const photo=s.image?'<img loading="lazy" src="'+esc(s.image)+'" alt="'+esc(s.image_alt||s.title)+'">':'';
  const list=secondary.length
-  ? '<ul class="coverage-list">'+secondary.map(c=>'<li><a target="_blank" rel="noopener noreferrer" href="'+esc(c.url)+'">'+esc(c.title||c.source||'Ver noticia')+'</a></li>').join('')+'</ul>'
+  ? '<ul class="coverage-list">'+secondary.map(c=>'<li><a href="'+esc(c.url)+'">'+esc(c.title||c.source||'Ver noticia')+'</a></li>').join('')+'</ul>'
   : '';
- return '<article class="story">'+photo+'<h3><a class="main-story-link" target="_blank" rel="noopener noreferrer" href="'+esc(mainUrl)+'">'+esc(s.title)+'</a></h3><div class="main-story-source">'+esc(mainSource)+'</div>'+list+'</article>';
+ return '<article class="story">'+photo+'<h3><a class="main-story-link" href="'+esc(mainUrl)+'">'+esc(s.title)+'</a></h3><div class="main-story-source">'+esc(mainSource)+'</div>'+list+'</article>';
 }
 let stories=[];
 function subsectionOf(s){const v=String(s.subsection||'mas_cultura').toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[ -]/g,'_');if(v==='libros')return 'libros';if(v==='cine')return 'cine';return 'mas_cultura'}
