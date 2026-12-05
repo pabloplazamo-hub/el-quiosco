@@ -278,3 +278,14 @@ nav a,nav summary{font-size:inherit!important}
 .lead-main>h2{
   font-size:calc(1em - 3px)!important;
 }
+
+
+/* Corrección: reducir exactamente tres píxeles manteniendo la escala responsive */
+.lead-main>h2{
+  font-size:clamp(33px,calc(4.6vw - 3px),55px)!important;
+}
+@media(max-width:560px){
+  .lead-main>h2{
+    font-size:clamp(30px,calc(9vw - 3px),41px)!important;
+  }
+}
