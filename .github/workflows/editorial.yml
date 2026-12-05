@@ -1,11 +1,6 @@
 name: Build and publish El Quiosco
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/build_edition.py'
-      - '.github/workflows/editorial.yml'
 permissions:
   contents: write
   pages: write
