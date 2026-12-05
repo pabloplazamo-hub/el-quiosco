@@ -1,0 +1,42 @@
+name: Enriquecer fichas de novedades literarias
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 2"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_literary_releases.py"
+      - ".github/workflows/update-literary-releases.yml"
+permissions:
+  contents: write
+concurrency:
+  group: literary-metadata
+  cancel-in-progress: false
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+      - name: Configure Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install requests
+      - name: Enrich bibliographic records
+        env:
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+        run: python scripts/update_literary_releases.py
+      - name: Commit enriched catalogue
+        run: |
+          if git diff --quiet -- data/literary_releases.json; then
+            echo "No metadata changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/literary_releases.json
+          git commit -m "Enriquece metadatos bibliográficos de libros"
+          git push
