@@ -224,3 +224,14 @@ nav a,nav summary{font-size:inherit!important}
 
 /* Elimina la línea inferior de la cabecera */
 .mast{border-bottom:0!important}
+
+/* Fecha de edición centrada sobre la mancheta */
+.mast{display:flex!important;flex-direction:column!important;align-items:center!important;padding:12px 0 16px!important}
+.mast-edition{
+ display:flex!important;justify-content:center!important;align-items:center!important;gap:7px!important;
+ margin:0 0 12px!important;color:var(--muted)!important;
+ font-family:'Source Sans 3',Arial,sans-serif!important;font-size:11px!important;
+ font-weight:400!important;letter-spacing:.045em!important;text-align:center!important;
+}
+.mast-edition strong{font-weight:500!important}
+.mast h1{margin:0!important}
