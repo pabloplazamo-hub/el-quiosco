@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:34:39.773703+00:00",
+  "updated_at": "2026-12-05T03:10:58.064552+00:00",
   "episodes": [
     {
       "id": "la-cultureta-6b1372a11980e842594e6f5e",
@@ -8,7 +8,7 @@
       "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
       "published_at": "2026-12-05T00:28:47+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-05122026_202612056b1372a11980e842594e6f5e.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-d587b3e9-dc86-58dd-8932-2bbd5eec7f52",
@@ -17,7 +17,7 @@
       "description": "Programa completo de Hora 25 del viernes, 4 de diciembre de 2026.",
       "published_at": "2026-12-04T23:43:04+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-35dce2f5-e2d8-5611-a7de-bc8335c889df",
@@ -26,7 +26,7 @@
       "description": "Con Raquel Ejerique, Máriam Martínez-Bascuñán y Lourdes Pérez. La Fiscalía de Madrid va a investigar los audios de Koldo que emitió en exclusiva la Cadena SER en los que el exasesor del Ministerio de Transportes denunciaba que el abogado del PP, Alberto Durán, le ofreció un pacto. Además, El Tribunal Supremo ha rechazado la querella que presentó el jueves Vox contra el presidente del Gobierno y contra el ministro Félix Bolaños al considerar que solo tenía \"una transcripción parcial\" del informe policial que les involucró en el 'caso Leire'.",
       "published_at": "2026-12-04T23:20:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1345ed2a9e6000075bead2",
@@ -35,7 +35,7 @@
       "description": "¿Fue realmente de Duchamp el urinario más famoso de la historia del arte? En Mapas, Marta García Aller habla con la historiadora del arte Eugenia Tenenbaum, autora de 'El mito del genio', sobre cómo hemos construido la idea del creador excepcional que trabaja solo.",
       "published_at": "2026-12-04T22:59:56+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/mapas/mapas-1x13-mapa-genio-eugenia-tenenbaum_202612046b1345ed2a9e6000075bead2.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1344d22a9e6000075beacc",
@@ -44,7 +44,7 @@
       "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
       "published_at": "2026-12-04T22:55:13+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-04122026_202612046b1344d22a9e6000075beacc.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b134431c7591c000725c5d4",
@@ -53,7 +53,7 @@
       "description": "Javier Portillo, Pilar Cernuda y Marisa Cruz debaten sobre la actualidad política e informativa.",
       "published_at": "2026-12-04T22:52:32+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/tertulia/tertulia-brujula-nombres-gestora-psoe_202612046b134431c7591c000725c5d4.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1343872a9e6000075beac8",
@@ -62,7 +62,7 @@
       "description": "Cinco días después de que Pedro Sánchez perdiera las elecciones, y en vísperas de que los socialistas se reúnan para elegir a su sucesor, Pedro Narváez dedica su firma de los viernes a un \"Cuento de Navidad\" al estilo de Dickens. En él, tres fantasmas visitan la sede de Ferraz: el de las Navidades pasadas, que les recuerda cómo se volvieron sanchistas; el de las presentes, en el que, según Narváez, el partido empieza a enterrar a su líder, y el de las futuras, en el que espera que surja un nuevo candidato a la presidencia del Gobierno. Por el camino, reflexiona sobre la disonancia cognitiva de quienes, a su juicio, siguen defendiendo a Sánchez como si no hubiera perdido.",
       "published_at": "2026-12-04T22:49:43+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/firma-noche/firma-pedro-narvaez-cuento-navidad-psoe_202612046b1343872a9e6000075beac8.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1342930f8b620007dae723",
@@ -71,7 +71,7 @@
       "description": "Bea Triguero, Pablo Rodríguez Suanzes, Jesús Rivasés e Ignacio R. Burgos analizan la actualidad económica.",
       "published_at": "2026-12-04T22:45:39+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-economia/brujula-economia-christine-lagarde-tomas-riendas-foro-davos_202612046b1342930f8b620007dae723.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b134176e230dd0007034af2",
@@ -80,7 +80,7 @@
       "description": "Con la negociación entre Alberto Núñez Feijóo y Santiago Abascal de fondo, Juan Dillon se pregunta en Explicaciones Innecesarias si hemos perdido la paciencia para negociar. Pone a prueba a Marta García Aller con un test para saber qué clase de negociadores somos y repasa lo que dicen los estudios: los silencios de tres segundos ayudan a llegar a acuerdos, pedir demasiado al principio puede hacer que te quedes sin nada y hasta los agentes de inteligencia artificial negocian mejor cuando son cordiales. Además, propone un manual de supervivencia para salir, al menos, empatados.",
       "published_at": "2026-12-04T22:40:54+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/explicaciones-innecesarias/explicaciones-innecesarias-manual-supervivencia-elecciones_202612046b134176e230dd0007034af2.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-383ffcc1-1150-5a64-8869-97630bb5135d",
@@ -89,7 +89,7 @@
       "description": "La escritora y dramaturga Alana S. Portero visita Hora 25 en una entrevista tras publicar su último libro Cosamala, que es una historia de brujas que parte de un crimen real de la Guerra Civil y se nutre de elementos del horror y del folclore para levantar una mitología femenina propia de venganza, amor y muerte. Una historia real y escalofriante, \"pero tejida con el hilo de la pesadilla\", considera la autora.",
       "published_at": "2026-12-04T22:36:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b13402ee230dd0007034aef",
@@ -98,7 +98,7 @@
       "description": "La tensión entre Rusia y los países bálticos ha aumentado tras el cierre de la frontera de Estonia y la advertencia de Tallin de que podría bloquear el tráfico marítimo ruso en el Báltico si Moscú ataca a un socio de la UE o de la OTAN. ¿Qué busca el Kremlin con estas provocaciones? ¿Qué papel juegan las operaciones híbridas y la desinformación? ¿Cómo está afectando la guerra de Ucrania a la economía rusa? Marta García Aller lo analiza con Óscar Vara, doctor en Ciencias Económicas por la Universidad Autónoma de Madrid y experto en geoestrategia y en la economía rusa.",
       "published_at": "2026-12-04T22:35:26+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/entrevistas-brujula/oscar-vara-explica-estrategia-rusa-presionar-ciudadanos-europeos-buscan-cambiar-signo-votos_202612046b13402ee230dd0007034aef.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-dfc10b3f-880b-500f-b9da-a2effc1b7d23",
@@ -107,7 +107,7 @@
       "description": "Las noticias más importantes del día, en la voz de Sergio Soto.",
       "published_at": "2026-12-04T21:00:24+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-b920c0d8-c3b5-5889-b2b2-29922a484dcb",
@@ -116,7 +116,7 @@
       "description": "Este viernes arranca la Operación Salida por el puente de diciembre, en el que se esperan 7,5 millones de desplazamientos. Ya hay las primeras retenciones y los primeros accidentes. Además, la Fiscalía de Madrid va a investigar el supuesto pacto de Koldo García con el PP.",
       "published_at": "2026-12-04T20:57:37+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1328050f8b620007dae706",
@@ -125,7 +125,7 @@
       "description": "Sergio del Molino lleva a Marta García Aller a Allariz, uno de los pueblos más bonitos de Ourense, al que él llegó por caminos casi paranormales. En la sección Pueblos y Barrios habla de las sesiones de espiritismo del escritor Vicente Risco y de Manuel Blanco Romasanta, el célebre \"hombre lobo de Allariz\". Pero el pueblo tiene mucho más: un río Arnoia recuperado en los años 80, un entorno que es reserva de la biosfera, helados inspirados en Álvaro Cunqueiro y una repostería de tradición monástica con almendrados, roscas de cazo y torta real.",
       "published_at": "2026-12-04T20:52:21+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-pueblos-barrios/pueblos-barrios-allariz-pueblo-espiritus-hombre-lobo-helados-literarios_202612046b1328050f8b620007dae706.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1326670f8b620007dae703",
@@ -134,7 +134,7 @@
       "description": "Estonia ha cerrado el paso fronterizo de Narva, donde el Puente de la Amistad separa la Unión Europea de Rusia. Nuestro corresponsal en los países bálticos, Xavi Colás, que lo ha cruzado muchas veces, cuenta a Marta García Aller cómo es esta ciudad estonia en la que casi todo el mundo habla ruso, por qué se ha tomado ahora la decisión y a quién le cambia más la vida. El alcalde lo resume así: ya no se puede visitar a la familia al otro lado, ni en el hospital ni en el cementerio, y el turismo se resentirá. Y un vecino tiene una propuesta sorprendente: traer a Dua Lipa a Narva.",
       "published_at": "2026-12-04T20:45:27+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/corresponsales/corresponsales-narva-ciudad-estonia-que-quedado-puente-rusia_202612046b1326670f8b620007dae703.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-c5352de3-fc0b-5cd1-a05b-b911bec91d27",
@@ -143,7 +143,7 @@
       "description": "Pepa Blanes, jefa de Cultura de la SER, ha reflexionado sobre la crispación política y la identificación de los votantes con sus partidos a raíz de una conversación con José Luis Sastre sobre las columnas y los recuerdos que permanecen. Blanes ha recordado que los enfrentamientos políticos no son nuevos y ha cuestionado la fidelidad incondicional a las formaciones.",
       "published_at": "2026-12-04T20:35:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-c962257b-563b-5b46-aac4-22b0dbd6a080",
@@ -152,7 +152,7 @@
       "description": "El programa del viernes con Jesús Gallego: la previa de la jornada de Liga, los 1/16 de Copa del Rey, las palabras de Deco y de Hansi Flick, el deporte en directo, el Europeo de balonmano, el último Gran Premio de la temporada de Fórmula 1, los récords de Léon Marchand y... ¡El Sanedrón!",
       "published_at": "2026-12-04T20:10:25+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1314962a9e6000075bea72",
@@ -161,7 +161,7 @@
       "description": "La directora de La Brújula ha ironizado al afirmar que \"deja mucho que desear\" un tirano que abandona todas sus responsabilidades después de perder unas elecciones.",
       "published_at": "2026-12-04T19:29:26+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/portada-marta-garcia-aller/monologo-marta-garcia-aller-que-mejor-que-aniversario-constitucion-recordar-que-significa-realmente-dictador_202612046b1314962a9e6000075bea72.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b1306162a9e6000075bea57",
@@ -170,7 +170,7 @@
       "description": "La directora de La Brújula realiza un repaso de la actualidad de este viernes 4 de diciembre en el que la Fiscalía Anticorrupción ha pedido interrogar a Cerdán, Leire Díez y Dolset antes de valorar la imputación de Pedro Sánchez.",
       "published_at": "2026-12-04T18:27:34+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/portada-marta-garcia-aller/portada-marta-garcia-aller-preparacion-nuevo-gobierno-digestion-anterior_202612046b1306162a9e6000075bea57.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-ba91cdec-3304-543c-9b46-8cd37abde0f0",
@@ -179,7 +179,7 @@
       "description": "Programa completo de Hora 25 del jueves, 3 de diciembre de 2026.",
       "published_at": "2026-12-04T16:57:30+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-5748f860-c7f2-5208-83ec-0ab27a56339c",
@@ -188,7 +188,7 @@
       "description": "Con Eduardo Madina, Carmen Lumbierres y Gorka Landaburu. La UCO ha pedido, tras su último informe, investigar a Pedro Sánchez al considerarle conocedor de los planes que urdían, supuestamente, Santos Cerdán y Leire Díez para acabar con las investigaciones hacia el PSOE. La Fiscalía de momento pide interrogar a Cerdán, Díez y el empresario Dolset. Además, negociadores de PP y Vox se han visto discretamente en un hotel de Madrid para empezar a tratar las posibilidades de formar Gobierno.",
       "published_at": "2026-12-04T16:54:15+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b12a3c41cfa180007fe4aa0",
@@ -197,7 +197,7 @@
       "description": "La Cultureta: un recorrido por El Prado con Alejandro Vergara Sharp",
       "published_at": "2026-12-04T11:28:04+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-recorrido-prado-alejandro-vergara-sharp_202612046b12a3c41cfa180007fe4aa0.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-4e78609e-a06b-4df0-9436-b50200d68904",
@@ -206,7 +206,7 @@
       "description": "Dicen las viejas tradiciones que hay noches en las que la frontera entre el mundo de los vivos y el reino de los muertos se vuelve tan tenue que las ánimas pueden regresar para cumplir una promesa, reclamar justicia oanunciar una desgracia. Desde el Centro de Documentación de Las Hurdes, en Pinofranqueado (Cáceres), grabamos un programa especial en el marco de unas jornadas culturales dedicadas a la etnografía, el misterio y el patrimonio inmaterial de esta comarca. Con la investigadora Israel Espino, autora de Leyendas, misterios y seres mágicos de Las Hurdes, nos adentraremos en las distintas personificaciones de la muerte que pueblan el imaginario europeo, como al inquietante Ankou de Bre",
       "published_at": "2026-12-04T05:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-634-leyendas-de-difuntos-cuando-los-muertos-vuelven",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b10a33bbc7cb0e4532735cd",
@@ -215,7 +215,7 @@
       "description": "Gemma Martínez, José Manuel González y Javier Caraballo debaten sobre la actualidad política.",
       "published_at": "2026-12-03T22:34:12+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/tertulia/tertulia-brujula-uco-senala-sanchez_202612036b10a33bbc7cb0e4532735cd.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11eca42a9e6000075be735",
@@ -224,7 +224,7 @@
       "description": "María Llapart, Ramón G. Férriz y Daniel Gascón analizan la actualidad política del día.",
       "published_at": "2026-12-03T22:26:44+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/tertulia/tertulia-brujula-termina-pausa-judicial-convocatoria-electoral_202612036b11eca42a9e6000075be735.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11eba32a9e6000075be733",
@@ -233,7 +233,7 @@
       "description": "La firma de Nativel Preciado: La derecha valiente contra las inasumibles exigencias de Vox",
       "published_at": "2026-12-03T22:22:27+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/firma-noche/firma-nativel-preciado-derecha-valiente-inasumibles-exigencias-vox_202612036b11eba32a9e6000075be733.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11e993e230dd0007034779",
@@ -242,7 +242,7 @@
       "description": "Natalia Hernández, Carlos Segovia, John Müller e Ignacio R. Burgos analizan la actualidad económica.",
       "published_at": "2026-12-03T22:13:38+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-economia/brujula-economia-jensen-huang-comparece-senado-estados-unidos_202612036b11e993e230dd0007034779.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-691c67e7-dd84-511a-9c23-aae0c02ae578",
@@ -251,7 +251,7 @@
       "description": "Estamos en Bilbao para hablar de igualdad con la mirada puesta en el segundo CONGRESO EMAKUMEAK, que se celebra aquí, en esta ciudad y en este recinto, bajo el lema: “Miradas que transforman: el feminismo cambia las preguntas y reescribe el mundo”. Hablamos con Teresa Laespada, diputada foral de Empleo, Cohesión Social e Igualdad; Keila Vizárraga, presidenta del Consejo de Participación de Mujeres de Bizkaia; y Gurutze Beitia, humorista.",
       "published_at": "2026-12-03T21:54:58+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11debee230dd0007034769",
@@ -260,7 +260,7 @@
       "description": "Toda la actualidad deportiva con Edu Pidal.",
       "published_at": "2026-12-03T21:27:26+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-radioestadio/brujula-radioestadio-03122026_202612036b11debee230dd0007034769.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11dd711cfa180007fe492a",
@@ -269,7 +269,7 @@
       "description": "Vox incluyó en su programa electoral la \"remigración\", la expulsión de extranjeros que no trabajen o vivan de ayudas públicas, una idea que también defienden partidos de extrema derecha en Alemania, Austria o Italia. ¿Es aplicable un plan así? ¿Cuántas versiones del concepto existen y cómo ha pasado de los márgenes al debate político? Marta García Aller lo analiza con Franco Delle Donne, doctor en Comunicación por la Universidad Libre de Berlín e investigador experto en el avance de la ultraderecha en Europa.",
       "published_at": "2026-12-03T21:21:53+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/entrevistas-brujula/franco-delle-done-explica-origen-concepto-remigracion-idea-trabajar-que-sentido-comun-sea-que-extranjeros-pueden-estar-este-pais_202612036b11dd711cfa180007fe492a.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11d5a62a9e6000075be70f",
@@ -278,7 +278,7 @@
       "description": "Hay nuevo Gobierno, el ganador promete gobernar para todos y el perdedor acepta el resultado. Para Daniel Gascón, lo que más sorprende es precisamente esa normalidad, y le confirma una máxima atribuida a Niels Bohr: es muy difícil hacer predicciones, sobre todo del futuro. En La Brújula del Presente compara con Marta García Aller las enigmáticas profecías de Merlín con los pronósticos del CIS de José Félix Tezanos, reflexiona sobre la insistencia de los demóscopos en que lo suyo es ciencia y presume de la encuestadora más precisa que conoce: su abuela, que a sus 96 años clavó los votos con los que su primo llegó a alcalde.",
       "published_at": "2026-12-03T20:48:38+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-presente/brujula-presente-profecias-merlin-tezanos_202612036b11d5a62a9e6000075be70f.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-bae0bbeb-ad07-529a-ab11-b324f0fbf7bd",
@@ -287,7 +287,7 @@
       "description": "",
       "published_at": "2026-12-03T20:36:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-1a0a8ef3-b74f-5f28-a1ce-8d619e88d50a",
@@ -296,7 +296,7 @@
       "description": "El programa del jueves con Jesús Gallego: la lesión de Lamine Yamal, la eliminatoria copera, la reacción de Simeone, el enfado en el Atlético de Madrid, Donostia renuncia al Mundial, el Europeo de balonmano y el Clásico de Euroliga.",
       "published_at": "2026-12-03T20:16:31+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-b9020d58-2433-5109-ae2f-8c73c6b86e61",
@@ -305,7 +305,7 @@
       "description": "El resumen de las noticias del día, con Sergio Soto.",
       "published_at": "2026-12-03T20:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11c4dde230dd000703473b",
@@ -314,7 +314,7 @@
       "description": "México es uno de los países más peligrosos del mundo para ejercer el periodismo, y buena parte de su agenda informativa se marca cada mañana en \"La mañanera\", la rueda de prensa diaria que inició Andrés Manuel López Obrador y que mantiene Claudia Sheinbaum. Nuestro corresponsal, Marcos González, que ha asistido a ellas, cuenta a Marta García Aller cómo son, si funcionan como ejercicio de transparencia o como herramienta de propaganda, cómo es la relación del Gobierno con la prensa y a qué riesgos se enfrentan los periodistas mexicanos.",
       "published_at": "2026-12-03T19:37:01+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/corresponsales/corresponsales-hacer-periodismo-mexico-mananeras-violencia_202612036b11c4dde230dd000703473b.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-a85d925c-827e-5019-b92b-1a8996a2f7d7",
@@ -323,7 +323,7 @@
       "description": "La información del día en 30 minutos. Todas las claves de la actualidad y la última hora en España y el mundo con el equipo de la SER y el rigor de siempre. Con José Luis Sastre y Esther Bazán. Desde las declaraciones de Marlaska hasta la predicción del tiempo, pasando por la querella de Vox contra Pedro Sánchez, las novedades judiciales y otras noticias.",
       "published_at": "2026-12-03T19:25:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11c0bee230dd000703472c",
@@ -332,7 +332,7 @@
       "description": "La directora de La Brújula se ha detenido en las 150 páginas con las que la unidad de la Guardia Civil pide investigar al presidente del Gobierno y sobre las que ha sembrado dudas el propio ministro de Interior, Grande-Marlaska.",
       "published_at": "2026-12-03T19:19:25+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/monologo-marta-garcia-aller/monologo-marta-garcia-aller-22-indicios-uco-apuntan-que-sanchez-conocia-trama-participo-decisiones_202612036b11c0bee230dd000703472c.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11b0d91cfa180007fe48d3",
@@ -341,7 +341,7 @@
       "description": "La directora de La Brújula realiza un repaso de la actualidad de este jueves 3 de diciembre en el que la Fiscalía Anticorrupción ha pedido interrogar a Cerdán, Leire Díez y Dolset antes de valorar la imputación de Pedro Sánchez.",
       "published_at": "2026-12-03T18:11:36+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/portada-marta-garcia-aller/portada-marta-garcia-aller-que-diran-cerdan-leire-diez-dolset-fiscalia_202612036b11b0d91cfa180007fe48d3.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b11efe9fe51b927251098db",
@@ -350,7 +350,7 @@
       "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
       "published_at": "2026-12-03T18:00:00+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-03122026_202612036b11efe9fe51b927251098db.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-30c97454-ecb2-11f1-bd0f-d70dffee6d12",
@@ -359,7 +359,7 @@
       "description": "Si en la Guerra Fría el miedo era nuclear, hoy el estrecho de Ormuz, las tierras raras chinas o los microchips de Taiwán son armas igual de temibles. Alba Leiva, Eduardo Saldaña y Fernando Arancón aplican el clásico dilema de seguridad a la economía actual. Hablan de la competición imperial por los estrechos en el siglo XIX y de cómo hoy aranceles, materias primas y tecnología se han convertido en armas. Analizan también si esta carrera por la seguridad económica puede acabar en catástrofe y qué escenarios hay para salir de ella. Mapas y artículos: The Chokepoint Trap. How the search for economic security will end in geopolitical calamity (Foreign Affairs): https://www.foreignaffairs.com/uni",
       "published_at": "2026-12-03T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-31ab4685-82ce-5420-9066-951efa06b730",
@@ -368,7 +368,7 @@
       "description": "¿Por qué nos fascina el true crime? ¿Se trata de una curiosidad inherente al ser humano o es morbo puro y duro? En el nuevo episodio de Una hora más entre libros, Antonio Martínez Asensio analiza con Ana Caneiro, creadora del podcast La crónica oscura en Podium Podcast, algunas de las obras literarias más importantes con temática de crímenes. Libros comentados en este episodio: A sangra fría, de Truman Capote El adversario, de Manuel Carrère True Crime, una mirada al dolor de las demás, de Berta Comas Casas Crimen y castigo, de Fiódor Dostoyevski El retrato de Dorian Gray, de Oscar Wilde El perfume, de Patrick Süskind",
       "published_at": "2026-12-03T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b10b01a5895910007849691",
@@ -377,7 +377,7 @@
       "description": "La responsable de Tribunales de El Confidencial, Beatriz Parera, analiza en La Brújula el informe de la unidad de la Guardia Civil que pide investigar al presidente del Gobierno en el caso de las cloacas del PSOE.",
       "published_at": "2026-12-02T23:56:09+00:00",
       "episode_url": "https://www.ondacero.es/programas/la-brujula/audios-podcast/entrevistas/claves-investigacion-uco-que-conducen-necesidad-investigar-sanchez-cerdan-ocupa-hacer-vinculo-trama_202612036b10fc127de908406e4fcac5.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-57d32faa-1ff5-5e0b-b1f0-b0553c3ad9e1",
@@ -386,7 +386,7 @@
       "description": "Programa completo de Hora 25 del miércoles, 2 de diciembre de 2026.",
       "published_at": "2026-12-02T23:10:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-b0b0c99e-77e0-52b4-987c-a7c8d2a6703a",
@@ -395,7 +395,7 @@
       "description": "El mejor análisis de la actualidad para conocer y comprender lo que sucede en España y el mundo. Con los protagonistas del día y las voces de referencia. Día en el que el Partido Socialista se prepara para llegar al Comité Federal Extraordinario del sábado. Todo esto el mismo día en el que Pedro Sánchez, presidente del Gobierno en funciones, ha negado su implicación en el Caso Leire.",
       "published_at": "2026-12-02T23:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b10a20646ccb0e4a7e37b91",
@@ -404,7 +404,7 @@
       "description": "Pablo Hernández de Cos, que en febrero asumirá la presidencia del Banco Central Europeo, lleva años con una afición muy particular: ver en persona todos los cuadros de Johannes Vermeer, el gran maestro de la luz del barroco holandés. Como el pintor solo dejó unas 35 obras, repartidas entre Europa, Estados Unidos y Japón, el reto era alcanzable, y según nuestro colaborador ya le quedan menos de diez. En su sección cuenta a Marta García Aller cómo esa pasión dice mucho del nuevo banquero central: la luz de Vermeer es suave y lateral, la de los matices y el equilibrio. Y advierte de que el primer dolor de cabeza de Hernández de Cos estará en París, donde además están dos de los",
       "published_at": "2026-12-02T22:56:06+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/firma-noche/firma-olga-viza-hernandez-cos-obsesion-vermeer_202612026b10a20646ccb0e4a7e37b91.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b10a01446ccb0e4a2e37b91",
@@ -413,7 +413,7 @@
       "description": "Con más libertad y autonomía que nunca, ¿por qué a hombres y mujeres les sigue costando entenderse? María Entrecanales, impulsora junto a Tane Philanthropy del foro \"PSYCHE²: El lenguaje del encuentro\", habla con Marta García Aller sobre los nuevos modelos de relación, la redefinición de la masculinidad y el papel de las redes en los estereotipos de género.",
       "published_at": "2026-12-02T22:47:47+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/entrevistas-brujula/maria-entrecanales-mujeres-somos-cada-vez-mas-autonomas-hombres-enfrentan-desafio-redefinir-roles-tradicionales_202612026b10a01446ccb0e4a2e37b91.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b109da22117050007816c1b",
@@ -422,7 +422,7 @@
       "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
       "published_at": "2026-12-02T22:37:22+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-02122026_202612026b109da22117050007816c1b.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b108e2bbc7cb0e4272735cd",
@@ -431,7 +431,7 @@
       "description": "Laura Blanco, Ingrid Gutiérrez, Andrés Rodríguez e Ignacio R. Burgos analizan la actualidad política del día.",
       "published_at": "2026-12-02T21:31:23+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-economia/brujula-economia-legado-warren-buffett-oraculo-omaha_202612026b108e2bbc7cb0e4272735cd.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b10899946ccb0e47fe37b91",
@@ -440,7 +440,7 @@
       "description": "Noviembre ha dejado una fuerte caída en Bolsa de las empresas vinculadas a la inteligencia artificial, con Nvidia a la cabeza, y Anthropic ha retrasado al menos seis semanas el entrenamiento de su próximo modelo para reforzar su seguridad. ¿Empieza el mercado a dudar de la rentabilidad de la IA? ¿Avanzan sus capacidades más deprisa que nuestra capacidad para controlarlas? Marta García Aller lo debate con Cristina Aranda, consultora de innovación e IA y autora de \"Vidas futuras\"; Julio Gonzalo, catedrático de Lenguajes y Sistemas Informáticos de la UNED, y Eduvigis Ortiz, presidenta de Women4Cyber Spain. Hablan también de los límites del razonamiento de estos sistemas, de su impacto ",
       "published_at": "2026-12-02T21:11:52+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/entrevistas-brujula/comite-expertos-actualidad-inteligencia-artificial_202612026b10899946ccb0e47fe37b91.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-60823b65-3ff8-52af-a798-e9c1a10f4122",
@@ -449,7 +449,7 @@
       "description": "El futuro del PSOE, a debate con Borja San Juan, Andrea Fernández y Enma López",
       "published_at": "2026-12-02T21:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b107dd02117050007816bd6",
@@ -458,7 +458,7 @@
       "description": "Antes el tuning consistía en cambiar las llantas del coche. Ahora consiste en quitar los anuncios de la smart TV o en resucitar un marco de fotos digital cuya empresa ha cerrado. Lucía Gómez Aguilera explica a Marta García Aller qué es la ingeniería inversa, la técnica que permite averiguar cómo funciona un programa sin tener su código, y por qué la inteligencia artificial la ha puesto al alcance de cualquiera. En redes hay miles de personas desmontando videojuegos, programas y electrodomésticos inteligentes. Eso tiene riesgos, como descargar software con malware o vulnerar la propiedad intelectual, pero también abre un debate sobre el control que tenemos sobre los aparatos que c",
       "published_at": "2026-12-02T20:21:36+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/nuevo-tuning-tecnologico-asi-usa-desmontar-programas-aparatos_202612026b107dd02117050007816bd6.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "la-brujula-6b107b9a46ccb0e469e37b91",
@@ -467,7 +467,7 @@
       "description": "En Marruecos se calcula que hay unos tres millones de perros callejeros, y su presencia se ha convertido en motivo de polémica a medida que se acerca el Mundial de 2030, que el país organiza junto a España y Portugal. Nuestro corresponsal en Rabat, Antonio Navarro, cuenta a Marta García Aller qué cambia con la Ley 19.25, la primera norma nacional sobre animales callejeros, que castiga el maltrato pero también multa a quien alimente o cure a perros en la calle sin autorización. Las organizaciones animalistas denuncian matanzas para \"limpiar\" la imagen de las ciudades sede, mientras que el Gobierno marroquí niega que exista un plan de exterminio y defiende la ley como una medida de sal",
       "published_at": "2026-12-02T20:12:10+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-brujula/corresponsales/corresponsales-marruecos-cuestion-perruna_202612026b107b9a46ccb0e469e37b91.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-91ee6e8f-eabf-551f-8c9b-d95b645bc0c7",
@@ -476,7 +476,7 @@
       "description": "",
       "published_at": "2026-12-02T20:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-11eac416-a01c-52de-b3ef-e39837b0f5f7",
@@ -485,7 +485,7 @@
       "description": "Viajamos al mar Báltico para conocer cómo fueron las cruzadas en este enclave. Nuestro guía es el profesor Aleksander Pluskowski, autor de 'La cruz negra', quien econstruye a partir de crónicas, y hallazgos arqueológicos, las guerras que transformaron el norte de Europa.",
       "published_at": "2026-12-02T07:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-15ccf504-bb1e-57bb-8f06-0ea12f587bf2",
@@ -494,7 +494,7 @@
       "description": "José Luis Díaz Prieto, nuestro palabrista, nos habla del origen e historia de la palabra «urraca».",
       "published_at": "2026-12-02T06:55:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-6b480a6f-96d5-5b09-a7bc-91b0f8a5eae6",
@@ -503,7 +503,7 @@
       "description": "José Calvo Poyato vuelve a vistarnos, en esta ocasión para hablarnos de su úlima novela, 'El imperio en la tormenta', en el que relata la historia de dos armadas españolas y los hombres que lucharon en ellas.",
       "published_at": "2026-12-02T06:50:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-ba7a9d73-714c-54d5-b150-660e423628c2",
@@ -512,7 +512,7 @@
       "description": "Programa completo de Hora 25 del martes, 1 de diciembre de 2026.",
       "published_at": "2026-12-01T23:07:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-b4b35fd5-ed35-544a-88f1-4902a4ed70cd",
@@ -521,7 +521,7 @@
       "description": "El mejor análisis de la actualidad para conocer y comprender lo que sucede en España y el mundo. Con los protagonistas del día y las voces de referencia. Día en el que Sira Rego deja la secretaría general de Izquierda Unida y día en el que María Jesús Montero descarta dimitir y Pilar Alegría pide serenidad durante el relevo a Pedro Sánchez.",
       "published_at": "2026-12-01T23:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-d2d2f480-80b5-5898-bcf7-66c96ac36780",
@@ -530,7 +530,7 @@
       "description": "Una profesora de un colegio de San Lorenzo de El Escorial ha sido la primera en recibir una denuncia dentro del marco de la instrucción de \"neutralidad ideológica\" impulsada por la Consejería de Educación de la Comunidad de Madrid. Una familia, a través del canal habilitado, presentó una queja contra la docente después de que explicara en su aula el derecho a la huelga y el funcionamiento de los servicios mínimos.",
       "published_at": "2026-12-01T22:45:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-ce52c556-798e-5bf6-836b-36eee6cb95a5",
@@ -539,7 +539,7 @@
       "description": "Kiko Llaneras, periodista especializado en datos de El País, desgrana en Hora 25 qué ha votado España en función de su edad y sus ingresos, y destaca \"la derechización\" que existe entre los hombres jóvenes, explicando que los varones de entre 18 y 29 años han votado, fundamentalmente, a Vox.",
       "published_at": "2026-12-01T22:42:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-aec99521-b67e-582c-aa5a-1dbf046edea3",
@@ -548,7 +548,7 @@
       "description": "Ahora que se oye hablar de debacle y que la izquierda expresa un desencanto lógico, ahora que algunos expertos usan la expresión votos prestados, conviene situar todos los números. Hay reflexiones que conviene tener en cuenta ahora que predican y presumen de moderación quienes fomentaron lo de Pedro Sánchez, hijo de puta, y los juegos con la fruta; ahora que volvemos a tener el sistema electoral más eficaz y limpio.",
       "published_at": "2026-12-01T21:20:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-80ef89cd-6589-50b3-b642-791467b26274",
@@ -557,7 +557,7 @@
       "description": "Gemma Pinyol, investigadora de la Universitat Pompeu Fabra de Barcelona dedicada a las políticas migratorias, ha explicado cómo las palabras como remigración o términos como prioridad nacional utilizados por Vox se van normalizando con el uso y es \"un lenguaje que deshumaniza a las personas\". Pinyol, que ha sido entrevistada por José Luis Sastre en Hora 25 , ha desgranado también las diferencias entre el partido ultra y sus homólogos internacionales.",
       "published_at": "2026-12-01T21:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-8651b31b-a9ac-56f4-9480-0ab9627bed10",
@@ -566,7 +566,7 @@
       "description": "Llegan las fechas navideñas y las calles de la mayoría de ciudades, especialmente las más grandes, comienzan a atestarse de transeúntes. Una situación que llega puntualmente cada diciembre (incluso en los últimos días de noviembre) y que lleva a Mariang Maturana a preguntarse: \"¿Dónde se mete esa gente el resto del año?\".",
       "published_at": "2026-12-01T20:50:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-9828d998-02ff-51c4-a556-8333c3cb1038",
@@ -575,7 +575,7 @@
       "description": "La artista y activista Samantha Hudson ha sido excluida este martes de una mesa redonda organizada por el Ayuntamiento de Palma. Hudson ha denunciado en Hora 25 que la cancelación de su ponencia se le ha comunicado apenas una hora antes de que comenzaran las jornadas, centradas en las masculinidades igualitarias.",
       "published_at": "2026-12-01T20:25:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-4562e062-15a6-5b5a-9f41-0ab34e0871e6",
@@ -584,7 +584,7 @@
       "description": "\"Yo siempre digo que quien niega la violencia le invitaría a que estuviera una semana junto a mí en el juzgado de violencia sobre la mujer\". La jueza Cira García ha lanzado esta invitación durante su entrevista en Hora 25 , en la que ha advertido de las consecuencias que tienen los discursos que cuestionan la existencia de la violencia de género.",
       "published_at": "2026-12-01T20:15:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-d0fe7503-175e-50b1-aeab-ade206a79d70",
@@ -593,7 +593,7 @@
       "description": "Las noticias más destacadas del día, en la voz de Sergio Soto.",
       "published_at": "2026-12-01T20:05:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-f1c9a8f3-346f-5bd2-9513-da077b71126c",
@@ -602,7 +602,7 @@
       "description": "El deporte del martes con Jesús Gallego: la acción de Bellingham, la reacción del Comité Técnico de Árbitros, la segunda ronda de Copa del Rey, el deporte en directo, la previa del Real Madrid-Real Sociedad y del Barça-Atlético, los test de Marc Márquez en Cheste...",
       "published_at": "2026-12-01T20:04:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "hora-25-24be2125-1199-5fb0-a205-a090da54c7d5",
@@ -611,7 +611,7 @@
       "description": "La información del día en 30 minutos. Todas las claves de la actualidad y la última hora en España y el mundo con el equipo de la SER y el rigor de siempre. Con José Luis Sastre y Esther Bazán. Desde las declaraciones de Feijóo hasta la predicción del tiempo, pasando por el debate sobre quién será el sucesor o la sucesora de Sánchez, la renuncia de Sira Rego y otras noticias.",
       "published_at": "2026-12-01T19:25:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-f2cd1c74-0073-5286-94e3-b9f5e1ee5abd",
@@ -620,7 +620,7 @@
       "description": "Las ansias imperialistas del escritor le persiguieron para siempre",
       "published_at": "2026-12-01T11:01:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-393d0ea4-6f1b-51a9-be34-102f2bb01ed4",
@@ -629,7 +629,7 @@
       "description": "Desde Holden Caulfield hasta los protagonistas de Gente normal o Las leyes de la frontera. En este episodio de Una hora más entre libros, Antonio Martínez Asensio y Pilar Blasco utilizan la literatura para explorar una de las etapas más complejas y fascinantes de la vida: la adolescencia. Una conversación sobre crecimiento, identidad, amistad, frustración, deseo, política y las dificultades de hacerse adulto en el siglo XXI. Libros comentados: El guardián entre el centeno Capitanes intrépidos Insolación Gente normal Lady Bird Las leyes de la frontera",
       "published_at": "2026-12-01T09:25:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c59d4548-d9ce-11f1-adef-a38d0b48cddc",
@@ -638,7 +638,7 @@
       "description": "Cofundó PayPal, fue el primer gran inversor de Facebook, creó Palantir y es el mentor de J. D. Vance: Peter Thiel lleva veinte años construyendo un mundo sin democracia. Por primera vez, \"En la mente de\" deja a los políticos y se mete en la cabeza de un empresario. Nos acompaña Lennox, un joven fan de Tolkien que gobierna su propio servidor de Minecraft. Con él seguimos el camino de Thiel: su sueño de escapar de la política al ciberespacio, al espacio exterior o al mar, sus vínculos con la Ilustración oscura de Curtis Yarvin y Nick Land y su salto al trumpismo. Alba Leiva, Franco Delle Donne y Fernando Arancón analizan qué busca uno de los hombres más poderosos del planeta y cuánto puede res",
       "published_at": "2026-11-30T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-7cde599b-3118-558c-9389-02b645f277de",
@@ -647,7 +647,7 @@
       "description": "Marcel Proust (París, 1871-1922), tras publicar Los placeres y los días en 1896 y la novela inacabada Jean Santeuil, pasó el resto de su vida recluido y escribió su obra maestra, En busca del tiempo perdido, compuesta por siete volúmenes: 'Por el camino de Swann', 'A la sombra de las muchachas en flor', 'La parte de Guermantes', 'Sodoma y Gomorra', 'La prisionera', 'Albertine desaparecida' y 'El tiempo recobrado'. En este episodio les vamos a contar 'Combray', el primer capítulo de 'Por el camino de Swann', novela publicada el 14 de noviembre de 1913.",
       "published_at": "2026-11-29T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-c2618c5c-b6f6-557b-a465-5ce26ca35f69",
@@ -656,7 +656,7 @@
       "description": "Felipe II es una de esas grandes figuras de nuestra historia cuyo lado humano suele quedar en segundo plano. Hoy, en el cronovisor de Jesús Callejo, nos acercamos a su personalidad y a su vida privada a propósito del nuevo libro del hispanista Henry Kamen, Felipe II. Vida íntima de un rey de España (Espasa, 2026).",
       "published_at": "2026-11-29T01:30:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-25bc89e2-f14e-5082-b296-049ab64464d9",
@@ -665,7 +665,7 @@
       "description": "Es el gran olvidado de la historia de España. No es la primera vez que lo denunciamos. Ni una peli, ni una serie, ni una gran novela… Siempre como personaje secundario. Estudiamos hoy en el cronovisor de Jesús Callejo el perfil psicológico de Felipe II como ser humano a propósito del nuevo libro que ha publicado el hispanista Henry Kamen: Felipe II. Vida íntima de un rey de España (Espasa, 2026). José Calvo Poyato, sin dejar el tema de Felipe II, nos habla de su última novela, El imperio en la tormenta (Harper Collins 2026). José Luis Díaz Prieto, nuestro palabrista, nos habla del origen de la palabra «urraca». Para acabar el programa viajamos al mar Báltico para conocer cómo fueron las cruz",
       "published_at": "2026-11-29T01:20:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b0a80310bd9b0e43dbf862b",
@@ -674,7 +674,7 @@
       "description": "En vísperas de la 'fiesta de la democracia' los culturetas se ponen reflexivos. Con Rubén Amón, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-11-28T07:18:09+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-jornada-reflexion_202611286b0a80310bd9b0e43dbf862b.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b0b0f58f058440007c2d3b3",
@@ -683,7 +683,7 @@
       "description": "Especial Elecciones",
       "published_at": "2026-11-28T05:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/especial-elecciones_202611286b0b0fe3ff6fec29219d656d.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-836dfaa4-536b-5af7-8a22-68cf08489e92",
@@ -692,7 +692,7 @@
       "description": "¿Puede una inteligencia artificial llegar a ser consciente? ¿Estamos preparados para la próxima pandemia? ¿Hasta dónde deberíamos llegar con la manipulación genética? Junto a Ignacio Crespo, Antonio Martínez Asensio recorre algunas de las novelas que mejor han explorado los límites de la ciencia y las grandes preguntas que siguen abiertas. Desde Frankenstein y La isla del doctor Moreau hasta La peste o Soy leyenda, una conversación sobre conciencia, ética, longevidad, pandemias y los desafíos científicos del futuro. <span class=\"EOP Selected SCXW226160445 BCX0\" data-ccp-props=\"{}\" style=\"-webkit-user-drag: none; -webkit-tap-highlight-color: transparent; user-s",
       "published_at": "2026-11-27T13:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b095fc90bd9b0e435bc862b",
@@ -701,7 +701,7 @@
       "description": "Aprovechamos un final de campaña electoral lleno de símiles pugilísticos para celebrar el medio siglo de ‘Rocky’ (1976), película de boxeo por antonomasia (con permiso de ‘Toro salvaje’). Hablamos de cine sobre la lona con Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Además, recurrimos a un largometraje del cine español para una nueva edición de nuestro concurso de adivinar películas.",
       "published_at": "2026-11-27T10:47:37+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x13-mas-pesao-que-cunao-rocky-50-anos-despues_202611276b095fc90bd9b0e435bc862b.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-68558503-4df1-43d9-9c53-b50200d68507",
@@ -710,7 +710,7 @@
       "description": "De las murallas de Troya a los oscuros tribunales de la Inquisición valenciana, emprendemos un fascinante viaje por los mitos, las supersticiones y los miedos que han acompañado a la humanidad a lo largo de los siglos. Dos épocas aparentemente alejadas, pero unidas por el poder de las creencias y del miedoy esa eterna necesidad humana de buscar explicaciones a lo desconocido. Con Carlos Jesús Pérez Simancas, autor de Troya y la ira de Aquiles, galardonado con el XIV Premio Internacional de Divulgación Histórica Juan Antonio Cebrián-Villa de Crevillent, viajaremos más de tres mil años atrás para conocer a Aquiles, Héctor, Helena y Ulises, y descubrir qué hay de realidad histórica detrás de la",
       "published_at": "2026-11-27T05:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-633-entre-h-roes-dioses-brujas-y-hechiceras",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-184456934",
@@ -719,7 +719,7 @@
       "description": "Se veía venir, se balanceaba hacia nosotros, nos avisaba el sentido arácnido de que, después del Sam Raimi primero, iba a venir el segundo. Lo que no sabíamos es que iba a ser tan rápido.",
       "published_at": "2026-11-26T22:07:39+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-133-sam-raimi-mister-colmenar-audios-mp3_rf_184456934_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c4f7aae8-d9ce-11f1-adef-fb0a10b7c76a",
@@ -728,7 +728,7 @@
       "description": "Con más de 3.000 millones de dólares vendidos en su primer día, GTA VI confirma que el videojuego es hoy uno de los grandes fenómenos culturales de nuestro tiempo. Desde el Miami de Vice City hasta la Florida trumpista de su última entrega, la saga de Rockstar ha retratado Estados Unidos a través del crimen organizado. El sueño americano truncado, el capitalismo salvaje, la cultura de las armas, la raza, la migración y la corrupción de las instituciones aparecen en cada juego. Repasamos sus títulos más icónicos y sus polémicas, y vemos qué nos cuenta GTA VI del país actual. Hoy en \"No es el fin del mundo\" hablamos de cómo GTA nos ha contado Estados Unidos. Libros recomendados: El siglo de lo",
       "published_at": "2026-11-26T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-4424c420-300a-5aa2-b4fc-974cb47ccd73",
@@ -737,7 +737,7 @@
       "description": "Con Ana G. Herráez viajamos al 1 de octubre de 1931, cuando tuvo lugar el intenso debate entre Victoria Kent y Clara Campoamor sobre el sufragio femenino",
       "published_at": "2026-11-24T09:27:11+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-796d5132-c7ee-5506-99d5-1f669e700774",
@@ -746,7 +746,7 @@
       "description": "Nuestro colaborador Pablo Arias nos trae hoy en su sección la historia de uno de los transportes más usados en el mundo: el metro",
       "published_at": "2026-11-24T09:25:51+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-3b0bdc1c-217d-5ae6-8f34-19ff6963cb2d",
@@ -755,7 +755,7 @@
       "description": "Nos trasladamos al Mediterráneo oriental para conocer uno de los mayores misterios del mundo antiguo con Carlos Jesús Pérez Simancas",
       "published_at": "2026-11-24T09:23:55+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c57213fa-d9ce-11f1-adef-939161279466",
@@ -764,7 +764,7 @@
       "description": "Nunca habíamos tenido tanto conocimiento al alcance de la mano, pero quién formula las preguntas, quién decide las respuestas y quién se beneficia sigue siendo una cuestión de poder. La inteligencia artificial se ha convertido en la nueva imprenta y está cambiando cómo accedemos al saber, cómo lo producimos y quién lo legitima. Universidades que pierden influencia, un Internet tan inmenso como frágil, avances como AlphaFold y sentencias inventadas por ChatGPT componen un panorama lleno de contrastes. Detrás de todo esto, Estados Unidos y China compiten por los chips, los datos, la energía y los estándares. ¿Podemos ser la sociedad con más acceso al conocimiento de la historia y, a la vez, la",
       "published_at": "2026-11-23T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-f0fbdde3-f435-5fea-88a0-ec87aff3c2aa",
@@ -773,7 +773,7 @@
       "description": "Adelbert von Chamisso (Champagne, 1781-Berlín, 1838) fue un zoólogo, botánico, escritor y poeta alemán. 'La asombrosa historia de Peter Schlemihl' fue escrita durante el verano y el otoño de 1813 y publicada en 1814.",
       "published_at": "2026-11-22T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-98c2db2c-ea13-5580-9b13-dcf3e006f44a",
@@ -782,7 +782,7 @@
       "description": "Rudyard Kipling, autor de El libro de la selva y Premio Nobel de Literatura en 1907, es una de las figuras más fascinantes y controvertidas de las letras británicas. Su vinculación con la masonería y su defensa del colonialismo revelan las contradicciones de una época marcada por el poder del Imperio británico. Esta semana viajamos con Jesús Callejo en el cronovisor para descubrir al hombre que se esconde detrás del escritor",
       "published_at": "2026-11-21T23:10:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-22f1e3d1-0b3b-58b0-8a5b-abe31c808e57",
@@ -791,7 +791,7 @@
       "description": "Kipling es uno de los autores más reconocidos de la literatura británica. Recibió el Premio Nobel de Literatura y es célebre por obras como El libro de la selva. Sin embargo, su vinculación con la masonería y su defensa del colonialismo nos acercan a una realidad histórica muy compleja. De él hablaremos con Jesús Callejo en el cronovisor de esta semana. Ana G. Herráez nos trae su nueva novela, Donde habita tu reflejo (Espasa, 2026), que nos hace viajar a octubre de 1931, cuando tuvo lugar el intenso debate entre Victoria Kent y Clara Campoamor sobre el voto femenino. Pablo, en su sección de Historia de la Ciencia 2.0, nos habla del metro. Y acabamos viajando al Mediterráneo oriental para con",
       "published_at": "2026-11-21T23:05:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b01cb0e0bd9b0e444aa862b",
@@ -800,7 +800,7 @@
       "description": "Niño Josele, fotografía de la buena, emergente literatura",
       "published_at": "2026-11-21T05:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/nino-josele-fotografia-buena-emergente-literatura_202611216b01cb5bff6fec2921979b99.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b00fda1d712f925d62cbc8b",
@@ -809,7 +809,7 @@
       "description": "Esta semana recuperamos Lo que el viento se llevó. La película, sí, pero sobre todo la novela de Margaret Mitchell, publicada hace 90 años. Además, hablamos de Wild Horse Nine, la nueva película de Martin McDonagh, con John Malkovich y Sam Rockwell, que nos ha encantado. Con Rubén Amón, Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-11-21T00:30:01+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-que-viento-llevo_202611216b00fda1d712f925d62cbc8b.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6b002cc5f058440007c2bb26",
@@ -818,7 +818,7 @@
       "description": "Nueva edición de La Cultureta con Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Hemos ido al cine a ver ‘Wild Horse Nine’, la nueva película de Martin McDonagh (‘Tres anuncios a las afueras’, ‘Escondidos en Brujas’). Chris y Lee (John Malkovich y Sam Rockwell) son dos agentes de la CIA especialistas en desestabilizar democracias, en plena Guerra Fría, y cuya amistad los lleva a un paraje tan peculiar como la Isla de Pascua. ¿Qué hacen allí y qué esconde cada uno? ¿Y cómo se relaciona todo eso con la Chile de Allende y Pinochet, además del magnicidio de Kennedy? Además, comentamos el nuevo GTA. Y atendemos, una semana más, nuestr",
       "published_at": "2026-11-20T11:19:33+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x12-amistad-tiempos-chile-allende-jfk_202611206b002cc5f058440007c2bb26.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-3bab1cfa-913a-4be5-b60c-b50200d680f4",
@@ -827,7 +827,7 @@
       "description": "Desde la Sala de Cultura del Ayuntamiento de Crevillent (Alicante), un programa muy especial dedicado a la vida, milagros y legado de san Francisco de Asís, aquel joven que cambió los privilegios de la riqueza por la libertad de la pobreza y encontró en la fraternidad, la paz y el amor a todas las criaturas una manera revolucionaria de entender la existencia. Nos acompañarán Lourdes Aznar Miralles, alcaldesa de Crevillent, y Joaquín Mas Belso, director general del Grupo Enercoop, con quienes conversaremos sobre la importancia de esta localidad en sus propuestas culturales. Nuestro invitado principal será Juan Antonio Bru Galipieno, historiador, profesor de Geografía e Historia y cronista ofi",
       "published_at": "2026-11-20T05:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-632-800-a-os-del-legado-franciscano",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c4cd27d2-d9ce-11f1-adef-0b23e646455c",
@@ -836,7 +836,7 @@
       "description": "El Ártico se derrite y, mientras su hielo desaparece, Estados Unidos, Rusia, China y Europa compiten por sus recursos y sus rutas, convirtiendo un espacio de paz en un frente militar. En directo desde el Oceanogràfic de Valencia, contamos por qué el Polo Norte guarda petróleo, gas, paladio y tierras raras, y cómo el deshielo está abriendo rutas comerciales capaces de cambiar el transporte marítimo mundial. Repasamos la Guerra Fría, las bases que vuelven a usarse, la carrera de los rompehielos y la salida de Rusia del Consejo del Ártico. También hablamos de lo que está en juego para el clima, la fauna y los pueblos originarios. Blas Moreno, Jara Monter y Fernando Arancón analizan la nueva car",
       "published_at": "2026-11-19T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-c38ea2d8-4cc8-58fd-b7e6-69acbcf440ea",
@@ -845,7 +845,7 @@
       "description": "Desde hace veinticinco años un grupo de arqueólogos capitaneados por José Manuel Galán excava en la tumba de Djehuty, un alto funcionario egipcio de la reina Hatshepsut. Hablamos una vez más con él para recordar los descubrimientos y avances de este proyecto, que ha plasmado en su libro 'Al otro lado del Nilo'",
       "published_at": "2026-11-17T11:49:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-26296bc7-28b5-58b7-9e9c-698e2fd7d88d",
@@ -854,7 +854,7 @@
       "description": "En nuestra sección dedicada a la historia del cine, Guillermo Balmori nos acerca hoy a la figura de Robert Redford, uno de los actores más carismáticos del Hollywood clásico",
       "published_at": "2026-11-17T11:47:39+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-bcf01a40-5cf8-5138-a9fb-d383b62035b8",
@@ -863,7 +863,7 @@
       "description": "La antropóloga Isabel Castro acaba de publicar 'Las Cervantas', con ella desmontamos la leyenda negra en torno a las mujeres de la familia Cervantes, quienes permanecieron en la sombra. Hasta hoy",
       "published_at": "2026-11-17T11:45:56+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-183913115",
@@ -872,7 +872,7 @@
       "description": "Los Todopoderosos están que se suben por las paredes. Porque si les gusta tratar a autores consagrados, les fascinan aquellos que no lo están y ellos creen que merecerían estarlo. Por eso, han previsto reunirse en el Espacio Fundación Telefónica para tratar de darle su sitio al ente Sam Raimi dedicándole uno, o varios programas, ya veremos. Se han comprado el Necronomicón, se han sumergido en su multiverso de la locura y han conseguido sangre inocente para llenar la mesa y la charla de crímenes y risas. ¡No te lo pierdas, consigue las entradas de manera rápida y mortal!",
       "published_at": "2026-11-16T22:19:34+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-132-sam-raimi-bellreguard-audios-mp3_rf_183913115_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c549c576-d9ce-11f1-adef-338c83c0ccc7",
@@ -881,7 +881,7 @@
       "description": "Una marquesina derrumbada en Novi Sad acabó tumbando a Vučić tras catorce años en el poder, pero Serbia sigue cargando con el peso de su historia. Del imperio medieval de Esteban Dušan al mito de Kosovo, de los siglos bajo dominio otomano a la Yugoslavia de Tito y las guerras de los noventa, Serbia ha vivido siempre entre grandes potencias que acabaron dándole la espalda. Junto al escritor y traductor Marc Casals, recorremos los mitos y agravios que siguen definiendo su identidad, su equilibrio entre Rusia, China y la UE y el desafío de la generación que acaba de ganar las elecciones. Libros: La piedra permanece: Historias de Bosnia-Herzegovina - Marc Casals (Libros del KO) La vida entremedi",
       "published_at": "2026-11-16T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-9b8bfb4e-81ce-56cd-a79d-31854c845320",
@@ -890,7 +890,7 @@
       "description": "Carmen Martín Gaite (Salamanca, 1925-Madrid, 2000). Es la autora de las novelas 'Ritmo lento', 'Retahílas', 'El cuarto de atrás', 'Nubosidad variable', 'Caperucita en Manhattan', 'Entre visillos', 'Lo raro es vivir' o 'Fragmentos de interior', y de ensayos como 'El proceso de Macanaz' o 'Usos amorosos del XVIII en España'. Fue la primera mujer en obtener, en 1978, el Premio Nacional de Literatura. Fue premiada también con el Príncipe de Asturias en 1988, o el Premio Nacional de las Letras en 1994. 'El cuarto de atrás' es la quinta novela de Carmen Martín Gaite, publicada en 1978.",
       "published_at": "2026-11-15T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-db4b72c0-070b-5787-bc60-ab5ad51277f3",
@@ -899,7 +899,7 @@
       "description": "Alfred Nobel es un personaje controvertido de la historia del siglo XIX. El protagonista del cronovisor de esta semana es conocido por los premios que llevan su nombre, pero pocos saben que inventó la dinamita y otros explosivos que empleaba en obras de ingeniería y que también se utilizaron para la guerra y la destrucción",
       "published_at": "2026-11-14T23:10:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-e59b2f4d-f110-5f72-bf67-bead365ed5c2",
@@ -908,7 +908,7 @@
       "description": "Lo conocemos por los grandes premios que entregan las academias sueca y noruega, pero sabemos poco de su vida como inventor. Nobel inventó la dinamita, aunque nunca la ideó para la guerra. En el cronovisor de Jesús Callejo viajamos a la Europa del siglo XIX para conocer la vida de este científico humanista. Seguimos el programa viajando a Egipto. Al otro lado del Nilo (Espasa, 2026) es el nuevo libro del Dr. José Manuel Galán, en el que nos cuenta los 25 años del Proyecto Djehuty en la orilla oeste de Luxor (Egipto). En nuestra sección Sala de Cine, Guillermo Balmori nos acerca a la figura de Robert Redford. Y acabamos el programa conociendo a las mujeres de la vida de Miguel de Cervantes. I",
       "published_at": "2026-11-14T23:05:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6af9f8515e04e5000754ad0b",
@@ -917,7 +917,7 @@
       "description": "Clarín VOS, Chéjov x2 y Victoria Mònet",
       "published_at": "2026-11-14T05:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/clarin-vos-chejov-victoria-monet_202611156af9f8a8d3bddc0868b2b3ba.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6af7c3212eae5c13c350fcae",
@@ -926,7 +926,7 @@
       "description": "Esta semana recordamos el extraordinario viaje de ida y vuelta de las obras del Museo del Prado durante la Guerra Civil, una odisea que reconstruye el historiador Arturo Colorado Castellary en Éxodo y exilio del arte. La odisea del Museo del Prado durante la Guerra Civil (Cátedra). Además, nos adentramos en la larga dinastía de músicos de la que surgió Johann Sebastian Bach, siguiendo los pasos de sus numerosos antepasados a través de El mundo de los Bach, de Volker Hagedorn (Acantilado). Con Rubén Amón, Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-11-14T00:30:01+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-exodo-prado-familia-bachs_202611146af7c3212eae5c13c350fcae.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6af7019356e17a0007a450d0",
@@ -935,7 +935,7 @@
       "description": "Nueva edición de La Cultureta, con Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Abordamos el gran asunto de actualidad de la semana, la renuncia del jefe de la empresa tecnológica Nvidia por haber mantenido un romance con una presunta espía china. Lo relacionamos con el casting en Reino Unido para buscar al nuevo actor que encarne a James Bond. Además, reseñamos la última película de Godzilla, glosamos la historia de la cinematográfica criatura japonesa y recomendamos nuestras películas de monstruos favoritas. Por último, concurrimos al concurso de adivinar películas, con muy polémico resultado esta semana.",
       "published_at": "2026-11-13T12:24:51+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x11-godzilla-james-bond-espia-china_202611136af7019356e17a0007a450d0.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-5ab96321-fc59-46c1-9dc7-b4ec0084f46a",
@@ -944,7 +944,7 @@
       "description": "Conoce el Grado en Historia de CEF.-Udima: https://landing.udima.es/grados/grado-en-historia?web_origen=Escobula_Podcast_Brand_Escobula_Nov&utm_source=Escobula&utm_medium=Podcast&utm_campaign=Brand_Escobula_Nov ¿Qué secretos guardan las tierras del sudeste asiático que quedaron sumergidas tras la última glaciación? Con el perito informático e investigador Miguel Ángel García-Sánchez, autor de Altares del diluvio, exploraremos Sondalandia y las hipótesis que sitúan en esta región una posible «civilización madre» hace más de 20.000 años. Nos acompañará también su esposa, Cristina Villanueva, que compartirá sus impresiones del viaje. Conoceremos su hipótesis de las «respuestas culturales conver",
       "published_at": "2026-11-13T05:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-631-sondalandia-la-indonesia-megal-tica",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-1ca8bfc8-e19e-5ea5-bd2d-443598859a1c",
@@ -953,7 +953,7 @@
       "description": "Eratóstenes fue un sabio de la Antigüedad, primero en calcular la circuferencia de la Tierra de forma bastante precisa y un tanto curiosa. Nos lo cuenta Guillermo Sánchez, investigador de Historia de la Ciencia en la Universidad de Salamanca",
       "published_at": "2026-11-12T10:53:08+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-2de686c1-252b-54f7-b42a-969dda4df1b0",
@@ -962,7 +962,7 @@
       "description": "Si ha habido un hito importante este año relacionado con el espacio (con permiso del eclipse) ha sido el lanzamiento de la cápsula Orion en su viaje hasta la órbita lunar dentro del proyecto Artemis. Lo recordamos con Candela Asenjo en nuestra sección de historia espacial",
       "published_at": "2026-11-12T10:51:37+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-3e0a6aa9-bb58-5ca3-8f12-e47aefcc9d45",
@@ -971,7 +971,7 @@
       "description": "Hacemos un recorrido por la historia romana de la península con Rubén Montoya, que a ella le dedica su última obra, 'Hispania'",
       "published_at": "2026-11-12T10:47:09+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c49ee96c-d9ce-11f1-adef-bbb07d297a07",
@@ -980,7 +980,7 @@
       "description": "España se ha convertido en la gran puerta de entrada de la droga en Europa: lidera las incautaciones de cocaína y hachís y cada vez es también un país productor. De Marbella a Galicia, pasando por Valencia, Barcelona e Ibiza, Blas Moreno, Jara Monter y Fernando Arancón recorren el mapa del narcotráfico en España. Hablan de quién lo mueve, de cómo llega la droga, desde las narcolanchas hasta los narcosubmarinos y los drones, y de por qué nuestro país lo tiene todo para ser el hub europeo del narco. También repasan sus raíces en el contrabando gallego, el peso de la corrupción y la normalización social de las drogas, y se preguntan qué haría falta para ganarle el pulso. Hoy en “No es el fin de",
       "published_at": "2026-11-12T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-c52402fa-d9ce-11f1-adef-f72e30a54469",
@@ -989,7 +989,7 @@
       "description": "Las midterms han dado una victoria arrolladora a los demócratas, pero han confirmado el auge de su ala más progresista: ¿ha llegado la hora de la izquierda en Estados Unidos? De Alexandria Ocasio-Cortez a Zohran Mamdani o Abdul al Sayed, una nueva generación de líderes progresistas desafía al establishment demócrata. David Gómez, Blas Moreno y Fernando Arancón desgranan las facciones del partido, sus paralelismos con la irrupción del Tea Party y cómo se ha gestado este giro a la izquierda desde Bernie Sanders. ¿Veremos una rebelión progresista de cara a 2028? ¿Y quién podría ser el Donald Trump de la izquierda? Hoy en “No es el fin del mundo” hablamos del futuro del Partido Demócrata. Este e",
       "published_at": "2026-11-09T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-d3c9c72e-875e-5d0b-9783-4edc3c78dee9",
@@ -998,7 +998,7 @@
       "description": "Rudyard Kipling (Bombay, 1865 - Londres, 1936) dejó más de doscientas cincuenta historias cortas, como 'El libro de la selva' y 'El segundo libro de la selva', ochocientas páginas de versos y cinco novelas, entre los que están títulos tan conocidos como 'Capitanes intrépidos' o 'El hombre que llegó a ser rey'. En 1907 obtuvo el Premio Nobel de Literatura. ' Kim' se publicó en formato de libro en 1901.",
       "published_at": "2026-11-08T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-64822104-1850-5783-aa74-8798ab1e26ec",
@@ -1007,7 +1007,7 @@
       "description": "Encarnación Aragoneses, más conocida como Elena Fortún, fue una de las escritoras de literatura infantil más populares de la primera mitad del siglo XX. La llegada de la dictadura, su exilio y algunos problemas vitales y familiares hicieron que su vida fuera una suerte de idas y venidas. Jesús Callejo, nuestro crononauta, nos lo explica",
       "published_at": "2026-11-07T23:10:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-03e73815-12a1-587b-9d1d-d35f9cc339cf",
@@ -1016,7 +1016,7 @@
       "description": "Su trabajo es reconocido por los grandes críticos literarios y, aún hoy, Elena Fortún es ciertamente muy desconocida. Jesús Callejo nos la trae al cronovisor para descubrir su lado menos popular, incluso misterioso. Eratóstenes midió la Tierra en la Antigüedad y lo hizo de una forma curiosa. Guillermo Sánchez, investigador de Historia de la Ciencia en la Universidad de Salamanca, nos cuenta su historia. Candela Asenjo, en su sección La luna es un queso gigante, nos habla del proyecto Artemis, y acabamos el programa con la última obra de Rubén Montoya, Hispania (Editorial Crítica, 2026), en la que nos presenta una semblanza de la historia romana de nuestra piel de toro",
       "published_at": "2026-11-07T23:05:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6aef816af2e86d00088d60f1",
@@ -1025,7 +1025,7 @@
       "description": "Pangram, navidad en noviembre, etc",
       "published_at": "2026-11-07T05:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/pangram-navidad-noviembre-etc_202611076aef81c5ea8d8979977d13d8.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6aee88a12eae5c13c3506abe",
@@ -1034,7 +1034,7 @@
       "description": "La Cultureta itinerante se desplaza hasta el Puerto de Santa María para hablar del pintor Enrique Ochoa y de Luis Escobar. Con Rubén Amón, Rosa Belmonte, Isabel Vázquez y José Peláez.",
       "published_at": "2026-11-07T00:30:01+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-pintor-gaditano-marques-vanguardia-puerto-santa-maria_202611076aee88a12eae5c13c3506abe.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6aedb6138f62b0e4eacb3e63",
@@ -1043,7 +1043,7 @@
       "description": "El primer Bach se llamaba Vito y vino de Eslovaquia hasta Alemania, con su carreta y sus hijos, buscando una nueva vida. De profesión panadero, su afición a la música permeó en su familia hasta el punto de iniciar una saga de intérpretes y compositores que culmina en su tataranieto Johan Sebastian. Esta semana hemos leído el libro ‘El mundo de los Bach’, que reseñan Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Además, abordamos la polémica demanda de los creadores de la serie ‘Urgencias’ contra la serie ‘The Pitt’ (por copia y relanzamiento sin permiso). Y no faltamos a nuestra cita semanal con el concurso de adivinar películas",
       "published_at": "2026-11-06T11:12:19+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x10-bach-son-muy-amables-panaderos_202611066aedb6138f62b0e4eacb3e63.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-106ca933-40a2-4127-a583-b4ea0127fb93",
@@ -1052,7 +1052,7 @@
       "description": "¿Por qué unos genitales pueden ser sagrados en una cultura y obscenos en otra? La ilustradora y artista plástica Amaya Barahona, autora de El mito genital: un paseo creativo por el simbolismo sexual en la espiritualidad, nos acompañará en un recorrido por la historia y la prehistoria, las creencias, los mitos y los rituales que han convertido nuestras partes íntimas en símbolos de fertilidad, protección, poder y miedo. Dedicaremos la primera parte a las vulvas o chichis, y la segunda, a los penes o pitos. Desde las vulvas talladas y las venus paleolíticas hasta los amuletos fálicos de la antigua Roma, exploraremos los significados atribuidos al cuerpo y su relación con lo sagrado. Hablaremos",
       "published_at": "2026-11-06T05:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-630-entre-chichis-y-pitos-genitales-sagrados",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-9b1bc726-271f-5d05-bf0d-ee209f71f05c",
@@ -1061,7 +1061,7 @@
       "description": "¿Por qué nos sentimos cada vez más solos en un mundo cada vez más conectado? En este episodio de Una hora más entre libros , Antonio Martínez Asensio conversa con Casilda Sánchez Varela sobre una de las grandes paradojas de nuestro tiempo: la expansión de la soledad. A través de novelas como El viejo y el mar , La sonrisa etrusca , La ciudad solitaria , La hoja roja o El disputado voto del señor Cayo , reflexionamos sobre el propósito, la escucha, la amistad, la pertenencia, la vejez y la necesidad humana de conexión. También hablamos de los adolescentes, la hiperconectividad, las redes sociales, el aislamiento y la importancia de sentirse visto y escuchado. Libros comentados: El viejo y el ",
       "published_at": "2026-11-05T19:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-bbcaa5ea-d47b-11f1-abff-07def9c6caef",
@@ -1070,7 +1070,7 @@
       "description": "\"Me quedan 40 años para jubilarme y no sé si tendré pensión\".Es la duda de muchos jóvenes en España ante un sistema que muchos dan por agotado. España tiene una de las poblaciones más envejecidas de Europa y, a la vez, uno de los sistemas de pensiones más generosos del mundo. Pero, ¿puede sostenerse? Desde los seguros de Bismarck y el modelo Beveridge hasta el Pacto de Toledo y las reformas que siguieron a la crisis de 2008, explicamos cómo funcionan nuestras pensiones. También analizan las brechas entre jubilados y las propuestas sobre la mesa: retrasar la jubilación, apostar por planes privados o recurrir a la migración. Este episodio se ha realizado en el marco de la beca GenEU Puedes apu",
       "published_at": "2026-11-05T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-b02de4b0-541d-537f-8e1b-6472762bc83a",
@@ -1079,7 +1079,7 @@
       "description": "José Luis Díaz Prieto, nuestro palabrista, nos guía por el sendero de la historia detrás de la palabra “ostracismo”",
       "published_at": "2026-11-04T08:54:22+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-aaff756a-e860-5b4e-b667-ac99e8f2eb54",
@@ -1088,7 +1088,7 @@
       "description": "Nos visita Robert Goodwin, autor del libro 'La Norteamérica española'. Con él hablamos del papel de España en la historia de Estados Unidos",
       "published_at": "2026-11-04T08:52:30+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-a1389869-b78e-5978-b04b-272e7d0b6bc2",
@@ -1097,7 +1097,7 @@
       "description": "Hablamos con la artista ucraniana Oleksa Bartka, quien nos habla de la pérdida del patrimonio ucraniano desde que comenzó la guerra en 2022",
       "published_at": "2026-11-04T08:51:12+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-e4a33b86-796f-57b3-b0d0-9eed52a6da0b",
@@ -1106,7 +1106,7 @@
       "description": "Ira Levin (Nueva York, 1929 - 2007) fue un aclamado novelista y autor dramático, autor de las novelas 'Las mujeres perfectas', 'Acosada', 'Bésame antes de morir', 'Los niños de Brasil', 'La semilla del diablo' y 'El hijo de Rosemary' , entre otros. 'La semilla del diablo' se publicó en 1967.",
       "published_at": "2026-11-01T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-b8c6a9e9-5162-5b51-8d1b-4f4e1df6a760",
@@ -1115,7 +1115,7 @@
       "description": "La muerte nos genera horror y también risa; esta última es un mecanismo de defensa. Quizá esta sea la razón por la que encontramos, a lo largo y ancho del planeta, multitud de tradiciones —cada cual más extraña— que nos hablan de la muerte e incluso de su culto. Jesús Callejo es nuestro guía en este nuevo viaje en el tiempo",
       "published_at": "2026-10-31T23:10:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-1f87dd60-8f22-5f18-aa4d-9bddbf5254d2",
@@ -1124,7 +1124,7 @@
       "description": "En estos días recordamos a nuestros seres queridos, pero también nos enfrentamos a la muerte. El cronovisor de hoy, pilotado como siempre por Jesús Callejo, está dedicado a las tradiciones más extrañas que existen en todo el mundo en torno a la muerte. Después nos visita Robert Goodwin, autor del libro La Norteamérica española (Edaf, 2026). Con él hablamos del papel de España en la historia de Estados Unidos. Una nueva entrega de la sección Historia de las palabras nos acerca al término «ostracismo». José Luis Díaz Prieto, nuestro palabrista, nos guía por el sendero de su historia. Y acabamos con la artista ucraniana Oleksa Bartka, quien nos habla de la pérdida del patrimonio ucraniano duran",
       "published_at": "2026-10-31T23:05:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ae5a77ae97fb0e45fb98124",
@@ -1133,7 +1133,7 @@
       "description": "Coaching, Berger, Woody Allen",
       "published_at": "2026-10-31T05:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/coaching-berger-woody-allen_202610316ae5a7c86973466c29e434c5.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ae54e21e2d9a85c1b9b694f",
@@ -1142,7 +1142,7 @@
       "description": "Esta semana, Casa de América nos abre las puertas del Palacio de Linares. Desde allí entramos en la polémica de los escritores fantasma, inteligencia artificial y de la nueva sospecha sobre la autoría literaria; recordamos Patrimonio Nacional, la película de Berlanga con guion de Rafael Azcona; y hablamos con Rosa Belmonte sobre Corazón de sílex (Espasa), la nueva novela que firma junto a Emilia Landaluce. Con Rubén Amón, Guillermo Altares, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-10-31T00:30:00+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-escritores-fantasma-corazon-silex-palacio-linares_202610316ae54e21e2d9a85c1b9b694f.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ae47c0596b2b0e4b27dc5ea",
@@ -1151,7 +1151,7 @@
       "description": "Nueva edición de La Cultureta con Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Reseñamos el documental en cines ‘Naza’, producción británica sobre las operaciones de eliminación y castigo del ejército israelí contra Hamás y la población civil gazatí “como daños colaterales”. Además, Vigalondo recomienda el tebeo que adapta el libro superventas ‘La conjura de los necios’. Y abundamos en nuestro concurso de adivinar películas.",
       "published_at": "2026-10-30T11:14:13+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x09-naza-danos-colaterales-gaza_202610306ae47c0596b2b0e4b27dc5ea.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-0ab04b3e-544f-492f-bc84-b4ea0127f599",
@@ -1160,7 +1160,7 @@
       "description": "Las rivalidades del ajedrez permiten contar una historia que va mucho más allá de las jugadas: hay orgullo, propaganda, exclusión, tecnología y lucha contra uno mismo. Con Eduardo Moreno y Boris Brull, integrantes del podcast «El abrazo del oso» y autores de Grandes rivalidades de la historia del ajedrez, hablaremos del desencuentro entre Morphy y Staunton en 1858, de la rivalidad entre Lasker y Tarrasch y de los duelos de Capablanca y Alekhine. Recordaremos también el enfrentamiento entre Fischer y Spasski —el «match del siglo», disputado en 1972—, los tensos encuentros de Korchnói y Kárpov en 1978 y 1981, y la prolongada pugna entre Kárpov y Kaspárov. Carlos Canales nos descubrirá El gambi",
       "published_at": "2026-10-30T05:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-629-ajedrez-enemigos-ntimos",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-22ba92a6-b041-11f1-a590-03c6d76bda81",
@@ -1169,7 +1169,7 @@
       "description": "La derecha radical no es un bloque homogéneo: está llena de diferencias y tensiones internas. Del paleolibertarismo de Javier Milei al nacionalismo conservador de Orbán, Meloni o Vox, pasando por el femonacionalismo de Le Pen y la Ilustración oscura de Peter Thiel, la ultraderecha reúne visiones muy distintas sobre el Estado, los valores y la democracia. ¿Qué les une y qué les separa? ¿Pueden acabar compitiendo entre ellas en el nuevo ciclo electoral? Fernando Arancón y David Gómez lo analizan junto a Franco Delle Donne. Este episodio está hecho dentro del Marco de la Beca GenEU. Libros: \"En la mente de... Cómo piensan los líderes autoritarios del siglo XXI\" - Franco Delle Donne y El Orden M",
       "published_at": "2026-10-29T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-8f9ca39e-1969-59b7-a56d-104843cb45d9",
@@ -1178,7 +1178,7 @@
       "description": "La historiadora Laura Tinajero nos presenta su libro ‘Ni domésticas ni domesticadas’ en el que nos ofrece una visión diferente de la que se ha mostrado de las mujeres en la Edad Moderna, mujeres que desafiaron las normas de su época",
       "published_at": "2026-10-27T10:13:06+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-71e69712-a948-5f31-8f13-9e2bf0221244",
@@ -1187,7 +1187,7 @@
       "description": "Pablo Arias nos descubre la interesante figura del matemático e investigador asturiano Agustín de Pedrayes",
       "published_at": "2026-10-27T10:11:49+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-f021f222-caac-5e4d-b92a-ffe33b5147eb",
@@ -1196,7 +1196,7 @@
       "description": "‘Un león para Gaudí’ es el título de la novela de Maite López Blanch y Marta Muñiz Rueda que aborda la huella dejada por Gaudí en la ciudad de León",
       "published_at": "2026-10-27T10:09:27+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-2132f68a-b041-11f1-a590-5fe68281f8c1",
@@ -1205,7 +1205,7 @@
       "description": "Polarización fue la palabra del año en 2023, pero ¿qué hay detrás del eterno «estamos polarizados»? Analizamos por qué la ideología se ha convertido en identidad, cómo el malestar económico, las redes y la desinformación alimentan la caricatura del «otro» y por qué a los partidos les sale rentable echar gasolina. Con elecciones en Brasil, Israel, Estados Unidos y España a la vuelta de la esquina, repasamos qué riesgos supone para la democracia y si es posible construir un nuevo consenso. Hoy en “No es el fin del mundo” hablamos de polarización: ¿de verdad estamos tan divididos? Este episodio se ha hecho en colaboración con Moeve. 💟 Si te gusta este podcast, síguelo para no perderte nuestros ",
       "published_at": "2026-10-26T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-fa9a11a1-2325-553e-9e2d-b3122b7cf387",
@@ -1214,7 +1214,7 @@
       "description": "Natalia Ginzburg (Palermo, 1916-Roma, 1991) es una de las voces más importantes de la literatura italiana del siglo XX. Ha publicado novelas, como 'Léxico familiar', 'Todos nuestros ayeres', 'Y esto fue lo que pasó' y 'Valentino', obras de teatro, como 'Me casé por alegría' y ensayos, como 'Las pequeñas virtudes'.",
       "published_at": "2026-10-25T05:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "ser-historia-7f6119a8-cac3-5f06-9998-3c0122537c71",
@@ -1223,7 +1223,7 @@
       "description": "Harry Houdini, nacido como Erik Weisz en 1874, fue uno de los ilusionistas y escapistas más famosos del mundo. Desafió a la muerte al liberarse de cadenas, camisas de fuerza y recipientes herméticos llenos de agua. Además de protagonizar deslumbrantes espectáculos, dedicó sus últimos años a desenmascarar a falsos médiums y espiritistas. Su legado perdura hasta nuestros días y será el tema que abordaremos en el cronovisor de Jesús Callejo",
       "published_at": "2026-10-24T22:10:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6adc633faa71a500074841f8",
@@ -1232,7 +1232,7 @@
       "description": "Vanesa Gutiérrez: \"Creemos en el derecho de acceso a la cultura, independientemente de dónde vivas\"",
       "published_at": "2026-10-24T07:50:23+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/vanesa-gutierrez-creemos-derecho-acceso-cultura-independientemente-donde-vivas_202610246adc6427f655b65cc3874800.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6adc74c7aa71a50007484213",
@@ -1241,7 +1241,7 @@
       "description": "Halloween, True Detective, Allende",
       "published_at": "2026-10-24T04:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/halloween-true-detective-allende_202610246adc75483eef771e1ac5c539.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6adc0591e2d9a85c1b9af17f",
@@ -1250,7 +1250,7 @@
       "description": "Rubén Amón y todo el equipo de La Cultureta Gran Reserva se trasladan al Hotel de la Reconquista de Oviedo para ofrecer una [[LINK:INTERNO|||Article|||6ad8b50d36e3940007e7e09f|||edición especial dedicada a los Premios Princesa de Asturias 2026]]. Junto a Sergio del Molino, Guillermo Altares, Isabel Vázquez y José F. Peláez, repasamos los momentos más emocionantes de la ceremonia y las historias de sus protagonistas.",
       "published_at": "2026-10-23T23:30:01+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/cultureta-gran-reserva-vive-oviedo-premios-princesa-asturias-2026_202610246adc575f1e66613d9f1b8544.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6adb329daa71a50007483f48",
@@ -1259,7 +1259,7 @@
       "description": "Para encontrar a la mujer que se marchó sin dejar rastro hace siete años, el pobre Michael Sleep (barba de náufrago, vida en suspenso) recurre a la única solución posible: lo sobrenatural. Por algún motivo, funciona. Esta es la premisa de la serie británica ‘Pequeños profetas’, cómica y tierna y que esta semana recomiendan Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Además, vivimos desde Oviedo los Premios Princesa de Asturias 2026, edición especialmente cultureta en torno a premiados como Julian Barnes o el Estudio Ghibli. Y recomendamos la nueva temporada de ‘La diplomática’.",
       "published_at": "2026-10-23T10:10:37+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x08-pequenos-profetas-otra-serie-chucheria-bbc_202610236adb329daa71a50007483f48.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-0b634f6f-65b3-4df2-b704-b4e900f244a5",
@@ -1268,7 +1268,7 @@
       "description": "Estados Unidos nació de la rebelión de trece colonias británicas, pero su independencia fue también el resultado de una guerra internacional en la que Francia y España desempeñaron un papel fundamental. El catedrático de Estudios Norteamericanos y director del Instituto Franklin de la Universidad de Alcalá, José Antonio Gurpegui, hará un resumen cuando Gran Bretaña intentó que sus colonias norteamericanas contribuyeran a pagar los gastos del imperio mediante nuevos impuestos. Los colonos protestaron porque carecían de representantes en el Parlamento que los aprobaba. La tensión aumentó con el motín del té de Boston de 1773 y las represalias británicas. En 1775 comenzó la guerra y el 4 de jul",
       "published_at": "2026-10-23T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-628-ee-uu-una-independencia-con-acento-franc-s-y-espa-ol",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-2293e386-b041-11f1-a590-f7ead2004dab",
@@ -1277,7 +1277,7 @@
       "description": "Ninguna alianza es tan estrecha e incondicional como la de Estados Unidos e Israel, pero la guerra con Irán y las midterms podrían marcar un punto de inflexión. Miles de millones en ayuda militar, vetos sistemáticos en el Consejo de Seguridad de la ONU y un apoyo que a veces ha pasado por encima de los propios intereses de Washington. Contamos cómo se forjó esta relación: de los años de distancia a la Guerra de los Seis Días, el peso del lobby proisraelí y de los evangélicos, el doble papel de EE. UU. como mediador y abogado de Israel, y la era Trump. ¿Puede Israel sobrevivir sin Estados Unidos? Hoy en “No es el fin del mundo” hablamos de la relación entre Israel y Estados Unidos. Mapas y ar",
       "published_at": "2026-10-22T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-210a0bc6-b041-11f1-a590-7394f7a47ef2",
@@ -1286,7 +1286,7 @@
       "description": "La inteligencia artificial y la automatización prometen cambiar para siempre nuestra relación con el trabajo, pero ¿vienen a liberarnos de las tareas más pesadas o a dejarnos sin empleo? Del dominio del fuego a las fábricas de la Revolución Industrial, el trabajo ha marcado cómo vivimos y nos organizamos. Hoy, entre la precariedad, el pluriempleo, el burnout y la uberización de la economía, el modelo laboral muestra sus límites justo cuando irrumpe la IA. ¿Revolución o burbuja? ¿Quién controla a las grandes tecnológicas? Y frente a criptobros y tradwives, ¿son la reducción de jornada o la renta básica universal la respuesta? Jara Monter, Eduardo Saldaña y Fernando Arancón lo analizan. Hoy en",
       "published_at": "2026-10-19T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-81b061c7-ee4b-58c6-a443-f817f581c0b7",
@@ -1295,7 +1295,7 @@
       "description": "Miguel Delibes (Valladolid, 1920-2010). Es el autor de 'El camino', 'Los santos inocentes', 'Las ratas', 'El príncipe destronado', 'La hoja roja', 'La sombra del ciprés es alargada', 'Mi idolatrado hijo Sisí', 'Cinco horas con Mario', 'Las guerras de nuestros antepasados', 'Señora de rojo sobre fondo gris', o 'El hereje', entre otras obras. 'El disputado voto del señor Cayo' se publica en 1978.",
       "published_at": "2026-10-18T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ad33a5072285b0007c54a10",
@@ -1304,7 +1304,7 @@
       "description": "Murakami, Fosse, Cabaret, Cleo Sol",
       "published_at": "2026-10-17T04:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/murakami-fosse-cabaret-cleo-sol_202610176ad33ab36e8df44596b3a4f7.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ad2cb1163e9793acccbd51e",
@@ -1313,7 +1313,7 @@
       "description": "Esta semana La Cultureta viaja a Logroño para celebrar el centenario de Rafael Azcona. Además hablamos de la exposición AutorÍA y del castellano desde sus orígenes hasta nuestros días. Con Rubén Amón, Rosa Belmonte, Sergio del Molino, Rosa Belmonte y José Peláez.",
       "published_at": "2026-10-16T23:30:00+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-cien-anos-azcona-logrono_202610176ad2cb1163e9793acccbd51e.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ad1f99eb4bcb0e48ffd4327",
@@ -1322,7 +1322,7 @@
       "description": "Esta semana hemos leído ‘Europeana’, inclasificable libro del profesor checo Patrik Ourednik que compila, intuitiva y eclécticamente, un mosaico completo del siglo que empieza con el asesinato del Archiduque de Austria y se extingue abruptamente con la caída de las Torres Gemelas. La liberación sexual de la mujer, el psicoanálisis, las guerras mundiales, los campos de concentración, la invención del sujetador o el furor por la televisión o la bicicleta forman parte de este trabajo a medio camino entre el anecdotario y la compilación histórica, y que han leído Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Además, comentamos, de",
       "published_at": "2026-10-16T10:17:02+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x07-barbie-holocausto-historia-siglo_202610166ad1f99eb4bcb0e48ffd4327.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-85b9c87f-b75f-4cfb-b641-b4db00d40c4e",
@@ -1331,7 +1331,7 @@
       "description": "¿Nos votas en los Premios iVoox 2026? ¡Solo es un minuto! https://go.ivoox.com/wv/premios26?c=5537 Escucha “La Estación Fantasma: El secreto de Gaudí” en tu app de podcasts favorita: https://pod.link/6817029511 ¿Cuánto hay de creencia, superstición y misterio detrás de un partido? ¿Qué relación tuvo la masonería con los orígenes del fútbol inglés? ¿Se han levantado estadios sobre antiguos cementerios? ¿Cómo llegó la maldición atribuida a Béla Guttmann a formar parte de la mitología del Benfica? Los investigadores Alberto Hernández y Álex Rodríguez, «El Kowalsky», autores de Misterios y enigmas del fútbol , nos acompañarán en un recorrido por las historias más insólitas del deporte rey: desde",
       "published_at": "2026-10-16T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-627-la-cara-oculta-del-bal-n",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-2268b8c8-b041-11f1-a590-c319c355c73d",
@@ -1340,7 +1340,7 @@
       "description": "El 25 de octubre, Brasil elige entre Lula y Flávio Bolsonaro, dos formas opuestas de entender un país marcado por la esclavitud, la desigualdad y la lucha democrática. Flávio Bolsonaro ha ganado por sorpresa la primera vuelta y la segunda puede poner fin al lulismo. Para entender cómo se ha llegado hasta aquí, recorremos la historia del Gigante del Sur: la colonia portuguesa y la esclavitud, Getúlio Vargas, la dictadura militar, el obrero que llegó a presidente, Lava Jato y el asalto del 8 de enero. Es una historia de dos Brasiles que explica por qué Lula sigue siendo imprescindible para millones de personas y cómo la familia Bolsonaro ha conseguido polarizar el país. Hoy en “No es el fin de",
       "published_at": "2026-10-15T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-20dea51c-b041-11f1-a590-179fd0c5a9be",
@@ -1349,7 +1349,7 @@
       "description": "#Publi. Hospitales bombardeados, el hambre como arma de guerra y algoritmos que deciden a quién atacar: las normas de la guerra nunca habían estado tan cuestionadas como hoy. Desde la batalla de Solferino hasta Gaza, Sudán o Ucrania, el derecho internacional humanitario ha intentado poner límites a la barbarie. Pero, ¿quién lo hace cumplir cuando son los propios Estados quienes lo vulneran? ¿Está preparado para los drones, la inteligencia artificial o los ciberataques? En un episodio grabado en directo en La Casa Encendida junto a Médicos Sin Fronteras, Fernando Arancón, Jara Monter y David Gómez analizan sus orígenes, sus principios, sus dilemas actuales y si realmente sirve para algo. Hoy ",
       "published_at": "2026-10-12T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-7500dae7-4d7d-520b-a8ef-0b71abd17fa9",
@@ -1358,7 +1358,7 @@
       "description": "Marcel Proust (París, 1871-1922). Es el autor de 'Los placeres y los días', 'Jean Santeuil', y la obra maestra, 'En busca del tiempo perdido', compuesta por siete volúmenes: 'Por el camino de Swann', 'A la sombra de las muchachas en flor', 'La parte de Guermantes', 'Sodoma y Gomorra', 'La prisionera', 'Albertine desaparecida' y 'El tiempo recobrado'. 'Un amor de Swann' es el segundo capítulo de 'Por el camino de Swann', publicada en 1913.",
       "published_at": "2026-10-11T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6acbb759eb1b090007fea6e8",
@@ -1367,7 +1367,7 @@
       "description": "Súbete al mainstream (karaoke)",
       "published_at": "2026-10-10T04:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/subete-mainstream-karaoke_202610116acbb7a8bafd3d73635d9441.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ac9909163e9793acccb64c2",
@@ -1376,7 +1376,7 @@
       "description": "El Nobel de Literatura este año es para Anne Carson y hemos hablado con su traductor al español, Daniel Gascón. Volvemos al western con Billy el Niño y el libro de Éric Vuillard, 'Los desesperados'. Además, hablamos del barroco español y la exposición del Louvre 'Esculpir el color'. Con Rubén Amón, Rosa Belmonte, Sergio del Molino, Isabel Vázquez y José Peláez.",
       "published_at": "2026-10-09T23:30:00+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-billy-nino-barroco-espanol-paris_202610106ac9909163e9793acccb64c2.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ac8cc9d0edd2400079d313c",
@@ -1385,7 +1385,7 @@
       "description": "Celebramos el Nobel de Literatura 2026 a la poeta canadiense Anne Carson, inclasificable artista que además boxea por obligación. Valoran su obra y sus méritos Carlos Alsina, Rubén Amón, Rosa Belmonte, Sergio del Molino y Nacho Vigalondo. Además, reseñamos el nuevo libro de Eric Vuillard, ‘Los desesperados’, semblanza marca de la casa sobre el pistolero Billy el Niño. Y abrimos corresponsalía cultureta temporal en Nagasaki, Japón.",
       "published_at": "2026-10-09T11:14:37+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x06-carson-boxeadora-vuillard-forajido_202610096ac8cc9d0edd2400079d313c.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-6bb0b6ff-db5a-4ad3-961d-b4d6007f8443",
@@ -1394,7 +1394,7 @@
       "description": "¿Nos votas en los Premios iVoox 2026? ¡Solo es un minuto! https://go.ivoox.com/wv/premios26?c=5537 Abrimos el gabinete de objetos malditos: piezas que prometen protección, fortuna o poder, pero que, según la leyenda, pueden cobrar un precio terrible. El investigador Unai Idiaquez , autor de Mitología y maldiciones. Leyendas, dioses, objetos malditos y criaturas prohibidas de las grandes culturas del mundo , nos acercará al anillo de Andvari, cuyo tesoro arrastra una maldición en la mitología nórdica, y al kratt de la tradición estonia: un sirviente fabricado con trapos y utensilios que cobra vida mediante un pacto con el diablo. Dos historias en las que el deseo de riqueza acaba convirtiéndo",
       "published_at": "2026-10-09T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-626-maldiciones-el-precio-del-poder",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-6ddcd811-b37a-5c07-9116-a004ef7200b9",
@@ -1403,7 +1403,7 @@
       "description": "Qué ocurre cuando las mujeres dejan de ser personajes y empiezan a convertirse en narradoras de su propia experiencia? Junto a Noemí López Trujillo , Antonio Martínez Asensio conversa sobre algunas de las autoras que transformaron la literatura al contar el deseo, la independencia, la maternidad, la creación y la libertad desde una mirada propia. Desde Emilia Pardo Bazán y Virginia Woolf hasta Colette, Natalia Ginzburg o Louisa May Alcott, este episodio recorre libros que siguen siendo sorprendentemente actuales y que plantean preguntas que aún hoy siguen abiertas. Libros comentados: Insolación La señora Dalloway Orlando Chéri Valentino Mujercitas",
       "published_at": "2026-10-08T18:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-223c02d8-b041-11f1-a590-cb32afa6995b",
@@ -1412,7 +1412,7 @@
       "description": "Durante siglos fue una piedra maldita que los mineros desechaban; hoy el uranio vuelve a ser codiciado como garantía de soberanía energética y pieza clave del poder mundial. De los laboratorios de Becquerel y los Curie al Proyecto Manhattan, alimentado por una mina del Congo belga, el uranio cambió para siempre la forma de entender la seguridad. Hoy, con China abriendo centrales a un ritmo imparable, Rusia dominando el enriquecimiento y Níger rompiendo con Francia, analizamos quién controla este mercado, por qué Europa sigue comprando uranio ruso y si la nuclear es de verdad el oro de la energía. Hoy en \"No es el fin del mundo\" hablamos de la geopolítica del uranio. Mapas y artículos: Mapa d",
       "published_at": "2026-10-08T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-20b20c0a-b041-11f1-a590-e33ca237de89",
@@ -1421,7 +1421,7 @@
       "description": "#Publi. Cuando los elefantes pelean, la hierba es la que sufre: así se libra hoy el pulso entre la Unión Europea y unas grandes tecnológicas con cada vez más poder. Apple, Google, Microsoft, Amazon o Meta valen unas catorce veces toda la bolsa española y moldean desde cómo consumimos hasta cómo hacemos política. Privacidad, poder de mercado, moderación de contenidos y seguridad nacional son los frentes donde su influencia más preocupa a Europa. ¿Sirve de algo prohibir las redes a los menores? ¿Y si la clave fuese obligarlas a abrirse a otros actores? Eduardo Saldaña, Jara Monter y Fernando Arancón lo analizan en directo desde el festival La Demo, en Cullera. Hoy en \"No es el fin del mundo\" h",
       "published_at": "2026-10-05T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-b549a0dc-2c95-5e6d-8617-582a1ea70edc",
@@ -1430,7 +1430,7 @@
       "description": "Lev Tolstói (Yásnaya Poliana, 1828 - Astápovo, 20 de noviembre de 1910) e s uno de los escritores más importantes de la literatura universal. Autor de 'Guerra y paz', 'La Muerte de Iván Illich', 'Resurrección' o 'Hadji Murat'. ' Anna Karénina' se publicó en 1878. En este episodio les contamos la segunda parte de 'Anna Karenina'.",
       "published_at": "2026-10-04T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ac235f72831680007a59e99",
@@ -1439,7 +1439,7 @@
       "description": "Robin Williams, The Black Ball",
       "published_at": "2026-10-03T04:00:00+00:00",
       "episode_url": "https://www.ondacero.es/programas/mas-de-uno/la-cultureta/audios-podcast/robin-williams-the-black-ball_202610046ac23657375d342262739525.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6ac0561163e9793acccadb02",
@@ -1448,7 +1448,7 @@
       "description": "Esta semana hemos visitado la exposición 'Prerrafaelismo. Itinerarios femeninos (1850-1914)' en la Fundación MAPFRE, dedicada a las figuras femeninas de un movimiento victoriano que intentó modernizar el arte británico. También hablamos de tigres reales e imaginados. Con Rubén Amón, Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-10-02T23:30:00+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-prerrafaelismo-tigres-bengala_202610036ac0561163e9793acccadb02.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-cultureta-6abf85942831680007a59aa1",
@@ -1457,7 +1457,7 @@
       "description": "Ojeó partidos para el Inter de Milán de Moratti. Escribió crónicas sobre Mourinho (con pseudónimo). Y rodó una película sobre un portero de posguerra, retirado, que se gana la vida con exhibiciones por los pueblos de Asturias. Gonzalo Suárez confundió queriendo, y durante toda su vida, con sus libros y películas, la realidad con la ficción. Despiden a Súarez, Goya por ‘Remando al viento’ (1988), Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares y Sergio del Molino. Además, damos la bienvenida a Madrid a Woody Allen y reincidimos con nuestro concurso de adivinar películas.",
       "published_at": "2026-10-02T10:21:08+00:00",
       "episode_url": "https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x05-gonzalo-suarez-todocampista-libero_202610026abf85942831680007a59aa1.html",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-ba686b37-bf10-4d56-820c-b4d6007f7da6",
@@ -1466,7 +1466,7 @@
       "description": "¿Por qué las pesadillas pueden parecernos tan reales? ¿Qué dicen de nuestros miedos y emociones? El investigador Enrique Ramos , autor de Pesadillas: el mensaje urgente que se esconde en el miedo , nos propone explorar estos sueños inquietantes y los posibles significados que les atribuimos. Recorreremos las antiguas creencias que los relacionaban con presagios, curaciones y premoniciones, y conoceremos a los seres que, según distintas tradiciones, atormentaban a los durmientes: la Mara, el Tardo, la Pesanta o el Inguma. También abordaremos lo que la ciencia conoce sobre las pesadillas y las formas de reducir su impacto. Distinguiremos entre pesadillas, terrores nocturnos y la parálisis del ",
       "published_at": "2026-10-02T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-625-qui-n-nos-visita-mientras-dormimos",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-22104440-b041-11f1-a590-df005bb44c8e",
@@ -1475,7 +1475,7 @@
       "description": "Tras resistir dos décadas de guerra, diez años de bombardeos y la caída de sus aliados, los hutíes controlan hoy la puerta de entrada al mar Rojo. Empezaron en los años noventa como un movimiento religioso zaidí en las montañas de Saada. Hoy son un actor casi estatal que domina Saná y el estrecho de Bab el Mandeb, y el miembro más resistente del Eje de la Resistencia. ¿Cómo llegaron hasta aquí? ¿Qué relación tienen con Irán? ¿Por qué se enfrentan a Arabia Saudí y Emiratos? Y, sobre todo, ¿qué supone su nueva ofensiva para Yemen, para el Golfo y para el comercio mundial? Hoy, en \"No es el fin del mundo\", hablamos de los hutíes: la última fuerza del Eje de la Resistencia. Mapas y artículos: La",
       "published_at": "2026-10-01T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-20860326-b041-11f1-a590-6b15ab412561",
@@ -1484,7 +1484,7 @@
       "description": "Kim Jong-un es uno de los líderes más reconocibles y más desconocidos del planeta: detrás de misiles y desfiles hay un dirigente con su propio modelo de poder. De adolescente tímido y fan de los Chicago Bulls en Suiza a heredero por descarte del linaje Paektu, Kim Jong-un ha combinado purgas, pruebas nucleares y culto a la personalidad con mercados, ocio y un pragmatismo inesperado. A través de la historia de un escritor fantasma encargado de su biografía oficial, Fernando Arancón, Jon Salvador y Franco Delle Donne analizan cómo piensa el dictador que ha enterrado la reunificación de Corea, se ha aliado con Rusia y China y ya prepara su sucesión. Hoy en \"No es el fin del mundo\" hablamos de \"",
       "published_at": "2026-09-28T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-982841e3-5315-50fa-8203-4c390b5cd23d",
@@ -1493,7 +1493,7 @@
       "description": "Lev Tolstoi (Yásnaya Poliana, 1828 - Astápovo, 20 de noviembre de 1910) e s uno de los escritores más importantes de la literatura universal. Autor de 'Guerra y paz', 'La Muerte de Iván Illich', 'Resurrección' o 'Hadji Murat'. ' Anna Karénina' se publicó en 1878.",
       "published_at": "2026-09-27T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-7eae7423-5a27-439f-961e-b4ce00ae9d72",
@@ -1502,7 +1502,7 @@
       "description": "Los siglos XVII y XVIII constituyen una de las etapas más decisivas de la historia de Cádiz. Durante esos doscientos años, la ciudad pasó de ser una plaza marítima expuesta a ataques, epidemias y catástrofes naturales a convertirse en el principal puerto español del comercio con América y en una de las ciudades más cosmopolitas, prósperas e ilustradas de Europa. Para desarrollarlo, nos vamos al Teatro del Títere la Tía Norica, con una edición especial en directo enmarcada en el ciclo municipal Orgullos@s de Nuestra Historia que, por tercer año consecutivo, organiza el Ayuntamiento de Cádiz. Contamos con la presencia de Maite González : concejala de Cultura del Ayuntamiento de Cádiz. Con Manu",
       "published_at": "2026-09-25T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-624-desde-el-teatro-de-t-teres-la-t-a-norica-de-c-diz",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-84ed1b3c-8cfb-5de9-a8ee-bf4de5a0110b",
@@ -1511,7 +1511,7 @@
       "description": "¿Cómo se cuentan las guerras cuando desaparecen los mapas y aparecen las personas? Junto a Alba Leiva, analista de El Orden Mundial, Antonio Martínez Asensio explora algunos de los libros más importantes jamás escritos sobre los conflictos armados. Desde Trafalgar de Benito Pérez Galdós hasta Soldados de Salamina de Javier Cercas, pasando por Hemingway, Irène Némirovsky, Almudena Grandes, Stefan Zweig, Alberto Moravia o Susan Sontag. Una conversación sobre guerras, refugiados, mujeres, memoria histórica y el poder de la literatura para recordar aquello que la Historia a veces olvida. - Libros comentados: Trafalgar Adiós a las armas Suite francesa Tempestad en junio El corazón helado La campe",
       "published_at": "2026-09-24T18:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-21e4d9ea-b041-11f1-a590-c7769b66a7ca",
@@ -1520,7 +1520,7 @@
       "description": "Un pasaporte retenido, una deuda imposible de pagar o un contrato falso bastan hoy para someter a una persona: así funciona la esclavitud moderna. La esclavitud se abolió hace un siglo, pero nunca llegó a desaparecer: solo cambió de forma. Entre 27 y 50 millones de personas viven hoy atrapadas en el trabajo forzoso, la trata o la explotación sexual, muchas veces dentro de la economía formal. De los haratines de Mauritania a los obreros de Qatar, las víctimas de trata en Tailandia o los temporeros de los campos europeos, este episodio analiza quién la sufre, por qué persiste y si el término esclavitud ayuda realmente a combatirla. Hoy en \"No es el fin del mundo\" hablamos de la esclavitud en e",
       "published_at": "2026-09-24T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-2057088c-b041-11f1-a590-4732670ad14e",
@@ -1529,7 +1529,7 @@
       "description": "#publi. Guerras, aranceles y rearmes copan las noticias, pero el mundo también coopera en salud, tecnología o clima: confrontar y cooperar son las dos caras de la misma moneda. ¿Por qué un Estado decide aliarse con unos países y enfrentarse a otros? En este episodio montamos, en poco más de una hora, un manual exprés de relaciones internacionales para abordar una de las grandes preguntas de la disciplina desde cinco ángulos: realismo, institucionalismo liberal, interdependencia, constructivismo y hedging. Con ejemplos que van de la guerra en Ucrania a la rivalidad por los chips entre China y Estados Unidos, veremos que cooperar y confrontar no son polos opuestos, sino dos lógicas que convive",
       "published_at": "2026-09-21T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-f01ebc3c-161b-5c76-a9fc-513a55544bf5",
@@ -1538,7 +1538,7 @@
       "description": "Jules Verne (Nantes, 1828-Amiens, 1905), novelista y dramaturgo francés, se le considera uno de los padres de la ciencia ficción. Entre sus novelas más famosas destacan 'Cinco semanas en globo', 'Viaje al centro de la Tierra', 'Los hijos del capitán Grant', 'La isla misteriosa', 'Miguel Strogoff', 'Veinte mil leguas de viaje submarino' o 'La vuelta al mundo en 80 días'. Es el autor de 62 novelas publicadas en vida inscritas en la colección 'Viajes Extraordinarios'. 'El rayo verde' se publicó en 1881 por entregas y en 1882 en formato de libro.",
       "published_at": "2026-09-20T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-180804286",
@@ -1547,7 +1547,7 @@
       "description": "«No hay nada como el desierto para hacer que un hombre se sienta pequeño», T. E. Lawrence. Estamos en tiempos de sentirnos pequeños: fin de vacaciones, vuelta a las obligaciones, a los zapatos, a los pantalones largos y los madrugones. Quizás por eso, los Todopoderosos han decidido plantar un oasis en Espacio Fundación Telefónica y convertir la vuelta en una pausa de charla, risa e hidratación.",
       "published_at": "2026-09-18T06:53:15+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-131-desiertos-onomatopeyas-audios-mp3_rf_180804286_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-e324ea5f-a8d5-4aa3-b5ab-b4c600a27d0a",
@@ -1556,7 +1556,7 @@
       "description": "En nuestro primer programa de la 15ª temporada, apostamos fuerte, apuntando bien alto. Hablaremos de Ovnis desde dos perspectivas, la histórica y la de investigación de campo. En primer lugar, contamos con José Luis Corral , catedrático de Historia Medieval en la Universidad de Zaragoza y autor de “Ovnis en la Edad Media”, para hablarnos de una cuestión deliberadamente provocadora: ¿se observaron ovnis en esa época? Cronistas, monjes, artistas y astrónomos medievales dejaron constancia de luces, objetos resplandecientes, cruces, escudos, columnas de fuego, estrellas errantes y combates celestes. Pero los interpretaron de acuerdo con su propia mentalidad y sus creencias: como señales de Dios,",
       "published_at": "2026-09-18T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-623-ovnis-entre-la-historia-y-el-contacto",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-a4774356-a6a6-11f1-a451-33266e83da5b",
@@ -1565,7 +1565,7 @@
       "description": "China no habla de irrupción, sino de regreso: recuperar el centro del mundo que ocupó durante siglos. Y para lograrlo, se enfrenta a Estados Unidos por el nuevo orden mundial. Estamos ante un momento de transición en el sistema internacional, y dos potencias pujan por controlar sus redes y definir sus reglas: Estados Unidos y China. Repasamos la trayectoria del gigante asiático desde el Siglo de la Humillación hasta su regreso como potencia, cómo ha visto y participado Estados Unidos en esa evolución y los ámbitos donde hoy se libra la batalla: la guerra tecnológica, la desdolarización o Taiwán. Nos acompaña Juan Vázquez, doctor en economía y autor de \"El regreso de China\". 💟 Si te gusta est",
       "published_at": "2026-09-17T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-a4bfd440-a6a6-11f1-a451-43e5e4d5d27b",
@@ -1574,7 +1574,7 @@
       "description": "Desde la Edad Media, quien controla el conocimiento controla el futuro; pero hoy, mientras Trump ataca Harvard y China escala en los rankings, ese mapa académico se tambalea. Recorremos la historia de la universidad como instrumento de poder, desde las madrasas y Bolonia hasta el dominio anglosajón actual, para preguntarnos si Occidente está perdiendo su hegemonía académica. Hablamos de la ofensiva de Trump contra las universidades estadounidenses, la caída de estudiantes internacionales, el auge de China y su programa \"Estudia en China\", el lucrativo negocio de las revistas científicas y los retos de una universidad europea atrapada entre la falta de fondos, la fuga de cerebros y el eterno ",
       "published_at": "2026-09-13T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-f4b9de43-6b3e-5563-9720-27cc29e07ef8",
@@ -1583,7 +1583,7 @@
       "description": "Emilia Pardo Bazán (A Coruña, 1851-Madrid, 1921). Es una de las grandes españolas del XIX y principios del XX. Es la autora de 'Los Pazos de Ulloa', 'La madre naturaleza', 'Insolación' o 'La tribuna' , entre otras, y de más de seiscientos cuentos. 'Un viaje de novios' se publicó en 1881.",
       "published_at": "2026-09-13T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-180430085",
@@ -1592,7 +1592,7 @@
       "description": "Con motivo de la publicación de su última novela titulada ‘Hija del cielo’ (Random House), hemos recibido en nuestro auditorio al escritor y director de cine Rodrigo Cortés, quien nos ha contado las claves de esta obra llena de profundidad, misterio e imaginación. Le acompañarán Arturo González-Campos y Juan Gómez-Jurado. Gabaón es un pueblo al borde de un cortado, frente al mar, pero también un colegio, un orfelinato, un monasterio. Allí conviven sesenta y una monjas atareadas y llenas de propósito. Y tres curas indolentes con el enjuto y vertical padre Alén al frente, con su voz de rallador de pan a un suspiro de la madre Adriana y sus enormes gafas. Y una niña acaso endemoniada en una hab",
       "published_at": "2026-09-11T17:10:41+00:00",
       "episode_url": "https://www.ivoox.com/bonus-presentacion-hija-del-cielo-audios-mp3_rf_180430085_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-31d331d1-9dea-4de1-98be-b46d009cbd00",
@@ -1601,7 +1601,7 @@
       "description": "El investigador y divulgador del misterio Aldo Linares, miembro del Grupo Hepta y autor de “Yo, médium”, reflexiona sobre sus experiencias personales como médium o persona con una sensibilidad especial para percibir fenómenos que, según él, van más allá de los sentidos habituales. Nos hablará de la sensibilidad que puede desarrollarse mediante la observación, la intuición y la apertura mental. Compartirá investigaciones que ha hecho en lugares históricos (como en la iglesia visigoda de Melque, en Toledo). Teniendo en cuenta su percepción de la realidad, nos dará su opinión sobre cuestiones tan esenciales como el tiempo, la conciencia, el silencio como origen de todo, la inspiración, la músic",
       "published_at": "2026-09-11T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/09-escobuverano-m-diums-o-sensitivos",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-a4532ac0-a6a6-11f1-a451-17912a83b576",
@@ -1610,7 +1610,7 @@
       "description": "El 11 de septiembre de 2001 no solo fue el atentado más mortífero de la historia: fue el día en que empezó a resquebrajarse el mundo unipolar que conocíamos. Casi 3.000 muertos en un solo día inauguraron la Guerra contra el Terror, la securitización de nuestras sociedades y dos décadas de intervencionismo en Afganistán e Irak. En este episodio repasamos cómo aquellos atentados dieron alas al yihadismo global, de Al Qaeda al Daesh, aceleraron la erosión del poder estadounidense y sembraron fenómenos que hoy nos resultan cotidianos: el auge de Trump, la supervivencia de Putin, las primaveras árabes o el caos en el Sahel. Libros y series: La torre elevada: Al-Qaeda y los orígenes del 11-S - Law",
       "published_at": "2026-09-10T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-b657cf18-a3c5-56b1-bad8-e041f03bd996",
@@ -1619,7 +1619,7 @@
       "description": "José Saramago nació en Azinhaga, Portugal, el 16 de noviembre de 1922 y murió en Tías, Lanzarote, el 18 de junio de 2010. Es el autor de, entre otras, 'El año de la muerte de Ricardo Reis', 'Memorial del convento', 'El Evangelio según Jesucristo', 'Ensayo sobre la ceguera', 'Ensayo sobre la lucidez', 'Las intermitencias de la muerte', 'La Caverna', 'El viaje del elefante', 'Todos los nombres' y 'Levantado del suelo'. 'La balsa de piedra' se publicó en 1986.",
       "published_at": "2026-09-06T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-bcce1bd0-ce1c-47f8-bcd3-b46d009cb8a4",
@@ -1628,7 +1628,7 @@
       "description": "Llega a Escobulandia la escritora Olga Luján para hablarnos de una novela histórica muy original en cuanto a su argumento, “La teniente de ayas”, ambientada en la corte de los Borbones en la España del siglo XIX. Está inspirada en la figura real de doña Francisca Tacón y Aché, una mujer cartagenera excepcional que fue llamada al Palacio Real para convertirse en teniente de Ayas, o sea, educadora de los cinco hijos de la reina Isabel II y especialmente del heredero de la Corona, el futuro rey Alfonso XII. Ese periodo convulso nos servirá para saber cómo era la estructura del personal doméstico y cortesano, totalmente jerarquizado, en la Corte española. Por supuesto, nos adentraremos en las in",
       "published_at": "2026-09-04T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/08-escobuverano-las-ayas-de-las-casas-reales",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-a42dd25c-a6a6-11f1-a451-2b0901646ee5",
@@ -1637,7 +1637,7 @@
       "description": "Padre de la China moderna para unos, dictador responsable de millones de muertes para otros: el pensamiento de Mao Zedong marcó como pocos la segunda mitad del siglo XX. Cuando está a punto de cumplirse medio siglo de la muerte de Mao Zedong, repasamos cómo su pensamiento, heredero del marxismo, el leninismo y el estalinismo, pero apoyado en el campesinado, transformó China y se exportó al resto del mundo. Del Gran Salto Adelante a la Revolución Cultural, de la ruptura con la URSS al acercamiento a Washington y de Sendero Luminoso a los naxalitas de la India, descubrimos por qué el maoísmo fue una de las ideologías que más marcó la Guerra Fría y qué queda de él en la China de Xi Jinping. Hoy",
       "published_at": "2026-09-03T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-ea326cbe-cc05-5e24-aadd-7604af0688a0",
@@ -1646,7 +1646,7 @@
       "description": "Gabriela Mistral, seudónimo de Lucila Godoy Alcayaga, (Vicuña, Chile, 1889-Hempstead, 1957) es una de las grandes poetas de la literatura hispanoamericana. Entre sus obras destacan, 'Desolación', 'Tala' y Lagar'. Ganó el Premio Nobel de Literatura en 1945. Fue, además, diplomática y una gran pedagoga.",
       "published_at": "2026-08-30T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-22d933a2-1f31-4114-9b87-b46d009cb44c",
@@ -1655,7 +1655,7 @@
       "description": "Se dice que fue un hombre culto, asceta y muy carismático que promovía una vida de austeridad, oración y estudio de los Evangelios Apócrifos. Sus seguidores formaron un movimiento conocido como priscilianismo cuya doctrina chocó con las ideas de varios obispos de su época, sencillamente porque sus enseñanzas y prácticas se apartaban de lo que la Iglesia consideraba ortodoxo. El arqueólogo e historiador gallego Diego Piay , autor de “Prisciliano. Vida y muerte de un disidente en el amanecer del Imperio Cristiano”, nos contará algunos secretos sobre su vida y sus viajes, así como las acusaciones que vertieron contra él, entre ellas la de permitir una participación activa de las mujeres en reun",
       "published_at": "2026-08-28T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/07-escobuverano-qui-n-era-prisciliano",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-e286bf3a-a12b-11f1-aa94-9f5d2570f931",
@@ -1664,7 +1664,7 @@
       "description": "El Imperio jemer, el genocidio más sangriento de la segunda mitad del siglo XX y un enclave clave en la Nueva Ruta de la Seda china: todo eso cabe en Camboya, la gran desconocida de Indochina. Situada entre Vietnam y Tailandia, Camboya condensa como ningún otro país las dinámicas del sudeste asiático. Heredera de la influencia india y del esplendor de Angkor, fue también escenario del régimen de los Jemeres Rojos, que en apenas tres años asesinó a entre un 20 y un 30 % de su población. Hoy, marcada por la dictadura de Hun Sen, su alineamiento total con Pekín y las disputas fronterizas con Tailandia, el país intenta dejar atrás su trauma reciente mientras busca su lugar en los nuevos equilibr",
       "published_at": "2026-08-27T03:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-18e73b5c-9f17-11f1-b35e-e3ece04dc5c2",
@@ -1673,7 +1673,7 @@
       "description": "#Publi A final de siglo, ocho de cada diez personas viviremos en ciudades, pero no está nada claro en qué condiciones: el futuro urbano promete más poder y también más exclusión. Vivimos el siglo más urbano de la historia: en 2050 habrá 37 megaciudades y más de mil millones de personas en asentamientos informales. Pero ni todas las ciudades crecen igual ni se enfrentan igual a los retos de nuestro tiempo. Repasamos qué define a una ciudad, cómo se han convertido en actores geopolíticos capaces de plantar cara a los Estados y cómo el calor, el agua, la movilidad y la energía están redibujando el mapa urbano. De las ciudades esponja de China a los refugios climáticos de Barcelona, ¿será el fut",
       "published_at": "2026-08-24T03:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-a3f3a85f-bce0-4698-add5-b46d009caf30",
@@ -1682,7 +1682,7 @@
       "description": "La Patagonia es una de las regiones más fascinantes del mundo en cuanto a enigmas, leyendas y sucesos poco explicados. Su enorme extensión, el aislamiento de muchos lugares y la mezcla de culturas indígenas, exploradores europeos y criaturas enigmáticas sirven para que el escritor e investigador Álvaro Anula hable de los tehuelches, habitantes primigenios de la Patagonia argentina que habrían medido más de dos metros. Sobre la Cueva de las Manos con miles de siluetas de manos pintadas hace más de 9.000 años que cubren sus paredes. De personajes y criaturas inquietantes como el Cuero del Agua, descrita como algo plano parecido a una manta raya o al cuero extendido de un novillo que flota en l",
       "published_at": "2026-08-21T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/06-escobuverano-misterios-patagones",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-471a8ec2-91a5-11f1-8f3f-6b1f74bd568d",
@@ -1691,7 +1691,7 @@
       "description": "#Publi. ¿De quién es un galeón hundido hace siglos? Si alguna vez se encontrase, ¿quién podría reclamar la Atlántida? Bajo el mar se esconde un pasado anterior a las fronteras que hoy alimenta relatos nacionalistas y disputas entre potencias. El patrimonio cultural subacuático se ha erigido en un campo de batalla geopolítico. Hoy en día, el conflicto internacional sobre lo que hay debajo del mar se libra en muchos frentes: la Convención de la UNESCO de 2001, la inmunidad soberana de los barcos de Estado, los litigios por tesoros como el del galeón San José o el modo en que China, Grecia o Rusia emplean este patrimonio para legitimar sus reclamaciones territoriales. Hoy, en \"No es el fin del ",
       "published_at": "2026-08-20T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-72927034-923a-11f1-93c0-b3f393300faf",
@@ -1700,7 +1700,7 @@
       "description": "Un diamante y la mina de tu lápiz son la misma cosa: carbono. Que uno valga céntimos y el otro 72 millones de dólares lo decidió una sola empresa. Durante más de un siglo, De Beers controló cuántos diamantes llegaban al mercado, a qué precio y por qué teníamos que desearlos. De este modo, convirtió una piedra corriente en el símbolo del amor romántico. Pero ese mismo sistema opaco permitió que los diamantes acabaran financiando algunas de las guerras más sangrientas de África. Ahora, el auge de los diamantes sintéticos ha puesto en jaque el monopolio más rentable de la historia. Hoy, en \"No es el fin del mundo\", hablamos de los diamantes: la caída de un imperio millonario. 💟 Si te gusta este",
       "published_at": "2026-08-17T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-0e831d97-2d08-4e75-96bd-b46d009ca9c6",
@@ -1709,7 +1709,7 @@
       "description": "La capital de España es conocida por albergar algunos de los museos más importantes del mundo, pero tras sus galerías y obras maestras también se esconden historias sorprendentes, leyendas, misterios y curiosidades que pocos visitantes conocen. De la mano del escritor Álvaro Martín Pérez, autor de “Enigmas ocultos en los museos de Madrid”, conoceremos cosas insólitas del Museo del Traje (con su galería de amuletos), del Museo de Ciencias Naturales (que alberga un espejo de obsidiana azteca) o los meteoritos del Museo Geominero. No pueden faltar los fantasmas que parecen habitar algunos de estos recintos, como en el Museo de Cera, en el Centro de Arte Reina Sofía (que antes de convertirse en ",
       "published_at": "2026-08-14T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/05-escobuverano-curiosidades-de-museos-madrile-os",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "no-es-el-fin-del-mundo-98ce5d6c-90b9-11f1-b0bd-074078a67abc",
@@ -1718,7 +1718,7 @@
       "description": "España está a punto de superar los 100 millones de turistas en 2026. Sin embargo, su gallina de los huevos de oro podría morir de éxito. El país se ha enganchado al turismo: aporta el 13% del PIB, emplea a tres millones de personas y ha contribuido al crecimiento de su economía. Pero esa dependencia tiene un precio. La masificación desfigura los centros históricos, tensiona el acceso a la vivienda y ha desatado una crisis de convivencia entre residentes y turistas extranjeros. ¿Por qué España depende tanto del turismo? ¿Existen alternativas al modelo turístico del \"sol y playa\"? Hoy en \"No es el fin del mundo\" hablamos del turismo masivo en España. Este episodio se ha hecho en el marco de la",
       "published_at": "2026-08-13T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-e2c31f4c-2def-5d0c-a338-f8364999e922",
@@ -1727,7 +1727,7 @@
       "description": "Miguel Delibes (Valladolid, 1920-2010). Periodista y novelista, ganó el Premio Nadal en 1948 con su primera novela 'La sombra del ciprés es alargada', a la que siguieron, entre otras, 'El camino', 'Los santos inocentes', 'Las ratas' o 'Cinco horas con Mario'. Fue Premio Cervantes en 1993 y es uno de los más importantes autores españoles del siglo XX.",
       "published_at": "2026-08-08T20:45:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-80d895b7-4a79-4cf1-903a-b46d009ca496",
@@ -1736,7 +1736,7 @@
       "description": "Nada tan refrescante como leer un libro sobre historias divertidas. El divulgador David Botello, en su obra “No me cuentes batallitas”, nos llevará a varios episodios históricos donde lo que cuenta es el poder del relato y para ello usa personajes históricos (y a veces histriónicos) como excusa para reflexionar sobre cómo somos y por qué seguimos tropezando con piedras parecidas. El subtitulo nos da una buena pista: lecciones, moralejas y momentazos de cracks y pringaos que la liaron parda y que acabaron en los libros de historia. Desfilarán por Escobulandia personajes como Pelayo (que da inicio a la Reconquista), Alice Guy (pionera del cine), Hedy Lamarr (actriz e inventora tecnológica), el",
       "published_at": "2026-08-07T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/04-escobuverano-las-batallitas-de-botello",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-1f9543da-79a3-534d-88ae-96587a2cbf28",
@@ -1745,7 +1745,7 @@
       "description": "Elena Fortún , seudónimo de Encarnación Aragoneses Urquijo, (Madrid, 1886-1952) es la creadora de las célebres novelas de Celia, el personaje infantil más emblemático de la literatura española. A través de sus vivencias y las de los otros protagonistas de la saga (Cuchifritín, Matonkikí, Patita y Mila) Elena Fortún construyó una fiel crónica de los años más convulsos del siglo XX español.",
       "published_at": "2026-08-01T20:45:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-ef7a2ae9-bf96-4b4a-8256-b46d009c9f20",
@@ -1754,7 +1754,7 @@
       "description": "¿Hablamos correctamente? ¿No damos patadas al diccionario de la lengua? ¿Por qué descuidamos tanto nuestro lenguaje? El profesor de lengua Fernando Vilches, autor de “Palabros. Del mal uso del español y cómo hacerlo mejor”, analiza cómo hablamos y cómo escribimos hoy en día, señalando errores frecuentes y defendiendo un uso más claro, preciso y elegante del español. Vilches parte de una idea muy directa: hablar y escribir bien no es una cuestión de pedantería, sino de ordenar el pensamiento y, por tanto, comunicarse mucho mejor. Con su sentido del humor habitual, Vilches nos hará una mezcla de reflexión y ejemplos reales sobre los vicios del lenguaje actual. Nos hablará de las tildes y las c",
       "published_at": "2026-07-31T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/03-escobuverano-tan-mal-hablamos",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-cb12e74c-5cdf-5bbf-9596-4ccf7061fe3c",
@@ -1763,7 +1763,7 @@
       "description": "¿Cómo se cuenta una identidad cuando ni siquiera existen las palabras para nombrarla? Antonio Martínez Asensio conversa con el escritor y editor Carlos Barea sobre algunos de los libros fundamentales de la literatura LGTBI. Desde Elena Fortún y Virginia Woolf hasta Patricia Highsmith, E. M. Forster, Christopher Isherwood o Yukio Mishima, este episodio recorre historias de deseo, identidad, censura, libertad y memoria. Además, hablamos de autores contemporáneos como Camila Sosa Villada y Alana S. Portero, y de cómo el cine y las series han contribuido a transformar la representación de las personas LGTBI en la cultura popular.",
       "published_at": "2026-07-30T18:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-d9e2f229-f72e-50c1-8695-064abc203f83",
@@ -1772,7 +1772,7 @@
       "description": "Juan Ramón Jiménez (Moguer, 23 de diciembre de 1881-San Juan de Puerto Rico, 29 de mayo de 1958) fue uno de los grandes poetas españoles. Ganó el Premio Nobel de Literatura en 1956. Su obra más famosa es 'Platero y yo'.",
       "published_at": "2026-07-25T20:45:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-593f1bb9-abf4-481a-a601-b46d009c9aac",
@@ -1781,7 +1781,7 @@
       "description": "La felicidad no es una meta externa ni una fórmula mágica, sino un proceso de construcción personal basado en hábitos, valores y actitudes que favorecen el bienestar. El investigador canario José Gregorio González, autor de “Felizmente felices”, combina conocimientos de psicología positiva, filosofía, espiritualidad, neurociencia y experiencias cotidianas para mostrarnos cómo llevar una vida más plena y con sentido. Porque cada persona debe descubrir qué le aporta bienestar y vivir en coherencia con sus pensamientos, palabras y acciones. Distingue entre la felicidad basada en momentos agradables (hedonismo) y una felicidad más profunda ligada al propósito, los valores y el crecimiento person",
       "published_at": "2026-07-24T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/02-escobuverano-en-busca-de-la-felicidad",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-c1b1cde9-0be6-44e8-ad4f-b46d009c954e",
@@ -1790,7 +1790,7 @@
       "description": "H. P. Lovecraft fue un autor que revolucionó el terror con la idea de crear un universo y unos dioses indiferentes y hostiles hacia la humanidad. El miedo nace de lo desconocido y de fuerzas antiguas imposibles de comprender. Aunque vivió con dificultades económicas y escaso reconocimiento, su universo literario inspiró generaciones de escritores, cineastas y videojuegos. El periodista Juan Antonio Sanz desvelará algunos datos poco conocidos de su biografía y nuestro colaborador Manuel Berrocal nos recomendará algunos cómics y películas basados en su increíble obra. Hoy Lovecraft es considerado una figura clave de la literatura fantástica y de terror, especialmente por los “Mitos de Cthulhu”",
       "published_at": "2026-07-17T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/01-escobuverano-el-horror-de-lovecraft",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-e348bbaf-13f3-5d92-a83b-cdd6f1e22d23",
@@ -1799,7 +1799,7 @@
       "description": "¿Qué significa parar en una época que nos empuja a estar siempre produciendo? Paula Ducay e Inés García, creadoras de Punzadas Sonoras , conversan sobre el cansancio contemporáneo, el trabajo cultural, las redes sociales, la salud mental y la obsesión por el éxito. A partir de referencias literarias y filosóficas como Bartleby , La buena suerte , Un amor o las reflexiones de Remedios Zafra, este episodio explora una pregunta cada vez más urgente: ¿sabemos realmente descansar?",
       "published_at": "2026-07-16T18:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-51747665-bcd1-5daa-af9f-d22e7c905ec7",
@@ -1808,7 +1808,7 @@
       "description": "Miguel Delibes (Valladolid, 1920-2010). Periodista y novelista, ganó el Premio Nadal en 1948 con su primera novela 'La sombra del ciprés es alargada', a la que siguieron, entre otras, 'El camino', 'Los santos inocentes', 'Las ratas' o 'Cinco horas con Mario'. Premio Cervantes en 1993. 'Viejas historias de Castilla la Vieja' se publicó junto a una serie de grabados de Jaume Pla, en 1960, con el título 'Castilla'. En 1964 se publica en formato de libro con fotografías de Ramón Masats.",
       "published_at": "2026-07-12T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-5d3572df-b323-5b93-88c6-934a2d7f0baf",
@@ -1817,7 +1817,7 @@
       "description": "Emilia Pardo Bazán (A Coruña, 1851- Madrid, 1921) . Colaboró con revistas y periódicos, redactó ensayos, artículos, crónicas de viaje, cuentos y novelas en una carrera literaria realmente prolífica. Impulsó en España el naturalismo francés. Es la autora de 'Los Pazos de Ulloa', 'La madre naturaleza', 'Insolación' o 'La tribuna'.",
       "published_at": "2026-07-11T19:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-177097505",
@@ -1826,7 +1826,7 @@
       "description": "El último día de clase no se hace nada. Se cuentan cosas. Cosas divertidas. Por eso para este Todopoderosos antes del verano, tenemos un nuevo Somos Lo Que Comemos, un repaso a aquellas obras que han hecho de ellos lo que son, sea eso bueno o malo. Lo bueno de irse es volver. Los Todopoderosos también se van, hasta septiembre, pero dejan su último programa en Espacio Fundación Telefónica. ¡Vente a despedirles!… Hasta que vuelvan, claro.",
       "published_at": "2026-07-10T06:55:08+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-130-somos-lo-comemos-jose-audios-mp3_rf_177097505_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-de063d6a-8ba4-45d2-94c3-b45100a462ab",
@@ -1835,7 +1835,7 @@
       "description": "Tras 54 años sin presencia humana en la Luna, la Artemis II ha vuelto. El 10 de abril de 2026, la cápsula Orión amerizó de forma segura en el océano Pacífico, completando un viaje histórico de casi 10 días que llevó a la primera tripulación humana a la órbita lunar en más de medio siglo. ¿Por qué se canceló el programa Apolo en 1972? Nuestro invitado, Martín Sierra, hará una comparación con el programa Apolo 8 y Apolo 13. ¿Quién es Rise, la mascota de la misión? ¿Qué pasó con el maldito váter espacial de la Artemis? Hablaremos también de la Artemis III (tests en órbita baja terrestre) y de la Artemis IV donde se producirá por fin el alunizaje (¿posible regreso de Christina Koch?). Y, por sup",
       "published_at": "2026-07-10T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-622-artemis-ii-secretos-lunares-y-eclipses",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-ae1cf230-df10-5e52-828d-2b23903d649e",
@@ -1844,7 +1844,7 @@
       "description": "Elena Fortún es el seudónimo de Encarnación Aragoneses Urquijo (Madrid, 1886-1952). Es la creadora de las célebres novelas de Celia, el personaje infantil más emblemático de la literatura española. ' Oculto sendero' fue escrita durante su exilio argentino, con el seudónimo de Rosa María Castaños. Permaneció inédita hasta 2016.",
       "published_at": "2026-07-05T04:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-33de6271-7e04-4ea2-825f-b45100a25834",
@@ -1853,7 +1853,7 @@
       "description": "Desde el inicio de las civilizaciones, las montañas han sido consideradas puertas hacia lo divino, el lugar donde nacen las leyendas y donde el espíritu parece acercarse al infinito. Nuestro invitado, el escritor Raúl Ferrero Martínez, autor de “Montañas sagradas”, nos hará un recorrido fascinante por algunos de los picos más imponentes y reverenciados del planeta asociados a mitos, religiones, leyendas, rituales o experiencias espirituales. Algunos continúan siendo hoy centros de peregrinación, meditación y profunda conexión con la naturaleza. Uno es el Monte Sinaí, lugar donde Moisés recibió los Diez Mandamientos y otro sería el Monte Kailash, situado en el Himalaya occidental, considerado",
       "published_at": "2026-07-03T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-621-monta-as-que-despiertan-el-esp-ritu",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-ee8c6033-517f-589c-88e5-18386b71b2a1",
@@ -1862,7 +1862,7 @@
       "description": "¿Qué significa ser profesor hoy? A partir de Historia de una maestra , de Josefina Aldecoa, Antonio Martínez Asensio conversa con la escritora y profesora Bibiana Collado sobre los desafíos de la educación actual: la escuela pública, la inteligencia artificial, el bullying, la lectura entre los jóvenes y el papel de los docentes en una sociedad en constante transformación. Un episodio que conecta literatura y realidad para preguntarse qué ha cambiado en las aulas, qué sigue igual y por qué educar sigue siendo una de las tareas más importantes de nuestro tiempo. Además, hablamos de libros como Stoner , Adiós, Mr. Chips , El señor de las moscas o Agnes Grey , y de películas y series como La le",
       "published_at": "2026-07-02T18:00:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "un-libro-una-hora-d96b1376-2872-5565-9eac-e7235a6a849f",
@@ -1871,7 +1871,7 @@
       "description": "Camilo José Cela (Iria Flavia, 11 de mayo de 1916-Madrid, 17 de enero de 2002) es uno de los escritores españoles más importantes del siglo XX. Autor de 'La familia de Pascual Duarte', 'La colmena', 'San Camilo 1936' o 'Mazurca para dos muertos'. recibió el Premio Nobel de Literatura en 1989.",
       "published_at": "2026-06-27T19:35:00+00:00",
       "episode_url": "",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-c781b5f1-97e0-4b8f-9c07-b45100a25834",
@@ -1880,7 +1880,7 @@
       "description": "El nombre de Miguel Ángel Tobías se ha convertido en un referente del audiovisual español comprometido con los valores humanos, la conciencia social y la transformación personal. Productor, director, escritor y conferenciante vasco, ha desarrollado una carrera marcada por proyectos de gran éxito y obras literarias centradas en la superación y el sentido de la vida. Entre sus trabajos más relevantes destacan: • Sueños de Haití (2010), rodado tras el devastador terremoto que asoló Haití con el objetivo de recaudar fondos y visibilizar la tragedia humanitaria. • El proyecto televisivo Efecto ciudadano (2013) donde muestra historias reales de personas que dedican su tiempo y esfuerzo a ayudar a ",
       "published_at": "2026-06-26T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-620-viaja-para-transformar-vidas",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-ba1cd23c-324b-48cf-9031-b4510090a6c0",
@@ -1889,7 +1889,7 @@
       "description": "La historia del perfume está ligada a la evolución humana, tanto en lo religioso como en lo social. Los primeros surgieron hace más de 4.000 años en civilizaciones como Mesopotamia y Egipto. En ese tiempo, no se usaban como fragancias personales, sino en rituales religiosos, quemando resinas, maderas y hierbas aromáticas para honrar a los dioses. De hecho, la palabra “perfume” viene del latín per fumum, que significa “a través del humo”. La farmacéutica y herbolera Begoña Imaz Fernández de Trocóniz, autora de “Historia y ciencia del perfume”, nos dirá que Tapputi fue la primera perfumista de la que tenemos constancia. O que, en el antiguo Egipto, el perfume se convirtió en símbolo de estatus",
       "published_at": "2026-06-19T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-619-el-arte-invisible-de-las-fragancias",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-175440709",
@@ -1898,7 +1898,7 @@
       "description": "¡Llegó el calor y con él llega el mítico, el añorado, el pertinente aire acondicionado de ESPACIO FUNDACIÓN TELEFÓNICA! Así de banal era la invitación para que vinieras a disfrutar de los TODOPODEROSOS este mes. Aunque, en realidad, la idea era también refrescar las últimas películas del genio Steven Spielberg. Al menos las que nos ha regalado hasta ahora.",
       "published_at": "2026-06-12T07:23:40+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-129-spielberg-minipimer-spielberg-vol-audios-mp3_rf_175440709_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-e19bd756-ff5b-4838-8c21-b451008f0244",
@@ -1907,7 +1907,7 @@
       "description": "Desde los primeros relatos de la humanidad, el océano y los lagos han sido vistos como territorios misteriosos, profundos e inexplorados. No es extraño que, ante su inmensidad, surgieran historias sobre criaturas acuáticas fantásticas que habitan sus aguas, tanto dulces como saladas. El profesor de la Universidad de La Laguna, Ernesto Rodriguiez Abad, autor de “Bestiario de las aguas”, nos hablará de algunas de ellas como el Can do Mar (Galicia), Yacumama (Andes) o incluso de la isla de San Borondón (Canarias). La filóloga, editora y especialista en literatura tradicional Ana Cristina Herreros (Ana Griott), profundizará en el simbolismo del agua asociada con la vida y la feminidad, contándon",
       "published_at": "2026-06-12T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-618-criaturas-acu-ticas-mitol-gicas",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-b3d5307f-c181-4a62-bd5e-b451008d89c8",
@@ -1916,7 +1916,7 @@
       "description": "EL Camino Jacobeo es mucho más que una ruta: es una mezcla fascinante de historia, fe, símbolos, leyendas y hasta misterios curiosos. Todo empieza en el siglo IX, cuando se descubre en Galicia la supuesta tumba del apóstol Santiago el Mayor y el rey Alfonso II de Asturias es el primer peregrino. Rápidamente se convierte en uno de los tres grandes destinos de peregrinación cristiana (junto a Roma y Jerusalén). Francisco Narla, autor de la novela histórica “Ultreia”, ambientada en la Compostela de 1117, narra la rebelión ciudadana contra el obispo Diego Gelmírez, un personaje con muchos claroscuros y su relación con la reina Urraca I de León, lo cual nos ayudará a entender cómo surge el Codex ",
       "published_at": "2026-06-05T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-617-el-juego-simb-lico-del-camino-sagrado",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-2ce5a0af-7f81-4e30-92c5-b4510089938b",
@@ -1925,7 +1925,7 @@
       "description": "Hubo una Persia poderosa, un imperio fortalecido por Ciro el Grande en el siglo VI a.C. extendiéndose desde Egipto hasta la India, hasta que fue conquistado por Alejandro Magnoy que destacó por su tolerancia cultural y religiosa. Y un Irán moderno que empieza en 1925 con la monarquía del Shah Pahlavi quien cambió oficialmente el nombre de Persia (en 1935) y la Revolución Islámica de 1979 que estableció una teocracia bajo liderazgo de los ayatolás. Nuestro invitado, Javier Redondo Jordán, ingeniero y autor de “Coordenadas del Paraíso. Irán y la eterna búsqueda de los orígenes”, hace un análisis de los mitos primigenios del Génesis (la creación de Adán y Eva, el Jardín del Edén, el Diluvio Uni",
       "published_at": "2026-05-29T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-616-todo-empez-en-persia",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-b0719dfc-3c87-4fb6-bafd-b4510089938c",
@@ -1934,7 +1934,7 @@
       "description": "Se denomina expolio,​ saqueo o pillaje arqueológico y artístico a la incautación del patrimonio histórico con afán de lucro, por coleccionistas, arqueólogos aficionados e inexpertos. En este sombrío mundo nos vamos a adentrar con el periodista y reportero Juan José Revenga, autor de “Operación expolio”, para conocer cómo se roba y se trafica con reliquias y objetos (algunos considerados de poder) por todo el mundo, a veces aprovechando las guerras, como ha pasado en Irak, Siria o en la Primavera Árabe. Iremos al país dogón de Malí o a Sudamérica con la actividad de los huaqueros. La edad de oro fue en el siglo XIX donde potencias como Inglaterra, Francia y Alemania se aprovecharon de una fal",
       "published_at": "2026-05-22T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-615-expolios-arqueol-gicos-vergonzosos",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "la-escobula-de-la-brujula-b2dfaf61-c8d6-43fe-8199-b42400822a39",
@@ -1943,7 +1943,7 @@
       "description": "El conocido como Camino Español fue una ruta militar y logística clave utilizada por la Monarquía Hispánica entre los siglos XVI y XVII para trasladar tropas —especialmente los famosos Tercios— desde Italia hasta los Países Bajos. El periodista y divulgador histórico Fernando Martínez Laínez , autor de “El camino español. La larga marcha europea de los Tercios”, nos describe la logística compleja del traslado de miles de soldados a través de un corredor terrestre seguro que conectaba el Milanesado (norte de Italia, bajo dominio español) con los Países Bajos (actual Bélgica y alrededores), para combatir en la Guerra de los Ochenta Años (1568–1648) contra los rebeldes neerlandeses protestantes",
       "published_at": "2026-05-15T04:00:00+00:00",
       "episode_url": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-613-la-autopista-militar-del-siglo-xvi",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-173723189",
@@ -1952,7 +1952,7 @@
       "description": "Nos dirán que estamos colgados, que nos vamos por las ramas, que nos vestimos de seda... Pero si tienes monos en la cara, si te sientes el último mono, si te gusta pintar la mona, no te pierdas el próximo Todopoderosos: Monos #TPMonos. Con gente monísima.",
       "published_at": "2026-05-14T08:43:18+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-128-monos-arras-audios-mp3_rf_173723189_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-173084718",
@@ -1961,7 +1961,7 @@
       "description": "Hay películas que cambian el cine y un poco el mundo. La primera de la que vamos a hablar en este programa es una de ellas. Pero entraran al menos dos películas del mismo peso e importancia. Por eso teníamos ganas de retomar el Todopoderosos de Fritz Lang. Porque es de esos autores a los que todos los directores miran antes de rodar cualquier cosa.",
       "published_at": "2026-05-05T07:00:28+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-127-fritz-lang-espinacas-lang-audios-mp3_rf_173084718_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-170011043",
@@ -1970,7 +1970,7 @@
       "description": "Érase esta vez que unos tipos se reunieron alrededor del fuego del Espacio Fundación Telefónica para contar cuentos sobre aquellos que contaban cuentos. Este mes, los Todopoderosos, famosos cuentistas, se han reunido para hablar sobre los Hermanos Grimm. Y, como imaginábamos, no han elegido el camino más corto. Colorín, colorado, esto acaba de empezar. ¡Revive el encuentro y vente a que te cuenten cuentos!",
       "published_at": "2026-03-12T06:29:59+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-126-los-hermanos-grimm-mistetas-audios-mp3_rf_170011043_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-167923582",
@@ -1979,7 +1979,7 @@
       "description": "Cinco programas. Cinco, y pocos nos parecen, pero toca ya terminar con Akira Kurosawa para que, ojalá, vosotros podáis continuar explorando tanto cine fabuloso que nos ha regalado este tío. Por eso este mes los Todopoderosos se han aplicado a la mesa de Espacio Fundación Telefónica con mezcla de pena y épica, para agradecer a este enorme tanto legado. ¡No te pierdas TPKUROSAWA vol.V!",
       "published_at": "2026-02-06T07:08:21+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-125-akira-kurosawa-islas-afortunadas-audios-mp3_rf_167923582_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-167361650",
@@ -1988,7 +1988,7 @@
       "description": "Todo se acaba. Se acabaron los impertinentes para ir a la ópera, las bicicletas con la rueda de alante gorda, los mamuts, los zumbidos del messenger, los bidets, las dos horas de la digestión, fumar en los bares o los avistamientos OVNI. ¡Todo se acaba, pero Todopoderosos sigue! Les vimos hablar del final de los finales en #TPFinDelMundo. ¡¡Nos hemos encontrado en Espacio Fundación Telefónica!! Si no se acaba el mundo. Spoiler: no se acabó.",
       "published_at": "2026-01-27T06:35:49+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-124-el-fin-del-mundo-el-audios-mp3_rf_167361650_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-164138776",
@@ -1997,7 +1997,7 @@
       "description": "Si la navidad es época de reconciliación, los Todopoderosos han querido hacer algo así con el programa de este mes, así que, como espíritus bondadosos, han decidido adoptar algunas de esas películas que no están tan acogidas en estas fechas tan señaladas por la mayoría de los seres humanos. Con motivo de la salida de Cine con Más Cosas nos hemos juntado en Espacio Fundación Telefónica para hablar de esas películas que no están en los rankings de nadie salvo en el de nuestro corazón. ¡Adoptemos una película!",
       "published_at": "2025-12-11T06:57:41+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-123-adopta-peli-hostiejas-audios-mp3_rf_164138776_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-162986233",
@@ -2006,7 +2006,7 @@
       "description": "Recorrer la filmografía completa de Akira Kurosawa es, como muchas de sus películas, un viaje que va creciendo en intensidad y en sabiduría según avanza. Quizá por eso los TODOPODEROSOS están disfrutando cada etapa y, seguro, vosotros también. Ponte unas sandalias, ata un hato a un palo y acompáñalos en la siguiente etapa. ¡Hemos salido desde Espacio Fundación Telefónica y llegaremos vaya usted a saber dónde!",
       "published_at": "2025-11-20T05:35:58+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-122-kurosawa-tarrina-kurosawa-vol-audios-mp3_rf_162986233_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-160811660",
@@ -2015,7 +2015,7 @@
       "description": "Un mes más, los Todopoderosos se han remangado, se han retocado, se han recompuesto y se han retado a hablar en el Espacio Fundación Telefónica sobre segundas oportunidades. Se anuncia #TPRemakes ¿Qué es un remake? Eso que también llaman: nueva versión, versión moderna, versión actualizada, versión renovada, versión revisada, versión reinterpretada, revisión, relectura, reimaginación, reinterpretación, adaptación, nueva adaptación, actualización, refrito y hasta rescate…. ¡Únete a ellos!",
       "published_at": "2025-10-16T07:04:32+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-121-remakes-pantalones-amarillos-audios-mp3_rf_160811660_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-158422988",
@@ -2024,7 +2024,7 @@
       "description": "Una temporada más, en el Espacio Fundación Telefónica estaremos charlando sin parar de películas, de libros, de cómics y, bueno, de aquello que se le pase por la cabeza a este equipo que ya es como el sofá de nuestra casa, un lugar donde sentirnos a gusto y divertirnos. Y han decidido volver retomando el repaso a la carrera de Steven Spielberg para empezar arriba del todo. Así que ya lo sabes, prepara tus ganas de TODOPODEROSOS porque ¡ya están de vuelta!",
       "published_at": "2025-09-19T07:25:55+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-120-steven-spielberg-charcos-spielberg-audios-mp3_rf_158422988_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-152468140",
@@ -2033,7 +2033,7 @@
       "description": "Uno no se va igual de los sitios sabiendo que va a volver. Se va, pero deja allí el sombrero para tener algo que recoger. Los Todopoderosos se han ido de vacaciones, pero han dejado sus cuatro sombreros en el Espacio Fundación Telefónica. Y, como en un buen fin de curso, el último día de cole fue una fiesta. Vivimos un Somos Lo Que Comemos y hablaron sin exámenes de aquellas cosas, libros, pelis, cómics… que han hecho de ellos el desastre que son Arturo González-Campos, Rodrigo Cortés, Juan Gómez-Jurado y Javier Cansado.",
       "published_at": "2025-07-09T06:57:35+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-119-somos-lo-comemos-la-audios-mp3_rf_152468140_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-149612366",
@@ -2042,7 +2042,7 @@
       "description": "El Todopoderosos de junio ha estado dedicado a uno de los historietistas europeos más famosos: René Goscinny. Es de esos programas que llevaban con ganas de hacer desde tiempos de Cleopatra. Recibimos en junio, en Espacio Fundación Telefónica, a un pueblo de resistentes contra el fomo invasor y dedicaron un Todopoderosos a René Goscinny.",
       "published_at": "2025-06-06T07:06:55+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-118-rene-goscinny-jeringuillas-audios-mp3_rf_149612366_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-149133225",
@@ -2051,7 +2051,7 @@
       "description": "Pedro de Poco nació boca abajo y a la segunda. Ha sido monje, ladrón, santo, mendigo, pastor, nada. Su vida transcurre con la cadencia de las cosas pequeñas y las cosas grandes, que son las mismas cosas, inexplicables e ignoradas. En el mundo de Pedro de Poco hay jilgueros, grajos y buitres, sirenas y niños que tocan la vihuela, sobre un suelo lleno de milagros que no importan, maravilloso e indiferente. Pedro de Poco no es indiferente, es solamente una piedra que late. Una piedra blanda. La piedra blanda es el fruto del trabajo conjunto entre el escritor y cineasta Rodrigo Cortés y el grabador Tomás Hijo; una novela enteramente tallada, hija de la tradición picaresca, que es también un home",
       "published_at": "2025-06-04T09:06:18+00:00",
       "episode_url": "https://www.ivoox.com/bonus-presentacion-la-piedra-blanda-audios-mp3_rf_149133225_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-146347964",
@@ -2060,7 +2060,7 @@
       "description": "De todos los padres del cine es, puede, uno de los menos nombrados. Igual por eso nos ha dado por dedicarle un (no nos engañemos, van a ser varios) Todopoderosos a Fritz Lang. Nos hemos juntado en Espacio Fundación Telefónica con el Dr. Mabuse, Javier Cansado, Los Nibelungos, Juan Gómez-Jurado, María, Rodrigo Cortés, la muerte cansada, Arturo González-Campos… ¡y todos los que nos acompañasteis!",
       "published_at": "2025-05-08T06:32:15+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-117-fritz-lang-pitos-lang-audios-mp3_rf_146347964_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-144520888",
@@ -2069,7 +2069,7 @@
       "description": "El universo, dicen, tiende a expandirse. Y el de Tim Burton no iba a ser menos. Por eso nos cabe aún un TODOPODEROSOS más sobre él lleno de ojos, chocolate, peces y conejos blancos en nuestro auditorio. Vente a ver a los niños peculiares: Javier Cansado, Rodrigo Cortés, Juan Gómez-Jurado y Arturo González Campos hablando sobre ese tipo raro con pelo raro. ¡Te esperamos!",
       "published_at": "2025-04-07T07:00:14+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-116-tim-burton-cuatro-agujeros-audios-mp3_rf_144520888_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-141324885",
@@ -2078,7 +2078,7 @@
       "description": "Los asistentes que el tribunal que acusa a los TODOPODEROSOS nos pusimos en pie en la sala de Espacio Fundación Telefónica para escuchar los testimonios sobre el caso conocido como #TPJuicios en el que los ponentes Rodrigo Cortés, Juan Gómez-Jurado, Javier Cansado y Arturo González-Campos hicieron sus alegatos. Sólo después pudieron emitir su veredicto.",
       "published_at": "2025-03-10T08:05:34+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-115-cine-juicios-globoflexia-audios-mp3_rf_141324885_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-139812504",
@@ -2087,7 +2087,7 @@
       "description": "Todo director tiene una etapa de su vida creativa de plenitud, en la que parece que cada película le sale perfecta. En el caso de Akira Kurosawa esa etapa cubre prácticamente toda su carrera.",
       "published_at": "2025-02-13T06:53:53+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-114-akira-kurosawa-zorro-kurosawa-audios-mp3_rf_139812504_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-137633167",
@@ -2096,7 +2096,7 @@
       "description": "El primer Todopoderosos del año estuvo dedicado a una de las grandes autoras de la literatura universal: Jane Austen. Pues señor: érase una vez una mujer que vivía en el campo en Inglaterra. Y así comienza la historia de la creación de algunos de los mejores libros de la historia de la literatura. El mes de enero Espacio Fundación Telefónica y Todopoderosos se llena de orgullo y sensibilidad para hablar de la enorme Jane Austen. Revívelo y no te pierdas a Juan Gómez-Jurado, Rodrigo Cortés, Javier Cansado Y Arturo González-Campos, pero, sobre todo, no te pierdas el gustazo de leer los libros de Jane.",
       "published_at": "2025-01-10T06:56:18+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-113-jane-austen-pitones-audios-mp3_rf_137633167_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-136823195",
@@ -2105,7 +2105,7 @@
       "description": "El último TP del año continuó analizando la trayectoria de Tim Burton ¡No hay dos sin dos! Así que, vamos con el dos de ese director del que hicimos el uno. En diciembre, en Espacio Fundación Telefónica, regresamos a las calaveras y los perros raros en el segundo #TPBurton. ¡Únete a Juan Gómez-Jurado, Javier Cansado, Rodrigo Cortés Y Arturo González-Campos y revive el último TODOPODEROSOS antes de Navidad!",
       "published_at": "2024-12-12T06:38:53+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-112-tim-burton-dedo-gordo-audios-mp3_rf_136823195_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-135906087",
@@ -2114,7 +2114,7 @@
       "description": "Cada ciertos años, un director consigue ser identificable con un solo fotograma de sus películas, y esto exactamente ocurre con el que tratamos en el Todopoderosos de noviembre en nuestro auditorio. Un director que ha creado su mundo personal y lo ha extendido además a libros, cuadros y filmes animados y realistas. Un director que ha logrado que, ante cualquier producto similar, digámosle, aunque no sea suyo: es muy Tim Burton. Prepara tus calaveras cuquis, tus tote bags molonas y tus muñequitos favoritos porque Javier Cansado, Juan Gómez-Jurado, Rodrigo Cortés y Arturo González-Campos harán, justo antes de Navidad el #TPBurton. ¡Revive la ceremonia!",
       "published_at": "2024-11-14T06:48:16+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-111-tim-burton-muela-del-audios-mp3_rf_135906087_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-135418328",
@@ -2123,7 +2123,7 @@
       "description": "[Ojo: ¡el programa está repletito de espóilers! Si quieres disfrutarlo a tope, recomendamos ver antes la película. ¡Gracias!] Bienvenidos a ESCAPE, la película que no se parece a nada, el viaje inclasificable que pone a prueba tus expectativas y se te agazapa en la cabeza durante mucho tiempo. Con ocasión del estreno de ESCAPE, la película dirigida por Rodrigo Cortés, protagonizada por Mario Casas y producida por Martin Scorsese, Todopoderosos ha organizado un pase especial para ansiosos. Y, claro, nada más acabar la proyección, se han puesto a hablar sobre ella.",
       "published_at": "2024-10-31T07:07:13+00:00",
       "episode_url": "https://www.ivoox.com/bonus-especial-escape-audios-mp3_rf_135418328_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-134684273",
@@ -2132,7 +2132,7 @@
       "description": "El MAL, así, en mayúsculas, llegó a Espacio Fundación Telefónica. En octubre los TODOPODEROSOS se reunieron a invocar al CEO de todos los malos, al jefe de todo esto, al guardés del infierno. No te pierdas a Rodrigo Cortés, Juan Gómez-Jurado, Javier Cansado Y Arturo González-Campos con tridente y cuernos en el #TPDIABLO!",
       "published_at": "2024-10-10T06:09:15+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-110-el-diablo-donkey-kong-audios-mp3_rf_134684273_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-133937962",
@@ -2141,7 +2141,7 @@
       "description": "Los Todopoderosos siguen repasando la carrera de Steven Spielberg. Hay que saber volver. Pero es, incluso más importante saber seguir. Es por eso los TODOPODEROSOS volvieron a Espacio Fundación Telefónica, para seguir con el repaso más intenso que han hecho por ahora a una obra. Siguieron con #TPSPIELBERG. Porque había que salvar a soldados, evitar crímenes lo antes posible y liberar a personas atrapadas. En eso seguirán Javier Cansado, Rodrigo Cortés, Juan Gómez-Jurado Y Arturo González-Campos. Han vuelto y seguido. ¿Nos sigues?",
       "published_at": "2024-09-18T13:44:44+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-109-steven-spielberg-cobro-revertido-audios-mp3_rf_133937962_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-131272115",
@@ -2150,7 +2150,7 @@
       "description": "En este capítulo, los Todopoderosos se plantean adoptar alguna de esas películas que no aparecen en los rankings o han pasado a la historia del cine. Los Todopoderosos se preguntaron: ¿Y si apadrinamos una película? Una de esas que nunca sale en los rankings de las mejores de la historia del cine. Ni en las más taquilleras, ni en las más recordadas. Entonces, se plantearon hacer, por ellas, por las menos favorecidas por la mayoría, un Todopoderosos.",
       "published_at": "2024-07-05T07:26:05+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-108-cine-cosas-cojines-audios-mp3_rf_131272115_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     },
     {
       "id": "todopoderosos-https-www-ivoox-com-130087192",
@@ -2159,7 +2159,7 @@
       "description": "Javier Cansado, Rodrigo Cortés, Juan Gómez-Jurado y Arturo González-Campos charlan sobre el director japonés Hay directores que han marcado la historia del cine. Y luego está Akira Kurosawa, que ha marcado a todos los directores que han marcado la historia del cine. Por eso Todopoderosos va, sin prisa, a seguir haciendo el #TPKurosawa hasta que complete toda su filmografía. Únete a Javier Cansado, Rodrigo Cortés, Juan Gómez-Jurado y Arturo González-Campos en esta gesta con su segundo programa dedicado a Kurosawa.",
       "published_at": "2024-06-10T07:42:33+00:00",
       "episode_url": "https://www.ivoox.com/todopoderosos-107-kurosawa-otorrina-kurosawa-vol-audios-mp3_rf_130087192_1.html",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU"
+      "spotify_url": ""
     }
   ],
   "feed_errors": [
