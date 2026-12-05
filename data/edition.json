@@ -1,37 +1,40 @@
 {
   "date": "2026-12-05",
-  "updated_at": "06:10",
-  "edition_label": "Nueva edición · sábado 5 de diciembre · 30 noticias",
+  "updated_at": "06:45",
+  "edition_label": "Nueva edición · sábado 5 de diciembre · 31 noticias",
   "stories": [
     {
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "El PSOE busca una tregua en la era del postsanchismo antes de ratificar la gestora de Armengol",
-      "summary": "Los socialistas afrontan su primera cita decisiva sin Pedro Sánchez en un comité federal que ratificará la gestora presidida por Francina Armengol. Los líderes territoriales han pactado aplazar el debate sobre la fecha del congreso que elegirá al próximo secretario general para evitar que la disputa interna fracture la reunión.",
+      "title": "Los líderes territoriales del PSOE proponen a cargos de su confianza para dirigir la gestora que pilotará el partido",
+      "summary": "La dirección interina que debe conducir al PSOE tras la dimisión de Pedro Sánchez estará formada por 22 dirigentes, con Francina Armengol como presidenta y Rebeca Torró como coordinadora. La propuesta, pactada con las federaciones territoriales, incluye a Adriana Lastra, Antonio Rodríguez Osuna y representantes de todos los territorios; el Comité Federal debe ratificarla este sábado.",
       "source": "EL PAÍS",
       "author": "José Marcos",
-      "published_at": "5 dic 2026 · 05:30",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
+      "published_at": "4 dic 2026 · 12:48",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
       "type": "Política · PSOE",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "El PSOE busca una tregua en la era del postsanchismo antes de ratificar la gestora de Armengol",
+          "title": "Los líderes territoriales del PSOE proponen a cargos de su confianza para dirigir la gestora que pilotará el partido",
           "author": "José Marcos",
-          "published_at": "5 dic 2026 · 05:30",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html"
+          "published_at": "4 dic 2026 · 12:48",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html"
         },
         {
-          "source": "RTVE",
-          "title": "El PSOE diseña una gestora con 12 mujeres y 10 hombres bajo la presidencia de Armengol",
-          "url": "https://www.rtve.es/noticias/"
+          "source": "La Vanguardia",
+          "title": "El PSOE diseña una gestora con unanimidad de los líderes territoriales para pilotar la transición",
+          "author": "Juan Carlos Merino",
+          "published_at": "4 dic 2026 · 11:54 · actualización 12:46",
+          "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html"
         },
         {
           "source": "elDiario.es",
           "title": "El PSOE aparca el choque interno con una gestora de consenso en la que Torró blinda su poder orgánico",
           "author": "José Enrique Monrosi",
-          "url": "https://www.eldiario.es/adelanto/5-de-diciembre-de-2026/"
+          "published_at": "4 dic 2026 · 22:14 · actualización 5 dic 05:30",
+          "url": "https://www.eldiario.es/politica/psoe-aparca-choque-interno-gestora-consenso-torro-blinda-organico_1_13717380.html"
         }
       ],
       "image": "",
@@ -57,10 +60,10 @@
           "url": "https://www.rtve.es/noticias/20261204/ultima-hora-politica-elecciones-2026-espana-directo-cronica/17343770.shtml"
         },
         {
-          "source": "La Vanguardia",
-          "title": "PP y Vox negocian un pacto por cuatro años que incluya los presupuestos",
-          "published_at": "5 dic 2026",
-          "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
+          "source": "El Confidencial",
+          "title": "Feijóo y Abascal acuerdan en un hotel las bases para pactar su Gobierno y ocultarán el nombre de los negociadores",
+          "published_at": "3 dic 2026 · feed RSS consultado el 5 dic",
+          "url": "https://www.elconfidencial.com/espana/2026-12-03/feijoo-y-abascal-acuerdan-en-un-hotel-las-bases-para-negociar-nuevo-gobierno-y-ocultaran-el-nombre-de-los-negociadores_4477892/"
         }
       ],
       "image": "",
@@ -743,9 +746,34 @@
           "url": "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html"
         }
       ]
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La producción cerámica valenciana cae otro 4% y suma ocho meses de retrocesos",
+      "summary": "La producción del sector azulejero de la Comunitat Valenciana cayó un 4% interanual en octubre, según los datos difundidos por la Generalitat. El descenso acumulado del año alcanza el 3,6%, mientras el encarecimiento del gas y la debilidad de la demanda lastran la actividad de una industria concentrada mayoritariamente en Castellón.",
+      "source": "EL MUNDO · Castellón al Día",
+      "author": "Daniel Vicente",
+      "published_at": "4 dic 2026 · 17:40",
+      "url": "https://castellonaldia.elmundo.es/economia/ceramica/la-produccion-ceramica-se-inhibe-al-primer-efecto-cersaie-y-cae-otro-4-MD27067391",
+      "type": "Economía · Industria cerámica",
+      "coverage": [
+        {
+          "source": "EL MUNDO · Castellón al Día",
+          "title": "La producción cerámica se inhibe al primer ‘efecto Cersaie’ y cae otro 4%",
+          "author": "Daniel Vicente",
+          "published_at": "4 dic 2026 · 17:40",
+          "url": "https://castellonaldia.elmundo.es/economia/ceramica/la-produccion-ceramica-se-inhibe-al-primer-efecto-cersaie-y-cae-otro-4-MD27067391"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
-  "analysis": "## España\nLa jornada arranca con la puesta en marcha de la gestora del PSOE, que debe pilotar la transición interna tras la salida de Pedro Sánchez. La dirección interina, presidida por Francina Armengol, se ha pactado con los territorios para evitar una batalla orgánica inmediata. En paralelo, PP y Vox negocian un programa para formar Gobierno. En el frente judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO, mientras la Fiscalía del Supremo pide archivar la querella del PSPV contra Carlos Mazón por falso testimonio en la comisión del Congreso sobre la dana.\n\n## Comunitat Valenciana\nLa información local de cierre está marcada por la reorganización de Vox en el Ayuntamiento de València, con el cese de la mitad de sus asesores y la devolución de parte de la financiación municipal. También destaca el requerimiento del Consell de l'Audiovisual a À Punt para que establezca un protocolo de pluralidad en sus tertulias. En movilidad, el portavoz municipal Juan Carlos Caballero reclama más frecuencias de Metrovalencia y coordinación metropolitana. Las Provincias sitúa en portada las obras hidráulicas previstas en el barranco del Poyo para reducir el impacto de futuras riadas.\n\n## Internacional\nLa diplomacia europea, la OTAN y Ucrania vuelven a presionar a Rusia para que fije una fecha de negociación. En Oriente Próximo, Estados Unidos ha rescatado al piloto de un avión estrellado cerca del estrecho de Ormuz; las causas no están confirmadas. La actualidad internacional incluye también el naufragio mortal frente a Túnez y las negociaciones para un cambio de Gobierno en Israel sin Benjamin Netanyahu.\n\n## Economía\nLa OCDE mantiene una previsión de crecimiento relativamente sólida para España, aunque alerta de la inflación y de los problemas estructurales de vivienda. El encarecimiento de los pisos y las restricciones tecnológicas a la exportación de chips de Nvidia a China completan los asuntos económicos destacados.\n\n## Cultura\nLa temporada de premios cinematográficos empieza a tomar forma con las nominaciones de ‘La bola negra’ y ‘La Odisea’ a los Critics Choice Awards. La portada cultural recoge además una pieza sobre la cantaora La Niña de la Puebla y la propuesta escénica ‘EPITAP’, de Xavi Bobés.",
+  "analysis": "## España\nLa jornada está marcada por el inicio de la transición interna del PSOE tras la dimisión de Pedro Sánchez. El Comité Federal debe ratificar una gestora de 22 miembros, presidida por Francina Armengol y coordinada por Rebeca Torró, con representación de todas las federaciones. En paralelo, PP y Vox avanzan en la negociación de un programa para formar Gobierno y abordar los presupuestos. En el ámbito judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO.\n\n## Comunitat Valenciana\nLa agenda valenciana combina la política municipal de València, la reorganización de Vox y el debate sobre el pluralismo en À Punt con las actuaciones de vivienda anunciadas por el Consell. En el plano económico, la industria cerámica de Castellón registra una nueva caída de producción: un 4% interanual en octubre y un retroceso acumulado del 3,6% en el año. También siguen presentes las actuaciones hidráulicas previstas para reducir el riesgo de inundaciones en l'Horta Sud.\n\n## Internacional\nLa presión diplomática sobre Rusia, la guerra en Ucrania y la inestabilidad en Oriente Próximo continúan entre los principales focos. La edición mantiene además la información sobre el naufragio frente a Túnez y las negociaciones políticas en Israel.\n\n## Economía\nLa OCDE advierte de la persistencia de la inflación y de los desequilibrios de vivienda, mientras que los concursos de acreedores en España afectan a más empleo que el año anterior. La economía valenciana acusa además la debilidad de la producción cerámica y el encarecimiento de la energía.\n\n## Cultura\nSe mantienen las piezas culturales verificadas de la edición anterior. No se ha actualizado el apartado de estrenos de cine, conforme a la regla de actualización exclusiva de los lunes.",
   "archive": [
     {
       "date": "4 diciembre 2026",
@@ -784,91 +812,95 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T06:10:00+01:00",
-    "total_stories": 30,
+    "checked_at": "2026-12-05T06:45:00+01:00",
+    "total_stories": 31,
     "stories_by_section": {
       "espana": 8,
-      "valencia": 8,
+      "valencia": 9,
       "internacional": 6,
       "economia": 5,
       "cultura": 3
     },
-    "methodology": "Nueva pasada de edición a las 06:09 (hora peninsular) sobre las cabeceras prioritarias del usuario. Se ha revisado la portada de EL PAÍS y sus artículos individuales, junto con la portada de RTVE, La Vanguardia y las noticias localizadas de Las Provincias y prensa valenciana. Se han añadido piezas propias de EL PAÍS y corregido el enlace principal de la información sobre la transición del PSOE para que conduzca a su artículo original. No se considera exhaustiva la revisión de las cabeceras cuyo acceso o indexación ha sido limitado. Se ha añadido una noticia propia de EL MUNDO tras revisar sus índices de España y Economía; el acceso directo a elmundo.es está limitado, por lo que se ha contrastado la pieza mediante su reproducción indexada y se conserva la URL canónica del artículo.",
+    "methodology": "Nueva edición preparada el sábado 5 de diciembre a las 06:45 (hora peninsular). Se ha realizado una revisión específica de las cuatro cabeceras prioritarias. EL PAÍS: portada, últimas noticias y sección de Comunitat Valenciana; se ha corregido la pieza de apertura del PSOE con su URL individual verificada y autoría. EL MUNDO: RSS de portada y páginas de índice; se han incorporado la noticia económica sobre concursos de acreedores ya contrastada y una información de Castellón al Día sobre la caída de la producción cerámica. La Vanguardia: edición del 5 de diciembre y artículo individual sobre la gestora del PSOE. El Confidencial: feed RSS de portada y secciones; se ha añadido como cobertura el artículo sobre las bases del pacto PP-Vox identificado en el feed, pero su texto completo no pudo abrirse por el bloqueo del dominio. Se han mantenido las noticias anteriores que siguen siendo relevantes y se han añadido las nuevas piezas verificadas. No se ha modificado DOGV ni estrenos de cine.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
           "https://elpais.com/",
-          "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
-          "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-          "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
-          "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html"
+          "https://elpais.com/ultimas-noticias/",
+          "https://elpais.com/espana/comunidad-valenciana/",
+          "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html"
         ],
-        "status": "Portada y artículos individuales consultados; se incorporan piezas propias con enlaces directos."
+        "status": "Portada, últimas noticias, sección valenciana y artículo individual consultados; pieza de la gestora corregida."
+      },
+      {
+        "publisher": "EL MUNDO",
+        "urls": [
+          "https://feeder.co/discover/c15b0f2b4b/elmundo-es",
+          "https://e00-elmundo.uecdn.es/rss/portada.xml",
+          "https://noticias.frames75.com/nots/es/El%20Mundo/econom%C3%ADa",
+          "https://castellonaldia.elmundo.es/castellon"
+        ],
+        "status": "Feed de portada activo; índice de Economía y sección Castellón consultados. Artículo de concursos y pieza cerámica con enlaces individuales."
+      },
+      {
+        "publisher": "La Vanguardia",
+        "urls": [
+          "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
+          "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
+          "https://www.lavanguardia.com/economia/20261204/11700919/espana-cerrara-ano-mayores-tasas-inflacion-economias-occidentales.html"
+        ],
+        "status": "Edición del 5 de diciembre y artículos individuales consultados; pieza de la gestora incorporada a la cobertura."
+      },
+      {
+        "publisher": "El Confidencial",
+        "urls": [
+          "http://rss.elconfidencial.com/",
+          "https://feeder.co/discover/286d1c81e0/rss-elconfidencial-com",
+          "https://www.elconfidencial.com/espana/2026-12-03/feijoo-y-abascal-acuerdan-en-un-hotel-las-bases-para-negociar-nuevo-gobierno-y-ocultaran-el-nombre-de-los-negociadores_4477892/"
+        ],
+        "status": "Feed RSS activo y titulares consultados. Se ha identificado una pieza sobre las conversaciones PP-Vox; el acceso al texto original está bloqueado, por lo que se incorpora únicamente como cobertura secundaria y se declara esa limitación."
       },
       {
         "publisher": "RTVE",
         "urls": [
           "https://www.rtve.es/noticias/"
         ],
-        "status": "Portada nacional y piezas de política e internacional consultadas."
+        "status": "Se conserva la cobertura verificada de la edición anterior."
       },
       {
-        "publisher": "La Vanguardia",
+        "publisher": "elDiario.es",
         "urls": [
-          "https://www.lavanguardia.com/",
-          "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
+          "https://www.eldiario.es/"
         ],
-        "status": "Portada digital y edición del 5 de diciembre consultadas."
-      },
-      {
-        "publisher": "Las Provincias",
-        "urls": [
-          "https://www.lasprovincias.es/"
-        ],
-        "status": "Titulares del 5 de diciembre localizados; no se ha podido confirmar enlace individual estable para todas las piezas."
-      },
-      {
-        "publisher": "Levante-EMV",
-        "urls": [
-          "https://www.levante-emv.com/"
-        ],
-        "status": "Titulares indexados del 4 de diciembre localizados; acceso limitado a páginas individuales."
-      },
-      {
-        "publisher": "El Mundo",
-        "urls": [
-          "https://www.elmundo.es/"
-        ],
-        "status": "Acceso automatizado limitado; no se atribuyen artículos no verificados."
-      },
-      {
-        "publisher": "El Confidencial",
-        "urls": [
-          "https://www.elconfidencial.com/"
-        ],
-        "status": "Acceso automatizado limitado; no se atribuyen artículos no verificados."
+        "status": "Se conserva la cobertura individual previamente contrastada."
       },
       {
         "publisher": "Valencia Plaza",
         "urls": [
           "https://valenciaplaza.com/"
         ],
-        "status": "Se conserva la pieza individual ya contrastada de la edición anterior."
+        "status": "Se conserva la pieza individual previamente contrastada."
       },
       {
-        "publisher": "EL MUNDO",
+        "publisher": "Las Provincias",
         "urls": [
-          "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html"
+          "https://www.lasprovincias.es/"
         ],
-        "status": "Artículo individual de Empresas localizado en la edición del 5 de diciembre; titular, autora, fecha y cifras contrastados."
+        "status": "Se conserva la cobertura de la edición anterior; algunos titulares carecen de URL individual verificada."
+      },
+      {
+        "publisher": "Levante-EMV",
+        "urls": [
+          "https://www.levante-emv.com/"
+        ],
+        "status": "No se ha realizado una nueva revisión exhaustiva en esta pasada."
       }
     ],
     "limitations": [
-      "El Mundo y El Confidencial bloquearon el acceso automatizado a sus páginas; no se han inventado titulares ni enlaces.",
-      "Levante-EMV se ha podido rastrear mediante titulares indexados, pero no se ha podido verificar la URL individual de las piezas.",
-      "Las Provincias ofrece titulares del 5 de diciembre, pero no se ha confirmado un enlace canónico individual para todas las informaciones.",
-      "La edición recoge las noticias verificadas hasta las 06:09; no incluye publicaciones posteriores."
+      "El acceso directo a elmundo.es y elconfidencial.com está bloqueado para la consulta automatizada; se han usado sus RSS e índices externos. La pieza de El Confidencial solo se pudo verificar a nivel de titular y URL del feed, no en el texto completo.",
+      "La revisión de La Vanguardia se ha apoyado en su edición digital y artículos individuales; no se ha podido leer directamente el XML del RSS desde la herramienta web.",
+      "La edición mantiene piezas de días anteriores cuando siguen teniendo valor informativo; la fecha de publicación de cada una se conserva."
     ],
     "image_status": "No se han añadido imágenes sin procedencia y crédito verificables.",
     "images_filled_this_update": 0
