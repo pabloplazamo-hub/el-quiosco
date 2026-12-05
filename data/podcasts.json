@@ -80,7 +80,8 @@
       "language": "Español",
       "rss_url": "https://www.ondacero.es/rss/podcast/triton/mount/ATRESMEDIA_LA_BRUJULA_AOD_P/origin/fastly",
       "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero",
-      "website_url": "https://www.ondacero.es/programas/la-brujula/"
+      "website_url": "https://www.ondacero.es/programas/la-brujula/",
+      "image_url": "https://image.ondacero.es/clipping/cmsimages02/2026/08/28/B0015BC0-9C94-4F9F-BE10-8F6B2948C7CF/bruula-marta-garcia-aller-cuadrado-3000_default.jpg"
     },
     {
       "id": "hora-25",
@@ -91,7 +92,8 @@
       "language": "Español",
       "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hora-25/itunestfp",
       "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER",
-      "website_url": "https://cadenaser.com/cadena-ser/hora-25/"
+      "website_url": "https://cadenaser.com/cadena-ser/hora-25/",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/202611/30/1796052924328_912.jpeg"
     },
     {
       "id": "carne-cruda",
@@ -113,7 +115,8 @@
       "language": "Español",
       "rss_url": "https://www.ondacero.es/rss/podcast/triton/mount/ATRESMEDIA_LA_CULTURETA_AOD_P/origin/fastly",
       "spotify_url": "https://open.spotify.com/search/La%20Cultureta",
-      "website_url": "https://www.ondacero.es/programas/cultureta/"
+      "website_url": "https://www.ondacero.es/programas/cultureta/",
+      "image_url": "https://image.ondacero.es/clipping/cmsimages02/2018/04/09/61767AFB-38B3-41C5-B61A-F3CE1E1D6AD7/default.jpg"
     },
     {
       "id": "el-ojo-critico",
@@ -154,7 +157,8 @@
       "language": "Español",
       "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/ser-historia/itunestfp",
       "spotify_url": "https://open.spotify.com/search/SER%20Historia",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/355/"
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/355/",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20245/09/1715250892125_295.jpeg"
     },
     {
       "id": "la-rosa-de-los-vientos",
