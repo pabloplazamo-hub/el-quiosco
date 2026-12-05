@@ -2,6 +2,9 @@ name: Deploy El Quiosco to GitHub Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "data/rss_latest.json"
+      - "data/source_health.json"
   workflow_dispatch:
 permissions:
   contents: read
