@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prensa y publicaciones · El Quiosco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-21">
+<style>
+.sources-wrap{max-width:1080px;margin:0 auto;padding:24px 28px 60px}.sources-intro{max-width:700px;margin:20px 0 34px;color:var(--muted);font-size:15px;line-height:1.6}.sources-group{margin:34px 0}.sources-group>h2{font:700 23px/1.2 'Playfair Display',serif;border-bottom:1px solid var(--line);padding-bottom:10px;margin:0 0 5px}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.source{padding:15px 0;border-bottom:1px solid var(--line);min-width:0}.source-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.source h3{font:700 16px/1.3 'DM Sans',sans-serif;margin:0}.source a{color:var(--ink);text-decoration:none}.source a:hover{color:var(--red)}.source-priority{font:10px 'DM Sans',sans-serif;color:var(--muted);white-space:nowrap}.source-topics{font:12px/1.45 'DM Sans',sans-serif;color:var(--muted);margin:5px 0}.source-links{display:flex;gap:12px;flex-wrap:wrap;font:11px 'DM Sans',sans-serif}.source-links a{color:var(--red);text-decoration:none}.source-note{font:11px/1.4 'DM Sans',sans-serif;color:var(--muted);margin-top:7px}.source-pending{font:11px 'DM Sans',sans-serif;color:var(--muted)}.sources-foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:35px}@media(max-width:680px){.sources-wrap{padding:18px 17px 45px}.source-list{grid-template-columns:1fr}.source-top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast"><div class="mast-edition"><strong>Fuentes habituales</strong><span>Prensa y publicaciones</span></div><h1>El Quiosco</h1></header>
+<nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/prensa/">Prensa</a><a href="/el-quiosco/espana/">España</a><a href="/el-quiosco/valencia/">Comunitat Valenciana</a><a href="/el-quiosco/internacional/">Internacional</a><a href="/el-quiosco/economia/">Economía y sociedad</a><a href="/el-quiosco/dogv/">DOGV</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a></div></details><a href="/el-quiosco/podcasts/">Podcasts</a></nav>
+<main class="sources-wrap">
+<h2 style="font:700 30px/1.15 'Playfair Display',serif;margin:8px 0 0">La prensa que leo</h2>
+<p class="sources-intro">Publicaciones y fuentes habituales de El Quiosco. Esta página reúne los accesos permanentes; la selección diaria y las recomendaciones editoriales se preparan por separado. Los enlaces RSS permiten consultar canales de actualización cuando están disponibles.</p>
+<div id="source-groups"><p class="empty">Cargando fuentes…</p></div>
+<p class="sources-foot">La prioridad indica el peso editorial de cada fuente, no una valoración de cada artículo. Los enlaces y canales se revisan de forma individual antes de incorporarlos a una selección.</p>
+</main>
+<footer><span>El Quiosco · Edición personal</span><a href="https://github.com/pabloplazamo-hub/el-quiosco">Proyecto y código</a></footer>
+</div>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function loadSources(){
+ const root=document.getElementById('source-groups');
+ try{
+  const response=await fetch('/el-quiosco/data/sources.json?v='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('No se pudo cargar el catálogo');
+  const data=await response.json();
+  root.innerHTML=(data.groups||[]).map(group=>'<section class="sources-group"><h2>'+esc(group.label)+'</h2><div class="source-list">'+(group.sources||[]).map(source=>{
+   const links=[];
+   if(source.url)links.push('<a href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">Abrir publicación ↗</a>');
+   if(source.homepage&&source.homepage!==source.url)links.push('<a href="'+esc(source.homepage)+'" target="_blank" rel="noopener noreferrer">Portada ↗</a>');
+   (source.urls||[]).forEach(item=>links.push('<a href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">'+esc(item.label)+' · RSS ↗</a>'));
+   return '<article class="source"><div class="source-top"><h3>'+(source.url?'<a href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(source.name)+'</a>':esc(source.name))+'</h3><span class="source-priority">'+(source.priority==='maxima'?'Prioridad editorial':source.priority==='principal'?'Fuente habitual':'Complementaria')+'</span></div><div class="source-topics">'+esc((source.topics||[]).join(' · '))+'</div><div class="source-links">'+(links.join('')||'<span class="source-pending">Enlace pendiente de verificación</span>')+'</div>'+(source.note?'<p class="source-note">'+esc(source.note)+'</p>':'')+'</article>';
+  }).join('')+'</div></section>').join('');
+ }catch(error){root.innerHTML='<p class="empty">No se ha podido cargar el catálogo de fuentes.</p>';}
+}
+loadSources();
+</script>
+</body></html>
