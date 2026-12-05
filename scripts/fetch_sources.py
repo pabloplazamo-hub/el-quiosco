@@ -98,6 +98,25 @@ def read_feed(url):
         raise ValueError("El servidor devolvió una respuesta vacía")
     return status, parse_feed(payload)
 
+def topics_for_feed(source, group, label):
+    label_lower = (label or "").lower()
+    group_lower = (group or "").lower()
+    if "internacional" in label_lower:
+        return ["Internacional", "Geopolítica"]
+    if "econom" in label_lower:
+        return ["Economía", "Empresas"]
+    if "cultur" in label_lower or "babelia" in label_lower:
+        return ["Cultura", "Libros", "Crítica literaria"]
+    if "ciencia" in label_lower:
+        return ["Ciencia", "Tecnología"]
+    if "valencia" in label_lower or "comunitat" in label_lower:
+        return ["Comunitat Valenciana", "València"]
+    if "política" in label_lower or "politica" in label_lower:
+        return ["Política"] + (["Comunitat Valenciana", "València"] if "valenciana" in group_lower else ["España"])
+    if "españa" in label_lower:
+        return ["España", "Política"]
+    return list(source.get("topics", []))
+
 def main():
     now = dt.datetime.now(TZ)
     stamp = now.isoformat(timespec="seconds")
@@ -115,6 +134,7 @@ def main():
                 url = feed.get("url", "")
                 label = feed.get("label") or source.get("name") or source.get("id")
                 declared_rss += 1
+                feed_topics = topics_for_feed(source, group.get("label", ""), label)
                 status_row = {
                     "source_id": source.get("id", ""),
                     "source": source.get("name", ""),
@@ -140,11 +160,14 @@ def main():
                                 "source_id": source.get("id", ""),
                                 "source": source.get("name", ""),
                                 "group": group.get("label", ""),
-                                "topics": source.get("topics", []),
+                                "topics": feed_topics,
                                 "feeds": [],
                                 "first_seen_at": stamp,
                             }
                         item = items_by_url[key]
+                        for topic in feed_topics:
+                            if topic not in item["topics"]:
+                                item["topics"].append(topic)
                         origin = {"source_id": source.get("id", ""), "source": source.get("name", ""), "feed": label, "feed_url": url}
                         if origin not in item["feeds"]:
                             item["feeds"].append(origin)
