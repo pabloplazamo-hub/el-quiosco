@@ -45,7 +45,8 @@
       ],
       "added_at": "2026-12-04",
       "editorial_tags": [
-        "Voz singular"
+        "Voz singular",
+        "Debate"
       ]
     },
     {
@@ -74,7 +75,10 @@
           "date": "2026-11-25"
         }
       ],
-      "added_at": "2026-12-04"
+      "added_at": "2026-12-04",
+      "editorial_tags": [
+        "Debate"
+      ]
     },
     {
       "id": "la-muerte-en-venecia-la-enganada-thomas-mann-2026",
@@ -126,7 +130,10 @@
           "date": "2026-11-25"
         }
       ],
-      "added_at": "2026-12-04"
+      "added_at": "2026-12-04",
+      "editorial_tags": [
+        "Debate"
+      ]
     },
     {
       "id": "querida-sharik-margarita-garcia-robayo-2026",
@@ -156,7 +163,11 @@
           "date": "2026-11-18"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "editorial_tags": [
+        "Voz singular",
+        "Debate"
+      ]
     },
     {
       "id": "perder-la-guerra-jon-lee-anderson-2026",
@@ -335,7 +346,8 @@
       ],
       "added_at": "2026-12-04",
       "editorial_tags": [
-        "Recuperación"
+        "Recuperación",
+        "Actualidad"
       ]
     },
     {
@@ -366,7 +378,10 @@
           "date": "2026-11-01"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "editorial_tags": [
+        "Recuperación"
+      ]
     },
     {
       "id": "el-hombre-que-solo-escribia-en-los-aviones-2026",
@@ -477,7 +492,8 @@
       ],
       "added_at": "2026-12-05",
       "editorial_tags": [
-        "Debate"
+        "Debate",
+        "Actualidad"
       ]
     },
     {
@@ -601,7 +617,8 @@
       "cover_alt": "Cubierta de El hervidero, de Simon Sebag Montefiore",
       "cover_source": "https://www.planetadelibros.com/libro-el-hervidero/458830",
       "editorial_tags": [
-        "Actualidad"
+        "Actualidad",
+        "Para profundizar"
       ]
     },
     {
@@ -632,7 +649,11 @@
           "date": "2026-10-07"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "editorial_tags": [
+        "Actualidad",
+        "Para profundizar"
+      ]
     },
     {
       "id": "la-mochila-ander-izagirre-2026",
@@ -762,7 +783,8 @@
       ],
       "added_at": "2026-12-05",
       "editorial_tags": [
-        "Voz singular"
+        "Voz singular",
+        "Debate"
       ]
     }
   ],
