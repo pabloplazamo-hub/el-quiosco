@@ -57,7 +57,7 @@
         "title": "¡No es una homilía woke! Margarita García Robayo invoca el sufrimiento secular de las mujeres",
         "url": "https://elpais.com/babelia/2026-11-24/no-es-una-homilia-woke-margarita-garcia-robayo-invoca-el-sufrimiento-secular-de-las-mujeres.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433952769&maxResults=5&printType=books"
     },
     {
@@ -103,7 +103,7 @@
         "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
         "url": "https://www.nuevarevista.net/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788413643687&maxResults=5&printType=books"
     },
     {
@@ -151,7 +151,7 @@
         "title": "Clase magistral de literatura rusa y amor bisexual",
         "url": "https://elpais.com/babelia/2026-11-10/clase-magistral-de-literatura-rusa-y-amor-bisexual.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791399280128&maxResults=5&printType=books"
     },
     {
@@ -191,7 +191,7 @@
         "title": "Pedro Almodóvar debuta en la novela con un original rompecabezas sobre el deseo, la soledad y la literatura",
         "url": "https://www.elespanol.com/el-cultural/letras/20261103/pedro-almodovar-debuta-novela-original-rompecabezas-deseo-soledad-literatura/1003744441455_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387740566&maxResults=5&printType=books"
     },
     {
@@ -228,8 +228,25 @@
         "title": "'No puedes quedarte aquí eternamente': Edurne Portela reivindica la sororidad frente a la barbarie nazi",
         "url": "https://www.elespanol.com/el-cultural/letras/20261122/no-puedes-quedarte-eternamente-edurne-portela-reivindica-sororidad-frente-barbarie-nazi/1003744457705_0.html"
       },
-      "metadata_status": "pending",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388236013&maxResults=5&printType=books"
+      "metadata_status": "verified",
+      "cover_url": "https://covers.openlibrary.org/b/id/15283445-L.jpg",
+      "cover_alt": "Cubierta de No puedes quedarte aquí eternamente, de Edurne Portela",
+      "cover_source": "Open Library",
+      "bibliographic_metadata": {
+        "source": "Open Library",
+        "verified_isbn": "9791388236013",
+        "title": "No puedes quedarte aquí eternamente",
+        "authors": [
+          "Edurne Portela"
+        ],
+        "publishers": [
+          "Galaxia Gutenberg"
+        ],
+        "publish_date": "2026",
+        "number_of_pages": null,
+        "url": "http://openlibrary.org/books/OL63164962M/No_puedes_quedarte_aquí_eternamente",
+        "enriched_at": "2026-12-05"
+      }
     },
     {
       "id": "no-dejo-de-pensar-en-ti-con-amor-wittgenstein-richards-2026",
@@ -267,7 +284,7 @@
         "title": "Las cartas del último amor de Wittgenstein",
         "url": "https://elpais.com/babelia/2026-12-04/las-cartas-del-ultimo-amor-de-wittgenstein.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788419874771&maxResults=5&printType=books"
     },
     {
@@ -304,7 +321,7 @@
         "title": "La violencia contra las mujeres se usa como arma de guerra en 'Cosamala', la nueva novela de Alana S. Portero",
         "url": "https://www.elespanol.com/el-cultural/letras/20261019/violencia-mujeres-usa-arma-guerra-cosamala-nueva-novela-alana-portero/1003744423565_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788432251436&maxResults=5&printType=books"
     },
     {
@@ -341,8 +358,23 @@
         "title": "Crítica de 'Contenta': Santiago Lorenzo nos asoma a las galerías del alma humana en clave de farsa",
         "url": "https://www.elespanol.com/el-cultural/letras/20261014/critica-contenta-santiago-lorenzo-asoma-galerias-alma-humana-clave-farsa/1003744413281_0.html"
       },
-      "metadata_status": "pending",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388154751&maxResults=5&printType=books"
+      "metadata_status": "verified",
+      "cover_url": "https://covers.openlibrary.org/b/id/15285525-L.jpg",
+      "cover_alt": "Cubierta de Contenta, de Santiago Lorenzo",
+      "cover_source": "Open Library",
+      "bibliographic_metadata": {
+        "source": "Open Library",
+        "verified_isbn": "9791388154751",
+        "title": "Contenta",
+        "authors": [],
+        "publishers": [
+          "Barcelona : Blackie Books"
+        ],
+        "publish_date": "2026",
+        "number_of_pages": 239,
+        "url": "http://openlibrary.org/books/OL63217924M/Contenta",
+        "enriched_at": "2026-12-05"
+      }
     },
     {
       "id": "nostalgia-del-papel-mercedes-cabrera-2026",
@@ -390,7 +422,7 @@
         "title": "'Nostalgia del papel', de Mercedes Cabrera: lo que queda del mundo de ayer en los medios",
         "url": "https://elpais.com/babelia/2026-11-05/nostalgia-del-papel-de-mercedes-cabrera-lo-que-queda-del-mundo-de-ayer-en-los-medios.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387605858&maxResults=5&printType=books"
     },
     {
@@ -435,7 +467,7 @@
         "title": "Autorretrato con madre de Doris Lessing",
         "url": "https://elpais.com/babelia/2026-11-09/autorretrato-con-madre-de-doris-lessing.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788426434814&maxResults=5&printType=books"
     },
     {
@@ -478,8 +510,22 @@
         "title": "'Pajaritos preñados', de Andrea Abreu: una novela exuberante, musical y descentralizadora",
         "url": "https://elpais.com/babelia/2026-11-12/pajaritos-prenados-de-andrea-abreu-una-novela-exuberante-musical-y-descentralizadora.html"
       },
-      "metadata_status": "pending",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433950819&maxResults=5&printType=books"
+      "metadata_status": "verified",
+      "bibliographic_metadata": {
+        "source": "Open Library",
+        "verified_isbn": "9788433950819",
+        "title": "Pajaritos preñados",
+        "authors": [
+          "Andrea Abreu"
+        ],
+        "publishers": [
+          "Anagrama"
+        ],
+        "publish_date": "2026-09-02",
+        "number_of_pages": null,
+        "url": "http://openlibrary.org/books/OL62666119M/Pajaritos_preñados",
+        "enriched_at": "2026-12-05"
+      }
     },
     {
       "id": "nadie-merece-nada-jahel-queralt-2026",
@@ -517,7 +563,7 @@
         "title": "'Nadie merece nada': Jahel Queralt propone a la izquierda repensar la meritocracia, no rechazarla",
         "url": "https://www.elespanol.com/el-cultural/letras/20261127/nadie-merece-jahel-queralt-propone-izquierda-repensar-meritocracia-no-rechazarla/1003744472127_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433950895&maxResults=5&printType=books"
     },
     {
@@ -556,7 +602,7 @@
         "title": "'Extrañas': siete retratos femeninos en los impactantes relatos de Patricia Esteban Erlés",
         "url": "https://www.elespanol.com/el-cultural/letras/20261117/extranas-retratos-femeninos-impactantes-relatos-patricia-esteban-erles/1003744457213_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788483933893&maxResults=5&printType=books"
     },
     {
@@ -595,7 +641,7 @@
         "title": "Ali Smith invoca a los fantasmas de otras guerras en 'Glifo', una novela antibelicista",
         "url": "https://www.elespanol.com/el-cultural/letras/20261114/ali-smith-invoca-fantasmas-guerras-glifo-novela-antibelicista/1003744456906_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388306174&maxResults=5&printType=books"
     },
     {
@@ -634,7 +680,7 @@
         "title": "'Lar', de Bibiana Candia: una ardiente rebelión de trabajadoras con ecos de Emilia Pardo Bazán",
         "url": "https://www.elespanol.com/el-cultural/letras/20261126/lar-bibiana-candia-ardiente-rebelion-trabajadoras-ecos-emilia-pardo-bazan/1003744470195_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387975203&maxResults=5&printType=books"
     },
     {
@@ -679,7 +725,7 @@
         "title": "Crítica de 'Nosotras', la nueva novela de Vicente Luis Mora, ganador del National Book Award",
         "url": "https://www.elespanol.com/el-cultural/letras/20261119/critica-nueva-novela-vicente-luis-mora-ganador-national-book-award/1003744463476_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388236044&maxResults=5&printType=books"
     },
     {
@@ -718,7 +764,7 @@
         "title": "Crítica de 'Erguido hacia las estrellas': Lorenzo Silva contagia su admiración por Francisco de Vitoria",
         "url": "https://www.elespanol.com/el-cultural/letras/20261121/critica-erguido-estrellas-lorenzo-silva-contagia-admiracion-francisco-vitoria/1003744466302_0.html"
       },
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788423371327&maxResults=5&printType=books"
     },
     {
@@ -759,7 +805,7 @@
         }
       ],
       "added_at": "2026-12-05",
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433951014&maxResults=5&printType=books"
     },
     {
@@ -796,7 +842,7 @@
         }
       ],
       "added_at": "2026-12-05",
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387964672&maxResults=5&printType=books"
     },
     {
@@ -833,7 +879,7 @@
         }
       ],
       "added_at": "2026-12-05",
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388471001&maxResults=5&printType=books"
     },
     {
@@ -870,7 +916,7 @@
         }
       ],
       "added_at": "2026-12-05",
-      "metadata_status": "pending",
+      "metadata_status": "not_found",
       "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788410171916&maxResults=5&printType=books"
     }
   ],
