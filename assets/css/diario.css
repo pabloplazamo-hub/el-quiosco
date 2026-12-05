@@ -1,55 +1,55 @@
-/* El Quiosco · Sistema visual: diario contemporáneo */
-:root{--paper:#f8f7f3;--ink:#202522;--muted:#70766f;--line:#d9d8d0;--red:#8f382e;--soft:#efeee8;--accent:#8f382e}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.6}
-.wrap{max-width:1240px;padding-left:clamp(18px,3vw,42px);padding-right:clamp(18px,3vw,42px)}
-.top{padding:10px 0 9px;border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.11em}
-.mast{padding:23px 0 17px;border-bottom:3px double var(--ink);background:transparent}
-.mast h1{font-size:clamp(48px,6.4vw,72px);letter-spacing:-.055em;font-weight:700}
-.mast p{margin-top:10px;font-size:9px;letter-spacing:.22em}
-nav{position:relative;z-index:30;gap:clamp(10px,2vw,25px);padding:13px 0;border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.08em}
-nav a,nav summary{transition:color .18s ease}
-nav a:hover,nav a:focus-visible,nav summary:hover{color:var(--red)}
-.edition{padding:14px 0;border-bottom:1px solid var(--line);font-size:9px}
-.controls input{border:1px solid var(--line);border-radius:2px;background:#fff;padding:9px 11px}
-.btn{background:var(--ink);border-radius:2px;padding:10px 14px;letter-spacing:.08em}
-.btn:hover{background:var(--red)}
-.section-head{padding:24px 0 10px;border-bottom:2px solid var(--ink)}
-.section-head h2,.other-keys-head h2,.international-head h2{font-size:clamp(23px,2.4vw,29px);letter-spacing:-.025em}
-.lead{padding:26px 0 28px;gap:30px;border-bottom:1px solid var(--line)}
-.lead-main>.kicker{text-align:left}
-.lead-main>h2{text-align:left;margin:10px 0 13px;max-width:850px;font-size:clamp(35px,4.2vw,54px);line-height:1.04}
-.lead p{line-height:1.6}
-.key-points{margin:21px 0 25px}
-.key-point{font-size:14px;line-height:1.5}
-.other-keys-head{border-bottom:1px solid var(--line)}
-.other-keys-head h2{font-size:22px}
-.other-keys-list{column-gap:28px}
-.other-key{padding:12px 0}
-.other-key a{font-size:18px;line-height:1.25}
-.international-strip{margin-top:25px;border-top:1px solid var(--line)}
-.international-card a{font-size:18px}
-.story{padding:17px 0 20px}
-.story img{border-radius:2px;aspect-ratio:16/9}
-.story h3{font-size:clamp(18px,1.8vw,22px);line-height:1.22;letter-spacing:-.015em}
-.story p{line-height:1.55}
-.meta,.credit{font-size:8px;letter-spacing:.07em}
-.analysis{border-radius:2px;background:#eeede6}
-footer{padding-top:18px;border-top:3px double var(--ink)}
-.nav-dropdown-menu{border-color:var(--line);box-shadow:0 10px 25px rgba(32,37,34,.10)}
-.nav-dropdown-menu a:hover{background:var(--ink);color:#fff}
-.film-sidebar{border-radius:2px}
-@media(min-width:901px){
- .lead{grid-template-columns:minmax(0,1fr) minmax(245px,27%)}
- .editorial-sidebar{gap:12px}
-}
-@media(max-width:700px){
- .mast{padding:20px 0 15px}
- .mast h1{font-size:clamp(43px,12vw,58px)}
- nav{justify-content:flex-start;gap:10px 17px;padding:12px 0}
- .lead{padding:20px 0}
- .lead-main>h2{text-align:left;font-size:clamp(32px,9vw,43px)}
- .section-head{padding-top:20px}
- .story{padding:14px 0 17px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* El Quiosco — rediseño editorial aplicado */
+:root{--paper:#fbfaf7;--ink:#202522;--muted:#70766f;--line:#deddd6;--red:#873b32;--soft:#f0eee7;--accent:#873b32}
+html{background:var(--paper);scroll-behavior:smooth}
+body{background:var(--paper)!important;color:var(--ink)!important;font-family:Arial,'DM Sans',sans-serif!important;font-size:15px!important;line-height:1.62!important}
+.wrap{width:min(100% - 48px,1280px)!important;max-width:1280px!important;margin-inline:auto!important;padding-inline:0!important}
+.top{border-bottom:1px solid var(--line)!important;padding:9px 0!important;color:var(--muted)!important;font-size:9px!important;letter-spacing:.12em!important}
+.mast{padding:22px 0 16px!important;background:transparent!important;border-bottom:3px double var(--ink)!important;text-align:center!important}
+.mast h1{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(48px,6.5vw,76px)!important;line-height:.95!important;letter-spacing:-.055em!important;font-weight:700!important;color:var(--ink)!important}
+.mast p{font-size:9px!important;letter-spacing:.22em!important;color:var(--muted)!important;margin-top:10px!important}
+nav{display:flex!important;justify-content:center!important;gap:clamp(12px,2.2vw,28px)!important;padding:13px 0!important;border-bottom:1px solid var(--line)!important;font-size:9px!important;letter-spacing:.09em!important;flex-wrap:wrap!important;background:transparent!important}
+nav a,nav summary{color:var(--ink)!important;text-decoration:none!important}
+nav a:hover,nav a:focus-visible,nav summary:hover{color:var(--red)!important}
+.edition{padding:13px 0!important;border-bottom:1px solid var(--line)!important;color:var(--muted)!important;font-size:9px!important}
+.section-head{padding:25px 0 10px!important;border-bottom:2px solid var(--ink)!important;align-items:baseline!important}
+.section-head h2{font:700 clamp(25px,3vw,34px)/1.1 Georgia,serif!important;letter-spacing:-.025em!important;color:var(--ink)!important}
+.section-head span,.kicker,.meta,.credit{color:var(--muted)!important}
+.kicker{color:var(--red)!important;font-size:9px!important;letter-spacing:.12em!important}
+.lead{padding:27px 0 30px!important;gap:32px!important;border-bottom:1px solid var(--line)!important}
+.lead-main> .kicker{text-align:left!important}
+.lead-main>h2,.lead h2{font:700 clamp(36px,4.6vw,58px)/1.04 Georgia,serif!important;letter-spacing:-.04em!important;text-align:left!important;margin:10px 0 14px!important;color:var(--ink)!important}
+.lead p{color:#4d554f!important;font-size:15px!important;line-height:1.65!important}
+.key-points{margin:22px 0 26px!important;border-color:var(--line)!important}
+.key-point{font:14px/1.5 Arial,sans-serif!important}
+.other-keys-head,.international-head{border-color:var(--line)!important}
+.other-keys-head h2,.international-head h2{font:700 24px Georgia,serif!important}
+.other-key{border-color:var(--line)!important;padding:13px 0!important}
+.other-key a,.international-card a{font:600 19px/1.25 Georgia,serif!important;color:var(--ink)!important;text-decoration:none!important}
+.other-key a:hover,.international-card a:hover{color:var(--red)!important}
+.grid{gap:0 28px!important}
+.story{padding:18px 0 21px!important;border-bottom:1px solid var(--line)!important}
+.story h3{font:600 clamp(19px,2vw,23px)/1.22 Georgia,serif!important;letter-spacing:-.015em!important;margin:9px 0!important}
+.story h3 a{color:var(--ink)!important;text-decoration:none!important}
+.story h3 a:hover{color:var(--red)!important}
+.story p{font-size:13px!important;line-height:1.6!important;color:#525a54!important}
+.story img{border-radius:1px!important;aspect-ratio:16/9!important;object-fit:cover!important}
+.analysis{background:#f0eee7!important;border:0!important;border-left:3px solid var(--red)!important;border-radius:0!important;padding:22px 24px!important}
+.analysis h2{font:700 25px Georgia,serif!important}
+.btn{background:var(--ink)!important;color:#fff!important;border-radius:1px!important;padding:10px 14px!important}
+.btn:hover{background:var(--red)!important}
+.controls input{background:#fff!important;border:1px solid var(--line)!important;border-radius:1px!important;padding:9px 11px!important}
+.film-sidebar,#film-sidebar,#literary-sidebar{border-radius:1px!important;box-shadow:none!important}
+footer{border-top:3px double var(--ink)!important;color:var(--muted)!important;padding-top:20px!important}
+a{ text-underline-offset:3px}
+.nav-dropdown-menu{background:var(--paper)!important;border:1px solid var(--line)!important;box-shadow:0 8px 20px rgba(32,37,34,.08)!important}
+.intro,.section-intro{font:17px/1.6 Georgia,serif!important;color:#4e5650!important;max-width:850px!important}
+.tabs{border-bottom:1px solid var(--line)!important;gap:8px!important;flex-wrap:wrap!important}
+.tabs button,.tabs a{border-radius:0!important}
+.book,.release-card,.profile-card,.archive-month{border-radius:1px!important;box-shadow:none!important}
+.book{border-bottom:1px solid var(--line)!important}
+.book h3,.book-title-link{font:600 20px/1.2 Georgia,serif!important}
+#mis-libros,.book-panels{background:transparent!important}
+.toolbar{border-bottom:1px solid var(--line)!important}
+@media(max-width:800px){.wrap{width:min(100% - 32px,1280px)!important}.lead{grid-template-columns:1fr!important}.editorial-sidebar{grid-template-columns:1fr 1fr!important}.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)!important}.mast{padding:18px 0 14px!important}.mast h1{font-size:clamp(42px,12vw,58px)!important}nav{justify-content:flex-start!important;gap:10px 17px!important}.grid{grid-template-columns:1fr!important}.editorial-sidebar{grid-template-columns:1fr!important}.key-points{grid-template-columns:1fr!important}.key-point+.key-point{border-left:0!important;border-top:1px solid var(--line)!important;padding-left:0!important}.lead-main>h2,.lead h2{font-size:clamp(33px,9vw,44px)!important}.other-keys-list{grid-template-columns:1fr!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
