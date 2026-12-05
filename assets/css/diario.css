@@ -190,3 +190,16 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
  .key-point{padding:13px 4px!important;text-align:left!important}
  .key-point+.key-point{border-left:0!important;border-top:1px solid var(--line)!important}
 }
+
+/* Metadatos de titulares secundarios: fuente y hora en segundo plano */
+.main-story-source,.story .meta,.international-card .meta,.other-key .meta,
+.coverage-list .meta{
+ font-family:'Source Sans 3',Arial,sans-serif!important;
+ font-size:10px!important;
+ font-weight:400!important;
+ line-height:1.35!important;
+ letter-spacing:.025em!important;
+ text-transform:none!important;
+ color:#92958f!important;
+ opacity:.82;
+}
