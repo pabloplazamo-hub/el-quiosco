@@ -5,235 +5,339 @@
       "id": "un-libro-una-hora",
       "title": "Un libro, una hora",
       "publisher": "Cadena SER",
-      "description": "Antonio Martínez Asensio cuenta una obra literaria en una hora.",
+      "description": "Aprende a leer, aprende de literatura escuchando. Un programa para contar un libro en una hora. Grandes clásicos de la literatura que te entran por el oído. Dirigido por Antonio Martínez Asensio, crítico literario, productor, escritor y guionista. En directo los domingos a las 05:00 y a cualquier hora si te suscribes. En Podimo, ¿Y ahora qué leo? nuestro spin off con los imprescindibles de la temporada.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "Un libro una hora Cadena SER"
+      "spotify_query": "Un libro una hora Cadena SER",
+      "spotify_show_id": "5Wr0b3pGkixNFSZUBPsWDD",
+      "spotify_url": "https://open.spotify.com/show/5Wr0b3pGkixNFSZUBPsWDD",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa146340ffea4c8e02fc58b57",
+      "spotify_status": "connected"
     },
     {
       "id": "la-estacion-azul",
       "title": "La estación azul",
       "publisher": "RNE",
-      "description": "Programa de literatura, poesía, autores y novedades editoriales.",
+      "description": "'La estación azul' es el programa de literatura decano de la radio española.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "La estación azul RNE"
+      "spotify_query": "La estación azul RNE",
+      "spotify_show_id": "5r3ilc8UpABYXAlSWyD7TI",
+      "spotify_url": "https://open.spotify.com/show/5r3ilc8UpABYXAlSWyD7TI",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a61e583caf30cc40fd9499323",
+      "spotify_status": "connected"
     },
     {
       "id": "biblioteca-publica",
       "title": "Biblioteca pública",
       "publisher": "Podcast",
-      "description": "Conversaciones y recomendaciones en torno a los libros y la lectura.",
+      "description": "Nos encantan los libros y compartimos nuestro gusto por la lectura. Hablamos de cómics y libros, también publicamos noticias del mundo literario y lo que se nos ocurra sobre lo que amamos, los libros.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "Biblioteca pública podcast libros"
+      "spotify_query": "Biblioteca pública podcast libros",
+      "spotify_show_id": "4Eqj0XQ43vdHzp6B09fdrA",
+      "spotify_url": "https://open.spotify.com/show/4Eqj0XQ43vdHzp6B09fdrA",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abfed701d15e9b0808ef46be7",
+      "spotify_status": "connected"
     },
     {
       "id": "babelia",
       "title": "Babelia",
       "publisher": "El País",
-      "description": "Actualidad literaria, crítica, entrevistas y novedades editoriales.",
+      "description": "Babelia es el suplemento cultural de EL PAÍS. Eso es lo que encontrarás en este podcast: cultura. Desde episodios especiales en los que los protagonistas son las firmas de Babelia y personalidades del mundo de la cultura, hasta las recomendaciones mensuales que nos traen Jimena Marcos y Tommaso Koch, pasando por los episodios del podcast de libros de EL PAÍS, Qué estás leyendo, que conduce Berna González Harbour.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "Babelia El País podcast"
+      "spotify_query": "Babelia El País podcast",
+      "spotify_show_id": "033cBDhduyMuGlxkdm2uQi",
+      "spotify_url": "https://open.spotify.com/show/033cBDhduyMuGlxkdm2uQi",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa8feba890d668fb36beee5c3",
+      "spotify_status": "connected"
     },
     {
       "id": "punzadas-sonoras",
       "title": "Punzadas Sonoras",
       "publisher": "Punzadas",
-      "description": "Conversaciones sobre literatura, filosofía, pensamiento y cultura.",
+      "description": "Podcast presentado por Paula Ducay e Inés García, amigas y filósofas. Es una de las ramas del proyecto «Punzadas», en el que organizan clubs de lectura y talleres literarios y filosóficos (https://punzadas.com/). En cada episodio del podcast las chicas reflexionan con un tono fresco, divertido y riguroso sobre temas que les importan a través de ficciones, ensayos, cine, arte e investigaciones filosóficas. Ponen en diálogo las reflexiones de pensadores clave y sus experiencias y anécdotas cotidianas, tocando temas que nos afectan a todas y planteando preguntas que nos hacen reflexionar.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "Punzadas Sonoras"
+      "spotify_query": "Punzadas Sonoras",
+      "spotify_show_id": "444xAKuV4A4WUlSXqyl51P",
+      "spotify_url": "https://open.spotify.com/show/444xAKuV4A4WUlSXqyl51P",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4443e996a37bb337961408fb",
+      "spotify_status": "connected"
     },
     {
       "id": "las-hijas-de-felipe",
       "title": "Las hijas de Felipe",
       "publisher": "Podcast",
-      "description": "Historia cultural, pensamiento y estudios de género.",
+      "description": "Todo lo que te esté pasando a ti ya le pasó a alguien los siglos XVI y XVII. Bienvenidas al rinconcito terapéutico del ahistoricismo deliberado: monjas, vidas menudas, disecciones barrocas, entusiasmo carmelita, estrellatos transepocales, pecados nefandos y mucho más.  El podcast que te hará tatuarte el dogma de la Inmaculada Concepción.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "Las hijas de Felipe podcast"
+      "spotify_query": "Las hijas de Felipe podcast",
+      "spotify_show_id": "1KuoVsAKdZapimnwDevPWk",
+      "spotify_url": "https://open.spotify.com/show/1KuoVsAKdZapimnwDevPWk",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
+      "spotify_status": "connected"
     },
     {
       "id": "el-ojo-critico",
       "title": "El ojo crítico",
       "publisher": "RNE",
-      "description": "Información y análisis de literatura, teatro, arte, ciencia y cultura.",
+      "description": "Cine, literatura, teatro, cómic, ciencia, danza... Tu dosis diaria de cultura.",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "El ojo crítico RNE"
+      "spotify_query": "El ojo crítico RNE",
+      "spotify_show_id": "3uKVvTu5j9tZubRbQ69Vqm",
+      "spotify_url": "https://open.spotify.com/show/3uKVvTu5j9tZubRbQ69Vqm",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a23db6d96c030ed952d7a3784",
+      "spotify_status": "connected"
     },
     {
       "id": "la-cultureta",
       "title": "La Cultureta",
       "publisher": "Onda Cero",
-      "description": "Conversaciones sobre libros, cine, historia y cultura.",
+      "description": "Rubén Amón, Rosa Belmonte, Guillermo Altares, Isabel Vázquez y Sergio del Molino hablan sobre cine, música, libros, series y mucho más...",
       "category": "Literatura",
       "language": "Español",
-      "spotify_query": "La Cultureta Onda Cero"
+      "spotify_query": "La Cultureta Onda Cero",
+      "spotify_show_id": "34cABgivHDiLLbmQuV5EsI",
+      "spotify_url": "https://open.spotify.com/show/34cABgivHDiLLbmQuV5EsI",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a25381a7f334c68e6f822febb",
+      "spotify_status": "connected"
     },
     {
       "id": "todo-concostrina",
       "title": "Todo Concostrina",
       "publisher": "Nieves Concostrina",
-      "description": "Historia y memoria contadas con rigor y sentido del humor.",
+      "description": "Programa de historia con la peculiar mirada y estilo de Nieves Concostrina.",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "Todo Concostrina"
+      "spotify_query": "Todo Concostrina",
+      "spotify_show_id": "5om6O7pX0shGJ6cYawCBDv",
+      "spotify_url": "https://open.spotify.com/show/5om6O7pX0shGJ6cYawCBDv",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af7bb0c9ddbeceeaffa6367ea",
+      "spotify_status": "connected"
     },
     {
       "id": "ser-historia",
       "title": "SER Historia",
       "publisher": "Cadena SER",
-      "description": "Un recorrido por personajes, acontecimientos y episodios históricos.",
+      "description": "Aprenderás historia disfrutando. Porque el relato histórico no tiene por qué ser denso ni aburrido. Curiosidades, misterios y enigmas de la historia tratados con agilidad, dinamismo y pasión.  En directo en Cadena Ser los domingos a la 01:30 y a cualquier hora si te suscribes.",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "SER Historia Cadena SER"
+      "spotify_query": "SER Historia Cadena SER",
+      "spotify_show_id": "0nFMjIf5dk2X4gfv9wnRNf",
+      "spotify_url": "https://open.spotify.com/show/0nFMjIf5dk2X4gfv9wnRNf",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3a7ad8d481642c14dc67e4a2",
+      "spotify_status": "connected"
     },
     {
       "id": "la-escobula-de-la-brujula",
       "title": "La escóbula de la brújula",
       "publisher": "Podium Podcast",
-      "description": "Historia, patrimonio, leyendas y curiosidades culturales.",
+      "description": "Una reunión semanal de amigos con curiosidad sobre Historia, cultura y leyendas. Con Jesús Callejo, Carlos Canales, David Sentinella, Juan Ignacio Cuesta, Marcos Carrasco, Francisco Izuzquiza y un amplio equipo de colaboradores.",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "La escóbula de la brújula"
+      "spotify_query": "La escóbula de la brújula",
+      "spotify_show_id": "5lf8QBe0plyw4iM661oRil",
+      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0a567b5750ee9b51d9db5721",
+      "spotify_status": "connected"
     },
     {
       "id": "la-rosa-de-los-vientos",
       "title": "La rosa de los vientos",
       "publisher": "Onda Cero",
-      "description": "Historia, ciencia, misterio y actualidad.",
+      "description": "Podcast de historia, misterio, Investigación, relatos. Sábados 1:00 a 4:00 Domingos 1:30 a 04:00 en Onda Cero, con Bruno Cardeñosa y Silvia Casasola.  La Rosa de los Vientos es un espacio radiofónico de madrugada que explora la historia, la ciencia, el misterio y la investigación con rigor, curiosidad y buen oficio.  El programa aborda desde enigmas aún sin resolver y relatos históricos poco conocidos, hasta avances científicos, espionaje, medioambiente, leyendas y relatos inquietantes. Un viaje al filo del conocimiento donde cada emisión abre una ruta distinta por los vientos de lo desconocido, lo fascinante… y lo real. En este podcast tendrás el programa completo y muchos episodios extras. ",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "La rosa de los vientos Onda Cero"
+      "spotify_query": "La rosa de los vientos Onda Cero",
+      "spotify_show_id": "2JZHytA0SZciOGkTRwWMyS",
+      "spotify_url": "https://open.spotify.com/show/2JZHytA0SZciOGkTRwWMyS",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "spotify_status": "connected"
     },
     {
       "id": "documentos-rne",
       "title": "Documentos RNE",
       "publisher": "RNE",
-      "description": "Documentales sonoros sobre acontecimientos y personajes de la historia contemporánea.",
+      "description": "Documentales sonoros para descifrar el mundo. Desde hace 25 años ponemos sonido a la historia que construye el presente y nos proyecta hacia el futuro.",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "Documentos RNE"
+      "spotify_query": "Documentos RNE",
+      "spotify_show_id": "4VZ033ukeJ569vSsIzR1SR",
+      "spotify_url": "https://open.spotify.com/show/4VZ033ukeJ569vSsIzR1SR",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac1b843c41e07b5c84417a839",
+      "spotify_status": "connected"
     },
     {
       "id": "cualquier-tiempo-pasado",
       "title": "Cualquier tiempo pasado fue anterior",
       "publisher": "Nieves Concostrina",
-      "description": "Historia y memoria desde una mirada crítica y divulgativa.",
+      "description": "Lo único indiscutible en la Historia es que todo tiempo pasado fue anterior. Con Nieves Concostrina",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "Cualquier tiempo pasado fue anterior"
+      "spotify_query": "Cualquier tiempo pasado fue anterior",
+      "spotify_show_id": "5mZbYo1FEL4pS6Exp6RK6q",
+      "spotify_url": "https://open.spotify.com/show/5mZbYo1FEL4pS6Exp6RK6q",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac44f7839fa3f1a4e40edf625",
+      "spotify_status": "connected"
     },
     {
       "id": "el-abrazo-del-oso",
       "title": "El abrazo del oso",
       "publisher": "Podcast",
-      "description": "Divulgación histórica, científica y cultural.",
+      "description": "Historia, ciencia, divulgación, compromiso... la curiosidad que nos une. Desde 1996.",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "El abrazo del oso podcast"
+      "spotify_query": "El abrazo del oso podcast",
+      "spotify_show_id": "1NEAoIL2cZ9ylrTzyWg0EA",
+      "spotify_url": "https://open.spotify.com/show/1NEAoIL2cZ9ylrTzyWg0EA",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aec1a1fbd33344b114dd2d5c2",
+      "spotify_status": "connected"
     },
     {
       "id": "histocast",
       "title": "HistoCast",
       "publisher": "HistoCast",
-      "description": "Divulgación y conversación sobre historia, conflictos y procesos históricos.",
+      "description": "Un podcast de Historia que a modo de tertulia pretende pasar un buen rato contando sucesos históricos y actualidad geopolítica. Es una tertulia distendida sobre Historia sin la menor intención de sentar cátedra o pavonearse de erudición, para eso hay instituciones de gran solera. Buscamos pasar un buen rato hablando de Historia entre amigos, como tantas veces hemos hecho, y si de paso divulgamos mejor que mejor. Siempre hemos creído que la mejor historia es La Historia.",
       "category": "Historia",
       "language": "Español",
-      "spotify_query": "HistoCast"
+      "spotify_query": "HistoCast",
+      "spotify_show_id": "7qYZ5qunhBiAaEv3TCP0mk",
+      "spotify_url": "https://open.spotify.com/show/7qYZ5qunhBiAaEv3TCP0mk",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a02be94fc6e6138555d27fe62",
+      "spotify_status": "connected"
     },
     {
       "id": "todopoderosos",
       "title": "Todopoderosos",
       "publisher": "Espacio Fundación Telefónica",
-      "description": "Cine, literatura y cultura popular en conversaciones largas.",
+      "description": "Cine, libros, series, cómics. Con Arturo González-Campos, Rodrigo Cortés, Javier Cansado y Juan Gómez-Jurado. TODOPODEROSOS, un programa para unirlos a todos.",
       "category": "Cine",
       "language": "Español",
-      "spotify_query": "Todopoderosos"
+      "spotify_query": "Todopoderosos",
+      "spotify_show_id": "6SArrjVIOp56HVhQqoDdlU",
+      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af379f17c50df50f59af9fff4",
+      "spotify_status": "connected"
     },
     {
       "id": "sucedio-una-noche",
       "title": "Sucedió una noche",
       "publisher": "Cadena SER",
-      "description": "Historia del cine, películas, intérpretes y grandes cineastas.",
+      "description": "Un podcast de película sobre cine clásico: las estrellas míticas, las películas que todos recordamos y las miles de anécdotas y curiosidades que hicieron del cine la gran pasión de nuestro tiempo. Con Antonio Martínez y Elio Castro. Suscríbete y escucha cine cuando y donde quieras.",
       "category": "Cine",
       "language": "Español",
-      "spotify_query": "Sucedió una noche Cadena SER"
+      "spotify_query": "Sucedió una noche Cadena SER",
+      "spotify_show_id": "51ogRhpOFceBODJCgTRHt1",
+      "spotify_url": "https://open.spotify.com/show/51ogRhpOFceBODJCgTRHt1",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7a3c20be5d511f3081f94af",
+      "spotify_status": "connected"
     },
     {
       "id": "de-pelicula",
       "title": "De película",
       "publisher": "RNE",
-      "description": "Actualidad cinematográfica, estrenos, entrevistas y crítica.",
+      "description": "Toda la actualidad del cine, los mejores estrenos y las mejores conversaciones con directores, actrices, actores, músicos, guionistas... Todos son protagonistas de esta película radiofónica, en la que también habamos de las visitas internacionales, noticias de actualidad, festivales, retrospectivas, bandas sonoras, taquilla...",
       "category": "Cine",
       "language": "Español",
-      "spotify_query": "De película RNE"
+      "spotify_query": "De película RNE",
+      "spotify_show_id": "0gQGgTTavplGr7NAzgaygU",
+      "spotify_url": "https://open.spotify.com/show/0gQGgTTavplGr7NAzgaygU",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae05838ca69a740ac5ff80302",
+      "spotify_status": "connected"
     },
     {
       "id": "la-ventana-del-cine",
       "title": "La ventana del cine, con Carlos Boyero",
       "publisher": "Cadena SER",
-      "description": "Conversaciones y crítica cinematográfica con Carlos Boyero.",
+      "description": "El crítico Carlos Boyero, amante del cine, dice lo que piensa para bien y para mal. Espacio dedicado a la actualidad cinematográfica sin pelos en la lengua. En directo en La Ventana los miércoles a las 18:00 y a cualquier hora si te suscribes.",
       "category": "Cine",
       "language": "Español",
-      "spotify_query": "La ventana del cine Carlos Boyero"
+      "spotify_query": "La ventana del cine Carlos Boyero",
+      "spotify_show_id": "1hvdTXKYczCyjMUuVe657J",
+      "spotify_url": "https://open.spotify.com/show/1hvdTXKYczCyjMUuVe657J",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3616e409bc2fae1d781ffa95",
+      "spotify_status": "connected"
     },
     {
       "id": "kinotico",
       "title": "Kinótico",
       "publisher": "Kinótico",
-      "description": "Actualidad de la industria audiovisual, festivales, premios y entrevistas.",
+      "description": "El medio de referencia en español sobre la industria audiovisual",
       "category": "Cine",
       "language": "Español",
-      "spotify_query": "Kinótico podcast"
+      "spotify_query": "Kinótico podcast",
+      "spotify_show_id": "3fU1lbDWsArymfvKo6QahK",
+      "spotify_url": "https://open.spotify.com/show/3fU1lbDWsArymfvKo6QahK",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a911448c9a86068c79a22acb0",
+      "spotify_status": "connected"
     },
     {
       "id": "cowboys-de-medianoche",
       "title": "Cowboys de medianoche",
       "publisher": "esRadio",
-      "description": "Conversaciones sobre cine clásico y cultura cinematográfica.",
+      "description": "Cowboys de medianoche es un programa dirigido por Luis Herrero en el que, junto a José Luis Garci, Luis Alberto de Cuenca y Eduardo Torres-Dulce, se habla de cine. Del cine recién estrenado, del que aún está en cartelera, del antiguo y del que puede verse en casa. Aunque este trío habla de lo que le da la real gana, porque su debate puede derivar en una tertulia futbolera, de viajes o de vaya usted a saber qué.",
       "category": "Cine",
       "language": "Español",
-      "spotify_query": "Cowboys de medianoche esRadio"
+      "spotify_query": "Cowboys de medianoche esRadio",
+      "spotify_show_id": "1kb56YZFJT1lLQIJlQ5uAA",
+      "spotify_url": "https://open.spotify.com/show/1kb56YZFJT1lLQIJlQ5uAA",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1460722a8e4b369f724c6405",
+      "spotify_status": "connected"
     },
     {
       "id": "arte-compacto",
       "title": "Arte compacto",
       "publisher": "Arte compacto",
-      "description": "Historia del arte, museos, artistas y cultura visual.",
+      "description": "El podcast que te lleva hasta las obras de arte. Somos Juanra Sanz y Bernardo Pajares. Contiene salseos de la historia del arte y su buena dosis de perspectiva LGTBIQ+ porque sí, somos. Pareja artística al micrófono, en el Museo del Prado y casados con esto",
       "category": "Arte y cultura",
       "language": "Español",
-      "spotify_query": "Arte compacto podcast"
+      "spotify_query": "Arte compacto podcast",
+      "spotify_show_id": "2qgGxiW83cfzc9O7EYurYd",
+      "spotify_url": "https://open.spotify.com/show/2qgGxiW83cfzc9O7EYurYd",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a2a82f2313803a41d39d9da0f",
+      "spotify_status": "connected"
     },
     {
       "id": "amiga-date-cuenta",
       "title": "Amiga, date cuenta",
       "publisher": "Podcast",
-      "description": "Cultura contemporánea, feminismo y análisis de fenómenos sociales.",
+      "description": "Un magazine de antropología pop que pone nombre a lo que tú piensas. Noelia Ramírez y Begoña Gómez atienden a lo que pasa ahí afuera y pasan demasiado tiempo online para traerte conceptos urgentes del léxico hipercontemporáneo. Este podcast quincenal contiene: feminismo, demasiadas citas a artículos, ‘namedropping’ no aspiracional y personas que se quitan la palabra con cariño. En el universo amiguer también hay secciones, amigos y entrevistados. Atiende, amiga.",
       "category": "Arte y cultura",
       "language": "Español",
-      "spotify_query": "Amiga date cuenta podcast"
+      "spotify_query": "Amiga date cuenta podcast",
+      "spotify_show_id": "6B9dwCg4D9rwAiOIn6ua69",
+      "spotify_url": "https://open.spotify.com/show/6B9dwCg4D9rwAiOIn6ua69",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af3e1d6bc414f24daf475be5b",
+      "spotify_status": "connected"
     },
     {
       "id": "deforme-semanal",
       "title": "Deforme Semanal Ideal Total",
       "publisher": "Radio Primavera Sound",
-      "description": "Cultura y crítica desde una perspectiva feminista.",
+      "description": "Deforme Semanal Ideal Total es el radioshow quincenal en el que Isa Calderón y Lucía Lijtmaer desgranan su particular visión de la vida y la cultura contemporánea con risas, explicaciones redundantes y, en definitiva, todo aquello que necesitas saber, sólo para ti. El podcast revelación en castellano de 2020, ganador de dos premios Ondas, y uno de los más escuchados en España y Latinoamérica según Spotify. Ahora con contenidos extra en Patreon!  https://www.patreon.com/deformesemanal Info de nuestros directos en https://linktr.ee/deformesemanalidealtotal",
       "category": "Arte y cultura",
       "language": "Español",
-      "spotify_query": "Deforme Semanal Ideal Total"
+      "spotify_query": "Deforme Semanal Ideal Total",
+      "spotify_show_id": "0TCJ4VZKU6YFJjxpl0oHNN",
+      "spotify_url": "https://open.spotify.com/show/0TCJ4VZKU6YFJjxpl0oHNN",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
+      "spotify_status": "connected"
     },
     {
       "id": "la-sala-rne",
       "title": "La sala",
       "publisher": "RNE",
-      "description": "Actualidad, creación y artes escénicas.",
+      "description": "Cada semana, un reto: condensar en dos horas la mayor sustancia posible de artes escénicas. A la materia le damos forma entre todos: espectadores, dramaturgos, productores, directores, intérpretes... Con colaboradores que son cómplices y el equipo más teatrero de la radio pública, capitaneado por Daniel Galindo. Síguenos en twitter: @LaSalaRNE. También estamos en Facebook.com/LaSalaRNE y en la página web RTVE.es. Si eres de los de dejar mensaje, el correo electrónico lasala@rtve.es y el contestador telefónico.",
       "category": "Arte y cultura",
       "language": "Español",
-      "spotify_query": "La sala RNE"
+      "spotify_query": "La sala RNE",
+      "spotify_show_id": "4BezmZiJtATjrjJCwOAkqk",
+      "spotify_url": "https://open.spotify.com/show/4BezmZiJtATjrjJCwOAkqk",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5b9fac1ba7561bb2a3f67558",
+      "spotify_status": "connected"
     },
     {
       "id": "vinetas-y-bocadillos",
@@ -242,43 +346,60 @@
       "description": "Cómic, ilustración, autores y novedades editoriales.",
       "category": "Arte y cultura",
       "language": "Español",
-      "spotify_query": "Viñetas y bocadillos RNE"
+      "spotify_query": "Viñetas y bocadillos RNE",
+      "spotify_status": "not_found"
     },
     {
       "id": "un-tema-al-dia",
       "title": "Un tema Al día",
       "publisher": "elDiario.es",
-      "description": "Un asunto de actualidad explicado con contexto y voces expertas.",
+      "description": "'Un tema Al día’ es un podcast de elDiario.es para explicarte la actualidad. Con ayuda de los mejores periodistas de la redacción, nos detenemos cada día en un asunto: puede ser una noticia compleja o una historia sencilla que merezca la pena. Una píldora de sonido para acompañarte en el desayuno, de camino al trabajo, en la pausa de la comida o antes de dormir. Con Juanlu Sánchez. Disponible en tu plataforma de audio favorita. ",
       "category": "Actualidad",
       "language": "Español",
-      "spotify_query": "Un tema Al día elDiario.es"
+      "spotify_query": "Un tema Al día elDiario.es",
+      "spotify_show_id": "54Vnd9qwrTaINwzCkTTIWO",
+      "spotify_url": "https://open.spotify.com/show/54Vnd9qwrTaINwzCkTTIWO",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad3848cfd74ee31df0bdbf244",
+      "spotify_status": "connected"
     },
     {
       "id": "no-es-el-fin-del-mundo",
       "title": "No es el fin del mundo",
       "publisher": "El Orden Mundial",
-      "description": "Geopolítica, relaciones internacionales y actualidad global.",
+      "description": "El podcast semanal de El Orden Mundial (EOM) para entender la geopolítica. Análisis, contexto y matices sobre la realidad internacional. Porque estar al día de qué pasa más allá de nuestras fronteras no debería ser ni complicado ni aburrido.   Ya está a la venta el nuevo libro de El Orden Mundial: \"En la mente de...\". Descubre cómo piensan los líderes autoritarios del siglo XXI. Consíguelo en⁠ https://amzn.to/4ismTet⁠   Síguenos en redes en @elordenmundial y descubre nuestro contenido en https://elordenmundial.com/ ",
       "category": "Actualidad",
       "language": "Español",
-      "spotify_query": "No es el fin del mundo El Orden Mundial"
+      "spotify_query": "No es el fin del mundo El Orden Mundial",
+      "spotify_show_id": "5dbvpKwtqz3X3hcX1BSEzf",
+      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a84f50db4e48110d9504df8ad",
+      "spotify_status": "connected"
     },
     {
       "id": "carne-cruda",
       "title": "Carne Cruda",
       "publisher": "Carne Cruda",
-      "description": "Actualidad, entrevistas, política y cultura.",
+      "description": "Programa de radio independiente. Magazine de política, sociedad, humor cultura y música. Dirigido por Javier Gallego \"Crudo\" y presentado junto a Violeta Muñoz. De lunes a jueves en directo a las 10am (hora peninsular).Primer programa de radio de España financiado por sus oyentes, hazlo posible en:http://www.carnecruda.es/hazte_productor/",
       "category": "Actualidad",
       "language": "Español",
-      "spotify_query": "Carne Cruda podcast"
+      "spotify_query": "Carne Cruda podcast",
+      "spotify_show_id": "56JLkQ1ijviWl0zsPQ6WJr",
+      "spotify_url": "https://open.spotify.com/show/56JLkQ1ijviWl0zsPQ6WJr",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a55ad975586ea19422d1ceef8",
+      "spotify_status": "connected"
     },
     {
       "id": "la-brujula",
       "title": "La Brújula",
       "publisher": "Onda Cero",
-      "description": "Actualidad y análisis de la jornada.",
+      "description": "Actualidad, noticias y análisis con Marta García Aller para entender cada tarde las claves de la jornada.",
       "category": "Actualidad",
       "language": "Español",
-      "spotify_query": "La Brújula Onda Cero"
+      "spotify_query": "La Brújula Onda Cero",
+      "spotify_show_id": "5tecNDCni3nUBIT0eNMLtt",
+      "spotify_url": "https://open.spotify.com/show/5tecNDCni3nUBIT0eNMLtt",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8d4a7efd939df2bc2dc05f75",
+      "spotify_status": "connected"
     },
     {
       "id": "hora-25",
@@ -287,16 +408,21 @@
       "description": "Información, análisis y entrevistas sobre la actualidad.",
       "category": "Actualidad",
       "language": "Español",
-      "spotify_query": "Hora 25 Cadena SER"
+      "spotify_query": "Hora 25 Cadena SER",
+      "spotify_status": "not_found"
     },
     {
       "id": "el-orden-mundial",
       "title": "El orden mundial",
       "publisher": "El Orden Mundial",
-      "description": "Análisis de geopolítica, economía internacional y relaciones globales.",
+      "description": "Los expertos en geopolitica y relaciones internacionales que nos dan las claves para entender el mundo en el que vivimos.",
       "category": "Actualidad",
       "language": "Español",
-      "spotify_query": "El Orden Mundial podcast"
+      "spotify_query": "El Orden Mundial podcast",
+      "spotify_show_id": "1wsNhdPRTo47jppKnKCk3E",
+      "spotify_url": "https://open.spotify.com/show/1wsNhdPRTo47jppKnKCk3E",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae0f10d539ea531f3dcbbb5e0",
+      "spotify_status": "connected"
     }
   ]
 }
