@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-21">
 <style>
 .sources-wrap{max-width:1080px;margin:0 auto;padding:24px 28px 60px}.sources-intro{max-width:700px;margin:20px 0 34px;color:var(--muted);font-size:15px;line-height:1.6}.sources-group{margin:34px 0}.sources-group>h2{font:700 23px/1.2 'Playfair Display',serif;border-bottom:1px solid var(--line);padding-bottom:10px;margin:0 0 5px}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.source{padding:15px 0;border-bottom:1px solid var(--line);min-width:0}.source-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.source h3{font:700 16px/1.3 'DM Sans',sans-serif;margin:0}.source a{color:var(--ink);text-decoration:none}.source a:hover{color:var(--red)}.source-priority{font:10px 'DM Sans',sans-serif;color:var(--muted);white-space:nowrap}.source-topics{font:12px/1.45 'DM Sans',sans-serif;color:var(--muted);margin:5px 0}.source-links{display:flex;gap:12px;flex-wrap:wrap;font:11px 'DM Sans',sans-serif}.source-links a{color:var(--red);text-decoration:none}.source-note{font:11px/1.4 'DM Sans',sans-serif;color:var(--muted);margin-top:7px}.source-pending{font:11px 'DM Sans',sans-serif;color:var(--muted)}.sources-foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:35px}@media(max-width:680px){.sources-wrap{padding:18px 17px 45px}.source-list{grid-template-columns:1fr}.source-top{align-items:flex-start}}
+.health-panel{margin:28px 0 38px;padding:18px 20px;border:1px solid var(--line);border-radius:10px}.health-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.health-head h2{font:700 20px/1.2 'Playfair Display',serif;margin:0}.health-meta{font:11px 'DM Sans',sans-serif;color:var(--muted)}.health-summary{display:flex;gap:18px;flex-wrap:wrap;margin:13px 0;font:12px 'DM Sans',sans-serif}.health-summary strong{font-size:17px;margin-right:4px}.health-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}.health-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font:12px/1.4 'DM Sans',sans-serif;min-width:0}.health-row>span:first-child{min-width:0}.health-row small{display:block;color:var(--muted);overflow-wrap:anywhere}.health-state{white-space:nowrap;font-weight:700}.health-state.ok{color:#16834a}.health-state.empty{color:#a66b00}.health-state.error{color:#bd3030}.health-state.pending{color:var(--muted)}.health-note{font:11px/1.5 'DM Sans',sans-serif;color:var(--muted);margin:12px 0 0}@media(max-width:680px){.health-panel{padding:15px}.health-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -19,6 +20,12 @@
 <main class="sources-wrap">
 <h2 style="font:700 30px/1.15 'Playfair Display',serif;margin:8px 0 0">La prensa que leo</h2>
 <p class="sources-intro">Publicaciones y fuentes habituales de El Quiosco. Esta página reúne los accesos permanentes; la selección diaria y las recomendaciones editoriales se preparan por separado. Los enlaces RSS permiten consultar canales de actualización cuando están disponibles.</p>
+<section class="health-panel" aria-labelledby="health-title">
+ <div class="health-head"><h2 id="health-title">Estado de las fuentes RSS</h2><span class="health-meta" id="health-updated">Consultando disponibilidad…</span></div>
+ <div class="health-summary" id="health-summary"></div>
+ <div class="health-list" id="health-list"></div>
+ <p class="health-note">Comprobación automática cada hora. «Vacío» significa que el feed respondió sin entradas; «Error» indica que no se pudo descargar o interpretar. Ninguno de estos estados equivale a que el medio no haya publicado noticias.</p>
+</section>
 <div id="source-groups"><p class="empty">Cargando fuentes…</p></div>
 <p class="sources-foot">La prioridad indica el peso editorial de cada fuente, no una valoración de cada artículo. Los enlaces y canales se revisan de forma individual antes de incorporarlos a una selección.</p>
 </main>
@@ -26,6 +33,34 @@
 </div>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function loadFeedHealth(){
+ const updated=document.getElementById('health-updated');
+ const summary=document.getElementById('health-summary');
+ const list=document.getElementById('health-list');
+ try{
+  const url='https://raw.githubusercontent.com/pabloplazamo-hub/el-quiosco/main/data/source_health.json?v='+Date.now();
+  const response=await fetch(url,{cache:'no-store'});
+  if(!response.ok)throw new Error('No hay un diagnóstico publicado todavía');
+  const data=await response.json();
+  updated.textContent='Última comprobación: '+new Date(data.checked_at).toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short'});
+  summary.innerHTML=[
+   '<span><strong>'+Number(data.declared_rss_feeds||0)+'</strong> feeds</span>',
+   '<span><strong>'+Number(data.ok_feeds||0)+'</strong> correctos</span>',
+   '<span><strong>'+Number(data.empty_feeds||0)+'</strong> vacíos</span>',
+   '<span><strong>'+Number(data.failed_feeds||0)+'</strong> con errores</span>',
+   '<span><strong>'+Number(data.article_count||0)+'</strong> artículos únicos</span>'
+  ].join('');
+  list.innerHTML=(data.feeds||[]).map(feed=>{
+   const state=feed.status==='ok'?'Correcto':feed.status==='empty'?'Vacío':'Error';
+   const detail=feed.error||((feed.http_status?'HTTP '+feed.http_status+' · ':'')+Number(feed.item_count||0)+' entradas');
+   return '<div class="health-row"><span>'+esc(feed.source)+' · '+esc(feed.feed)+'<small>'+esc(detail)+'</small></span><span class="health-state '+esc(feed.status)+'">'+state+'</span></div>';
+  }).join('')||'<p class="empty">No hay feeds RSS declarados.</p>';
+ }catch(error){
+  updated.textContent='Diagnóstico todavía no disponible';
+  summary.innerHTML='';
+  list.innerHTML='<p class="empty">'+esc(error.message||'No se ha podido consultar el estado de las fuentes.')+'</p>';
+ }
+}
 async function loadSources(){
  const root=document.getElementById('source-groups');
  try{
@@ -42,5 +77,6 @@ async function loadSources(){
  }catch(error){root.innerHTML='<p class="empty">No se ha podido cargar el catálogo de fuentes.</p>';}
 }
 loadSources();
+loadFeedHealth();
 </script>
 </body></html>
