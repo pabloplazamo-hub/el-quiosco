@@ -82,7 +82,11 @@ def main():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     episodes = []
     failures = []
-    for podcast in catalog.get("podcasts", []):
+    podcasts = [p for p in catalog.get("podcasts", []) if p.get("rss_url")]
+    if not podcasts:
+        print("El catálogo todavía no contiene fuentes RSS; no hay nada que actualizar.")
+        return
+    for podcast in podcasts:
         feed = podcast.get("rss_url")
         if not feed:
             continue
