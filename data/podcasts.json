@@ -399,7 +399,9 @@
       "category": "Actualidad",
       "language": "Español",
       "spotify_query": "Hora 25 Cadena SER",
-      "spotify_status": "not_found"
+      "spotify_status": "connected",
+      "spotify_show_id": "0akKU27DF09PUU68zSCkWH",
+      "spotify_url": "https://open.spotify.com/show/0akKU27DF09PUU68zSCkWH"
     },
     {
       "id": "el-orden-mundial",
