@@ -51,6 +51,13 @@ def normalize(value):
     return " ".join(value.split())
 
 def resolve_show(podcast):
+    # Si el catálogo ya contiene un ID verificado manualmente, usarlo directamente.
+    known_id = podcast.get("spotify_show_id")
+    if known_id:
+        podcast["spotify_status"] = "connected"
+        podcast["spotify_url"] = "https://open.spotify.com/show/" + known_id
+        print(f"Spotify show verificado: {podcast['title']} -> {known_id}")
+        return known_id
     query = podcast.get("spotify_query") or podcast["title"]
     url = SPOTIFY_API + "/search?" + urllib.parse.urlencode({
         "q": query, "type": "show", "limit": 10, "market": "ES"
