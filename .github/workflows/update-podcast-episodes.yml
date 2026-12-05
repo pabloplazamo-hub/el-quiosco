@@ -17,7 +17,10 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
-      - name: Actualizar episodios desde RSS
+      - name: Actualizar episodios desde RSS y Spotify
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: python scripts/update_podcast_episodes.py
       - name: Guardar cambios
         run: |
