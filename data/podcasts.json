@@ -70,7 +70,8 @@
       "spotify_url": "https://open.spotify.com/search/Kin%C3%B3tico",
       "website_url": "https://kinotico.es/podcast",
       "apple_url": "https://podcasts.apple.com/es/podcast/kin%C3%B3tico/id1130668118",
-      "rss_url": "https://www.ondacero.es/rss/podcast/3967515/podcast.xml"
+      "rss_url": "https://www.ondacero.es/rss/podcast/3967515/podcast.xml",
+      "image_url": "https://image.ondacero.es/clipping/cmsimages02/2024/08/29/7E28D447-56B4-486D-9FD6-A664F41A6764/kinotico-david-martos_default.jpg"
     },
     {
       "id": "la-brujula",
@@ -128,7 +129,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/El%20ojo%20cr%C3%ADtico%20RNE",
       "website_url": "https://www.rtve.es/play/audios/el-ojo-critico/",
-      "rss_url": "https://api.rtve.es/api/programas/1957/audios.rss"
+      "rss_url": "https://api.rtve.es/api/programas/1957/audios.rss",
+      "image_url": "https://img.rtve.es/imagenes/el-ojo-critico/01785143691893.jpg"
     },
     {
       "id": "todo-concostrina",
@@ -139,7 +141,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/Todo%20Concostrina",
       "website_url": "https://cadenaser.com/podcast/611/",
-      "rss_url": "https://fapi-top.prisasd.com/podcast/playser/todo_concostrina/itunestfp/podcast.xml"
+      "rss_url": "https://fapi-top.prisasd.com/podcast/playser/todo_concostrina/itunestfp/podcast.xml",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20245/09/1715251788702_868.jpeg"
     },
     {
       "id": "acontece-que-no-es-poco",
@@ -150,7 +153,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/Acontece%20que%20no%20es%20poco",
       "website_url": "https://cadenaser.com/podcast/cadena-ser/1478/",
-      "rss_url": "https://fapi-top.prisasd.com/podcast/playser/acontece_que_no_es_poco_1478/itunestfp/podcast.xml"
+      "rss_url": "https://fapi-top.prisasd.com/podcast/playser/acontece_que_no_es_poco_1478/itunestfp/podcast.xml",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20245/09/1715248515225_760.jpeg"
     },
     {
       "id": "ser-historia",
@@ -194,7 +198,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/Sucedi%C3%B3%20una%20noche%20Cadena%20SER",
       "website_url": "https://cadenaser.com/podcast/cadena-ser/sucedio-una-noche/624/",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/sucedio-una-noche/itunestfp"
+      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/sucedio-una-noche/itunestfp",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20246/10/1718009904335_901.jpeg"
     },
     {
       "id": "de-pelicula",
@@ -215,7 +220,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/El%20cine%20en%20la%20SER",
       "website_url": "https://cadenaser.com/podcast/",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/el-cine-en-la-ser/itunestfp"
+      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/el-cine-en-la-ser/itunestfp",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20246/05/1717597479200_760.jpeg"
     },
     {
       "id": "efecto-doppler",
@@ -226,7 +232,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/Efecto%20Doppler%20Radio%203",
       "website_url": "https://www.rtve.es/play/audios/efecto-doppler/",
-      "rss_url": "https://api.rtve.es/api/adapter/programas/111090/audios.rss"
+      "rss_url": "https://api.rtve.es/api/adapter/programas/111090/audios.rss",
+      "image_url": "https://img.rtve.es/imagenes/efecto-doppler/01788182303370.jpg"
     },
     {
       "id": "la-sala-rne",
@@ -237,7 +244,8 @@
       "language": "Español",
       "spotify_url": "https://open.spotify.com/search/La%20sala%20RNE",
       "website_url": "https://www.rtve.es/play/audios/la-sala-rne/",
-      "rss_url": "https://api.rtve.es/api/programas/79970/audios.rss"
+      "rss_url": "https://api.rtve.es/api/programas/79970/audios.rss",
+      "image_url": "https://img.rtve.es/imagenes/la-sala-rne/1621270213477.jpg"
     }
   ]
 }
