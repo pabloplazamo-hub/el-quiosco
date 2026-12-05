@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-05",
+  "purpose": "Catálogo permanente de fuentes de lectura de El Quiosco. Las fuentes se consultan para preparar la edición diaria o las selecciones temáticas; este catálogo no implica que todas dispongan de integración automática.",
+  "groups": [
+    {
+      "id": "prensa-general",
+      "label": "Prensa general",
+      "sources": [
+        {
+          "id": "elpais",
+          "name": "EL PAÍS",
+          "priority": "principal",
+          "kind": "homepage",
+          "url": "https://elpais.com/",
+          "topics": [
+            "España",
+            "Internacional",
+            "Economía",
+            "Cultura"
+          ]
+        },
+        {
+          "id": "elmundo",
+          "name": "EL MUNDO",
+          "priority": "principal",
+          "kind": "homepage",
+          "url": "https://www.elmundo.es/",
+          "topics": [
+            "España",
+            "Política",
+            "Internacional",
+            "Cultura"
+          ]
+        },
+        {
+          "id": "elconfidencial",
+          "name": "El Confidencial",
+          "priority": "principal",
+          "kind": "homepage",
+          "url": "https://www.elconfidencial.com/",
+          "topics": [
+            "España",
+            "Política",
+            "Economía"
+          ]
+        },
+        {
+          "id": "lavanguardia",
+          "name": "La Vanguardia",
+          "priority": "principal",
+          "kind": "homepage",
+          "url": "https://www.lavanguardia.com/",
+          "topics": [
+            "España",
+            "Internacional",
+            "Economía",
+            "Cultura"
+          ]
+        },
+        {
+          "id": "rtve",
+          "name": "RTVE Noticias",
+          "priority": "principal",
+          "kind": "homepage",
+          "url": "https://www.rtve.es/noticias/",
+          "topics": [
+            "España",
+            "Internacional",
+            "Actualidad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comunitat-valenciana",
+      "label": "Comunitat Valenciana",
+      "sources": [
+        {
+          "id": "levante",
+          "name": "Levante-EMV",
+          "priority": "principal",
+          "kind": "rss",
+          "urls": [
+            {
+              "label": "Comunitat Valenciana",
+              "url": "https://www.levante-emv.com/rss/section/4511"
+            },
+            {
+              "label": "Política",
+              "url": "https://www.levante-emv.com/rss/section/4509"
+            }
+          ],
+          "topics": [
+            "Comunitat Valenciana",
+            "Política"
+          ]
+        },
+        {
+          "id": "las-provincias",
+          "name": "Las Provincias",
+          "priority": "principal",
+          "kind": "rss",
+          "urls": [
+            {
+              "label": "Comunitat Valenciana",
+              "url": "https://www.lasprovincias.es/rss/2.0/?section=/comunitat"
+            },
+            {
+              "label": "Política",
+              "url": "https://www.lasprovincias.es/rss/2.0/?section=/politica"
+            },
+            {
+              "label": "Valencia ciudad",
+              "url": "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad"
+            }
+          ],
+          "topics": [
+            "Comunitat Valenciana",
+            "Política",
+            "València"
+          ]
+        },
+        {
+          "id": "valencia-plaza",
+          "name": "Valencia Plaza",
+          "priority": "principal",
+          "kind": "homepage",
+          "url": "https://valenciaplaza.com/",
+          "topics": [
+            "Comunitat Valenciana",
+            "Política",
+            "Economía"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revistas-culturales",
+      "label": "Revistas y suplementos culturales",
+      "sources": [
+        {
+          "id": "babelia",
+          "name": "Babelia",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://elpais.com/noticias/critica-literaria/",
+          "topics": [
+            "Crítica literaria",
+            "Libros"
+          ],
+          "note": "Fuente prioritaria para la selección editorial de libros."
+        },
+        {
+          "id": "quimera",
+          "name": "Quimera",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://www.revistaquimera.com/art%C3%ADculos/categories/rese%C3%B1as",
+          "homepage": "https://www.revistaquimera.com/",
+          "topics": [
+            "Crítica literaria",
+            "Narrativa",
+            "Ensayo"
+          ]
+        },
+        {
+          "id": "revista-de-libros",
+          "name": "Revista de Libros",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://www.revistadelibros.com/category/resenas-2/",
+          "topics": [
+            "Reseñas",
+            "Ensayo",
+            "Pensamiento"
+          ]
+        },
+        {
+          "id": "letras-libres",
+          "name": "Letras Libres",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://letraslibres.com/critica/",
+          "homepage": "https://letraslibres.com/",
+          "topics": [
+            "Crítica",
+            "Libros",
+            "Cultura",
+            "Ideas"
+          ]
+        },
+        {
+          "id": "insula",
+          "name": "Ínsula",
+          "priority": "maxima",
+          "kind": "publication",
+          "url": null,
+          "topics": [
+            "Crítica literaria",
+            "Estudios literarios",
+            "Ensayo"
+          ],
+          "note": "Publicación prioritaria. Pendiente de fijar un enlace editorial seguro y vigente."
+        },
+        {
+          "id": "jot-down",
+          "name": "Jot Down",
+          "priority": "maxima",
+          "kind": "homepage",
+          "url": "https://www.jotdown.es/",
+          "topics": [
+            "Cultura",
+            "Entrevistas",
+            "Ensayo"
+          ]
+        },
+        {
+          "id": "el-cultural",
+          "name": "El Cultural",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://www.elespanol.com/el-cultural/letras/critica/",
+          "homepage": "https://www.elespanol.com/el-cultural/",
+          "topics": [
+            "Crítica literaria",
+            "Libros",
+            "Cultura"
+          ]
+        },
+        {
+          "id": "abc-cultural",
+          "name": "ABC Cultural",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://www.abc.es/cultural/",
+          "topics": [
+            "Libros",
+            "Arte",
+            "Cultura"
+          ]
+        },
+        {
+          "id": "culturas-lavanguardia",
+          "name": "Cultura/s · La Vanguardia",
+          "priority": "maxima",
+          "kind": "section",
+          "url": "https://www.lavanguardia.com/cultura",
+          "topics": [
+            "Libros",
+            "Arte",
+            "Cultura"
+          ]
+        },
+        {
+          "id": "la-lectura",
+          "name": "La Lectura · El Mundo",
+          "priority": "complementaria",
+          "kind": "section",
+          "url": "https://www.elmundo.es/la-lectura.html",
+          "topics": [
+            "Libros",
+            "Crítica literaria"
+          ]
+        },
+        {
+          "id": "nueva-revista",
+          "name": "Nueva Revista",
+          "priority": "complementaria",
+          "kind": "section",
+          "url": "https://www.nuevarevista.net/temas/cultura/",
+          "topics": [
+            "Cultura",
+            "Pensamiento",
+            "Ensayo"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Revista Turia",
+      "reason": "Excluida expresamente por el usuario."
+    }
+  ],
+  "integration_notes": [
+    "Las URL de tipo RSS son canales de sindicación; no equivalen a páginas de lectura.",
+    "Las fuentes de tipo homepage o section se consultan como páginas web y no se consideran feeds automáticos.",
+    "La fuente Ínsula permanece en el catálogo, pero sin URL activa hasta verificar un destino editorial seguro.",
+    "La prioridad editorial orienta la selección de contenidos; no sustituye la verificación individual de cada artículo y su enlace."
+  ]
+}
