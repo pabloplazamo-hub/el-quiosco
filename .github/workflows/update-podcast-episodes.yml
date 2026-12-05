@@ -1,0 +1,32 @@
+name: Actualizar episodios de podcasts
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/podcasts.json"
+      - "scripts/update_podcast_episodes.py"
+      - ".github/workflows/update-podcast-episodes.yml"
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Actualizar episodios desde RSS
+        run: python scripts/update_podcast_episodes.py
+      - name: Guardar cambios
+        run: |
+          if [[ -n "$(git status --porcelain data/podcast-episodes.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/podcast-episodes.json
+            git commit -m "Actualizar últimos episodios de podcasts"
+            git push
+          else
+            echo "No hay cambios en los episodios."
+          fi
