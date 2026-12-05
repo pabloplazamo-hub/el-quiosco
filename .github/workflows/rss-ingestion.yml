@@ -1,0 +1,33 @@
+name: Actualizar inventario y disponibilidad de fuentes RSS
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: quiosco-rss-ingestion
+  cancel-in-progress: false
+jobs:
+  fetch-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Leer todos los RSS declarados en data/sources.json
+        run: python scripts/fetch_sources.py
+      - name: Guardar inventario y diagnóstico
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rss_latest.json data/source_health.json
+          if git diff --cached --quiet; then
+            echo "El inventario RSS no presenta cambios."
+          else
+            git commit -m "Actualiza inventario y estado de fuentes RSS"
+            git push
+          fi
