@@ -198,7 +198,7 @@ function addFavoriteControl(article,book){
  const button=favoriteButton(id,book.title);button.dataset.bookTitle=book.title;button.dataset.bookId=id;h3.append(button);
 }
 
-document.getElementById('updated').textContent='Edición: 5 diciembre 2026';
+document.getElementById('updated').textContent='Edición: '+new Date().toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
 document.getElementById('count').textContent='27 títulos en el archivo';
 document.querySelectorAll('.book-meta').forEach(meta=>{const parts=meta.textContent.split(' · ');if(parts.length>1){meta.replaceChildren();const publisher=document.createElement('strong');publisher.textContent=parts.shift();meta.append(publisher,document.createTextNode(' · '+parts.join(' · ')));}});
 document.querySelectorAll('.book img').forEach(img=>img.addEventListener('error',()=>{
@@ -209,7 +209,7 @@ document.querySelectorAll('.book img').forEach(img=>img.addEventListener('error'
   fallback.textContent='Cubierta no disponible';
   img.replaceWith(fallback);
 }));
-fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).then(data=>{
+fetch('/el-quiosco/data/literary_releases.json?v=20261205-1',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{
   if(!data)return;
   const books=data.books||[];
   literaryBooks=books;
@@ -233,6 +233,27 @@ fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).the
       const context=document.createElement('p');context.textContent=book.press_context||'';article.append(context);
       const sources=document.createElement('div');sources.className='book-sources';const heading=document.createElement('h4');heading.textContent='Crítica y referencias';const ul=document.createElement('ul');sources.append(heading,ul);article.append(sources);
       category.append(article);
+    }
+    // La ficha bibliográfica completa la selección editorial, sin sustituir sus textos.
+    let cover=article.querySelector('img');
+    if(book.cover_url){
+      if(!cover){cover=document.createElement('img');cover.loading='lazy';article.prepend(cover);}
+      if(cover.src!==book.cover_url)cover.src=book.cover_url;
+      cover.alt=book.cover_alt||('Cubierta de '+book.title);
+    }
+    const meta=article.querySelector('.book-meta');
+    if(meta&&book.publisher)meta.textContent=book.publisher+' · '+(book.publication_date||'')+' · '+(book.genre||'');
+    const bibliographic=book.bibliographic_metadata||{};
+    if(bibliographic.description&&!article.querySelector('.book-description')){
+      const description=document.createElement('p');description.className='book-description';description.textContent=bibliographic.description;
+      const why=article.querySelector('.why');if(why)why.after(description);else article.append(description);
+    }
+    if((bibliographic.page_count||bibliographic.language||bibliographic.preview_link)&&!article.querySelector('.book-bibliographic')){
+      const details=document.createElement('div');details.className='book-bibliographic';
+      const bits=[];if(bibliographic.page_count)bits.push(bibliographic.page_count+' páginas');if(bibliographic.language)bits.push(bibliographic.language.toUpperCase());
+      details.textContent=bits.join(' · ');
+      if(bibliographic.preview_link){const link=document.createElement('a');link.href=bibliographic.preview_link;link.target='_blank';link.rel='noopener';link.textContent='Vista previa bibliográfica';if(details.textContent)details.append(' · ');details.append(link);}
+      article.append(details);
     }
     const review=book.critical_review;
     if(review){
