@@ -24,7 +24,7 @@ Todos los canales declarados con `kind: "rss"` en `data/sources.json` se leen au
 
 - `scripts/fetch_sources.py` descubre dinámicamente todos los feeds del catálogo; no mantiene una lista paralela y obsoleta de URLs.
 - `data/rss_latest.json` conserva un inventario deduplicado de titulares, extractos, fechas, enlaces y feeds de procedencia.
-- `data/source_health.json` registra por feed la hora de comprobación, HTTP, número de entradas y errores. Distingue feeds correctos, vacíos y fallidos.
+- `data/source_health.json` registra por feed la hora de comprobación, HTTP, número de entradas y errores. Distingue feeds correctos, vacíos y fallidos. La página Prensa muestra este diagnóstico en un monitor visible que lee el estado actualizado directamente del repositorio.
 - Las fuentes de tipo `homepage`, `section` o `publication` quedan identificadas como fuentes que requieren consulta web; no se presentan como feeds comprobados.
 - La ingesta RSS no sustituye la apertura y verificación del artículo original. Un feed vacío o fallido debe activar una vía alternativa de consulta y quedar reflejado en `quality_control`.
 
