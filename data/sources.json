@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-05",
-  "purpose": "Catálogo permanente de fuentes de lectura de El Quiosco. Las fuentes se consultan para preparar la edición diaria o las selecciones temáticas; este catálogo no implica que todas dispongan de integración automática.",
+  "purpose": "Catálogo permanente de fuentes de lectura de El Quiosco. Los canales RSS de las cabeceras prioritarias se descargan y utilizan como materia prima obligatoria en cada elaboración de la edición diaria; sus titulares se verifican después en los artículos originales.",
   "groups": [
     {
       "id": "prensa-general",
@@ -11,13 +11,39 @@
           "id": "elpais",
           "name": "EL PAÍS",
           "priority": "principal",
-          "kind": "homepage",
+          "kind": "rss",
           "url": "https://elpais.com/",
           "topics": [
             "España",
             "Internacional",
             "Economía",
             "Cultura"
+          ],
+          "urls": [
+            {
+              "label": "Últimas noticias",
+              "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada"
+            },
+            {
+              "label": "España",
+              "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"
+            },
+            {
+              "label": "Internacional",
+              "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"
+            },
+            {
+              "label": "Economía",
+              "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"
+            },
+            {
+              "label": "Cultura",
+              "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"
+            },
+            {
+              "label": "Babelia",
+              "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada"
+            }
           ]
         },
         {
@@ -363,9 +389,9 @@
     }
   ],
   "integration_notes": [
-    "Las URL de tipo RSS son canales de sindicación; no equivalen a páginas de lectura.",
+    "Los feeds RSS de EL PAÍS, EL MUNDO, La Vanguardia y El Confidencial se descargan durante cada generación editorial y alimentan la búsqueda y selección de noticias.",
+    "Los titulares RSS son pistas de descubrimiento: cada artículo incorporado debe verificarse individualmente en su URL original.",
     "Las fuentes de tipo homepage o section se consultan como páginas web y no se consideran feeds automáticos.",
-    "La fuente Ínsula permanece en el catálogo, pero sin URL activa hasta verificar un destino editorial seguro.",
     "La prioridad editorial orienta la selección de contenidos; no sustituye la verificación individual de cada artículo y su enlace."
   ]
 }
