@@ -148,3 +148,10 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
  font-family:'Source Serif 4',Georgia,serif!important;
  font-weight:500!important;
 }
+
+/* Titulares de bloques: también en negrita */
+.other-key a,.international-card a,.story h3,.story h3 a,
+.literary-book a,.book h3,.book-title-link,.release-heading{
+ font-family:'Source Serif 4',Georgia,serif!important;
+ font-weight:700!important;
+}
