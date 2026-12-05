@@ -25,6 +25,7 @@ a{color:inherit}nav a{text-decoration:none}nav a:hover{color:var(--red)}
 .kicker{font-size:10px;color:var(--red)}
 .heading h2{font:700 clamp(34px,5vw,52px)/1.05 'Playfair Display';letter-spacing:-.035em;margin:9px 0}
 .heading p{color:var(--muted);margin:8px 0 0}
+.archive-picker{padding:22px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line)}.archive-picker label{font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.archive-picker select{min-width:220px;max-width:100%;padding:11px 38px 11px 13px;border:1px solid var(--ink);border-radius:4px;background:#fffdf8;color:var(--ink);font:14px 'DM Sans',sans-serif}.archive-status{font:11px 'DM Mono',monospace;color:var(--muted)}
 .analysis{padding:22px 0 20px;display:grid;gap:18px}
 .analysis article{padding:23px 26px 25px;background:#fffdf8;border:1px solid #ded9cc;border-left:4px solid var(--red);border-radius:8px;box-shadow:0 5px 18px rgba(23,32,29,.045)}
 .analysis h3{font:700 25px/1.25 'Playfair Display';margin:0 0 17px;padding-bottom:13px;border-bottom:1px solid #e6e1d6}
@@ -66,29 +67,41 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 <h2>Análisis del DOGV</h2>
 <p>Lectura de las disposiciones, su alcance y sus efectos prácticos. Sin recopilación de noticias.</p>
 </header>
+<section class="archive-picker" aria-label="Archivo de análisis del DOGV"><label for="dogv-date">Consultar análisis de:</label><select id="dogv-date" disabled><option>Cargando fechas…</option></select><span class="archive-status" id="archive-status"></span></section>
 <main class="analysis" id="analysis-content"><div class="empty">Cargando el análisis…</div></main>
 <footer><span>El Quiosco · Análisis del DOGV</span><a href="/el-quiosco/">Volver a la portada</a></footer>
 </div>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-async function load(){
- const r=await fetch('../data/edition.json?t='+Date.now(),{cache:'no-store'});
- const d=await r.json();
- document.getElementById('date').textContent=d.date?new Date(d.date+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}):'';
+function formatDate(value){return new Date(value+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});}
+function renderEdition(d){
+ document.getElementById('date').textContent=d.date? '· '+formatDate(d.date):'';
  document.getElementById('edition-label').textContent=d.edition_label||'';
  const blocks=d.dogv_analysis||[];
- const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
- const renderBody=s=>String(s??'').split(/\n\s*\n/).filter(Boolean).map(chunk=>{
-  const lines=chunk.split('\n').filter(Boolean);
-  if(lines.every(x=>/^\s*-\s+/.test(x))) return '<ul>'+lines.map(x=>'<li>'+fmt(x.replace(/^\s*-\s+/,''))+'</li>').join('')+'</ul>';
-  if(lines.every(x=>/^\s*\d+\.\s+/.test(x))) return '<ol>'+lines.map(x=>'<li>'+fmt(x.replace(/^\s*\d+\.\s+/,''))+'</li>').join('')+'</ol>';
+ const fmt=s=>esc(s).replace(/\\*\\*(.+?)\\*\\*/g,'<strong>$1</strong>').replace(/\\*(.+?)\\*/g,'<em>$1</em>');
+ const renderBody=s=>String(s??'').split(/\\n\\s*\\n/).filter(Boolean).map(chunk=>{
+  const lines=chunk.split('\\n').filter(Boolean);
+  if(lines.every(x=>/^\\s*-\\s+/.test(x))) return '<ul>'+lines.map(x=>'<li>'+fmt(x.replace(/^\\s*-\\s+/,''))+'</li>').join('')+'</ul>';
+  if(lines.every(x=>/^\\s*\\d+\\.\\s+/.test(x))) return '<ol>'+lines.map(x=>'<li>'+fmt(x.replace(/^\\s*\\d+\\.\\s+/,''))+'</li>').join('')+'</ol>';
   return '<p>'+lines.map(fmt).join('<br>')+'</p>';
  }).join('');
  document.getElementById('analysis-content').innerHTML=blocks.length
   ?blocks.map(b=>'<article><h3>'+esc(b.heading)+'</h3>'+renderBody(b.body)+'</article>').join('')
-  :'<div class="empty">El análisis del DOGV de esta edición todavía no está disponible.</div>';
+  :'<div class="empty">No se guardó ningún análisis para esta fecha.</div>';
 }
-load().catch(()=>{document.getElementById('analysis-content').innerHTML='<div class="empty">No se ha podido cargar el análisis.</div>'});
-</script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="/el-quiosco/data/supabase-config.js?v=20261205-3"></script><script src="/el-quiosco/js/account.js?v=20261205-2"></script></body>
-</html>
+async function load(){
+ const response=await fetch('../data/dogv_archive.json?t='+Date.now(),{cache:'no-store'});
+ if(!response.ok) throw new Error('No se pudo recuperar el archivo');
+ const archive=await response.json();
+ const editions=(archive.editions||[]).filter(x=>x.date).sort((a,b)=>b.date.localeCompare(a.date));
+ const picker=document.getElementById('dogv-date');
+ if(!editions.length){picker.innerHTML='<option value="">Sin ediciones archivadas</option>';document.getElementById('analysis-content').innerHTML='<div class="empty">Todavía no hay análisis archivados.</div>';return;}
+ picker.innerHTML=editions.map(x=>'<option value="'+esc(x.date)+'">'+esc(formatDate(x.date))+'</option>').join('');
+ const params=new URLSearchParams(location.search);
+ const requested=params.get('fecha');
+ const selected=editions.find(x=>x.date===requested)||editions[0];
+ picker.value=selected.date;picker.disabled=false;
+ const show=()=>{const item=editions.find(x=>x.date===picker.value);if(!item)return;renderEdition(item);document.getElementById('archive-status').textContent=(editions.length+' '+(editions.length===1?'edición guardada':'ediciones guardadas'));const url=new URL(location.href);url.searchParams.set('fecha',item.date);history.replaceState({},'',url);};
+ picker.addEventListener('change',show);show();
+}
+load().catch(()=>{document.getElementById('analysis-content').innerHTML='<div class="empty">No se ha podido cargar el archivo histórico del DOGV.</div>'});>
