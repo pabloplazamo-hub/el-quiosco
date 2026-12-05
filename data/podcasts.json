@@ -70,6 +70,162 @@
       "spotify_url": "https://open.spotify.com/search/Kin%C3%B3tico",
       "website_url": "https://kinotico.es/podcast",
       "apple_url": "https://podcasts.apple.com/es/podcast/kin%C3%B3tico/id1130668118"
+    },
+    {
+      "id": "la-brujula",
+      "title": "La Brújula",
+      "publisher": "Onda Cero",
+      "description": "Actualidad y análisis de la jornada.",
+      "category": "Noticias",
+      "language": "Español",
+      "rss_url": "https://www.ondacero.es/rss/podcast/triton/mount/ATRESMEDIA_LA_BRUJULA_AOD_P/origin/fastly",
+      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero",
+      "website_url": "https://www.ondacero.es/programas/la-brujula/"
+    },
+    {
+      "id": "hora-25",
+      "title": "Hora 25",
+      "publisher": "Cadena SER",
+      "description": "Información y análisis de la actualidad política y social.",
+      "category": "Noticias",
+      "language": "Español",
+      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hora-25/itunestfp",
+      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER",
+      "website_url": "https://cadenaser.com/cadena-ser/hora-25/"
+    },
+    {
+      "id": "carne-cruda",
+      "title": "Carne Cruda",
+      "publisher": "Carne Cruda",
+      "description": "Actualidad, política, sociedad y cultura desde una mirada independiente.",
+      "category": "Noticias y cultura",
+      "language": "Español",
+      "rss_url": "https://feeds.acast.com/public/shows/6a6b0ff2a585d3be78ce0ba1",
+      "spotify_url": "https://open.spotify.com/search/Carne%20Cruda",
+      "website_url": "https://carnecruda.es/"
+    },
+    {
+      "id": "la-cultureta",
+      "title": "La Cultureta",
+      "publisher": "Onda Cero",
+      "description": "Cine, libros, música, series y pensamiento cultural.",
+      "category": "Cultura y cine",
+      "language": "Español",
+      "rss_url": "https://www.ondacero.es/rss/podcast/triton/mount/ATRESMEDIA_LA_CULTURETA_AOD_P/origin/fastly",
+      "spotify_url": "https://open.spotify.com/search/La%20Cultureta",
+      "website_url": "https://www.ondacero.es/programas/cultureta/"
+    },
+    {
+      "id": "el-ojo-critico",
+      "title": "El ojo crítico",
+      "publisher": "RNE",
+      "description": "Cine, literatura, teatro, cómic, ciencia, danza y artes.",
+      "category": "Cultura y arte",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/El%20ojo%20cr%C3%ADtico%20RNE",
+      "website_url": "https://www.rtve.es/play/audios/el-ojo-critico/"
+    },
+    {
+      "id": "todo-concostrina",
+      "title": "Todo Concostrina",
+      "publisher": "Cadena SER",
+      "description": "Historia contada con la mirada y el estilo de Nieves Concostrina.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/Todo%20Concostrina",
+      "website_url": "https://cadenaser.com/podcast/611/"
+    },
+    {
+      "id": "acontece-que-no-es-poco",
+      "title": "Acontece que no es poco",
+      "publisher": "Cadena SER",
+      "description": "Nieves Concostrina repasa episodios y personajes de la historia.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/Acontece%20que%20no%20es%20poco",
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/1478/"
+    },
+    {
+      "id": "ser-historia",
+      "title": "SER Historia",
+      "publisher": "Cadena SER",
+      "description": "Historia, personajes, acontecimientos y patrimonio.",
+      "category": "Historia",
+      "language": "Español",
+      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/ser-historia/itunestfp",
+      "spotify_url": "https://open.spotify.com/search/SER%20Historia",
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/355/"
+    },
+    {
+      "id": "la-rosa-de-los-vientos",
+      "title": "La rosa de los vientos",
+      "publisher": "Onda Cero",
+      "description": "Historia, investigación, ciencia y relatos.",
+      "category": "Historia",
+      "language": "Español",
+      "rss_url": "https://feeds.megaphone.fm/SDSDSDE9545131307",
+      "spotify_url": "https://open.spotify.com/search/La%20rosa%20de%20los%20vientos",
+      "website_url": "https://www.ondacero.es/programas/la-rosa-de-los-vientos/"
+    },
+    {
+      "id": "cualquier-tiempo-pasado",
+      "title": "Cualquier tiempo pasado fue anterior",
+      "publisher": "Cadena SER",
+      "description": "Nieves Concostrina recorre la historia a través de sus episodios menos conocidos.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/Cualquier%20tiempo%20pasado%20fue%20anterior",
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/1631/"
+    },
+    {
+      "id": "sucedio-una-noche",
+      "title": "Sucedió una noche",
+      "publisher": "Cadena SER",
+      "description": "Cine clásico, estrellas, películas y anécdotas de la historia del cine.",
+      "category": "Cine",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/Sucedi%C3%B3%20una%20noche%20Cadena%20SER",
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/sucedio-una-noche/624/"
+    },
+    {
+      "id": "de-pelicula",
+      "title": "De película",
+      "publisher": "RNE",
+      "description": "Actualidad cinematográfica, estrenos, festivales y entrevistas.",
+      "category": "Cine",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/De%20pel%C3%ADcula%20RNE",
+      "website_url": "https://www.rtve.es/play/audios/de-pelicula-rne/"
+    },
+    {
+      "id": "el-cine-en-la-ser",
+      "title": "El cine en la SER",
+      "publisher": "Cadena SER",
+      "description": "Actualidad, estrenos y conversación sobre cine.",
+      "category": "Cine",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/El%20cine%20en%20la%20SER",
+      "website_url": "https://cadenaser.com/podcast/"
+    },
+    {
+      "id": "efecto-doppler",
+      "title": "Efecto Doppler",
+      "publisher": "Radio 3 · RNE",
+      "description": "Arte, fotografía, ensayo, música y cultura contemporánea.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/Efecto%20Doppler%20Radio%203",
+      "website_url": "https://www.rtve.es/play/audios/efecto-doppler/"
+    },
+    {
+      "id": "la-sala-rne",
+      "title": "La sala",
+      "publisher": "RNE",
+      "description": "Artes escénicas, teatro, danza y creación contemporánea.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/La%20sala%20RNE",
+      "website_url": "https://www.rtve.es/play/audios/la-sala-rne/"
     }
   ]
 }
