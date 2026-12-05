@@ -57,8 +57,9 @@
      const href=e.episode_url||e.spotify_url||p?.spotify_url||'/el-quiosco/podcasts/';
      const image=e.image_url||p?.image_url||'';
      const cover=image?'<img class="home-podcast-cover" loading="lazy" src="'+esc(image)+'" alt="">':'';
-     const description=kind==='feature'&&e.description?'<div class="home-podcast-description">'+esc(e.description)+'</div>':'';
-     return '<article class="home-podcast-episode '+(kind==='feature'?'home-podcast-feature':'home-podcast-secondary')+'">'+(kind==='feature'?'<div class="home-podcast-feature-media">'+cover+'<div>':'')+'<div class="home-podcast-meta">'+esc(dateLabel(e.published_at))+'</div><a class="home-podcast-title" href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="home-podcast-name">'+esc(p?.title||'Podcast')+'</div>'+description+(kind==='feature'?'</div></div>':cover)+'</article>';
+     const details='<div><div class="home-podcast-meta">'+esc(dateLabel(e.published_at))+'</div><a class="home-podcast-title" href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="home-podcast-name">'+esc(p?.title||'Podcast')+'</div>'+(kind==='feature'&&e.description?'<div class="home-podcast-description">'+esc(e.description)+'</div>':'')+'</div>';
+     const content=kind==='feature'?'<div class="home-podcast-feature-media">'+cover+details+'</div>':'<div class="home-podcast-secondary">'+cover+details+'</div>';
+     return '<article class="home-podcast-episode '+(kind==='feature'?'home-podcast-feature':'')+'">'+content+'</article>';
    };
    show(draw(featured,'feature')+selected.slice(1).map(e=>draw(e,'secondary')).join('')+'<a class="home-podcast-link" href="/el-quiosco/podcasts/">Explorar mis podcasts ↗</a>');
  }
