@@ -9,5 +9,5 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
-      - name: Comprobar cinco fuentes RSS
+      - name: Comprobar todos los feeds RSS
         run: python scripts/check_rss.py
