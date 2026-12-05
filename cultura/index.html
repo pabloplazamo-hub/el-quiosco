@@ -28,8 +28,23 @@ async function load(){const target=document.getElementById('stories');try{const 
 function subsectionOf(s){const norm=v=>String(v||'').toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'');const explicit=norm(s.subsection).replace(/[ -]/g,'_');const type=norm(s.type);if(explicit==='libros'||explicit.includes('libro'))return 'libros';if(explicit==='cine'||explicit.includes('cine'))return 'cine';if(/(^|[^a-z])(libros?|literatura|novela|ensayo|editorial|feria del libro|autores?)([^a-z]|$)/.test(type))return 'libros';if(/(^|[^a-z])(cine|pelicula|peliculas|film|estreno|estrenos)([^a-z]|$)/.test(type))return 'cine';return 'mas_cultura'}function importanceRank(s){const v=s.importance||(s.featured?'principal':'seguimiento');return v==='principal'?0:v==='relevante'?1:2}function publicationMinutes(s){const v=String(s.published_at||'');const m=[...v.matchAll(/(?:^|\D)(\d{1,2}):(\d{2})(?!\d)/g)].pop();return m?Number(m[1])*60+Number(m[2]):-1}function draw(){const q=document.getElementById('search').value.toLocaleLowerCase('es');const a=stories.filter(s=>(s.title+' '+s.summary+' '+s.source+' '+s.type).toLocaleLowerCase('es').includes(q)).sort((x,y)=>importanceRank(x)-importanceRank(y)||publicationMinutes(y)-publicationMinutes(x));document.getElementById('stories').innerHTML=a.length?'<div class="grid">'+a.map(card).join('')+'</div>':'<div class="empty">No hay noticias culturales para esta búsqueda.</div>'}
 document.getElementById('search').addEventListener('input',draw);document.getElementById('reload').addEventListener('click',load);load();
 
-// Evita que una plantilla antigua vuelva a insertar las pestañas de Libros y Cine.
-document.querySelectorAll('.subnav,.culture-shortcuts,.culture-tabs').forEach(el=>el.remove());</script>
+// Elimina cualquier acceso a Libros/Cine dentro del contenido de Cultura,
+ // pero conserva los enlaces del desplegable del menú principal.
+(function(){
+ const removeSecondaryLinks=()=>{
+  document.querySelectorAll('a[href*="/cultura/libros/"],a[href*="/cultura/cine/"]').forEach(a=>{
+   if(a.closest('nav,.nav-dropdown')) return;
+   const holder=a.closest('.subnav,.culture-shortcuts,.culture-tabs,.tabs,.tab-nav,.section-nav');
+   if(holder) holder.remove();
+   else a.remove();
+  });
+  document.querySelectorAll('.subnav,.culture-shortcuts,.culture-tabs,.tabs,.tab-nav,.section-nav').forEach(el=>{
+   if(!el.closest('nav')) el.remove();
+  });
+ };
+ removeSecondaryLinks();
+ new MutationObserver(removeSecondaryLinks).observe(document.body,{childList:true,subtree:true});
+})();</script>
 <script>
 (function(){
  const prefix='https://pabloplazamo-hub.github.io/el-quiosco/';
