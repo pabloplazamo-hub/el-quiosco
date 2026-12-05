@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "06:09",
-  "edition_label": "Nueva edición · sábado 5 de diciembre · 29 noticias",
+  "updated_at": "06:10",
+  "edition_label": "Nueva edición · sábado 5 de diciembre · 30 noticias",
   "stories": [
     {
       "section": "espana",
@@ -722,6 +722,27 @@
           "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html"
         }
       ]
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las empresas en concurso de acreedores arrastran 62.700 empleos, un 28% más: «España atraviesa una crisis durmiente»",
+      "summary": "Los procedimientos concursales afectan a 62.747 trabajadores entre enero y noviembre, un 28% más que un año antes, pese a que el número de concursos ha descendido. El análisis de los datos de Informa D&B apunta a que las insolvencias afectan a compañías de mayor tamaño y recoge el impacto del encarecimiento de energía, transporte y materias primas sobre sus márgenes.",
+      "source": "EL MUNDO",
+      "author": "Paula María Madrid",
+      "published_at": "5 dic 2026 · 01:25",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html",
+      "type": "Empresas · Insolvencias",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Las empresas en concurso de acreedores arrastran 62.700 empleos, un 28% más: «España atraviesa una crisis durmiente»",
+          "author": "Paula María Madrid",
+          "published_at": "5 dic 2026 · 01:25",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html"
+        }
+      ]
     }
   ],
   "analysis": "## España\nLa jornada arranca con la puesta en marcha de la gestora del PSOE, que debe pilotar la transición interna tras la salida de Pedro Sánchez. La dirección interina, presidida por Francina Armengol, se ha pactado con los territorios para evitar una batalla orgánica inmediata. En paralelo, PP y Vox negocian un programa para formar Gobierno. En el frente judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO, mientras la Fiscalía del Supremo pide archivar la querella del PSPV contra Carlos Mazón por falso testimonio en la comisión del Congreso sobre la dana.\n\n## Comunitat Valenciana\nLa información local de cierre está marcada por la reorganización de Vox en el Ayuntamiento de València, con el cese de la mitad de sus asesores y la devolución de parte de la financiación municipal. También destaca el requerimiento del Consell de l'Audiovisual a À Punt para que establezca un protocolo de pluralidad en sus tertulias. En movilidad, el portavoz municipal Juan Carlos Caballero reclama más frecuencias de Metrovalencia y coordinación metropolitana. Las Provincias sitúa en portada las obras hidráulicas previstas en el barranco del Poyo para reducir el impacto de futuras riadas.\n\n## Internacional\nLa diplomacia europea, la OTAN y Ucrania vuelven a presionar a Rusia para que fije una fecha de negociación. En Oriente Próximo, Estados Unidos ha rescatado al piloto de un avión estrellado cerca del estrecho de Ormuz; las causas no están confirmadas. La actualidad internacional incluye también el naufragio mortal frente a Túnez y las negociaciones para un cambio de Gobierno en Israel sin Benjamin Netanyahu.\n\n## Economía\nLa OCDE mantiene una previsión de crecimiento relativamente sólida para España, aunque alerta de la inflación y de los problemas estructurales de vivienda. El encarecimiento de los pisos y las restricciones tecnológicas a la exportación de chips de Nvidia a China completan los asuntos económicos destacados.\n\n## Cultura\nLa temporada de premios cinematográficos empieza a tomar forma con las nominaciones de ‘La bola negra’ y ‘La Odisea’ a los Critics Choice Awards. La portada cultural recoge además una pieza sobre la cantaora La Niña de la Puebla y la propuesta escénica ‘EPITAP’, de Xavi Bobés.",
@@ -763,16 +784,16 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T06:09:00+01:00",
-    "total_stories": 29,
+    "checked_at": "2026-12-05T06:10:00+01:00",
+    "total_stories": 30,
     "stories_by_section": {
       "espana": 8,
       "valencia": 8,
       "internacional": 6,
-      "economia": 4,
+      "economia": 5,
       "cultura": 3
     },
-    "methodology": "Nueva pasada de edición a las 06:09 (hora peninsular) sobre las cabeceras prioritarias del usuario. Se ha revisado la portada de EL PAÍS y sus artículos individuales, junto con la portada de RTVE, La Vanguardia y las noticias localizadas de Las Provincias y prensa valenciana. Se han añadido piezas propias de EL PAÍS y corregido el enlace principal de la información sobre la transición del PSOE para que conduzca a su artículo original. No se considera exhaustiva la revisión de las cabeceras cuyo acceso o indexación ha sido limitado.",
+    "methodology": "Nueva pasada de edición a las 06:09 (hora peninsular) sobre las cabeceras prioritarias del usuario. Se ha revisado la portada de EL PAÍS y sus artículos individuales, junto con la portada de RTVE, La Vanguardia y las noticias localizadas de Las Provincias y prensa valenciana. Se han añadido piezas propias de EL PAÍS y corregido el enlace principal de la información sobre la transición del PSOE para que conduzca a su artículo original. No se considera exhaustiva la revisión de las cabeceras cuyo acceso o indexación ha sido limitado. Se ha añadido una noticia propia de EL MUNDO tras revisar sus índices de España y Economía; el acceso directo a elmundo.es está limitado, por lo que se ha contrastado la pieza mediante su reproducción indexada y se conserva la URL canónica del artículo.",
     "sources": [
       {
         "publisher": "EL PAÍS",
@@ -834,6 +855,13 @@
           "https://valenciaplaza.com/"
         ],
         "status": "Se conserva la pieza individual ya contrastada de la edición anterior."
+      },
+      {
+        "publisher": "EL MUNDO",
+        "urls": [
+          "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html"
+        ],
+        "status": "Artículo individual de Empresas localizado en la edición del 5 de diciembre; titular, autora, fecha y cifras contrastados."
       }
     ],
     "limitations": [
