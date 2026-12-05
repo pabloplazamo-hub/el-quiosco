@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "06:45",
-  "edition_label": "Nueva edición · sábado 5 de diciembre · 31 noticias",
+  "updated_at": "07:35",
+  "edition_label": "Nueva edición · sábado 5 de diciembre · 28 noticias",
   "stories": [
     {
       "section": "espana",
@@ -237,31 +237,6 @@
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Las obras de defensa frente a la dana en el barranco del Poyo buscan reducir a la mitad el impacto de una riada",
-      "summary": "Los proyectos de laminación en cabecera, el desvío hacia el Turia y la ampliación del cauce entre Catarroja y Massanassa figuran entre las principales actuaciones de la Confederación Hidrográfica del Júcar para reducir el riesgo de inundación en l'Horta Sud. La información destaca el alcance conjunto de las intervenciones previstas.",
-      "source": "Las Provincias",
-      "author": "Pablo Alcaraz",
-      "published_at": "5 dic 2026 · portada",
-      "url": "https://www.lasprovincias.es/",
-      "type": "Dana · Infraestructuras hidráulicas",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Las obras antidana sobre el barranco del Poyo reducirán a la mitad el impacto de una riada",
-          "author": "Pablo Alcaraz",
-          "published_at": "5 dic 2026",
-          "url": "https://www.lasprovincias.es/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Enlace a portada: no se ha podido verificar una URL individual."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
       "title": "Juan Carlos Caballero reclama al Consell más frecuencias de Metrovalencia y un plan metropolitano de transporte",
       "summary": "El portavoz del gobierno municipal de València pide más conductores y mejores frecuencias para Metrovalencia, además de coordinación entre cercanías, metro y autobús. Sostiene que el crecimiento demográfico del área metropolitana exige una planificación conjunta de las administraciones.",
       "source": "elDiario.es",
@@ -408,30 +383,6 @@
       "section": "internacional",
       "importance": "seguimiento",
       "featured": false,
-      "title": "París y Londres movilizan a cerca de 40 países contra la flota fantasma que financia la guerra rusa",
-      "summary": "Francia y Reino Unido reúnen a aliados para coordinar medidas contra la red de buques utilizada para transportar petróleo ruso y sortear las sanciones. París reclama además que la Unión Europea avance antes de fin de año en nuevas restricciones a las ventas de combustibles a Rusia.",
-      "source": "RTVE · EFE",
-      "author": "Ana Garralda",
-      "published_at": "4 dic 2026",
-      "url": "https://www.rtve.es/noticias/",
-      "type": "Rusia · Sanciones",
-      "coverage": [
-        {
-          "source": "RTVE",
-          "title": "París y Londres movilizan a cerca de 40 países contra la flota fantasma que financia la guerra de Putin en Ucrania",
-          "author": "Ana Garralda",
-          "url": "https://www.rtve.es/noticias/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Enlace a portada: URL individual no verificada."
-    },
-    {
-      "section": "internacional",
-      "importance": "seguimiento",
-      "featured": false,
       "title": "La violencia y los enfrentamientos marcan las manifestaciones de Hizbulá en Beirut",
       "summary": "Las protestas en la capital libanesa se han visto acompañadas de enfrentamientos después de que el Gobierno remitiera a los tribunales un caso que relaciona a Hizbulá con explosivos. La tensión vuelve a poner de manifiesto la fragilidad del equilibrio político y de seguridad en Líbano.",
       "source": "RTVE",
@@ -478,29 +429,6 @@
       "section": "economia",
       "importance": "relevante",
       "featured": false,
-      "title": "La vivienda se encarece un 11,9% en el tercer trimestre y acumula once años y medio de subidas",
-      "summary": "El precio de la vivienda mantiene un fuerte crecimiento interanual, aunque modera su avance tras seis trimestres de aceleración. El dato vuelve a situar el acceso a la vivienda entre los principales problemas económicos y sociales.",
-      "source": "RTVE · INE · EL PAÍS",
-      "author": "RTVE Noticias",
-      "published_at": "4 dic 2026",
-      "url": "https://www.rtve.es/noticias/",
-      "type": "Vivienda · Mercado inmobiliario",
-      "coverage": [
-        {
-          "source": "RTVE",
-          "title": "El precio de la vivienda sube un 11,9% en el tercer trimestre y encadena 11 años y medio al alza",
-          "url": "https://www.rtve.es/noticias/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Enlace a portada: URL individual no verificada."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
       "title": "Jensen Huang reconoce ante el Senado de EE.UU. que se han desviado chips de Nvidia a China",
       "summary": "El máximo responsable de Nvidia ha admitido que parte de sus procesadores han llegado a China pese a las restricciones estadounidenses. La cuestión vuelve a poner el foco en los controles de exportación de tecnología avanzada y en la competencia estratégica entre Washington y Pekín.",
       "source": "RTVE",
@@ -519,30 +447,6 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "El puente de diciembre registra precios hoteleros inferiores a los de 2025 pese al tirón de los destinos de playa",
-      "summary": "Los destinos costeros concentran buena parte de la demanda turística durante el puente. Según los datos recogidos por RTVE, el precio medio por persona y noche es un 16% inferior al del mismo periodo del año anterior, aunque los pisos turísticos incorporan el efecto del IVA.",
-      "source": "RTVE",
-      "author": "Alma Navarro",
-      "published_at": "4 dic 2026",
-      "url": "https://www.rtve.es/noticias/",
-      "type": "Turismo · Consumo",
-      "coverage": [
-        {
-          "source": "RTVE",
-          "title": "La playa, el destino favorito para un puente más barato que el de 2025 pero con IVA en pisos turísticos",
-          "author": "Alma Navarro",
-          "url": "https://www.rtve.es/noticias/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Enlace a portada: URL individual no verificada."
     },
     {
       "section": "cultura",
@@ -567,54 +471,6 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "La Niña de la Puebla, la cantaora que convirtió la ceguera en una trayectoria artística singular",
-      "summary": "RTVE recupera la figura de la cantaora flamenca, una de las voces más reconocibles del género, y repasa una vida marcada por su relación con la música y su capacidad para abrirse camino en un entorno difícil.",
-      "source": "RTVE",
-      "author": "Javier Villuendas",
-      "published_at": "5 dic 2026 · portada",
-      "url": "https://www.rtve.es/noticias/",
-      "type": "Música · Memoria cultural",
-      "coverage": [
-        {
-          "source": "RTVE",
-          "title": "La Niña de la Puebla, la cantaora flamenca que no se arredró ante su ceguera ni ante la dictadura",
-          "author": "Javier Villuendas",
-          "url": "https://www.rtve.es/noticias/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Enlace a portada: URL individual no verificada."
-    },
-    {
-      "section": "cultura",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Xavi Bobés reconstruye la memoria de su madre fallecida a través de la ropa y la música en ‘EPITAP’",
-      "summary": "La pieza escénica utiliza objetos cotidianos y una selección musical delicada para abordar el duelo y la memoria familiar. La propuesta aparece entre los contenidos culturales destacados de la portada de elDiario.es para este sábado.",
-      "source": "elDiario.es",
-      "author": "Pablo Caruana Húder",
-      "published_at": "5 dic 2026 · portada",
-      "url": "https://www.eldiario.es/adelanto/5-de-diciembre-de-2026/",
-      "type": "Teatro · Artes escénicas",
-      "coverage": [
-        {
-          "source": "elDiario.es",
-          "title": "EPITAP: Xavi Bobés revive la memoria de su madre fallecida a través de su ropa y una delicada selección musical",
-          "author": "Pablo Caruana Húder",
-          "url": "https://www.eldiario.es/adelanto/5-de-diciembre-de-2026/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Enlace a portada: URL individual no verificada."
     },
     {
       "section": "valencia",
@@ -748,23 +604,106 @@
       ]
     },
     {
+      "section": "espana",
+      "importance": "principal",
+      "featured": true,
+      "title": "Ione Belarra anuncia que dejará el liderazgo de Podemos y convoca una asamblea en marzo",
+      "summary": "La secretaria general no optará a la reelección y dejará paso a un proceso interno para elegir nueva dirección. La decisión llega después del desplome electoral del 29-N y de la renuncia de Irene Montero, y abre una nueva etapa de reorganización en la formación.",
+      "source": "EL PAÍS",
+      "author": "Paula Chouza",
+      "published_at": "5 dic 2026",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
+      "type": "Política · Podemos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Ione Belarra anuncia que dejará el liderazgo de Podemos y convoca una asamblea en marzo",
+          "published_at": "5 dic 2026",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html"
+        },
+        {
+          "source": "RTVE",
+          "title": "Belarra convoca una Asamblea de Podemos en marzo y anuncia que no se presentará a la secretaría general",
+          "published_at": "4 dic 2026 · 13:44",
+          "url": "https://www.rtve.es/noticias/20261204/belarra-convoca-asamblea-podemos/17344714.shtml"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "La producción cerámica valenciana cae otro 4% y suma ocho meses de retrocesos",
-      "summary": "La producción del sector azulejero de la Comunitat Valenciana cayó un 4% interanual en octubre, según los datos difundidos por la Generalitat. El descenso acumulado del año alcanza el 3,6%, mientras el encarecimiento del gas y la debilidad de la demanda lastran la actividad de una industria concentrada mayoritariamente en Castellón.",
-      "source": "EL MUNDO · Castellón al Día",
-      "author": "Daniel Vicente",
-      "published_at": "4 dic 2026 · 17:40",
-      "url": "https://castellonaldia.elmundo.es/economia/ceramica/la-produccion-ceramica-se-inhibe-al-primer-efecto-cersaie-y-cae-otro-4-MD27067391",
-      "type": "Economía · Industria cerámica",
+      "title": "València celebra su designación como Capital Europea de la Innovación 2027",
+      "summary": "La alcaldesa, María José Catalá, reunió en el Ayuntamiento a representantes del ecosistema innovador que respaldó la candidatura, después de que la ciudad se impusiera a Madrid y Montpellier en los iCapital Awards. El reconocimiento europeo está acompañado de un premio de un millón de euros, que el consistorio prevé destinar a impulsar empresas, empleo y servicios públicos.",
+      "source": "Ayuntamiento de València",
+      "author": "Redacción institucional",
+      "published_at": "4 dic 2026",
+      "url": "https://www.valencia.es/cas/test-usbf",
+      "type": "Ciudad · Innovación",
       "coverage": [
         {
-          "source": "EL MUNDO · Castellón al Día",
-          "title": "La producción cerámica se inhibe al primer ‘efecto Cersaie’ y cae otro 4%",
-          "author": "Daniel Vicente",
-          "published_at": "4 dic 2026 · 17:40",
-          "url": "https://castellonaldia.elmundo.es/economia/ceramica/la-produccion-ceramica-se-inhibe-al-primer-efecto-cersaie-y-cae-otro-4-MD27067391"
+          "source": "Ayuntamiento de València",
+          "title": "València celebra su designación como Capital Europea de la Innovación 2027",
+          "published_at": "4 dic 2026",
+          "url": "https://www.valencia.es/cas/test-usbf"
+        },
+        {
+          "source": "Valencia Plaza",
+          "title": "València gana la Capitalidad Europea de la Innovación 2027",
+          "published_at": "3 dic 2026 · 11:40",
+          "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La OCDE reprocha a España la falta de ajustes para contener el gasto y eleva su previsión de inflación",
+      "summary": "La organización prevé que España incumpla la senda de gasto neto pactada con la Unión Europea en 2026 y 2027 por la falta de medidas de contención. Aunque mejora la previsión de crecimiento, eleva la inflación estimada para España al 3,8%, por encima de la media de la eurozona, y advierte de los riesgos para las cuentas públicas.",
+      "source": "EL PAÍS",
+      "author": "EL PAÍS",
+      "published_at": "5 dic 2026 · edición de mañana",
+      "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
+      "type": "Economía · Previsiones y política fiscal",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La OCDE reprocha a España la falta de ajustes para contener el gasto y eleva su previsión de inflación",
+          "published_at": "5 dic 2026 · edición de mañana",
+          "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Babelia selecciona ocho libros de la semana: del ensayo sobre el conocimiento a la memoria olfativa",
+      "summary": "La selección literaria de este sábado reúne novedades de ensayo, narrativa, pensamiento y crónica. Entre los títulos destacados figuran ‘La revuelta de los copistas’, de Xavier Nueno, sobre la apropiación del conocimiento; ‘Cuando oscurece’, de Peter Stamm; ‘Aske’, de Mer Gómez, y ‘La guardia infinita’, de Natalia Bonillo y Álex Zahinos.",
+      "source": "Babelia · EL PAÍS",
+      "author": "Redacción de Babelia",
+      "published_at": "5 dic 2026",
+      "url": "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html",
+      "type": "Libros · Selección semanal",
+      "coverage": [
+        {
+          "source": "Babelia · EL PAÍS",
+          "title": "Babelia selecciona ocho libros de la semana: del ensayo sobre el conocimiento a la memoria olfativa",
+          "published_at": "5 dic 2026",
+          "url": "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html"
         }
       ],
       "image": "",
@@ -773,7 +712,7 @@
       "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
-  "analysis": "## España\nLa jornada está marcada por el inicio de la transición interna del PSOE tras la dimisión de Pedro Sánchez. El Comité Federal debe ratificar una gestora de 22 miembros, presidida por Francina Armengol y coordinada por Rebeca Torró, con representación de todas las federaciones. En paralelo, PP y Vox avanzan en la negociación de un programa para formar Gobierno y abordar los presupuestos. En el ámbito judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO.\n\n## Comunitat Valenciana\nLa agenda valenciana combina la política municipal de València, la reorganización de Vox y el debate sobre el pluralismo en À Punt con las actuaciones de vivienda anunciadas por el Consell. En el plano económico, la industria cerámica de Castellón registra una nueva caída de producción: un 4% interanual en octubre y un retroceso acumulado del 3,6% en el año. También siguen presentes las actuaciones hidráulicas previstas para reducir el riesgo de inundaciones en l'Horta Sud.\n\n## Internacional\nLa presión diplomática sobre Rusia, la guerra en Ucrania y la inestabilidad en Oriente Próximo continúan entre los principales focos. La edición mantiene además la información sobre el naufragio frente a Túnez y las negociaciones políticas en Israel.\n\n## Economía\nLa OCDE advierte de la persistencia de la inflación y de los desequilibrios de vivienda, mientras que los concursos de acreedores en España afectan a más empleo que el año anterior. La economía valenciana acusa además la debilidad de la producción cerámica y el encarecimiento de la energía.\n\n## Cultura\nSe mantienen las piezas culturales verificadas de la edición anterior. No se ha actualizado el apartado de estrenos de cine, conforme a la regla de actualización exclusiva de los lunes.",
+  "analysis": "## España\nLa jornada está marcada por la transición interna del PSOE tras la dimisión de Pedro Sánchez y por la negociación entre PP y Vox para formar Gobierno. El Comité Federal socialista debe ratificar la gestora de 22 miembros, presidida por Francina Armengol y coordinada por Rebeca Torró. La crisis de Podemos añade otro movimiento: Ione Belarra dejará el liderazgo y convoca una asamblea para marzo. En el frente judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa actualidad valenciana combina la reorganización de Vox en el Ayuntamiento de València, las exigencias del Consell de l'Audiovisual a À Punt sobre pluralismo y la situación judicial derivada de la dana. La ciudad celebra además su designación como Capital Europea de la Innovación 2027, con un premio de un millón de euros. Se mantienen las informaciones de vivienda, movilidad y actividad empresarial que conservan interés.\n\n## Internacional\nLa presión diplomática de la UE, la OTAN, Reino Unido y Ucrania para que Rusia acepte una fecha de negociación convive con la evolución de la guerra y la tensión en Oriente Próximo. También siguen en la agenda el naufragio frente a Túnez y la negociación política en Israel.\n\n## Economía\nLa OCDE mejora la perspectiva de crecimiento español, pero advierte de desviaciones en la senda de gasto y eleva la previsión de inflación. La edición incorpora también el aumento del empleo afectado por concursos de acreedores, un indicador de la fragilidad empresarial pese a que se anticipa un menor número de procedimientos.\n\n## Cultura\nBabelia dedica su selección semanal a ocho novedades de ensayo, narrativa y pensamiento. La edición incorpora además la actualidad cultural y audiovisual que sigue vigente. Los estrenos de cine permanecen sin cambios, de acuerdo con la actualización prevista para los lunes.",
   "archive": [
     {
       "date": "4 diciembre 2026",
@@ -812,95 +751,93 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T06:45:00+01:00",
-    "total_stories": 31,
+    "checked_at": "2026-12-05T07:35:00+01:00",
+    "total_stories": 28,
     "stories_by_section": {
-      "espana": 8,
-      "valencia": 9,
-      "internacional": 6,
-      "economia": 5,
-      "cultura": 3
+      "espana": 9,
+      "valencia": 8,
+      "internacional": 5,
+      "economia": 4,
+      "cultura": 2
     },
-    "methodology": "Nueva edición preparada el sábado 5 de diciembre a las 06:45 (hora peninsular). Se ha realizado una revisión específica de las cuatro cabeceras prioritarias. EL PAÍS: portada, últimas noticias y sección de Comunitat Valenciana; se ha corregido la pieza de apertura del PSOE con su URL individual verificada y autoría. EL MUNDO: RSS de portada y páginas de índice; se han incorporado la noticia económica sobre concursos de acreedores ya contrastada y una información de Castellón al Día sobre la caída de la producción cerámica. La Vanguardia: edición del 5 de diciembre y artículo individual sobre la gestora del PSOE. El Confidencial: feed RSS de portada y secciones; se ha añadido como cobertura el artículo sobre las bases del pacto PP-Vox identificado en el feed, pero su texto completo no pudo abrirse por el bloqueo del dominio. Se han mantenido las noticias anteriores que siguen siendo relevantes y se han añadido las nuevas piezas verificadas. No se ha modificado DOGV ni estrenos de cine.",
+    "methodology": "Edición manual preparada el sábado 5 de diciembre de 2026 a las 07:35 (hora peninsular), sin utilizar la API de OpenAI. Se ha revisado la actualidad disponible en buscadores, portadas e índices de medios y se han añadido piezas de EL PAÍS, Babelia, Valencia Plaza y fuentes institucionales. Se ha incorporado la noticia de Ione Belarra, la información económica de la OCDE, la selección semanal de Babelia y la actualización institucional sobre la Capital Europea de la Innovación. Se ha retirado la noticia sobre la caída de la producción cerámica por no responder al criterio de relevancia indicado por el usuario. También se han retirado piezas antiguas con enlaces genéricos o de portada que no permitían llevar al artículo concreto. Se mantienen DOGV y estrenos de cine sin cambios.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
           "https://elpais.com/",
-          "https://elpais.com/ultimas-noticias/",
-          "https://elpais.com/espana/comunidad-valenciana/",
-          "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html"
+          "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
+          "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html"
         ],
-        "status": "Portada, últimas noticias, sección valenciana y artículo individual consultados; pieza de la gestora corregida."
+        "status": "Portada y artículos individuales consultados; se añade la salida de Belarra y el análisis de la OCDE."
       },
       {
         "publisher": "EL MUNDO",
         "urls": [
-          "https://feeder.co/discover/c15b0f2b4b/elmundo-es",
-          "https://e00-elmundo.uecdn.es/rss/portada.xml",
           "https://noticias.frames75.com/nots/es/El%20Mundo/econom%C3%ADa",
-          "https://castellonaldia.elmundo.es/castellon"
+          "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html"
         ],
-        "status": "Feed de portada activo; índice de Economía y sección Castellón consultados. Artículo de concursos y pieza cerámica con enlaces individuales."
+        "status": "Índice de Economía consultado; se mantiene la información sobre concursos de acreedores. Acceso directo limitado."
       },
       {
         "publisher": "La Vanguardia",
         "urls": [
           "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
-          "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
-          "https://www.lavanguardia.com/economia/20261204/11700919/espana-cerrara-ano-mayores-tasas-inflacion-economias-occidentales.html"
+          "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html"
         ],
-        "status": "Edición del 5 de diciembre y artículos individuales consultados; pieza de la gestora incorporada a la cobertura."
+        "status": "Edición del 5 de diciembre y pieza sobre la gestora consultadas."
       },
       {
         "publisher": "El Confidencial",
         "urls": [
           "http://rss.elconfidencial.com/",
-          "https://feeder.co/discover/286d1c81e0/rss-elconfidencial-com",
           "https://www.elconfidencial.com/espana/2026-12-03/feijoo-y-abascal-acuerdan-en-un-hotel-las-bases-para-negociar-nuevo-gobierno-y-ocultaran-el-nombre-de-los-negociadores_4477892/"
         ],
-        "status": "Feed RSS activo y titulares consultados. Se ha identificado una pieza sobre las conversaciones PP-Vox; el acceso al texto original está bloqueado, por lo que se incorpora únicamente como cobertura secundaria y se declara esa limitación."
-      },
-      {
-        "publisher": "RTVE",
-        "urls": [
-          "https://www.rtve.es/noticias/"
-        ],
-        "status": "Se conserva la cobertura verificada de la edición anterior."
-      },
-      {
-        "publisher": "elDiario.es",
-        "urls": [
-          "https://www.eldiario.es/"
-        ],
-        "status": "Se conserva la cobertura individual previamente contrastada."
+        "status": "Titular y URL identificados en el RSS; el texto completo no pudo verificarse por limitaciones de acceso."
       },
       {
         "publisher": "Valencia Plaza",
         "urls": [
-          "https://valenciaplaza.com/"
+          "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027"
         ],
-        "status": "Se conserva la pieza individual previamente contrastada."
+        "status": "Artículo individual consultado sobre la capitalidad europea."
       },
       {
         "publisher": "Las Provincias",
         "urls": [
-          "https://www.lasprovincias.es/"
+          "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly93d3cubGFzcHJvdmluY2lhcy5lcy8"
         ],
-        "status": "Se conserva la cobertura de la edición anterior; algunos titulares carecen de URL individual verificada."
+        "status": "Portada e índice de noticias consultados; no se han añadido piezas sin enlace individual verificable."
       },
       {
-        "publisher": "Levante-EMV",
+        "publisher": "RTVE",
         "urls": [
-          "https://www.levante-emv.com/"
+          "https://www.rtve.es/noticias/20261204/ultima-hora-politica-elecciones-2026-espana-directo-cronica/17343770.shtml",
+          "https://www.rtve.es/noticias/20261204/belarra-convoca-asamblea-podemos/17344714.shtml"
         ],
-        "status": "No se ha realizado una nueva revisión exhaustiva en esta pasada."
+        "status": "Cobertura política y noticia individual de Podemos consultadas."
+      },
+      {
+        "publisher": "Babelia · EL PAÍS",
+        "urls": [
+          "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html",
+          "https://elpais.com/babelia/"
+        ],
+        "status": "Selección de libros de la semana y sección Babelia consultadas."
+      },
+      {
+        "publisher": "Ayuntamiento de València",
+        "urls": [
+          "https://www.valencia.es/cas/test-usbf"
+        ],
+        "status": "Información institucional del 4 de diciembre sobre la recepción al ecosistema innovador tras el premio europeo."
       }
     ],
     "limitations": [
-      "El acceso directo a elmundo.es y elconfidencial.com está bloqueado para la consulta automatizada; se han usado sus RSS e índices externos. La pieza de El Confidencial solo se pudo verificar a nivel de titular y URL del feed, no en el texto completo.",
-      "La revisión de La Vanguardia se ha apoyado en su edición digital y artículos individuales; no se ha podido leer directamente el XML del RSS desde la herramienta web.",
-      "La edición mantiene piezas de días anteriores cuando siguen teniendo valor informativo; la fecha de publicación de cada una se conserva."
+      "La revisión es manual y no equivale a una descarga automatizada completa de todos los RSS.",
+      "El acceso directo a EL MUNDO y El Confidencial está limitado; se han utilizado índices y feeds externos y se declara esa limitación.",
+      "No se ha actualizado DOGV ni el bloque de estrenos de cine.",
+      "No se han añadido imágenes sin procedencia y crédito verificables."
     ],
     "image_status": "No se han añadido imágenes sin procedencia y crédito verificables.",
     "images_filled_this_update": 0
