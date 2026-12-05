@@ -1,17 +1,12 @@
 #!/usr/bin/env python3
-"""Enriquece las fichas editoriales sin alterar la selección ni el criterio editorial.
-
-Fuentes: Google Books API (principal) y Open Library (fallback de cubiertas).
-La coincidencia bibliográfica se valida por ISBN; no se sustituyen títulos,
-autores, editoriales, justificaciones ni reseñas editoriales.
-"""
+"""Busca exclusivamente imágenes de cubiertas para los libros ya seleccionados."""
 import json
-import os
 import re
 import time
 from datetime import date
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import urlparse, parse_qsl, urlencode, urlunparse
+
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,157 +14,110 @@ DATA_FILE = ROOT / "data" / "literary_releases.json"
 GOOGLE_BOOKS = "https://www.googleapis.com/books/v1/volumes"
 OPEN_LIBRARY = "https://openlibrary.org"
 SESSION = requests.Session()
-SESSION.headers.update({"User-Agent": "ElQuioscoLiteraryCatalog/1.0 (editorial metadata enrichment)"})
-API_KEY = os.getenv("GOOGLE_BOOKS_API_KEY", "").strip()
+SESSION.headers.update({"User-Agent": "ElQuiosco/1.0 (book cover lookup)"})
 
 
-def clean_isbn(value):
-    return re.sub(r"[^0-9Xx]", "", str(value or "")).upper()
-
-
-def google_volume(book):
-    isbn = clean_isbn(book.get("isbn"))
-    if not isbn or not API_KEY:
-        return None
-    params = {"q": "isbn:" + isbn, "maxResults": 5, "printType": "books"}
-    if API_KEY:
-        params["key"] = API_KEY
-    try:
-        response = SESSION.get(GOOGLE_BOOKS, params=params, timeout=25)
-        if response.status_code == 429:
-            print("[AVISO] Google Books limita temporalmente las consultas; se probará Open Library.")
-            return None
-        response.raise_for_status()
-    except requests.RequestException as exc:
-        print(f"[AVISO] Google Books no disponible: {exc}")
-        return None
-    for item in response.json().get("items", []):
-        info = item.get("volumeInfo", {})
-        ids = {clean_isbn(x.get("identifier")) for x in info.get("industryIdentifiers", [])}
-        if isbn in ids:
-            return item
-    return None
-
-
-def openlibrary_records(books):
-    isbns = [clean_isbn(book.get("isbn")) for book in books]
-    keys = ["ISBN:" + isbn for isbn in isbns if isbn]
-    if not keys:
-        return {}
-    response = SESSION.get(f"{OPEN_LIBRARY}/api/books",
-        params={"bibkeys": ",".join(keys), "format": "json", "jscmd": "data"}, timeout=20)
-    response.raise_for_status()
-    return response.json()
-
-
-def usable_cover(url):
+def image_is_available(url):
     if not url:
         return False
     try:
-        response = SESSION.get(url, timeout=20, stream=True, allow_redirects=True)
-        ok = response.status_code == 200 and "image" in response.headers.get("Content-Type", "").lower()
+        response = SESSION.get(url, timeout=18, stream=True, allow_redirects=True)
+        ok = response.status_code == 200 and "image/" in response.headers.get("Content-Type", "").lower()
         response.close()
         return ok
     except requests.RequestException:
         return False
 
 
-def enrich(book, ol_records):
-    changed = False
+def google_cover(book):
+    # Búsqueda por título y autor: no exige ISBN ni API key.
+    query = f'intitle:"{book["title"]}" inauthor:"{book["author"]}"'
     try:
-        item = google_volume(book)
-        if item:
+        response = SESSION.get(GOOGLE_BOOKS, params={"q": query, "maxResults": 10, "printType": "books"}, timeout=20)
+        if response.status_code == 429:
+            print(f"[AVISO] Google Books ha limitado la consulta de {book['title']}.")
+            return None
+        response.raise_for_status()
+        items = response.json().get("items", [])
+        title_key = normalize(book["title"])
+        author_key = normalize(book["author"].split(" y ")[0])
+        for item in items:
             info = item.get("volumeInfo", {})
-            metadata = {
-                "source": "Google Books",
-                "verified_isbn": clean_isbn(book.get("isbn")),
-                "title": info.get("title"),
-                "subtitle": info.get("subtitle"),
-                "authors": info.get("authors", []),
-                "publisher": info.get("publisher"),
-                "published_date": info.get("publishedDate"),
-                "description": info.get("description"),
-                "page_count": info.get("pageCount"),
-                "language": info.get("language"),
-                "categories": info.get("categories", []),
-                "preview_link": info.get("previewLink"),
-                "info_link": info.get("infoLink"),
-                "average_rating": info.get("averageRating"),
-                "ratings_count": info.get("ratingsCount"),
-                "enriched_at": date.today().isoformat(),
-            }
-            book["bibliographic_metadata"] = {k: v for k, v in metadata.items() if v not in (None, [], "")}
-            image_links = info.get("imageLinks", {})
-            cover = image_links.get("thumbnail") or image_links.get("smallThumbnail")
-            if cover and not book.get("cover_url"):
-                book["cover_url"] = cover.replace("http://", "https://", 1)
-                book["cover_alt"] = f"Cubierta de {book.get('title', '')}, de {book.get('author', '')}"
-                book["cover_source"] = "Google Books"
-                changed = True
-            changed = True
-        if not item:
-            record = ol_records.get("ISBN:" + clean_isbn(book.get("isbn")))
-            if record:
-                cover = (record.get("cover") or {}).get("large") or (record.get("cover") or {}).get("medium")
-                if cover and not book.get("cover_url") and usable_cover(cover):
-                    book["cover_url"] = cover
-                    book["cover_alt"] = f"Cubierta de {book.get('title', '')}, de {book.get('author', '')}"
-                    book["cover_source"] = "Open Library"
-                    changed = True
-                book["bibliographic_metadata"] = {
-                    "source": "Open Library",
-                    "verified_isbn": clean_isbn(book.get("isbn")),
-                    "title": record.get("title"),
-                    "authors": [a.get("name") for a in record.get("authors", []) if a.get("name")],
-                    "publishers": [p.get("name") for p in record.get("publishers", []) if p.get("name")],
-                    "publish_date": record.get("publish_date"),
-                    "number_of_pages": record.get("number_of_pages"),
-                    "url": record.get("url"),
-                    "enriched_at": date.today().isoformat(),
-                }
-                changed = True
-    except (requests.RequestException, ValueError, KeyError) as exc:
-        book["metadata_status"] = "pending"
-        book["metadata_error"] = str(exc)[:240]
-        print(f"[AVISO] {book.get('title')}: {exc}")
-        return False
+            candidate_title = normalize(info.get("title", ""))
+            candidate_authors = normalize(" ".join(info.get("authors", [])))
+            if title_key in candidate_title or candidate_title in title_key:
+                if author_key in candidate_authors or not candidate_authors:
+                    links = info.get("imageLinks", {})
+                    cover = links.get("extraLarge") or links.get("large") or links.get("medium") or links.get("small") or links.get("thumbnail")
+                    if cover:
+                        return cover.replace("http://", "https://", 1)
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[AVISO] Google Books · {book['title']}: {exc}")
+    return None
 
-    if book.get("bibliographic_metadata"):
-        book["metadata_status"] = "verified"
-        book.pop("metadata_error", None)
-    else:
-        book["metadata_status"] = "not_found"
-    return changed
+
+def normalize(value):
+    import unicodedata
+    value = unicodedata.normalize("NFKD", str(value or "").lower())
+    value = "".join(c for c in value if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", value).strip()
+
+
+def openlibrary_cover(book):
+    try:
+        response = SESSION.get(f"{OPEN_LIBRARY}/search.json",
+            params={"title": book["title"], "author": book["author"], "limit": 10, "fields": "title,author_name,cover_i,isbn"},
+            timeout=20)
+        response.raise_for_status()
+        docs = response.json().get("docs", [])
+        title_key = normalize(book["title"])
+        author_key = normalize(book["author"].split(" y ")[0])
+        for doc in docs:
+            candidate_title = normalize(doc.get("title", ""))
+            candidate_authors = normalize(" ".join(doc.get("author_name", [])))
+            if (title_key in candidate_title or candidate_title in title_key) and (author_key in candidate_authors or not candidate_authors):
+                cover_id = doc.get("cover_i")
+                if cover_id:
+                    return f"https://covers.openlibrary.org/b/id/{cover_id}-L.jpg"
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[AVISO] Open Library · {book['title']}: {exc}")
+    return None
 
 
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     books = data.get("books", [])
+    found = 0
+    pending = []
     changed = False
-    verified = 0
-    missing = []
-    try:
-        ol_records = openlibrary_records(books)
-        print(f"Open Library: {len(ol_records)} registros recibidos.")
-    except requests.RequestException as exc:
-        print(f"[AVISO] Open Library no disponible: {exc}")
-        ol_records = {}
     for book in books:
-        old_status = book.get("metadata_status")
-        old_error = book.get("metadata_error")
-        if enrich(book, ol_records) or old_status != book.get("metadata_status") or old_error != book.get("metadata_error"):
+        # No reemplazamos portadas ya asignadas: pueden proceder de la propia editorial.
+        if book.get("cover_url"):
+            found += 1
+            continue
+        cover = google_cover(book)
+        source = "Google Books"
+        if not cover:
+            cover = openlibrary_cover(book)
+            source = "Open Library"
+        if cover and image_is_available(cover):
+            book["cover_url"] = cover
+            book["cover_alt"] = f'Cubierta de {book.get("title", "")}, de {book.get("author", "")}'
+            book["cover_source"] = source
+            found += 1
             changed = True
-        if book.get("metadata_status") == "verified":
-            verified += 1
+            print(f"[OK] {book['title']} · {source}")
         else:
-            missing.append(book.get("title"))
-        time.sleep(0.05)
-    data["metadata_updated_at"] = date.today().isoformat()
+            pending.append(book.get("title"))
+            print(f"[PENDIENTE] {book.get('title')}: no se ha localizado una imagen.")
+        time.sleep(0.25)
+    data["covers_updated_at"] = date.today().isoformat()
+    # Solo se guardan las URL y el texto alternativo de las cubiertas; la selección editorial no cambia.
     DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Fichas: {len(books)} | verificadas: {verified} | pendientes: {len(missing)}")
-    if missing:
-        print("Pendientes de revisión: " + "; ".join(missing))
-    print("JSON actualizado." if changed else "No se han encontrado nuevos metadatos.")
+    print(f"Libros: {len(books)} | con cubierta: {found} | pendientes: {len(pending)}")
+    if pending:
+        print("Pendientes: " + "; ".join(pending))
+    print("JSON actualizado." if changed else "No se han encontrado cubiertas nuevas.")
 
 
 if __name__ == "__main__":
