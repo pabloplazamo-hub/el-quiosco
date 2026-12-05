@@ -22,9 +22,12 @@ a{color:inherit}nav a{text-decoration:none}nav a:hover{color:var(--red)}
 .edition{padding:17px 0;border-bottom:1px solid var(--line);font-size:10px;color:var(--muted)}
 .edition a{color:var(--ink)}
 .heading{padding:35px 0 20px;border-bottom:2px solid var(--ink)}
-.kicker{font-size:10px;color:var(--red)}
-.heading h2{font:700 clamp(34px,5vw,52px)/1.05 'Playfair Display';letter-spacing:-.035em;margin:9px 0}
-.heading p{color:var(--muted);margin:8px 0 0}
+.heading-top{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.heading h2{font:700 clamp(34px,5vw,52px)/1.05 'Playfair Display';letter-spacing:-.035em;margin:0}
+.dogv-link{flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;padding:12px 19px;background:var(--ink);color:#fffdf8;text-decoration:none;border-radius:6px;font-weight:700;font-size:14px;white-space:nowrap}
+.dogv-link:hover{background:var(--red)}
+.dogv-link span{font-size:17px}
+@media(max-width:600px){.heading-top{align-items:flex-start;flex-direction:column;gap:14px}.dogv-link{padding:10px 14px}}
 .archive-picker{padding:18px 0 8px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;flex-wrap:wrap}.archive-picker>label{font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.calendar-popover{position:relative}.calendar-trigger{display:inline-flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid var(--ink);border-radius:4px;background:#fffdf8;color:var(--ink);font:13px 'DM Sans',sans-serif;cursor:pointer}.calendar-trigger:hover{background:#f2efe8}.calendar-trigger .calendar-icon{font-size:16px}.dogv-calendar{position:absolute;z-index:30;top:calc(100% + 8px);left:0;width:min(330px,calc(100vw - 42px));padding:13px;background:#fffdf8;border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 30px rgba(23,32,29,.16)}.dogv-calendar[hidden]{display:none}.calendar-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.calendar-head strong{font:600 14px 'DM Sans',sans-serif;text-transform:capitalize}.calendar-nav{display:flex;gap:5px}.calendar-nav button{width:29px;height:29px;border:1px solid var(--line);background:transparent;border-radius:4px;cursor:pointer;color:var(--ink);font-size:17px}.calendar-nav button:disabled{opacity:.3;cursor:default}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.calendar-weekday{text-align:center;padding:4px 0;color:var(--muted);font:9px 'DM Mono',monospace}.calendar-day{position:relative;min-height:32px;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--ink);font:12px 'DM Sans',sans-serif}.calendar-day.available{border-color:#d8d2c7;background:#f2efe8;cursor:pointer;font-weight:700}.calendar-day.available:after{content:'';position:absolute;bottom:3px;left:50%;width:4px;height:4px;transform:translateX(-50%);border-radius:50%;background:var(--red)}.calendar-day.available:hover{background:#e8e2d7}.calendar-day.selected{background:var(--ink);border-color:var(--ink);color:#fff}.calendar-day.selected:after{background:#fff}.calendar-day:disabled{opacity:.28}.calendar-day.empty{visibility:hidden}.archive-status{font:11px 'DM Mono',monospace;color:var(--muted)}
 .analysis{padding:22px 0 20px;display:grid;gap:18px}
 .analysis article{padding:23px 26px 25px;background:#fffdf8;border:1px solid #ded9cc;border-left:4px solid var(--red);border-radius:8px;box-shadow:0 5px 18px rgba(23,32,29,.045)}
@@ -41,7 +44,7 @@ a{color:inherit}nav a{text-decoration:none}nav a:hover{color:var(--red)}
 footer{margin-top:42px;padding:22px 0 35px;border-top:3px double var(--ink);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:9px}
 footer a{color:var(--ink)}
 @media(max-width:600px){.wrap{padding:0 18px}.mast h1{font-size:53px}.analysis h3{font-size:23px}.analysis p{font-size:15px}}
-.dogv-link-wrap{padding:22px 0 0}.dogv-link{display:inline-flex;align-items:center;gap:10px;padding:12px 19px;background:var(--ink);color:#fffdf8;text-decoration:none;border-radius:6px;font-weight:700;font-size:14px}.dogv-link:hover{background:var(--red)}.dogv-link span{font-size:17px}
+
 
 /* Menú desplegable de Cultura */
 nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relative;display:inline-block;font:inherit;text-transform:uppercase;letter-spacing:inherit}.nav-dropdown>summary{list-style:none;cursor:pointer;white-space:nowrap}.nav-dropdown>summary::-webkit-details-marker{display:none}.nav-dropdown>summary::after{content:"⌄";font-size:12px;padding-left:5px}.nav-dropdown[open]>summary{color:var(--red)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;min-width:155px;display:flex;flex-direction:column;gap:0;padding:6px;background:var(--paper);border:1px solid var(--ink);box-shadow:0 8px 18px rgba(23,32,29,.14);z-index:100}.nav-dropdown-menu a{display:block;padding:9px 10px;white-space:nowrap;color:var(--ink);text-decoration:none}.nav-dropdown-menu a:hover{background:var(--ink);color:var(--paper)}@media(max-width:700px){.nav-dropdown-menu{left:50%;transform:translateX(-50%)}}</style><link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-6">
@@ -61,11 +64,8 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 <a href="/el-quiosco/#archivo">Archivo</a>
 </nav>
 <div class="edition"><strong><a href="/el-quiosco/">← Portada</a> / Análisis del DOGV</strong> <span id="date"></span></div>
-<div class="dogv-link-wrap"><a class="dogv-link" href="https://dogv.gva.es/es/" target="_blank" rel="noopener noreferrer">Consultar el DOGV oficial <span aria-hidden="true">↗</span></a></div>
 <header class="heading">
-<div class="kicker">Diari Oficial de la Generalitat Valenciana</div>
-<h2>Análisis del DOGV</h2>
-<p>Lectura de las disposiciones, su alcance y sus efectos prácticos. Sin recopilación de noticias.</p>
+<div class="heading-top"><h2>Análisis del DOGV</h2><a class="dogv-link" href="https://dogv.gva.es/es/" target="_blank" rel="noopener noreferrer">Consultar el DOGV oficial <span aria-hidden="true">↗</span></a></div>
 </header>
 <section class="archive-picker" aria-label="Archivo de análisis del DOGV"><label>Consultar análisis de:</label><div class="calendar-popover"><button type="button" class="calendar-trigger" id="calendar-trigger" aria-expanded="false" aria-controls="dogv-calendar"><span class="calendar-icon" aria-hidden="true">▦</span><span id="calendar-trigger-label">Buscar fecha</span><span aria-hidden="true">⌄</span></button><div class="dogv-calendar" id="dogv-calendar" hidden><div class="calendar-head"><strong id="calendar-month">Cargando calendario…</strong><div class="calendar-nav"><button type="button" id="calendar-prev" aria-label="Mes anterior">‹</button><button type="button" id="calendar-next" aria-label="Mes siguiente">›</button></div></div><div class="calendar-grid" id="calendar-grid"></div></div></div><span class="archive-status" id="archive-status"></span></section>
 <main class="analysis" id="analysis-content"><div class="empty">Cargando el análisis…</div></main>
