@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-05T12:22:05.320Z",
   "purpose": "Catálogo permanente de fuentes de lectura de El Quiosco. Los canales RSS de las cabeceras prioritarias se descargan y utilizan como materia prima obligatoria en cada elaboración de la edición diaria; sus titulares se verifican después en los artículos originales.",
   "groups": [
     {
@@ -65,7 +65,7 @@
           "urls": [
             {
               "label": "Portada",
-              "url": "https://e00-elmundo.uecdn.es/rss/portada.xml"
+              "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
             },
             {
               "label": "España",
