@@ -18,6 +18,18 @@ Las piezas sobre un mismo acontecimiento, decisión o asunto concreto se agrupan
 - `.github/workflows/editorial.yml`: ejecución manual del generador alternativo; ya no tiene programación diaria.
 - `.github/workflows/pages.yml`: despliegue de GitHub Pages al actualizar el repositorio.
 
+## Ingesta y control de fuentes RSS
+
+Todos los canales declarados con `kind: "rss"` en `data/sources.json` se leen automáticamente cada hora mediante `.github/workflows/rss-ingestion.yml`. La ingesta no utiliza modelos, claves ni APIs de pago.
+
+- `scripts/fetch_sources.py` descubre dinámicamente todos los feeds del catálogo; no mantiene una lista paralela y obsoleta de URLs.
+- `data/rss_latest.json` conserva un inventario deduplicado de titulares, extractos, fechas, enlaces y feeds de procedencia.
+- `data/source_health.json` registra por feed la hora de comprobación, HTTP, número de entradas y errores. Distingue feeds correctos, vacíos y fallidos.
+- Las fuentes de tipo `homepage`, `section` o `publication` quedan identificadas como fuentes que requieren consulta web; no se presentan como feeds comprobados.
+- La ingesta RSS no sustituye la apertura y verificación del artículo original. Un feed vacío o fallido debe activar una vía alternativa de consulta y quedar reflejado en `quality_control`.
+
+Las actualizaciones del inventario RSS no provocan un redespliegue de la web pública, porque son datos de trabajo editorial.
+
 ## Preparación y publicación sin API de pago
 La edición diaria se prepara mediante la tarea programada de ChatGPT «El Quiosco de la mañana», configurada para las 8:30 (Europe/Madrid). Sus instrucciones permanentes exigen revisar las portadas de sección de los cuatro periódicos, inventariar todas las piezas y agrupar por tema dentro de cada sección del Quiosco. La tarea intenta escribir directamente en este repositorio mediante la conexión autorizada de GitHub, sin usar `OPENAI_API_KEY` ni la API de OpenAI.
 
