@@ -340,16 +340,6 @@
       "spotify_status": "connected"
     },
     {
-      "id": "vinetas-y-bocadillos",
-      "title": "Viñetas y bocadillos",
-      "publisher": "RNE",
-      "description": "Cómic, ilustración, autores y novedades editoriales.",
-      "category": "Arte y cultura",
-      "language": "Español",
-      "spotify_query": "Viñetas y bocadillos RNE",
-      "spotify_status": "not_found"
-    },
-    {
       "id": "un-tema-al-dia",
       "title": "Un tema Al día",
       "publisher": "elDiario.es",
