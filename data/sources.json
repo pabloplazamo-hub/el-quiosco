@@ -24,13 +24,43 @@
           "id": "elmundo",
           "name": "EL MUNDO",
           "priority": "principal",
-          "kind": "homepage",
+          "kind": "rss",
           "url": "https://www.elmundo.es/",
           "topics": [
             "España",
             "Política",
+            "Comunitat Valenciana",
             "Internacional",
-            "Cultura"
+            "Economía",
+            "Cultura",
+            "Ciencia"
+          ],
+          "homepage": "https://www.elmundo.es/",
+          "urls": [
+            {
+              "label": "Portada",
+              "url": "https://e00-elmundo.uecdn.es/rss/portada.xml"
+            },
+            {
+              "label": "España",
+              "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
+            },
+            {
+              "label": "Internacional",
+              "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"
+            },
+            {
+              "label": "Economía",
+              "url": "https://estaticos.elmundo.es/elmundo/rss/economia.xml"
+            },
+            {
+              "label": "Cultura",
+              "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml"
+            },
+            {
+              "label": "Ciencia",
+              "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml"
+            }
           ]
         },
         {
