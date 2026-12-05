@@ -207,18 +207,12 @@ document.addEventListener('click',event=>{
 });
 function setupBookReferences(article){
  const sources=article.querySelector('.book-sources');
- if(!sources||article.querySelector('.book-reference-toggle'))return;
+ if(!sources||article.querySelector(':scope > .book-reference-toggle'))return;
  const toggle=document.createElement('details');toggle.className='book-reference-toggle';
  const summary=document.createElement('summary');summary.setAttribute('aria-label','Mostrar referencias');summary.title='Mostrar referencias';
  toggle.append(summary,sources);
- let column=article.querySelector(':scope > .book-cover-column');
- if(!column){
-  column=document.createElement('div');column.className='book-cover-column';
-  const cover=article.querySelector(':scope > img,:scope > .cover-placeholder');
-  if(cover){article.insertBefore(column,cover);column.append(cover);}
-  else article.prepend(column);
- }
- column.append(toggle);
+ const cover=article.querySelector(':scope > img,:scope > .cover-placeholder');
+ if(cover)cover.after(toggle);else article.prepend(toggle);
 }
 function addFavoriteControl(article,book){
  const h3=article.querySelector('h3');if(!h3||h3.querySelector('.book-favorite'))return;
