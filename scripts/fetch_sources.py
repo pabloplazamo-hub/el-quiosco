@@ -196,7 +196,7 @@ def main():
     }
     DATA.mkdir(parents=True, exist_ok=True)
     ITEMS_FILE.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    HEALTH_FILE.write_text(json.dumps(health, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    HEALTH_FILE.write_text(json.dumps(health, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Feeds RSS comprobados: {declared_rss}; correctos: {health['ok_feeds']}; vacíos: {health['empty_feeds']}; fallidos: {health['failed_feeds']}")
     print(f"Artículos únicos recogidos: {len(items)}")
     for row in feed_statuses:
