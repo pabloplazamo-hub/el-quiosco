@@ -56,7 +56,9 @@
         "date": "2026-11-24",
         "title": "¡No es una homilía woke! Margarita García Robayo invoca el sufrimiento secular de las mujeres",
         "url": "https://elpais.com/babelia/2026-11-24/no-es-una-homilia-woke-margarita-garcia-robayo-invoca-el-sufrimiento-secular-de-las-mujeres.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433952769&maxResults=5&printType=books"
     },
     {
       "id": "rilke-vida-abierta-sandra-richter-2026",
@@ -100,7 +102,9 @@
         "date": "2026-11-12",
         "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
         "url": "https://www.nuevarevista.net/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788413643687&maxResults=5&printType=books"
     },
     {
       "id": "mi-soniechka-marina-tsvietaieva-2026",
@@ -146,7 +150,9 @@
         "date": "2026-11-10",
         "title": "Clase magistral de literatura rusa y amor bisexual",
         "url": "https://elpais.com/babelia/2026-11-10/clase-magistral-de-literatura-rusa-y-amor-bisexual.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791399280128&maxResults=5&printType=books"
     },
     {
       "id": "el-hombre-que-solo-escribia-en-los-aviones-2026",
@@ -184,7 +190,9 @@
         "date": "2026-11-03",
         "title": "Pedro Almodóvar debuta en la novela con un original rompecabezas sobre el deseo, la soledad y la literatura",
         "url": "https://www.elespanol.com/el-cultural/letras/20261103/pedro-almodovar-debuta-novela-original-rompecabezas-deseo-soledad-literatura/1003744441455_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387740566&maxResults=5&printType=books"
     },
     {
       "id": "no-puedes-quedarte-aqui-eternamente-edurne-portela-2026",
@@ -219,7 +227,9 @@
         "date": "2026-11-22",
         "title": "'No puedes quedarte aquí eternamente': Edurne Portela reivindica la sororidad frente a la barbarie nazi",
         "url": "https://www.elespanol.com/el-cultural/letras/20261122/no-puedes-quedarte-eternamente-edurne-portela-reivindica-sororidad-frente-barbarie-nazi/1003744457705_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388236013&maxResults=5&printType=books"
     },
     {
       "id": "no-dejo-de-pensar-en-ti-con-amor-wittgenstein-richards-2026",
@@ -256,7 +266,9 @@
         "date": "2026-12-04",
         "title": "Las cartas del último amor de Wittgenstein",
         "url": "https://elpais.com/babelia/2026-12-04/las-cartas-del-ultimo-amor-de-wittgenstein.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788419874771&maxResults=5&printType=books"
     },
     {
       "id": "cosamala-alana-portero-2026",
@@ -291,7 +303,9 @@
         "date": "2026-10-19",
         "title": "La violencia contra las mujeres se usa como arma de guerra en 'Cosamala', la nueva novela de Alana S. Portero",
         "url": "https://www.elespanol.com/el-cultural/letras/20261019/violencia-mujeres-usa-arma-guerra-cosamala-nueva-novela-alana-portero/1003744423565_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788432251436&maxResults=5&printType=books"
     },
     {
       "id": "contenta-santiago-lorenzo-2026",
@@ -326,7 +340,9 @@
         "date": "2026-10-14",
         "title": "Crítica de 'Contenta': Santiago Lorenzo nos asoma a las galerías del alma humana en clave de farsa",
         "url": "https://www.elespanol.com/el-cultural/letras/20261014/critica-contenta-santiago-lorenzo-asoma-galerias-alma-humana-clave-farsa/1003744413281_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388154751&maxResults=5&printType=books"
     },
     {
       "id": "nostalgia-del-papel-mercedes-cabrera-2026",
@@ -373,7 +389,9 @@
         "date": "2026-11-05",
         "title": "'Nostalgia del papel', de Mercedes Cabrera: lo que queda del mundo de ayer en los medios",
         "url": "https://elpais.com/babelia/2026-11-05/nostalgia-del-papel-de-mercedes-cabrera-lo-que-queda-del-mundo-de-ayer-en-los-medios.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387605858&maxResults=5&printType=books"
     },
     {
       "id": "hijas-impertinentes-doris-lessing-2026",
@@ -416,7 +434,9 @@
         "date": "2026-11-09",
         "title": "Autorretrato con madre de Doris Lessing",
         "url": "https://elpais.com/babelia/2026-11-09/autorretrato-con-madre-de-doris-lessing.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788426434814&maxResults=5&printType=books"
     },
     {
       "id": "pajaritos-prenados-andrea-abreu-2026",
@@ -457,7 +477,9 @@
         "date": "2026-11-12",
         "title": "'Pajaritos preñados', de Andrea Abreu: una novela exuberante, musical y descentralizadora",
         "url": "https://elpais.com/babelia/2026-11-12/pajaritos-prenados-de-andrea-abreu-una-novela-exuberante-musical-y-descentralizadora.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433950819&maxResults=5&printType=books"
     },
     {
       "id": "nadie-merece-nada-jahel-queralt-2026",
@@ -494,7 +516,9 @@
         "date": "2026-11-27",
         "title": "'Nadie merece nada': Jahel Queralt propone a la izquierda repensar la meritocracia, no rechazarla",
         "url": "https://www.elespanol.com/el-cultural/letras/20261127/nadie-merece-jahel-queralt-propone-izquierda-repensar-meritocracia-no-rechazarla/1003744472127_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433950895&maxResults=5&printType=books"
     },
     {
       "id": "extranas-patricia-esteban-erles-2026",
@@ -531,7 +555,9 @@
         "date": "2026-11-17",
         "title": "'Extrañas': siete retratos femeninos en los impactantes relatos de Patricia Esteban Erlés",
         "url": "https://www.elespanol.com/el-cultural/letras/20261117/extranas-retratos-femeninos-impactantes-relatos-patricia-esteban-erles/1003744457213_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788483933893&maxResults=5&printType=books"
     },
     {
       "id": "glifo-ali-smith-2026",
@@ -568,7 +594,9 @@
         "date": "2026-11-14",
         "title": "Ali Smith invoca a los fantasmas de otras guerras en 'Glifo', una novela antibelicista",
         "url": "https://www.elespanol.com/el-cultural/letras/20261114/ali-smith-invoca-fantasmas-guerras-glifo-novela-antibelicista/1003744456906_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388306174&maxResults=5&printType=books"
     },
     {
       "id": "lar-bibiana-candia-2026",
@@ -605,7 +633,9 @@
         "date": "2026-11-26",
         "title": "'Lar', de Bibiana Candia: una ardiente rebelión de trabajadoras con ecos de Emilia Pardo Bazán",
         "url": "https://www.elespanol.com/el-cultural/letras/20261126/lar-bibiana-candia-ardiente-rebelion-trabajadoras-ecos-emilia-pardo-bazan/1003744470195_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387975203&maxResults=5&printType=books"
     },
     {
       "id": "nosotras-vicente-luis-mora-2026",
@@ -648,7 +678,9 @@
         "date": "2026-11-19",
         "title": "Crítica de 'Nosotras', la nueva novela de Vicente Luis Mora, ganador del National Book Award",
         "url": "https://www.elespanol.com/el-cultural/letras/20261119/critica-nueva-novela-vicente-luis-mora-ganador-national-book-award/1003744463476_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388236044&maxResults=5&printType=books"
     },
     {
       "id": "erguido-hacia-las-estrellas-lorenzo-silva-2026",
@@ -685,7 +717,9 @@
         "date": "2026-11-21",
         "title": "Crítica de 'Erguido hacia las estrellas': Lorenzo Silva contagia su admiración por Francisco de Vitoria",
         "url": "https://www.elespanol.com/el-cultural/letras/20261121/critica-erguido-estrellas-lorenzo-silva-contagia-admiracion-francisco-vitoria/1003744466302_0.html"
-      }
+      },
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788423371327&maxResults=5&printType=books"
     },
     {
       "title": "La revuelta de los copistas",
@@ -724,7 +758,9 @@
           "date": "2026-10-21"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433951014&maxResults=5&printType=books"
     },
     {
       "title": "Cuando oscurece",
@@ -759,7 +795,9 @@
           "date": "2026-09-09"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387964672&maxResults=5&printType=books"
     },
     {
       "title": "Aske",
@@ -794,7 +832,9 @@
           "date": "2026-09-21"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388471001&maxResults=5&printType=books"
     },
     {
       "title": "La llamada de los olores",
@@ -829,7 +869,9 @@
           "date": "2026-09-21"
         }
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "metadata_status": "pending",
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788410171916&maxResults=5&printType=books"
     }
   ],
   "last_catalog_update": "2026-12-05",
@@ -838,5 +880,6 @@
     "to": "2026-12-05",
     "description": "Obras publicadas en España en los dos últimos meses con crítica o reseña identificable en medios culturales."
   },
-  "critical_criterion": "Solo se incorporan títulos con una reseña o crítica individual identificable, con crítico, medio, fecha y enlace directo. Las menciones en listas de novedades no bastan."
+  "critical_criterion": "Solo se incorporan títulos con una reseña o crítica individual identificable, con crítico, medio, fecha y enlace directo. Las menciones en listas de novedades no bastan.",
+  "metadata_updated_at": "2026-12-05"
 }
