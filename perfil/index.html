@@ -8,7 +8,7 @@
  if(!window.supabase||!cfg.url||!cfg.anonKey){status.textContent='No se ha podido cargar la conexión de cuenta.';return;}
  const client=window.supabase.createClient(cfg.url,cfg.anonKey);
  const {data:{session}}=await client.auth.getSession();
- if(!session){status.textContent='No has iniciado sesión. Utiliza «Mi perfil» en la cabecera para recibir un enlace de acceso.';return;}
+ if(!session){status.textContent='No has iniciado sesión. Inicia sesión desde «Mi perfil» en la cabecera para consultar tus libros.';return;}
  status.textContent='Sesión privada activa';email.textContent=session.user.email||'';out.hidden=false;
  out.addEventListener('click',async()=>{await client.auth.signOut();location.href='/el-quiosco/';});
  const {data,error}=await client.from('book_favorites').select('book_id').eq('user_id',session.user.id);
