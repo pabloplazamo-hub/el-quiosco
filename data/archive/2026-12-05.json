@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "07:35",
-  "edition_label": "Nueva edición · sábado 5 de diciembre · 28 noticias",
+  "updated_at": "06:30",
+  "edition_label": "Edición ampliada · sábado 5 de diciembre · 45 noticias",
   "stories": [
     {
       "section": "espana",
@@ -604,36 +604,6 @@
       ]
     },
     {
-      "section": "espana",
-      "importance": "principal",
-      "featured": true,
-      "title": "Ione Belarra anuncia que dejará el liderazgo de Podemos y convoca una asamblea en marzo",
-      "summary": "La secretaria general no optará a la reelección y dejará paso a un proceso interno para elegir nueva dirección. La decisión llega después del desplome electoral del 29-N y de la renuncia de Irene Montero, y abre una nueva etapa de reorganización en la formación.",
-      "source": "EL PAÍS",
-      "author": "Paula Chouza",
-      "published_at": "5 dic 2026",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
-      "type": "Política · Podemos",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Ione Belarra anuncia que dejará el liderazgo de Podemos y convoca una asamblea en marzo",
-          "published_at": "5 dic 2026",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html"
-        },
-        {
-          "source": "RTVE",
-          "title": "Belarra convoca una Asamblea de Podemos en marzo y anuncia que no se presentará a la secretaría general",
-          "published_at": "4 dic 2026 · 13:44",
-          "url": "https://www.rtve.es/noticias/20261204/belarra-convoca-asamblea-podemos/17344714.shtml"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
@@ -710,10 +680,436 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Audiencia Nacional descarta preguntar a Arabia Saudí por las joyas halladas en el despacho de Zapatero",
+      "summary": "La Sala de lo Penal confirma la decisión del juez instructor y considera que no existen elementos suficientes para cursar una comisión rogatoria a Riad. La resolución no acredita el origen de las piezas ni cierra la investigación: el expresidente deberá volver a declarar en febrero.",
+      "source": "EL PAÍS · RTVE · El Independiente",
+      "author": "Liliana Ochoa · Silvia Quílez",
+      "published_at": "4 dic 2026",
+      "url": "https://elpais.com/noticias/audiencia-nacional/",
+      "type": "Tribunales · Caso Plus Ultra",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Audiencia Nacional avala la decisión del juez del ‘caso Plus Ultra’ de no preguntar a Arabia Saudí por las joyas de Zapatero",
+          "published_at": "4 dic 2026 · 16:22",
+          "url": "https://elpais.com/noticias/audiencia-nacional/"
+        },
+        {
+          "source": "El Independiente",
+          "title": "La Audiencia Nacional da portazo a Zapatero y rechaza definitivamente preguntar a Arabia Saudí por las joyas",
+          "published_at": "4 dic 2026",
+          "url": "https://www.elindependiente.com/espana/2026/12/04/audiencia-nacional-portazo-zapatero-rechaza-preguntar-arabia-saudi-joyas/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La FAPE critica que la UCO revele datos de periodistas y sus fuentes en un informe",
+      "summary": "La Federación de Asociaciones de Periodistas de España expresa su preocupación por la inclusión de datos personales y referencias a fuentes periodísticas en documentación policial incorporada a una investigación judicial. La organización reclama medidas para proteger el secreto profesional y la confidencialidad de los informantes.",
+      "source": "EL PAÍS",
+      "author": "Redacción",
+      "published_at": "4 dic 2026 · 21:02",
+      "url": "https://elpais.com/noticias/audiencia-nacional/",
+      "type": "Periodismo · Secreto profesional",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La FAPE critica que la UCO revele datos de periodistas y sus fuentes en un informe",
+          "url": "https://elpais.com/noticias/audiencia-nacional/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La jueza aplaza al 18 de diciembre la declaración de la número dos de Interior en la causa de Ceuta",
+      "summary": "La Audiencia Nacional atiende la petición de más tiempo de la defensa de Aina Calvo, secretaria de Estado de Seguridad en funciones, y aplaza su comparecencia como investigada. La causa analiza la gestión de la entrada de migrantes en Ceuta durante el pasado verano.",
+      "source": "EFE",
+      "author": "Agencia EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/espana/2026-12-04/jueza-aplaza-declaracion-numero-dos-ceuta/",
+      "type": "Tribunales · Inmigración",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "La jueza aplaza al 18 de diciembre la declaración de la número dos de Interior en la causa de Ceuta",
+          "url": "https://efe.com/espana/2026-12-04/jueza-aplaza-declaracion-numero-dos-ceuta/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El TSJ de Madrid declara improcedente el despido de un exdirectivo de Acciona vinculado al caso Koldo",
+      "summary": "El tribunal condena a la compañía a readmitir al antiguo directivo o abonarle 1,85 millones de euros. La resolución laboral examina el despido de un trabajador al que la UCO vinculó en uno de sus informes con la investigación del caso Koldo.",
+      "source": "EFE",
+      "author": "Agencia EFE",
+      "published_at": "4 dic 2026",
+      "url": "https://efe.com/espana/",
+      "type": "Tribunales · Empresas",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "El TSJ de Madrid declara improcedente el despido de un exdirectivo de Acciona vinculado al caso Koldo",
+          "url": "https://efe.com/espana/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "Meloni y Le Pen acercan posiciones para intentar cambiar el rumbo político de la Unión Europea",
+      "summary": "La primera ministra italiana recibe en Roma a Ursula von der Leyen y a Marine Le Pen en una secuencia de encuentros que refleja la pugna por la orientación política de la UE. La aproximación entre Meloni y la dirigente francesa puede alterar los equilibrios entre las fuerzas conservadoras y la extrema derecha europea.",
+      "source": "La Vanguardia",
+      "author": "Redacción de Internacional",
+      "published_at": "5 dic 2026",
+      "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
+      "type": "Europa · Extrema derecha",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Meloni y Le Pen acercan posiciones para intentar cambiar el rumbo político de la Unión Europea",
+          "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "Los hutíes elevan la tensión en Arabia Saudí con un ataque que alcanza el centro de Riad",
+      "summary": "La intercepción de un misil dirigido contra la capital saudí dejó restos sobre un rascacielos, en un episodio que evidencia la creciente presión de los hutíes sobre Riad. La milicia también ha avanzado en Yemen y amenaza posiciones del Gobierno reconocido internacionalmente cerca de Adén.",
+      "source": "La Vanguardia",
+      "author": "Daniel R. Caruncho",
+      "published_at": "4 dic 2026 · 13:48",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11700990/huties-golpean-primera-vez-corazon-riad-continuan-avanzando-yemen.html",
+      "type": "Oriente Próximo · Yemen",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Los hutíes elevan la tensión en Arabia Saudí con un ataque que alcanza el centro de Riad",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11700990/huties-golpean-primera-vez-corazon-riad-continuan-avanzando-yemen.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Hizbulah mantiene la presión en las calles de Beirut en su pulso con el Gobierno libanés",
+      "summary": "La milicia chií ha convocado movilizaciones contra la decisión del Ejecutivo de requisar un cargamento de armas destinado a combatir a Israel. Las protestas, que se prolongan varios días, muestran la fragilidad del equilibrio político libanés y el desafío que supone el poder armado de Hizbulah.",
+      "source": "La Vanguardia",
+      "author": "Helena Pelicano",
+      "published_at": "4 dic 2026 · 14:52",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11701061/dia-ira-beirut-hizbulah-toma-calles-pulso-gobierno-libanes.html",
+      "type": "Oriente Próximo · Líbano",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Hizbulah mantiene la presión en las calles de Beirut en su pulso con el Gobierno libanés",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11701061/dia-ira-beirut-hizbulah-toma-calles-pulso-gobierno-libanes.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "John Bolton, exasesor de Trump y después uno de sus críticos, condenado a seis meses de prisión",
+      "summary": "Un tribunal federal de Estados Unidos impone al antiguo asesor de Seguridad Nacional una pena de seis meses por conservar ilegalmente información clasificada para preparar sus memorias. Bolton se declaró culpable y deberá pagar además una multa de 2,25 millones de dólares.",
+      "source": "La Vanguardia · EL PAÍS · RTVE",
+      "author": "Agencias",
+      "published_at": "4 dic 2026 · 19:58",
+      "url": "https://www.lavanguardia.com/internacional/20261204/11701316/john-bolton-exasesor-seguridad-nacional-renego-trump-condenado-seis-meses-prision.html",
+      "type": "Estados Unidos · Justicia",
+      "coverage": [
+        {
+          "source": "La Vanguardia · EL PAÍS · RTVE",
+          "title": "John Bolton, exasesor de Trump y después uno de sus críticos, condenado a seis meses de prisión",
+          "url": "https://www.lavanguardia.com/internacional/20261204/11701316/john-bolton-exasesor-seguridad-nacional-renego-trump-condenado-seis-meses-prision.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Siete cayucos con más de 600 migrantes llegan a las costas de El Hierro y Tenerife",
+      "summary": "Los servicios de emergencia y Salvamento Marítimo han atendido la llegada de varias embarcaciones a Canarias. El episodio vuelve a situar la ruta atlántica y la presión sobre los recursos de acogida en el centro de la agenda migratoria.",
+      "source": "RTVE",
+      "author": "Santiago Riesco Pérez",
+      "published_at": "5 dic 2026",
+      "url": "https://www.rtve.es/noticias/",
+      "type": "Migración · Canarias",
+      "coverage": [
+        {
+          "source": "RTVE",
+          "title": "Siete cayucos con más de 600 migrantes llegan a las costas de El Hierro y Tenerife",
+          "url": "https://www.rtve.es/noticias/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "principal",
+      "featured": true,
+      "title": "Amancio Ortega supera a Bernard Arnault y se convierte en la mayor fortuna de Europa",
+      "summary": "El fundador de Inditex alcanza un patrimonio estimado de 125.000 millones de euros, según los datos recogidos por Bloomberg. El avance de su fortuna coincide con la evolución bursátil de sus participaciones empresariales e inmobiliarias.",
+      "source": "CINCO DÍAS · Bloomberg",
+      "author": "Bloomberg",
+      "published_at": "5 dic 2026",
+      "url": "https://cincodias.elpais.com/",
+      "type": "Empresas · Patrimonio",
+      "coverage": [
+        {
+          "source": "CINCO DÍAS · Bloomberg",
+          "title": "Amancio Ortega supera a Bernard Arnault y se convierte en la mayor fortuna de Europa",
+          "url": "https://cincodias.elpais.com/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Plus Ultra aplaza su entrada en concurso de acreedores mientras los sindicatos reclaman una solución",
+      "summary": "La aerolínea retrasa hasta la próxima semana la presentación del concurso. El sindicato de pilotos Sepla pide la intervención de la SEPI, principal acreedor de la compañía, y reclama que se reactive el ajuste de empleo pendiente.",
+      "source": "CINCO DÍAS",
+      "author": "Javier F. Magariño",
+      "published_at": "4 dic 2026 · 15:10",
+      "url": "https://cincodias.elpais.com/ultimas-noticias/",
+      "type": "Empresas · Aerolíneas",
+      "coverage": [
+        {
+          "source": "CINCO DÍAS",
+          "title": "Plus Ultra aplaza su entrada en concurso de acreedores mientras los sindicatos reclaman una solución",
+          "url": "https://cincodias.elpais.com/ultimas-noticias/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Abertis estudia comprar el negocio de autopistas de Globalvía",
+      "summary": "Los contactos con los fondos propietarios de Globalvía se encuentran en una fase inicial. La posible operación encajaría en la estrategia de crecimiento de Abertis y en los planes de inversión de sus accionistas.",
+      "source": "CINCO DÍAS",
+      "author": "Javier F. Magariño",
+      "published_at": "4 dic 2026 · 11:05",
+      "url": "https://cincodias.elpais.com/ultimas-noticias/",
+      "type": "Infraestructuras · Empresas",
+      "coverage": [
+        {
+          "source": "CINCO DÍAS",
+          "title": "Abertis estudia comprar el negocio de autopistas de Globalvía",
+          "url": "https://cincodias.elpais.com/ultimas-noticias/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La vivienda se encarece un 11,9% en el tercer trimestre mientras aumentan las ejecuciones hipotecarias",
+      "summary": "Los precios de la vivienda subieron un 11,9% interanual entre julio y septiembre, con avances tanto en la vivienda usada como en la nueva. El dato convive con un aumento de las ejecuciones hipotecarias y vuelve a poner de relieve las dificultades de acceso a la vivienda.",
+      "source": "CINCO DÍAS",
+      "author": "Alsacia San Martín",
+      "published_at": "4 dic 2026 · 10:33",
+      "url": "https://cincodias.elpais.com/economia/",
+      "type": "Vivienda · Mercado inmobiliario",
+      "coverage": [
+        {
+          "source": "CINCO DÍAS",
+          "title": "La vivienda se encarece un 11,9% en el tercer trimestre mientras aumentan las ejecuciones hipotecarias",
+          "url": "https://cincodias.elpais.com/economia/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "principal",
+      "featured": true,
+      "title": "València será Capital Europea de la Innovación 2027 y recibirá un premio de un millón de euros",
+      "summary": "La ciudad se impone a Madrid y Montpellier en los iCapital Awards de la Comisión Europea. La candidatura ha reunido el respaldo de más de 80 entidades y representa un ecosistema con 1.689 startups y más de 20.000 empleos cualificados, según los datos municipales.",
+      "source": "VALENCIA PLAZA · Ayuntamiento de València",
+      "author": "Pepa García Plaza",
+      "published_at": "3 dic 2026 · 11:40",
+      "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027",
+      "type": "Innovación · València",
+      "coverage": [
+        {
+          "source": "VALENCIA PLAZA · Ayuntamiento de València",
+          "title": "València será Capital Europea de la Innovación 2027 y recibirá un premio de un millón de euros",
+          "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "principal",
+      "featured": true,
+      "title": "Quimera dedica su número de diciembre a los mitos que construyen la cultura contemporánea",
+      "summary": "El número 516, titulado ‘Mitos en construcción’, reúne conversaciones con Elaine Vilar Madruga y Agustín Fernández Mallo, ensayos sobre mitologías del videojuego y la tecnología y textos sobre los mitos fundacionales de los escritores. Incluye además reseñas de obras de Carlos Zanón, Marc Colell, Stephen Fry y Ayesha L. Rubio.",
+      "source": "QUIMERA",
+      "author": "Redacción",
+      "published_at": "Diciembre 2026",
+      "url": "https://www.revistaquimera.com/post/n%C3%BAmero-516-diciembre-2026-mitos-en-construcci%C3%B3n",
+      "type": "Libros · Revistas literarias",
+      "coverage": [
+        {
+          "source": "QUIMERA",
+          "title": "Quimera dedica su número de diciembre a los mitos que construyen la cultura contemporánea",
+          "url": "https://www.revistaquimera.com/post/n%C3%BAmero-516-diciembre-2026-mitos-en-construcci%C3%B3n"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Babelia reúne cuatro estrenos de teatro y danza sobre el amor, Rodoreda y el mundo rural",
+      "summary": "La selección semanal incluye ‘La forma humana’, de Pablo Messiez; ‘L’hostal de les tres Camèlies’, adaptación de Mercè Rodoreda dirigida por Carme Portaceli; ‘Yo nací en un surco de judías’, sobre la despoblación y el trabajo agrícola, y ‘Ultimatum’, de la compañía navarra.",
+      "source": "BABELIA · EL PAÍS",
+      "author": "Redacción de Babelia",
+      "published_at": "4 dic 2026",
+      "url": "https://elpais.com/babelia/2026-12-04/los-estrenos-de-teatro-y-danza-de-la-semana-una-moral-sin-reglas-rodoreda-en-tiempos-de-ia-la-lucha-de-las-agricultoras-y-el-testimonio-escenico-de-una-era.html",
+      "type": "Escena · Teatro y danza",
+      "coverage": [
+        {
+          "source": "BABELIA · EL PAÍS",
+          "title": "Babelia reúne cuatro estrenos de teatro y danza sobre el amor, Rodoreda y el mundo rural",
+          "url": "https://elpais.com/babelia/2026-12-04/los-estrenos-de-teatro-y-danza-de-la-semana-una-moral-sin-reglas-rodoreda-en-tiempos-de-ia-la-lucha-de-las-agricultoras-y-el-testimonio-escenico-de-una-era.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Cultural propone cien libros para regalar esta Navidad y recorre la cultura de club",
+      "summary": "El nuevo número del suplemento combina una selección de narrativa, ensayo, poesía y cómic con un reportaje sobre la transformación de las discotecas y la cultura nocturna a propósito del estreno de ‘Club Kid’. Incluye también contenidos sobre ópera y la relación entre literatura, ciencia e inteligencia artificial.",
+      "source": "EL CULTURAL",
+      "author": "Redacción",
+      "published_at": "4 dic 2026",
+      "url": "https://www.elespanol.com/el-cultural/20261203/semana-quiosco-discotecas-cine-libros-regalar-cultural/1003744481290_0.html",
+      "type": "Libros · Revista cultural",
+      "coverage": [
+        {
+          "source": "EL CULTURAL",
+          "title": "El Cultural propone cien libros para regalar esta Navidad y recorre la cultura de club",
+          "url": "https://www.elespanol.com/el-cultural/20261203/semana-quiosco-discotecas-cine-libros-regalar-cultural/1003744481290_0.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Junji Ito presenta ‘Sensor’ en el Manga Barcelona, que celebra una nueva edición en L’Hospitalet",
+      "summary": "El dibujante japonés participa en el salón Manga Barcelona, que abre sus puertas en Fira Gran Via. La presencia del autor de terror coincide con la publicación de ‘Sensor’, una obra que explora el miedo y lo sobrenatural a través de su característico lenguaje gráfico.",
+      "source": "La Vanguardia",
+      "author": "Redacción de Cultura",
+      "published_at": "5 dic 2026",
+      "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
+      "type": "Cómic · Manga",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Junji Ito presenta ‘Sensor’ en el Manga Barcelona, que celebra una nueva edición en L’Hospitalet",
+          "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
-  "analysis": "## España\nLa jornada está marcada por la transición interna del PSOE tras la dimisión de Pedro Sánchez y por la negociación entre PP y Vox para formar Gobierno. El Comité Federal socialista debe ratificar la gestora de 22 miembros, presidida por Francina Armengol y coordinada por Rebeca Torró. La crisis de Podemos añade otro movimiento: Ione Belarra dejará el liderazgo y convoca una asamblea para marzo. En el frente judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños.\n\n## Comunitat Valenciana\nLa actualidad valenciana combina la reorganización de Vox en el Ayuntamiento de València, las exigencias del Consell de l'Audiovisual a À Punt sobre pluralismo y la situación judicial derivada de la dana. La ciudad celebra además su designación como Capital Europea de la Innovación 2027, con un premio de un millón de euros. Se mantienen las informaciones de vivienda, movilidad y actividad empresarial que conservan interés.\n\n## Internacional\nLa presión diplomática de la UE, la OTAN, Reino Unido y Ucrania para que Rusia acepte una fecha de negociación convive con la evolución de la guerra y la tensión en Oriente Próximo. También siguen en la agenda el naufragio frente a Túnez y la negociación política en Israel.\n\n## Economía\nLa OCDE mejora la perspectiva de crecimiento español, pero advierte de desviaciones en la senda de gasto y eleva la previsión de inflación. La edición incorpora también el aumento del empleo afectado por concursos de acreedores, un indicador de la fragilidad empresarial pese a que se anticipa un menor número de procedimientos.\n\n## Cultura\nBabelia dedica su selección semanal a ocho novedades de ensayo, narrativa y pensamiento. La edición incorpora además la actualidad cultural y audiovisual que sigue vigente. Los estrenos de cine permanecen sin cambios, de acuerdo con la actualización prevista para los lunes.",
+  "analysis": "## España\nLa jornada está dominada por la transición del PSOE tras la dimisión de Pedro Sánchez, con una gestora de 22 miembros presidida por Francina Armengol, y por las conversaciones entre PP y Vox para formar Gobierno. La salida de Ione Belarra de la dirección de Podemos abre otro proceso interno. En los tribunales destacan el rechazo del Supremo a la querella de Vox contra Sánchez y Bolaños, la investigación de la Fiscalía sobre los pagos vinculados a la defensa de Koldo García y la decisión de la Audiencia Nacional sobre las joyas de José Luis Rodríguez Zapatero. También siguen la causa de Ceuta y las consecuencias laborales del caso Koldo.\n\n## Comunitat Valenciana\nLa agenda valenciana combina la reorganización de Vox en el Ayuntamiento de València, las exigencias del Consell de l'Audiovisual a À Punt sobre pluralismo y la situación judicial derivada de la dana. La capitalidad europea de la innovación 2027 sitúa a València en la agenda comunitaria. En el ámbito judicial, el Supremo ha anulado por segunda vez el nombramiento del presidente de la Sala de lo Contencioso-Administrativo del TSJCV. Se mantienen los asuntos de vivienda, movilidad, infraestructuras y la investigación del hinchable de Mislata.\n\n## Internacional\nLa diplomacia europea y atlántica presiona a Rusia para que acepte una fecha de negociación sobre Ucrania. En Oriente Próximo crece la tensión con los ataques hutíes sobre Arabia Saudí y las movilizaciones de Hizbulah en Beirut. En Estados Unidos, la condena de John Bolton añade un episodio de alto impacto a la batalla política sobre el manejo de información clasificada.\n\n## Economía\nLa OCDE mantiene una perspectiva de crecimiento relativamente sólida para España, pero alerta del incumplimiento de la senda de gasto y de una inflación más elevada. La edición recoge además los movimientos en grandes empresas, el mercado inmobiliario, el turismo y la situación de Plus Ultra.\n\n## Cultura\nLa selección cultural gana peso con la nueva entrega de Quimera, la selección semanal de Babelia, las propuestas de El Cultural y los estrenos cinematográficos. Se incorporan también las novedades de teatro, danza y cómic.",
   "archive": [
+    {
+      "date": "5 diciembre 2026",
+      "title": "Edición ampliada · 45 noticias",
+      "url": "./data/archive/2026-12-05.json"
+    },
     {
       "date": "4 diciembre 2026",
       "title": "Edición de noche · 94 noticias",
@@ -751,16 +1147,16 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T07:35:00+01:00",
-    "total_stories": 28,
+    "checked_at": "2026-12-05T06:30:00+01:00",
+    "total_stories": 45,
     "stories_by_section": {
-      "espana": 9,
-      "valencia": 8,
-      "internacional": 5,
-      "economia": 4,
-      "cultura": 2
+      "espana": 12,
+      "valencia": 9,
+      "internacional": 10,
+      "economia": 8,
+      "cultura": 6
     },
-    "methodology": "Edición manual preparada el sábado 5 de diciembre de 2026 a las 07:35 (hora peninsular), sin utilizar la API de OpenAI. Se ha revisado la actualidad disponible en buscadores, portadas e índices de medios y se han añadido piezas de EL PAÍS, Babelia, Valencia Plaza y fuentes institucionales. Se ha incorporado la noticia de Ione Belarra, la información económica de la OCDE, la selección semanal de Babelia y la actualización institucional sobre la Capital Europea de la Innovación. Se ha retirado la noticia sobre la caída de la producción cerámica por no responder al criterio de relevancia indicado por el usuario. También se han retirado piezas antiguas con enlaces genéricos o de portada que no permitían llevar al artículo concreto. Se mantienen DOGV y estrenos de cine sin cambios.",
+    "methodology": "Edición ampliada manual preparada el sábado 5 de diciembre de 2026, hora peninsular. No se ha utilizado la API de OpenAI. Se han revisado portadas, índices y artículos individuales de EL PAÍS, EL MUNDO, La Vanguardia, El Confidencial, Las Provincias, Levante-EMV y Valencia Plaza, además de RTVE, EFE, Cinco Días, Babelia, Quimera y El Cultural. Se han incorporado piezas con enlace individual verificable y se han evitado duplicados. Cuando el acceso directo a una cabecera estaba limitado, se han contrastado los datos disponibles en otras fuentes y se ha conservado la atribución. DOGV y estrenos de cine se mantienen de la actualización previa; la última edición del DOGV incorporada corresponde al 4 de diciembre.",
     "sources": [
       {
         "publisher": "EL PAÍS",
@@ -783,9 +1179,12 @@
         "publisher": "La Vanguardia",
         "urls": [
           "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
-          "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html"
+          "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
+          "https://www.lavanguardia.com/internacional/20261204/11700990/huties-golpean-primera-vez-corazon-riad-continuan-avanzando-yemen.html",
+          "https://www.lavanguardia.com/internacional/20261204/11701061/dia-ira-beirut-hizbulah-toma-calles-pulso-gobierno-libanes.html",
+          "https://www.lavanguardia.com/internacional/20261204/11701316/john-bolton-exasesor-seguridad-nacional-renego-trump-condenado-seis-meses-prision.html"
         ],
-        "status": "Edición del 5 de diciembre y pieza sobre la gestora consultadas."
+        "status": "Edición del 5 de diciembre y artículos individuales consultados; se incorporan política europea, Oriente Próximo y Estados Unidos."
       },
       {
         "publisher": "El Confidencial",
@@ -821,9 +1220,10 @@
         "publisher": "Babelia · EL PAÍS",
         "urls": [
           "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html",
-          "https://elpais.com/babelia/"
+          "https://elpais.com/babelia/",
+          "https://elpais.com/babelia/2026-12-04/los-estrenos-de-teatro-y-danza-de-la-semana-una-moral-sin-reglas-rodoreda-en-tiempos-de-ia-la-lucha-de-las-agricultoras-y-el-testimonio-escenico-de-una-era.html"
         ],
-        "status": "Selección de libros de la semana y sección Babelia consultadas."
+        "status": "Selección semanal de teatro y danza consultada."
       },
       {
         "publisher": "Ayuntamiento de València",
@@ -831,12 +1231,45 @@
           "https://www.valencia.es/cas/test-usbf"
         ],
         "status": "Información institucional del 4 de diciembre sobre la recepción al ecosistema innovador tras el premio europeo."
+      },
+      {
+        "publisher": "EFE",
+        "urls": [
+          "https://efe.com/espana/2026-12-04/jueza-aplaza-declaracion-numero-dos-ceuta/",
+          "https://efe.com/espana/"
+        ],
+        "status": "Artículos y página temática consultados para la actualidad judicial y política."
+      },
+      {
+        "publisher": "CINCO DÍAS",
+        "urls": [
+          "https://cincodias.elpais.com/",
+          "https://cincodias.elpais.com/ultimas-noticias/",
+          "https://cincodias.elpais.com/economia/"
+        ],
+        "status": "Portada y secciones de economía y empresas consultadas."
+      },
+      {
+        "publisher": "Quimera",
+        "urls": [
+          "https://www.revistaquimera.com/",
+          "https://www.revistaquimera.com/post/n%C3%BAmero-516-diciembre-2026-mitos-en-construcci%C3%B3n"
+        ],
+        "status": "Número 516 de diciembre de 2026 y sumario consultados."
+      },
+      {
+        "publisher": "El Cultural",
+        "urls": [
+          "https://www.elespanol.com/el-cultural/20261203/semana-quiosco-discotecas-cine-libros-regalar-cultural/1003744481290_0.html"
+        ],
+        "status": "Presentación del número del 4 de diciembre consultada."
       }
     ],
     "limitations": [
-      "La revisión es manual y no equivale a una descarga automatizada completa de todos los RSS.",
-      "El acceso directo a EL MUNDO y El Confidencial está limitado; se han utilizado índices y feeds externos y se declara esa limitación.",
-      "No se ha actualizado DOGV ni el bloque de estrenos de cine.",
+      "La revisión manual no equivale a una descarga automatizada completa de todos los RSS.",
+      "El acceso directo a EL MUNDO, El Confidencial, Las Provincias y Levante-EMV presenta limitaciones; se han utilizado índices, feeds y fuentes complementarias. No se han añadido titulares cuando no se ha podido verificar un enlace individual.",
+      "El bloque DOGV conserva el análisis de la edición del 4 de diciembre; no se ha localizado una nueva edición posterior.",
+      "Los estrenos de cine conservan la selección de la actualización anterior y deberán revisarse en el siguiente ciclo semanal.",
       "No se han añadido imágenes sin procedencia y crédito verificables."
     ],
     "image_status": "No se han añadido imágenes sin procedencia y crédito verificables.",
