@@ -289,3 +289,15 @@ nav a,nav summary{font-size:inherit!important}
     font-size:clamp(30px,calc(9vw - 3px),41px)!important;
   }
 }
+
+
+/* Titular de apertura: reducir cuerpo para que no supere tres líneas */
+.lead-main>h2{
+  font-size:clamp(30px,4.1vw,48px)!important;
+  max-width:1000px!important;
+}
+@media(max-width:560px){
+  .lead-main>h2{
+    font-size:clamp(25px,7vw,35px)!important;
+  }
+}
