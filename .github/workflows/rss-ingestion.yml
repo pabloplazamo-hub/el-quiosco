@@ -1,5 +1,10 @@
 name: Actualizar inventario y disponibilidad de fuentes RSS
 on:
+  push:
+    paths:
+      - "data/sources.json"
+      - "scripts/fetch_sources.py"
+      - ".github/workflows/rss-ingestion.yml"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
