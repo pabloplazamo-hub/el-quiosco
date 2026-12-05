@@ -34,8 +34,15 @@ def google_volume(book):
     params = {"q": "isbn:" + isbn, "maxResults": 5, "printType": "books"}
     if API_KEY:
         params["key"] = API_KEY
-    response = SESSION.get(GOOGLE_BOOKS, params=params, timeout=25)
-    response.raise_for_status()
+    try:
+        response = SESSION.get(GOOGLE_BOOKS, params=params, timeout=25)
+        if response.status_code == 429:
+            print("[AVISO] Google Books limita temporalmente las consultas; se probará Open Library.")
+            return None
+        response.raise_for_status()
+    except requests.RequestException as exc:
+        print(f"[AVISO] Google Books no disponible: {exc}")
+        return None
     for item in response.json().get("items", []):
         info = item.get("volumeInfo", {})
         ids = {clean_isbn(x.get("identifier")) for x in info.get("industryIdentifiers", [])}
@@ -99,7 +106,7 @@ def enrich(book):
                 book["cover_source"] = "Google Books"
                 changed = True
             changed = True
-        else:
+        if not item:
             record = openlibrary_record(book)
             if record:
                 cover = (record.get("cover") or {}).get("large") or (record.get("cover") or {}).get("medium")
@@ -147,7 +154,7 @@ def main():
             verified += 1
         else:
             missing.append(book.get("title"))
-        time.sleep(0.15)
+        time.sleep(0.8)
     data["metadata_updated_at"] = date.today().isoformat()
     DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Fichas: {len(books)} | verificadas: {verified} | pendientes: {len(missing)}")
