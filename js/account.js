@@ -1,7 +1,16 @@
 (()=> {
  const cfg=window.QUIOSCO_SUPABASE||{};
  if(!cfg.url||!cfg.anonKey||!window.supabase?.createClient)return;
- const client=window.supabase.createClient(cfg.url,cfg.anonKey);
+ // Persistencia explícita para conservar la sesión tras recargar.
+ const client=window.supabase.createClient(cfg.url,cfg.anonKey,{
+   auth:{
+     persistSession:true,
+     autoRefreshToken:true,
+     detectSessionInUrl:true,
+     storage:window.localStorage,
+     storageKey:'sb-ppkmwbldzyxnqgqrevqt-auth-token'
+   }
+ });
  const base='/el-quiosco';
  const style=document.createElement('style');
  style.textContent=`
