@@ -45,7 +45,7 @@ def child_text(node, names):
 
 def clean(value, limit=900):
     value = html.unescape(re.sub(r"<[^>]*>", " ", value or ""))
-    value = re.sub(r"\\s+", " ", value).strip()
+    value = re.sub(r"\s+", " ", value).strip()
     return value[:limit]
 
 def valid_http_url(value):
@@ -195,7 +195,7 @@ def main():
         "items": items,
     }
     DATA.mkdir(parents=True, exist_ok=True)
-    ITEMS_FILE.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    ITEMS_FILE.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     HEALTH_FILE.write_text(json.dumps(health, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     print(f"Feeds RSS comprobados: {declared_rss}; correctos: {health['ok_feeds']}; vacíos: {health['empty_feeds']}; fallidos: {health['failed_feeds']}")
     print(f"Artículos únicos recogidos: {len(items)}")
