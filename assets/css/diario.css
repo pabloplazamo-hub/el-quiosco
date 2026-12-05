@@ -203,3 +203,16 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
  color:#92958f!important;
  opacity:.82;
 }
+
+/* Navegación principal: mayor legibilidad y presencia */
+nav{
+ font-size:12px!important;
+ letter-spacing:.055em!important;
+ gap:clamp(15px,2.4vw,30px)!important;
+}
+nav a,nav summary{
+ font-size:inherit!important;
+}
+@media(max-width:700px){
+ nav{font-size:11px!important;gap:10px 16px!important}
+}
