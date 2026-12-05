@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600&display=swap');
 /* El Quiosco — rediseño editorial aplicado */
 :root{--paper:#fbfaf7;--ink:#202522;--muted:#70766f;--line:#deddd6;--red:#873b32;--soft:#f0eee7;--accent:#873b32}
 html{background:var(--paper);scroll-behavior:smooth}
@@ -125,3 +125,13 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
 .story h3,.story h3 a,.other-key a,.international-card a{font-weight:600!important}
 
 /* Publicación consolidada: titulares Source Serif 4 en peso semibold */
+
+/* Refuerzo definitivo: titulares en negrita */
+.lead-main>h2,.lead h2,.section-head h2,.other-keys-head h2,
+.international-head h2,.other-key a,.international-card a,
+.story h3,.story h3 a,.analysis h2,.section-intro,
+.coverage-list a,.literary-head h2,.literary-book a,
+.book h3,.book-title-link,.release-heading,.intro h2 {
+ font-family:'Source Serif 4',Georgia,serif!important;
+ font-weight:700!important;
+}
