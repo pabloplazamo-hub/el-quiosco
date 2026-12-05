@@ -29,7 +29,7 @@ def clean_isbn(value):
 
 def google_volume(book):
     isbn = clean_isbn(book.get("isbn"))
-    if not isbn:
+    if not isbn or not API_KEY:
         return None
     params = {"q": "isbn:" + isbn, "maxResults": 5, "printType": "books"}
     if API_KEY:
@@ -51,14 +51,15 @@ def google_volume(book):
     return None
 
 
-def openlibrary_record(book):
-    isbn = clean_isbn(book.get("isbn"))
-    if not isbn:
-        return None
-    url = f"{OPEN_LIBRARY}/api/books"
-    response = SESSION.get(url, params={"bibkeys": "ISBN:" + isbn, "format": "json", "jscmd": "data"}, timeout=25)
+def openlibrary_records(books):
+    isbns = [clean_isbn(book.get("isbn")) for book in books]
+    keys = ["ISBN:" + isbn for isbn in isbns if isbn]
+    if not keys:
+        return {}
+    response = SESSION.get(f"{OPEN_LIBRARY}/api/books",
+        params={"bibkeys": ",".join(keys), "format": "json", "jscmd": "data"}, timeout=20)
     response.raise_for_status()
-    return response.json().get("ISBN:" + isbn)
+    return response.json()
 
 
 def usable_cover(url):
@@ -73,7 +74,7 @@ def usable_cover(url):
         return False
 
 
-def enrich(book):
+def enrich(book, ol_records):
     changed = False
     try:
         item = google_volume(book)
@@ -107,7 +108,7 @@ def enrich(book):
                 changed = True
             changed = True
         if not item:
-            record = openlibrary_record(book)
+            record = ol_records.get("ISBN:" + clean_isbn(book.get("isbn")))
             if record:
                 cover = (record.get("cover") or {}).get("large") or (record.get("cover") or {}).get("medium")
                 if cover and not book.get("cover_url") and usable_cover(cover):
@@ -147,14 +148,22 @@ def main():
     changed = False
     verified = 0
     missing = []
+    try:
+        ol_records = openlibrary_records(books)
+        print(f"Open Library: {len(ol_records)} registros recibidos.")
+    except requests.RequestException as exc:
+        print(f"[AVISO] Open Library no disponible: {exc}")
+        ol_records = {}
     for book in books:
-        if enrich(book):
+        old_status = book.get("metadata_status")
+        old_error = book.get("metadata_error")
+        if enrich(book, ol_records) or old_status != book.get("metadata_status") or old_error != book.get("metadata_error"):
             changed = True
         if book.get("metadata_status") == "verified":
             verified += 1
         else:
             missing.append(book.get("title"))
-        time.sleep(0.8)
+        time.sleep(0.05)
     data["metadata_updated_at"] = date.today().isoformat()
     DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Fichas: {len(books)} | verificadas: {verified} | pendientes: {len(missing)}")
