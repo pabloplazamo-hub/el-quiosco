@@ -99,6 +99,10 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 \n/* Cuenta y sincronización en la nube */\n#cloud-account-panel.is-open{display:block}#cloud-login-form label{font:10px DM Mono,monospace;text-transform:uppercase;color:var(--muted)}#cloud-account-status{margin-bottom:10px}#cloud-account-toggle{border-color:var(--line)}\n#category-mis-libros:checked~.tabs label[for=category-mis-libros]{background:var(--ink);color:var(--paper)}#category-mis-libros:checked~.book-panels>#mis-libros{display:block}.my-books-count-label{font:9px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}#my-books-grid .book{border-bottom:1px solid var(--line)}.my-books-empty{padding:18px 0;color:var(--muted);font-size:13px}.my-books-toolbar{justify-content:flex-end}</style><link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-6"><style id="book-author-metadata-inline-fix">
 .book-panels .book>.author{display:inline-block!important;vertical-align:baseline!important;margin:0 9px 0 0!important;font-size:14px!important;font-weight:700!important;line-height:1.5!important}
 .book-panels .book>.book-meta{display:inline-block!important;vertical-align:baseline!important;margin:0 0 10px!important;font:9px/1.5 'DM Mono',monospace!important;text-transform:uppercase!important;color:var(--muted)!important}
+</style><style id="book-byline-row-fix">
+.book-panels .book>.book-byline{display:flex!important;flex-flow:row wrap!important;align-items:baseline!important;column-gap:9px!important;row-gap:2px!important;margin:2px 0 10px!important;min-width:0!important}
+.book-panels .book>.book-byline>.author{display:inline!important;margin:0!important;font-size:14px!important;font-weight:700!important;line-height:1.4!important}
+.book-panels .book>.book-byline>.book-meta{display:inline!important;margin:0!important;font:9px/1.5 'DM Mono',monospace!important;text-transform:uppercase!important;color:var(--muted)!important}
 </style><style id="book-heading-metadata-fix">
 .book-panels .book>h3{display:block!important;margin:0 0 3px!important;line-height:1.12!important}
 .book-panels .book>h3 .book-favorite{margin-left:7px!important;vertical-align:middle!important}
@@ -262,8 +266,10 @@ function addFavoriteControl(article,book){
  const toggle=article.querySelector(':scope > .book-reference-toggle');
  if(toggle)h3.append(toggle);
  const author=article.querySelector(':scope > .author'),meta=article.querySelector(':scope > .book-meta');
- if(author)h3.after(author);
- if(meta){const parts=meta.textContent.split(' · ');if(parts.length>1){parts[1]=shortPublicationDate(parts[1]);meta.textContent=parts.join(' · ');}if(author)author.after(meta);else h3.after(meta);}
+ let byline=article.querySelector(':scope > .book-byline');
+ if(!byline){byline=document.createElement('div');byline.className='book-byline';h3.after(byline);}
+ if(author)byline.append(author);
+ if(meta){const parts=meta.textContent.split(' · ');if(parts.length>1){parts[1]=shortPublicationDate(parts[1]);meta.textContent=parts.join(' · ');}byline.append(meta);}
 }
 
 document.querySelectorAll('.book').forEach(setupBookReferences);
