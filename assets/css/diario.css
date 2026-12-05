@@ -258,3 +258,17 @@ nav a,nav summary{font-size:inherit!important}
 .intro h2{
   text-transform:none!important;
 }
+
+
+/* Restituir la escritura natural en las tres claves y en las selecciones culturales */
+.key-point,
+#film-sidebar .film-item strong,
+#film-sidebar .film-item a,
+#literary-sidebar .film-item strong,
+#literary-sidebar .film-item a,
+#film-sidebar .film-group h3,
+#literary-sidebar .literary-slide h3,
+#film-sidebar .film-empty,
+#literary-sidebar .film-empty{
+  text-transform:none!important;
+}
