@@ -272,3 +272,9 @@ nav a,nav summary{font-size:inherit!important}
 #literary-sidebar .film-empty{
   text-transform:none!important;
 }
+
+
+/* Ajuste de tamaño del titular principal: tres puntos menos */
+.lead-main>h2{
+  font-size:calc(1em - 3px)!important;
+}
