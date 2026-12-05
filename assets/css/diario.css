@@ -155,3 +155,8 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
  font-family:'Source Serif 4',Georgia,serif!important;
  font-weight:700!important;
 }
+
+/* Portada: titular principal centrado */
+.lead-main>h2{
+ text-align:center!important;
+}
