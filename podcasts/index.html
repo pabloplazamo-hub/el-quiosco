@@ -30,29 +30,29 @@ nav a{color:#666875}nav a:hover{color:var(--red)}
 .btn{border:0;border-radius:12px;background:#171923;color:white;padding:12px 18px;font:500 11px 'DM Sans';text-transform:none}
 .btn:hover{background:#7657e8;border-color:#7657e8}
 .status{font-size:12px;color:#858692;padding:0 0 14px}
-.podcast-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.podcast{background:#fff;border:1px solid #ebebef;border-radius:18px;padding:16px;box-shadow:0 5px 20px rgba(22,24,38,.035);transition:transform .18s ease,box-shadow .18s ease}
-.podcast:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(22,24,38,.08)}
-.podcast-top{display:block}
-.cover{width:100%;height:auto;aspect-ratio:1/1;display:block;border:0;border-radius:12px;background:#efeff3;margin-bottom:15px}
+.podcast-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.podcast{background:#fff;border:1px solid #ebebef;border-radius:12px;padding:10px;box-shadow:none;transition:background .18s ease}
+.podcast:hover{background:#fdfcff}
+.podcast-top{display:flex;align-items:center;gap:10px}
+.cover{width:64px;height:64px;aspect-ratio:1/1;display:block;border:0;border-radius:8px;background:#efeff3;margin:0}
 .cover-placeholder{display:grid;place-items:center;font:700 42px 'DM Sans';color:#aaa5c8}
-.podcast h3{font:700 18px/1.16 'DM Sans';letter-spacing:-.035em;margin:0 0 5px}
-.publisher{font-size:11px;color:#858692}
-.podcast-desc{font-size:12px;line-height:1.5;color:#666875;margin:12px 0;min-height:54px}
-.chips{gap:6px;margin:10px 0 12px}
+.podcast h3{font:600 14px/1.2 'DM Sans';letter-spacing:-.02em;margin:0}
+.publisher{display:none}
+.podcast-desc{display:none}
+.chips{display:none}
 .chip{font:9px 'DM Mono';border:0;border-radius:999px;padding:5px 8px;background:#f1efff;color:#7057d7;text-transform:none}
-.podcast-actions{gap:7px}
-.podcast-actions a,.podcast-actions button{flex:1;text-align:center;border-radius:9px;font:500 10px 'DM Sans';text-transform:none;padding:9px 10px;border:1px solid #e5e5ea}
-.podcast-actions a.listen{background:#171923;color:#fff;border-color:#171923}
+.podcast-actions{display:flex;justify-content:flex-end;gap:4px;margin-top:3px}
+.podcast-actions a,.podcast-actions button{flex:0 0 auto;text-align:center;border-radius:50%;font:22px/1 'DM Sans';text-transform:none;padding:0 4px;border:0;background:transparent;color:#777985;min-width:30px}
+.podcast-actions a.listen{display:none}
 .podcast-actions a.listen:hover{background:#7657e8;border-color:#7657e8}
 .podcast-actions button{background:#fff}
-.podcast-actions button.following{background:#f1efff;color:#7057d7;border-color:#e4defe}
+.podcast-actions button.following{background:transparent;color:#d43d58}
 .section-head{border-bottom:1px solid #e5e5ea;padding:36px 0 12px;margin-top:8px}
 .section-head h2{font:700 25px 'DM Sans';letter-spacing:-.04em}
 .section-head span{font:10px 'DM Mono';color:#858692}
 .episode-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .episode{background:#fff;border:1px solid #ebebef;border-radius:14px;padding:16px}
-.episode h3{font:600 16px/1.25 'DM Sans';letter-spacing:-.02em}
+.episode h3{font:600 15px/1.25 'DM Sans';letter-spacing:-.02em}.episode h3 a{color:inherit;text-decoration:none}.episode h3 a:hover{color:var(--red)}
 .episode p{font-size:12px;color:#777985}
 .episode-meta{font:9px 'DM Mono';color:#8a8b96}
 .episode a{font:500 11px 'DM Sans';color:#7657e8;text-transform:none}
@@ -60,10 +60,10 @@ nav a{color:#666875}nav a:hover{color:var(--red)}
 .notice{margin:30px 0;padding:14px 16px;background:#f0eff5;border-radius:12px;font-size:11px;color:#777985}
 footer{margin-top:42px;padding:20px 0 32px;border-top:1px solid #e5e5ea;font-size:9px;color:#858692}
 footer a{color:#171923}
-@media(max-width:980px){.podcast-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.wrap{padding:0 20px}.podcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.podcast{padding:12px}.podcast-desc{min-height:0}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}.intro{padding:38px 0 18px}}
-@media(max-width:520px){.wrap{padding:0 16px}.podcast-grid,.episode-list{grid-template-columns:1fr 1fr}.podcast h3{font-size:16px}.podcast-actions{flex-direction:column}.podcast-actions a,.podcast-actions button{width:100%}.toolbar{grid-template-columns:1fr}.toolbar input{grid-column:auto}.tabs{gap:7px}.tab{flex:0 0 auto}.top{padding-top:14px}}
-@media(max-width:380px){.podcast-grid,.episode-list{grid-template-columns:1fr}.podcast-top{display:flex;gap:12px}.cover{width:88px;height:88px;flex:0 0 88px;margin:0}.podcast-actions{flex-direction:row}}
+@media(max-width:980px){.podcast-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.wrap{padding:0 20px}.podcast-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.podcast{padding:12px}.podcast-desc{min-height:0}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}.intro{padding:38px 0 18px}}
+@media(max-width:520px){.wrap{padding:0 16px}.podcast-grid,.episode-list{grid-template-columns:repeat(2,minmax(0,1fr))}.podcast h3{font-size:13px}.podcast-actions{flex-direction:column}.podcast-actions a,.podcast-actions button{width:100%}.toolbar{grid-template-columns:1fr}.toolbar input{grid-column:auto}.tabs{gap:7px}.tab{flex:0 0 auto}.top{padding-top:14px}}
+@media(max-width:380px){.podcast-grid,.episode-list{grid-template-columns:1fr}.podcast-top{display:flex;gap:8px}.cover{width:52px;height:52px;flex:0 0 52px;margin:0}.podcast-actions{flex-direction:row}}
 
 </style>
 <link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-6">
@@ -72,13 +72,13 @@ footer a{color:#171923}
 <div class="top">El Quiosco · Cultura sonora</div>
 <header><h1>El Quiosco</h1><p>Un directorio para escuchar con criterio</p></header>
 <nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a><a href="/el-quiosco/perfil/">Mi perfil</a></nav>
-<section class="intro"><h2>Escucha algo<br>que te interese.</h2></section>
+<section class="intro"><h2>Podcasts</h2></section>
 <div class="tabs" role="tablist"><button class="tab" id="tab-explore" role="tab" aria-selected="true">Explorar</button><button class="tab" id="tab-following" role="tab" aria-selected="false">Mis podcasts</button></div>
 <div id="explore-tools" class="toolbar"><input id="search" type="search" placeholder="Buscar podcasts, medios o temas…" aria-label="Buscar podcasts"><select id="category" aria-label="Filtrar por temática"><option value="">Todas las temáticas</option></select><button class="btn" id="clear">Limpiar</button></div>
 <div class="status" id="status" aria-live="polite">Cargando directorio…</div>
 <section id="podcasts" class="podcast-grid"></section>
 <section id="episodes-section" hidden><div class="section-head"><h2>Últimos episodios</h2><span id="episode-count"></span></div><div id="episodes" class="episode-list"></div></section>
-<p class="notice">Los nuevos episodios se incorporan automáticamente desde las fuentes RSS. Puedes seguir tus programas y escuchar cada capítulo en Spotify.</p>
+
 <footer><span>El Quiosco · Podcasts</span><a href="/el-quiosco/">Volver a la portada</a></footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="/el-quiosco/data/supabase-config.js?v=20261205-3"></script><script src="/el-quiosco/js/account.js?v=20261205-2"></script>
@@ -90,8 +90,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const date=s=>{if(!s)return '';const d=new Date(s);return Number.isNaN(d.getTime())?s:new Intl.DateTimeFormat('es-ES',{dateStyle:'medium'}).format(d)};
 function setTab(tab){state.tab=tab;$('tab-explore').setAttribute('aria-selected',tab==='explore');$('tab-following').setAttribute('aria-selected',tab==='following');$('explore-tools').hidden=tab!=='explore';render();}
 function visiblePodcasts(){const q=$('search').value.trim().toLocaleLowerCase('es');const cat=$('category').value;return state.podcasts.filter(p=>(state.tab!=='following'||state.follows.has(p.id))&&(!cat||p.category===cat)&&(!q||[p.title,p.publisher,p.description,p.category].join(' ').toLocaleLowerCase('es').includes(q)));}
-function podcastCard(p){const followed=state.follows.has(p.id);const cover=p.image_url?'<img class="cover" loading="lazy" src="'+esc(p.image_url)+'" alt="">':'<div class="cover cover-placeholder">P</div>';return '<article class="podcast"><div class="podcast-top">'+cover+'<div><h3>'+esc(p.title)+'</h3><div class="publisher">'+esc(p.publisher||'')+'</div><div class="chips">'+(p.category?'<span class="chip">'+esc(p.category)+'</span>':'')+(p.language?'<span class="chip">'+esc(p.language)+'</span>':'')+'</div></div></div><p class="podcast-desc">'+esc(p.description||'Sin descripción disponible.')+'</p><div class="podcast-actions">'+(p.spotify_url?'<a class="listen" href="'+esc(p.spotify_url)+'" target="_blank" rel="noopener">Escuchar en Spotify</a>':'')+'<button data-follow="'+esc(p.id)+'" class="'+(followed?'following':'')+'" '+(!state.session?'title="Inicia sesión para guardar"':'')+'>'+(followed?'Siguiendo ✓':'+ Seguir')+'</button></div></article>';}
-function render(){const list=visiblePodcasts();$('podcasts').innerHTML=list.length?list.map(podcastCard).join(''):'<div class="empty">'+(state.tab==='following'?'Todavía no sigues ningún podcast. Explora el directorio y guarda los que te interesen.':'El catálogo se está preparando. Pronto podrás explorar programas por temática, medio e idioma.')+'</div>';$('status').textContent=state.tab==='following'?(state.session?state.follows.size+' podcasts en tu lista':'Inicia sesión para consultar y guardar tus podcasts'):(state.podcasts.length+' podcasts en el directorio');const followedEpisodes=state.episodes.filter(e=>state.follows.has(e.podcast_id));const episodes=state.tab==='following'?followedEpisodes:[];$('episodes-section').hidden=state.tab!=='following';$('episode-count').textContent=episodes.length+' episodios';$('episodes').innerHTML=episodes.length?episodes.map(e=>{const p=state.podcasts.find(x=>x.id===e.podcast_id);return '<article class="episode"><div class="episode-meta">'+esc(p?.title||'Podcast')+' · '+esc(date(e.published_at))+'</div><h3>'+esc(e.title)+'</h3>'+(e.description?'<p>'+esc(e.description)+'</p>':'')+(e.spotify_url?'<a href="'+esc(e.spotify_url)+'" target="_blank" rel="noopener">Escuchar en Spotify ↗</a>':'')+'</article>';}).join(''):'<div class="empty">Cuando sigas podcasts y se detecten nuevos capítulos, aparecerán aquí ordenados por fecha.</div>';}
+function podcastCard(p){const followed=state.follows.has(p.id);const cover=p.image_url?'<img class="cover" loading="lazy" src="'+esc(p.image_url)+'" alt="">':'<div class="cover cover-placeholder">P</div>';return '<article class="podcast"><div class="podcast-top">'+cover+'<div><h3><a href="'+esc(p.spotify_url||'#')+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">'+esc(p.title)+'</a></h3></div></div><div class="podcast-actions"><button data-follow="'+esc(p.id)+'" aria-label="'+(followed?'Dejar de seguir':'Seguir')+' '+esc(p.title)+'" title="'+(followed?'Dejar de seguir':'Seguir')+'" class="'+(followed?'following':'')+'">'+(followed?'♥':'♡')+'</button></div></article>';}
+function render(){const list=visiblePodcasts();$('podcasts').innerHTML=list.length?list.map(podcastCard).join(''):'<div class="empty">'+(state.tab==='following'?'Todavía no sigues ningún podcast. Explora el directorio y guarda los que te interesen.':'El catálogo se está preparando. Pronto podrás explorar programas por temática, medio e idioma.')+'</div>';$('status').textContent=state.tab==='following'?(state.session?state.follows.size+' podcasts en tu lista':'Inicia sesión para consultar y guardar tus podcasts'):(state.podcasts.length+' podcasts en el directorio');const followedEpisodes=state.episodes.filter(e=>state.follows.has(e.podcast_id));const episodes=state.tab==='following'?followedEpisodes:[];$('episodes-section').hidden=state.tab!=='following';$('episode-count').textContent=episodes.length+' episodios';$('episodes').innerHTML=episodes.length?episodes.map(e=>{const p=state.podcasts.find(x=>x.id===e.podcast_id);return '<article class="episode"><div class="episode-meta">'+esc(p?.title||'Podcast')+' · '+esc(date(e.published_at))+'</div><h3><a href="'+esc(e.spotify_url||p?.spotify_url||'#')+'" target="_blank" rel="noopener">'+esc(e.title)+'</a></h3></article>';}).join(''):'<div class="empty">Cuando sigas podcasts y se detecten nuevos capítulos, aparecerán aquí ordenados por fecha.</div>';}
 async function loadFollows(){const client=window.QuioscoAccount?.client;if(!client||!state.session)return;const {data,error}=await client.from('podcast_follows').select('podcast_id');if(error){$('status').textContent='No se han podido cargar tus podcasts. Comprueba que has aplicado el esquema de Supabase.';return;}state.follows=new Set((data||[]).map(x=>x.podcast_id));render();}
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-follow]');if(!b)return;if(!state.session){$('status').textContent='Inicia sesión desde «Mi perfil» para guardar podcasts.';return;}const id=b.dataset.follow,client=window.QuioscoAccount.client;b.disabled=true;let result;if(state.follows.has(id))result=await client.from('podcast_follows').delete().eq('podcast_id',id);else result=await client.from('podcast_follows').insert({user_id:state.session.user.id,podcast_id:id});if(result.error){$('status').textContent='No se ha podido actualizar tu lista: '+result.error.message;b.disabled=false;return;}if(state.follows.has(id))state.follows.delete(id);else state.follows.add(id);render();});
 $('tab-explore').addEventListener('click',()=>setTab('explore'));$('tab-following').addEventListener('click',()=>setTab('following'));$('search').addEventListener('input',render);$('category').addEventListener('change',render);$('clear').addEventListener('click',()=>{$('search').value='';$('category').value='';render();});
