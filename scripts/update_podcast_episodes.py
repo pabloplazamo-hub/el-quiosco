@@ -193,6 +193,14 @@ def fetch_feed(podcast):
 def main():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     episodes = []
+    try:
+        previous_payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        previous_episodes = {
+            item.get("id"): item for item in previous_payload.get("episodes", [])
+            if item.get("id")
+        }
+    except (OSError, ValueError, AttributeError):
+        previous_episodes = {}
     failures = []
     catalog_changed = False
     podcasts = [p for p in catalog.get("podcasts", []) if p.get("rss_url")]
@@ -207,6 +215,11 @@ def main():
             previous_image = podcast.get("image_url", "")
             found = fetch_feed(podcast)
             for episode in found:
+                previous = previous_episodes.get(episode["id"], {})
+                if previous.get("spotify_url"):
+                    episode["spotify_url"] = previous["spotify_url"]
+                if previous.get("image_url"):
+                    episode["image_url"] = previous["image_url"]
                 if spotify_enabled:
                     spotify_item = match_spotify_episode(
                         episode["title"], podcast, episode.get("spotify_url", "")
