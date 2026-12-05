@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "updated_at": "06:30",
-  "edition_label": "Edición ampliada · sábado 5 de diciembre · 45 noticias",
+  "edition_label": "Edición ampliada · sábado 5 de diciembre · 40 noticias",
   "stories": [
     {
       "section": "espana",
@@ -604,36 +604,6 @@
       ]
     },
     {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "València celebra su designación como Capital Europea de la Innovación 2027",
-      "summary": "La alcaldesa, María José Catalá, reunió en el Ayuntamiento a representantes del ecosistema innovador que respaldó la candidatura, después de que la ciudad se impusiera a Madrid y Montpellier en los iCapital Awards. El reconocimiento europeo está acompañado de un premio de un millón de euros, que el consistorio prevé destinar a impulsar empresas, empleo y servicios públicos.",
-      "source": "Ayuntamiento de València",
-      "author": "Redacción institucional",
-      "published_at": "4 dic 2026",
-      "url": "https://www.valencia.es/cas/test-usbf",
-      "type": "Ciudad · Innovación",
-      "coverage": [
-        {
-          "source": "Ayuntamiento de València",
-          "title": "València celebra su designación como Capital Europea de la Innovación 2027",
-          "published_at": "4 dic 2026",
-          "url": "https://www.valencia.es/cas/test-usbf"
-        },
-        {
-          "source": "Valencia Plaza",
-          "title": "València gana la Capitalidad Europea de la Innovación 2027",
-          "published_at": "3 dic 2026 · 11:40",
-          "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
       "section": "economia",
       "importance": "relevante",
       "featured": false,
@@ -690,7 +660,7 @@
       "source": "EL PAÍS · RTVE · El Independiente",
       "author": "Liliana Ochoa · Silvia Quílez",
       "published_at": "4 dic 2026",
-      "url": "https://elpais.com/noticias/audiencia-nacional/",
+      "url": "https://www.elindependiente.com/espana/2026/12/04/audiencia-nacional-portazo-zapatero-rechaza-preguntar-arabia-saudi-joyas/",
       "type": "Tribunales · Caso Plus Ultra",
       "coverage": [
         {
@@ -704,29 +674,6 @@
           "title": "La Audiencia Nacional da portazo a Zapatero y rechaza definitivamente preguntar a Arabia Saudí por las joyas",
           "published_at": "4 dic 2026",
           "url": "https://www.elindependiente.com/espana/2026/12/04/audiencia-nacional-portazo-zapatero-rechaza-preguntar-arabia-saudi-joyas/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La FAPE critica que la UCO revele datos de periodistas y sus fuentes en un informe",
-      "summary": "La Federación de Asociaciones de Periodistas de España expresa su preocupación por la inclusión de datos personales y referencias a fuentes periodísticas en documentación policial incorporada a una investigación judicial. La organización reclama medidas para proteger el secreto profesional y la confidencialidad de los informantes.",
-      "source": "EL PAÍS",
-      "author": "Redacción",
-      "published_at": "4 dic 2026 · 21:02",
-      "url": "https://elpais.com/noticias/audiencia-nacional/",
-      "type": "Periodismo · Secreto profesional",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "La FAPE critica que la UCO revele datos de periodistas y sus fuentes en un informe",
-          "url": "https://elpais.com/noticias/audiencia-nacional/"
         }
       ],
       "image": "",
@@ -766,36 +713,13 @@
       "source": "EFE",
       "author": "Agencia EFE",
       "published_at": "4 dic 2026",
-      "url": "https://efe.com/espana/",
+      "url": "https://efe.com/espana/acciona-exdirectivo-despedido-caso-koldo/",
       "type": "Tribunales · Empresas",
       "coverage": [
         {
           "source": "EFE",
           "title": "El TSJ de Madrid declara improcedente el despido de un exdirectivo de Acciona vinculado al caso Koldo",
           "url": "https://efe.com/espana/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "principal",
-      "featured": true,
-      "title": "Meloni y Le Pen acercan posiciones para intentar cambiar el rumbo político de la Unión Europea",
-      "summary": "La primera ministra italiana recibe en Roma a Ursula von der Leyen y a Marine Le Pen en una secuencia de encuentros que refleja la pugna por la orientación política de la UE. La aproximación entre Meloni y la dirigente francesa puede alterar los equilibrios entre las fuerzas conservadoras y la extrema derecha europea.",
-      "source": "La Vanguardia",
-      "author": "Redacción de Internacional",
-      "published_at": "5 dic 2026",
-      "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
-      "type": "Europa · Extrema derecha",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "Meloni y Le Pen acercan posiciones para intentar cambiar el rumbo político de la Unión Europea",
-          "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
         }
       ],
       "image": "",
@@ -873,29 +797,6 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "internacional",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Siete cayucos con más de 600 migrantes llegan a las costas de El Hierro y Tenerife",
-      "summary": "Los servicios de emergencia y Salvamento Marítimo han atendido la llegada de varias embarcaciones a Canarias. El episodio vuelve a situar la ruta atlántica y la presión sobre los recursos de acogida en el centro de la agenda migratoria.",
-      "source": "RTVE",
-      "author": "Santiago Riesco Pérez",
-      "published_at": "5 dic 2026",
-      "url": "https://www.rtve.es/noticias/",
-      "type": "Migración · Canarias",
-      "coverage": [
-        {
-          "source": "RTVE",
-          "title": "Siete cayucos con más de 600 migrantes llegan a las costas de El Hierro y Tenerife",
-          "url": "https://www.rtve.es/noticias/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
       "section": "economia",
       "importance": "principal",
       "featured": true,
@@ -904,7 +805,7 @@
       "source": "CINCO DÍAS · Bloomberg",
       "author": "Bloomberg",
       "published_at": "5 dic 2026",
-      "url": "https://cincodias.elpais.com/",
+      "url": "https://cincodias.elpais.com/economia/2026-12-04/amancio-ortega-supera-a-bernard-arnault-y-se-convierte-en-la-mayor-fortuna-de-europa.html",
       "type": "Empresas · Patrimonio",
       "coverage": [
         {
@@ -927,7 +828,7 @@
       "source": "CINCO DÍAS",
       "author": "Javier F. Magariño",
       "published_at": "4 dic 2026 · 15:10",
-      "url": "https://cincodias.elpais.com/ultimas-noticias/",
+      "url": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
       "type": "Empresas · Aerolíneas",
       "coverage": [
         {
@@ -950,7 +851,7 @@
       "source": "CINCO DÍAS",
       "author": "Javier F. Magariño",
       "published_at": "4 dic 2026 · 11:05",
-      "url": "https://cincodias.elpais.com/ultimas-noticias/",
+      "url": "https://cincodias.elpais.com/companias/2026-12-04/abertis-analiza-la-compra-del-negocio-de-autopistas-de-globalvia-en-una-operacion-de-alta-complejidad.html",
       "type": "Infraestructuras · Empresas",
       "coverage": [
         {
@@ -973,7 +874,7 @@
       "source": "CINCO DÍAS",
       "author": "Alsacia San Martín",
       "published_at": "4 dic 2026 · 10:33",
-      "url": "https://cincodias.elpais.com/economia/",
+      "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
       "type": "Vivienda · Mercado inmobiliario",
       "coverage": [
         {
@@ -1003,6 +904,11 @@
           "source": "VALENCIA PLAZA · Ayuntamiento de València",
           "title": "València será Capital Europea de la Innovación 2027 y recibirá un premio de un millón de euros",
           "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027"
+        },
+        {
+          "source": "Ayuntamiento de València",
+          "title": "València se convierte en Capital Europea de la Innovación 2027 y logra el máximo reconocimiento europeo, dotado con un millón de euros",
+          "url": "https://www.valencia.es/cas/actualidad/-/content/val%C3%A8ncia-capital-europea-de-la-innovaci%C3%B3n"
         }
       ],
       "image": "",
@@ -1078,29 +984,6 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Junji Ito presenta ‘Sensor’ en el Manga Barcelona, que celebra una nueva edición en L’Hospitalet",
-      "summary": "El dibujante japonés participa en el salón Manga Barcelona, que abre sus puertas en Fira Gran Via. La presencia del autor de terror coincide con la publicación de ‘Sensor’, una obra que explora el miedo y lo sobrenatural a través de su característico lenguaje gráfico.",
-      "source": "La Vanguardia",
-      "author": "Redacción de Cultura",
-      "published_at": "5 dic 2026",
-      "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05",
-      "type": "Cómic · Manga",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "Junji Ito presenta ‘Sensor’ en el Manga Barcelona, que celebra una nueva edición en L’Hospitalet",
-          "url": "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
   "analysis": "## España\nLa jornada está dominada por la transición del PSOE tras la dimisión de Pedro Sánchez, con una gestora de 22 miembros presidida por Francina Armengol, y por las conversaciones entre PP y Vox para formar Gobierno. La salida de Ione Belarra de la dirección de Podemos abre otro proceso interno. En los tribunales destacan el rechazo del Supremo a la querella de Vox contra Sánchez y Bolaños, la investigación de la Fiscalía sobre los pagos vinculados a la defensa de Koldo García y la decisión de la Audiencia Nacional sobre las joyas de José Luis Rodríguez Zapatero. También siguen la causa de Ceuta y las consecuencias laborales del caso Koldo.\n\n## Comunitat Valenciana\nLa agenda valenciana combina la reorganización de Vox en el Ayuntamiento de València, las exigencias del Consell de l'Audiovisual a À Punt sobre pluralismo y la situación judicial derivada de la dana. La capitalidad europea de la innovación 2027 sitúa a València en la agenda comunitaria. En el ámbito judicial, el Supremo ha anulado por segunda vez el nombramiento del presidente de la Sala de lo Contencioso-Administrativo del TSJCV. Se mantienen los asuntos de vivienda, movilidad, infraestructuras y la investigación del hinchable de Mislata.\n\n## Internacional\nLa diplomacia europea y atlántica presiona a Rusia para que acepte una fecha de negociación sobre Ucrania. En Oriente Próximo crece la tensión con los ataques hutíes sobre Arabia Saudí y las movilizaciones de Hizbulah en Beirut. En Estados Unidos, la condena de John Bolton añade un episodio de alto impacto a la batalla política sobre el manejo de información clasificada.\n\n## Economía\nLa OCDE mantiene una perspectiva de crecimiento relativamente sólida para España, pero alerta del incumplimiento de la senda de gasto y de una inflación más elevada. La edición recoge además los movimientos en grandes empresas, el mercado inmobiliario, el turismo y la situación de Plus Ultra.\n\n## Cultura\nLa selección cultural gana peso con la nueva entrega de Quimera, la selección semanal de Babelia, las propuestas de El Cultural y los estrenos cinematográficos. Se incorporan también las novedades de teatro, danza y cómic.",
@@ -1148,13 +1031,13 @@
   ],
   "quality_control": {
     "checked_at": "2026-12-05T06:30:00+01:00",
-    "total_stories": 45,
+    "total_stories": 40,
     "stories_by_section": {
-      "espana": 12,
-      "valencia": 9,
-      "internacional": 10,
+      "espana": 11,
+      "valencia": 8,
+      "internacional": 8,
       "economia": 8,
-      "cultura": 6
+      "cultura": 5
     },
     "methodology": "Edición ampliada manual preparada el sábado 5 de diciembre de 2026, hora peninsular. No se ha utilizado la API de OpenAI. Se han revisado portadas, índices y artículos individuales de EL PAÍS, EL MUNDO, La Vanguardia, El Confidencial, Las Provincias, Levante-EMV y Valencia Plaza, además de RTVE, EFE, Cinco Días, Babelia, Quimera y El Cultural. Se han incorporado piezas con enlace individual verificable y se han evitado duplicados. Cuando el acceso directo a una cabecera estaba limitado, se han contrastado los datos disponibles en otras fuentes y se ha conservado la atribución. DOGV y estrenos de cine se mantienen de la actualización previa; la última edición del DOGV incorporada corresponde al 4 de diciembre.",
     "sources": [
@@ -1267,7 +1150,7 @@
     ],
     "limitations": [
       "La revisión manual no equivale a una descarga automatizada completa de todos los RSS.",
-      "El acceso directo a EL MUNDO, El Confidencial, Las Provincias y Levante-EMV presenta limitaciones; se han utilizado índices, feeds y fuentes complementarias. No se han añadido titulares cuando no se ha podido verificar un enlace individual.",
+      "El acceso directo a EL MUNDO, El Confidencial, Las Provincias y Levante-EMV presenta limitaciones; se han utilizado índices, feeds y fuentes complementarias. Se han excluido titulares cuando no se ha podido verificar un enlace individual.",
       "El bloque DOGV conserva el análisis de la edición del 4 de diciembre; no se ha localizado una nueva edición posterior.",
       "Los estrenos de cine conservan la selección de la actualización anterior y deberán revisarse en el siguiente ciclo semanal.",
       "No se han añadido imágenes sin procedencia y crédito verificables."
