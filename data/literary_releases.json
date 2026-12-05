@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "selection_window_months": 2,
   "retention": "permanent",
   "categories": [
@@ -17,87 +17,6 @@
     }
   ],
   "books": [
-    {
-      "id": "jacky-anthony-passeron-2026",
-      "category": "narrativa",
-      "title": "Jacky",
-      "author": "Anthony Passeron",
-      "publisher": "Libros del Asteroide",
-      "publication_date": "2026-11-02",
-      "genre": "Narrativa",
-      "isbn": "9791388056239",
-      "book_url": "https://www.casadellibro.com/libro-jacky/9791388056239/18592913",
-      "why_selected": "Una novela autobiográfica sobre la infancia en los años ochenta y noventa, el abandono paterno y el refugio de los videojuegos. Passeron cruza la memoria familiar con la historia de las primeras consolas: una combinación de relato íntimo y memoria cultural que destaca entre las novedades del mes.",
-      "press_context": "ELLE destaca su mirada nostálgica sobre la llegada de los videojuegos y el modo en que se convierten en refugio ante el abandono familiar. La Crónica del Henares subraya el cruce entre la historia de la industria del videojuego y la ausencia del padre. La fecha y la edición española constan en la ficha comercial.",
-      "sources": [
-        {
-          "name": "ELLE",
-          "title": "9 novedades literarias de noviembre de 2026",
-          "url": "https://www.elle.com/es/living/ocio-cultura/a74293825/novedades-libros-novelas-noviembre-2026/",
-          "date": "2026-11-02"
-        },
-        {
-          "name": "La Crónica del Henares",
-          "title": "Novedades literarias de noviembre de 2026: nueve libros recomendados",
-          "url": "https://www.cronicadelhenares.com/2026/11/novedades-literarias-noviembre-2026.html",
-          "date": "2026-11-01"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "nada-es-negro-deirdre-madden-2026",
-      "category": "narrativa",
-      "title": "Nada es negro",
-      "author": "Deirdre Madden",
-      "publisher": "Errata Naturae",
-      "publication_date": "2026-11-02",
-      "genre": "Novela",
-      "isbn": "9791387597450",
-      "book_url": "https://www.agapea.com/Deirdre-Madden/Nada-es-negro-9791387597450-i.htm",
-      "why_selected": "Una novela irlandesa centrada en tres mujeres cuyas vidas se cruzan en la costa de Donegal. La independencia, la maternidad, el arte, la pérdida y el perdón aparecen ligados a la vida cotidiana, con una prosa que ha despertado interés crítico.",
-      "press_context": "ELLE la destaca por su retrato de la independencia, la maternidad, el arte, el amor y la pérdida, y por la delicadeza narrativa de Madden. Babelia la incluye entre los títulos destacados de noviembre y recuerda el reconocimiento de la autora con el premio Windham-Campbell en 2024.",
-      "sources": [
-        {
-          "name": "Babelia",
-          "title": "Los 25 libros más esperados de noviembre",
-          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
-          "date": "2026-11-02"
-        },
-        {
-          "name": "ELLE",
-          "title": "9 novedades literarias de noviembre de 2026",
-          "url": "https://www.elle.com/es/living/ocio-cultura/a74293825/novedades-libros-novelas-noviembre-2026/",
-          "date": "2026-11-02"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "el-hombre-que-solo-escribia-en-los-aviones-2026",
-      "category": "narrativa",
-      "title": "El hombre que solo escribía en los aviones",
-      "author": "Pedro Almodóvar",
-      "publisher": "Reservoir Books",
-      "publication_date": "2026-10-29",
-      "genre": "Narrativa",
-      "isbn": "9791387740566",
-      "book_url": "https://www.casadellibro.com/libro-el-hombre-que-solo-escribia-en-los-aviones/9791387740566/18257408",
-      "why_selected": "El regreso de Almodóvar a la ficción narrativa, después de su trayectoria cinematográfica, convierte el libro en una novedad cultural singular. Es una oportunidad para observar cómo traslada a la escritura su universo de personajes, memoria y emociones.",
-      "press_context": "La presentación editorial y las reseñas previas lo sitúan como su regreso a la ficción tras El último sueño. La ficha bibliográfica confirma la publicación española el 29 de octubre de 2026.",
-      "sources": [
-        {
-          "name": "La Crónica del Henares",
-          "title": "Ocho libros de octubre de 2026 que merecen tu tiempo",
-          "url": "https://www.cronicadelhenares.com/2026/09/novedades-literarias-octubre-2026.html",
-          "date": "2026-09-27"
-        }
-      ],
-      "added_at": "2026-12-04",
-      "cover_url": "https://www.infobae.com/resizer/v2/AMFXQZKSBZFIVEP3U46JBAOZPE.jpg?auth=192b2844f1d869f911f78c6c25a5d8d7726420da63a90ef02909c2836179b08f&height=630&quality=85&smart=true&width=1200",
-      "cover_alt": "Cubierta española de El hombre que solo escribía en los aviones, de Pedro Almodóvar",
-      "cover_source": "https://www.casadellibro.com/libro-el-hombre-que-solo-escribia-en-los-aviones/9791387740566/18257408"
-    },
     {
       "id": "la-madre-de-la-novia-alba-quintas-2026",
       "category": "narrativa",
@@ -127,62 +46,6 @@
       "added_at": "2026-12-04"
     },
     {
-      "id": "rilke-vida-abierta-sandra-richter-2026",
-      "category": "no-ficcion",
-      "title": "Rainer Maria Rilke o La vida abierta",
-      "author": "Sandra Richter",
-      "publisher": "Editorial Trotta",
-      "publication_date": "2026-11-02",
-      "genre": "Biografía / ensayo literario",
-      "isbn": "9788413643687",
-      "book_url": "https://www.trotta.es/libros/rainer-maria-rilke-o-la-vida-abierta/9788413643687/",
-      "why_selected": "Una biografía que revisa la imagen del poeta aislado y entregado exclusivamente a su obra. A partir de correspondencia, documentos inéditos y testimonios, reconstruye a un Rilke más implicado en la vida social, cultural y política de su tiempo. Es una de las propuestas de no ficción con mayor afinidad con la literatura y el pensamiento.",
-      "press_context": "Nueva Revista destaca que Richter desmonta el mito del poeta solitario y presenta sus relaciones personales y su posición en el mundo cultural. Zenda publicó en diciembre un adelanto del libro y subraya la dimensión existencial y artística de su idea de «lo abierto». La editorial confirma la edición española de noviembre de 2026.",
-      "sources": [
-        {
-          "name": "Nueva Revista",
-          "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
-          "url": "https://www.nuevarevista.net/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/",
-          "date": "2026-11-12"
-        },
-        {
-          "name": "Zenda",
-          "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
-          "url": "https://www.zendalibros.com/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Editorial Trotta",
-          "title": "Ficha editorial",
-          "url": "https://www.trotta.es/libros/rainer-maria-rilke-o-la-vida-abierta/9788413643687/",
-          "date": "2026-11-02"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "el-primer-posmoderno-javier-cercas-2026",
-      "category": "no-ficcion",
-      "title": "El primer posmoderno",
-      "author": "Javier Cercas",
-      "publisher": "Taurus",
-      "publication_date": "2026-11-05",
-      "genre": "Ensayo / literatura",
-      "isbn": "9788430629473",
-      "book_url": "https://www.casadellibro.com/libro-el-primer-posmoderno/9788430629473/18394616",
-      "why_selected": "Cercas estudia la obra de Gonzalo Suárez, un creador que se adelantó a su tiempo y cuya narrativa fue considerada excéntrica antes de influir en generaciones posteriores. Interesa como ensayo sobre literatura, modernidad y la construcción de una tradición cultural.",
-      "press_context": "La ficha editorial y comercial presenta el libro como un estudio de la obra literaria de Gonzalo Suárez y recoge la idea de que su escritura, inicialmente inclasificable, anticipó formas narrativas que después se normalizaron.",
-      "sources": [
-        {
-          "name": "Casa del Libro",
-          "title": "El primer posmoderno",
-          "url": "https://www.casadellibro.com/libro-el-primer-posmoderno/9788430629473/18394616",
-          "date": "2026-11-05"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
       "id": "all-you-need-is-hate-daniel-sedcontra-2026",
       "category": "no-ficcion",
       "title": "All You Need Is Hate",
@@ -206,64 +69,6 @@
           "title": "All You Need Is Hate",
           "url": "https://www.casadellibro.com/libro-all-you-need-is-hate/9788410045538/19012650",
           "date": "2026-11-25"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "el-mundo-de-juan-lobon-luis-berenguer-2026",
-      "category": "clasicos",
-      "title": "El mundo de Juan Lobón",
-      "author": "Luis Berenguer",
-      "publisher": "Libros del Asteroide",
-      "publication_date": "2026-10-26",
-      "original_year": 1967,
-      "genre": "Clásico recuperado / narrativa española",
-      "isbn": "9791388056222",
-      "book_url": "https://www.librosdelasteroide.com/public/libro/el-mundo-de-juan-lobon",
-      "why_selected": "Recuperación de una novela española publicada originalmente en 1967 y distinguida con el Premio de la Crítica. Su protagonista, un cazador furtivo andaluz, cuenta desde la cárcel la desaparición de un mundo rural y una forma de relacionarse con la naturaleza. La edición incorpora un prólogo de Ignacio Peyró.",
-      "press_context": "La editorial destaca la recreación del habla popular, la conexión del protagonista con la naturaleza y la vigencia de la novela. La recuperación fue señalada también por medios especializados como una de las reediciones relevantes del otoño.",
-      "sources": [
-        {
-          "name": "Libros del Asteroide",
-          "title": "El mundo de Juan Lobón",
-          "url": "https://www.librosdelasteroide.com/public/libro/el-mundo-de-juan-lobon",
-          "date": "2026-10-26"
-        },
-        {
-          "name": "Caza Libre",
-          "title": "El mundo de Juan Lobón regresa a las librerías el 26 de octubre",
-          "url": "https://cazalibre.com/noticias/el-mundo-juan-lobon-reedicion-26-octubre-2026",
-          "date": "2026-10-15"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "el-vivo-anna-starobinets-2026",
-      "category": "clasicos",
-      "title": "El Vivo",
-      "author": "Anna Starobinets",
-      "publisher": "Impedimenta",
-      "publication_date": "2026-11-02",
-      "original_year": 2011,
-      "genre": "Clásico contemporáneo recuperado / ciencia ficción",
-      "isbn": "9791388412042",
-      "book_url": "https://impedimenta.es/producto/el-vivo",
-      "why_selected": "Reedición de la novela distópica de 2011 que imagina una sociedad gobernada por una conciencia colectiva y por la estadística. Su reflexión sobre identidad, memoria, vigilancia y control resulta especialmente pertinente en el presente.",
-      "press_context": "Babelia la selecciona entre los libros destacados de noviembre y la describe a partir de su inquietante sistema de reencarnación y control colectivo. Impedimenta la presenta como una fábula oscura sobre los límites de la condición humana; la crítica la ha relacionado con las distopías de Orwell y Atwood.",
-      "sources": [
-        {
-          "name": "Babelia",
-          "title": "Los 25 libros más esperados de noviembre",
-          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
-          "date": "2026-11-02"
-        },
-        {
-          "name": "Impedimenta",
-          "title": "El Vivo",
-          "url": "https://impedimenta.es/producto/el-vivo",
-          "date": "2026-11-02"
         }
       ],
       "added_at": "2026-12-04"
@@ -321,17 +126,406 @@
       "added_at": "2026-12-04"
     },
     {
-      "id": "hotel-vaim-jon-fosse-2026",
+      "id": "querida-sharik-margarita-garcia-robayo-2026",
       "category": "narrativa",
-      "title": "Hotel Vaim",
-      "author": "Jon Fosse",
-      "publisher": "Random House",
-      "publication_date": "2026-10-01",
+      "title": "Querida Sharik",
+      "author": "Margarita García Robayo",
+      "publisher": "Anagrama",
+      "publication_date": "2026-11-18",
       "genre": "Novela",
-      "isbn": "9788439746607",
-      "book_url": "https://www.casadellibro.com/libro-vaim-hotel/9788439746607/18288206",
-      "why_selected": "Segunda entrega de la trilogía de Vaim: Fosse vuelve a explorar el tiempo, la identidad y la extrañeza de lo cotidiano con su prosa minimalista.",
-      "press_context": "Babelia la incluyó entre sus 25 libros más esperados de octubre.",
+      "isbn": "9788433952769",
+      "book_url": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/premio-herralde-de-novela/9788433952769/NH_803",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788433952769-L.jpg",
+      "cover_alt": "Cubierta de Querida Sharik, de Margarita García Robayo",
+      "why_selected": "Una genealogía familiar que parte de una prueba genética y se convierte en una indagación sobre la esclavitud, la memoria de las mujeres y la herencia colonial. Combina una voz narrativa poderosa con humor e ironía.",
+      "press_context": "Domingo Ródenas de Moya, en Babelia, elogia la energía de la voz narrativa, la sutileza de la mirada y la capacidad de la autora para combinar anécdotas humorísticas con dramas históricos silenciados. La considera una novela lograda.",
+      "sources": [
+        {
+          "name": "Babelia / EL PAÍS",
+          "title": "¡No es una homilía woke! Margarita García Robayo invoca el sufrimiento secular de las mujeres",
+          "url": "https://elpais.com/babelia/2026-11-24/no-es-una-homilia-woke-margarita-garcia-robayo-invoca-el-sufrimiento-secular-de-las-mujeres.html",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "Editorial Anagrama",
+          "title": "Querida Sharik — ficha editorial",
+          "url": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/premio-herralde-de-novela/9788433952769/NH_803",
+          "date": "2026-11-18"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "perder-la-guerra-jon-lee-anderson-2026",
+      "category": "no-ficcion",
+      "title": "Perder la guerra",
+      "author": "Jon Lee Anderson",
+      "publisher": "Anagrama",
+      "publication_date": "2026-11-11",
+      "genre": "Crónica / periodismo internacional",
+      "isbn": "9788433952691",
+      "book_url": "https://www.anagrama-ed.es/libro/cronicas/perder-la-guerra/9788433952691/CR_150",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788433952691-L.jpg",
+      "cover_alt": "Cubierta de Perder la guerra, de Jon Lee Anderson",
+      "why_selected": "Reúne reportajes escritos sobre el terreno para The New Yorker entre 2001 y 2021 y reconstruye el fracaso de la intervención estadounidense en Afganistán. Una crónica de largo recorrido que aporta contexto histórico y geopolítico.",
+      "press_context": "La ficha editorial y el avance de lectura permiten comprobar el alcance temporal y periodístico del volumen. Se incorpora por la trayectoria del reportero y el valor documental de las crónicas; no se presenta como una obra avalada por las revistas críticas prioritarias.",
+      "sources": [
+        {
+          "name": "Editorial Anagrama",
+          "title": "Perder la guerra — ficha editorial",
+          "url": "https://www.anagrama-ed.es/libro/cronicas/perder-la-guerra/9788433952691/CR_150",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Editorial Anagrama",
+          "title": "Empieza a leer Perder la guerra",
+          "url": "https://www.anagrama-ed.es/noticias/empieza-a-leer/empieza-a-leer-perder-la-guerra-de-jon-lee-anderson-1710",
+          "date": "2026-11-11"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "el-primer-posmoderno-javier-cercas-2026",
+      "category": "no-ficcion",
+      "title": "El primer posmoderno",
+      "author": "Javier Cercas",
+      "publisher": "Taurus",
+      "publication_date": "2026-11-05",
+      "genre": "Ensayo / literatura",
+      "isbn": "9788430629473",
+      "book_url": "https://www.casadellibro.com/libro-el-primer-posmoderno/9788430629473/18394616",
+      "why_selected": "Cercas estudia la obra de Gonzalo Suárez, un creador que se adelantó a su tiempo y cuya narrativa fue considerada excéntrica antes de influir en generaciones posteriores. Interesa como ensayo sobre literatura, modernidad y la construcción de una tradición cultural.",
+      "press_context": "La ficha editorial y comercial presenta el libro como un estudio de la obra literaria de Gonzalo Suárez y recoge la idea de que su escritura, inicialmente inclasificable, anticipó formas narrativas que después se normalizaron.",
+      "sources": [
+        {
+          "name": "Casa del Libro",
+          "title": "El primer posmoderno",
+          "url": "https://www.casadellibro.com/libro-el-primer-posmoderno/9788430629473/18394616",
+          "date": "2026-11-05"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "jacky-anthony-passeron-2026",
+      "category": "narrativa",
+      "title": "Jacky",
+      "author": "Anthony Passeron",
+      "publisher": "Libros del Asteroide",
+      "publication_date": "2026-11-02",
+      "genre": "Narrativa",
+      "isbn": "9791388056239",
+      "book_url": "https://www.casadellibro.com/libro-jacky/9791388056239/18592913",
+      "why_selected": "Una novela autobiográfica sobre la infancia en los años ochenta y noventa, el abandono paterno y el refugio de los videojuegos. Passeron cruza la memoria familiar con la historia de las primeras consolas: una combinación de relato íntimo y memoria cultural que destaca entre las novedades del mes.",
+      "press_context": "ELLE destaca su mirada nostálgica sobre la llegada de los videojuegos y el modo en que se convierten en refugio ante el abandono familiar. La Crónica del Henares subraya el cruce entre la historia de la industria del videojuego y la ausencia del padre. La fecha y la edición española constan en la ficha comercial.",
+      "sources": [
+        {
+          "name": "ELLE",
+          "title": "9 novedades literarias de noviembre de 2026",
+          "url": "https://www.elle.com/es/living/ocio-cultura/a74293825/novedades-libros-novelas-noviembre-2026/",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "La Crónica del Henares",
+          "title": "Novedades literarias de noviembre de 2026: nueve libros recomendados",
+          "url": "https://www.cronicadelhenares.com/2026/11/novedades-literarias-noviembre-2026.html",
+          "date": "2026-11-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "nada-es-negro-deirdre-madden-2026",
+      "category": "narrativa",
+      "title": "Nada es negro",
+      "author": "Deirdre Madden",
+      "publisher": "Errata Naturae",
+      "publication_date": "2026-11-02",
+      "genre": "Novela",
+      "isbn": "9791387597450",
+      "book_url": "https://www.agapea.com/Deirdre-Madden/Nada-es-negro-9791387597450-i.htm",
+      "why_selected": "Una novela irlandesa centrada en tres mujeres cuyas vidas se cruzan en la costa de Donegal. La independencia, la maternidad, el arte, la pérdida y el perdón aparecen ligados a la vida cotidiana, con una prosa que ha despertado interés crítico.",
+      "press_context": "ELLE la destaca por su retrato de la independencia, la maternidad, el arte, el amor y la pérdida, y por la delicadeza narrativa de Madden. Babelia la incluye entre los títulos destacados de noviembre y recuerda el reconocimiento de la autora con el premio Windham-Campbell en 2024.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de noviembre",
+          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "ELLE",
+          "title": "9 novedades literarias de noviembre de 2026",
+          "url": "https://www.elle.com/es/living/ocio-cultura/a74293825/novedades-libros-novelas-noviembre-2026/",
+          "date": "2026-11-02"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "rilke-vida-abierta-sandra-richter-2026",
+      "category": "no-ficcion",
+      "title": "Rainer Maria Rilke o La vida abierta",
+      "author": "Sandra Richter",
+      "publisher": "Editorial Trotta",
+      "publication_date": "2026-11-02",
+      "genre": "Biografía / ensayo literario",
+      "isbn": "9788413643687",
+      "book_url": "https://www.trotta.es/libros/rainer-maria-rilke-o-la-vida-abierta/9788413643687/",
+      "why_selected": "Una biografía que revisa la imagen del poeta aislado y entregado exclusivamente a su obra. A partir de correspondencia, documentos inéditos y testimonios, reconstruye a un Rilke más implicado en la vida social, cultural y política de su tiempo. Es una de las propuestas de no ficción con mayor afinidad con la literatura y el pensamiento.",
+      "press_context": "Nueva Revista destaca que Richter desmonta el mito del poeta solitario y presenta sus relaciones personales y su posición en el mundo cultural. Zenda publicó en diciembre un adelanto del libro y subraya la dimensión existencial y artística de su idea de «lo abierto». La editorial confirma la edición española de noviembre de 2026.",
+      "sources": [
+        {
+          "name": "Nueva Revista",
+          "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
+          "url": "https://www.nuevarevista.net/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "Zenda",
+          "title": "Rainer Maria Rilke o La vida abierta, de Sandra Richter",
+          "url": "https://www.zendalibros.com/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Editorial Trotta",
+          "title": "Ficha editorial",
+          "url": "https://www.trotta.es/libros/rainer-maria-rilke-o-la-vida-abierta/9788413643687/",
+          "date": "2026-11-02"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-vivo-anna-starobinets-2026",
+      "category": "clasicos",
+      "title": "El Vivo",
+      "author": "Anna Starobinets",
+      "publisher": "Impedimenta",
+      "publication_date": "2026-11-02",
+      "original_year": 2011,
+      "genre": "Clásico contemporáneo recuperado / ciencia ficción",
+      "isbn": "9791388412042",
+      "book_url": "https://impedimenta.es/producto/el-vivo",
+      "why_selected": "Reedición de la novela distópica de 2011 que imagina una sociedad gobernada por una conciencia colectiva y por la estadística. Su reflexión sobre identidad, memoria, vigilancia y control resulta especialmente pertinente en el presente.",
+      "press_context": "Babelia la selecciona entre los libros destacados de noviembre y la describe a partir de su inquietante sistema de reencarnación y control colectivo. Impedimenta la presenta como una fábula oscura sobre los límites de la condición humana; la crítica la ha relacionado con las distopías de Orwell y Atwood.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de noviembre",
+          "url": "https://elpais.com/babelia/2026-11-02/los-25-libros-mas-esperados-de-noviembre.html",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Impedimenta",
+          "title": "El Vivo",
+          "url": "https://impedimenta.es/producto/el-vivo",
+          "date": "2026-11-02"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "mi-soniechka-marina-tsvietaieva-2026",
+      "category": "narrativa",
+      "title": "Mi Sóniechka",
+      "author": "Marina Tsvietáieva",
+      "publisher": "Bamba Editorial",
+      "publication_date": "2026-11-01",
+      "genre": "Narrativa / novela breve",
+      "isbn": "9791399280128",
+      "book_url": "https://www.laie.es/es/libro/mi-soniechka/2143154/safa.paths.inici",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9791399280128-L.jpg",
+      "cover_alt": "Cubierta de Mi Sóniechka, de Marina Tsvietáieva",
+      "why_selected": "Relato de una amistad amorosa en el Moscú de 1919, durante los años posteriores a la Revolución rusa. La obra convierte la memoria de una relación y de una época convulsa en una reflexión poética sobre el amor y el deseo de detener el tiempo.",
+      "press_context": "La ficha editorial y las librerías consultadas describen el libro como una obra autobiográfica y poética sobre Sóniechka Holliday y la vida en Moscú tras la Revolución. Se incorpora como recuperación literaria por su interés propio; no se le atribuye respaldo crítico no localizado.",
+      "sources": [
+        {
+          "name": "Laie",
+          "title": "Mi Sóniechka — ficha del libro",
+          "url": "https://www.laie.es/es/libro/mi-soniechka/2143154/safa.paths.inici",
+          "date": "2026-11-01"
+        },
+        {
+          "name": "Distribuciones Cimadevilla",
+          "title": "Mi Sóniechka — ficha bibliográfica",
+          "url": "https://www.discimadevilla.com/libro/mi-soniechka-9791399280128/E270000018",
+          "date": "2026-11-01"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "el-hombre-que-solo-escribia-en-los-aviones-2026",
+      "category": "narrativa",
+      "title": "El hombre que solo escribía en los aviones",
+      "author": "Pedro Almodóvar",
+      "publisher": "Reservoir Books",
+      "publication_date": "2026-10-29",
+      "genre": "Narrativa",
+      "isbn": "9791387740566",
+      "book_url": "https://www.casadellibro.com/libro-el-hombre-que-solo-escribia-en-los-aviones/9791387740566/18257408",
+      "why_selected": "El regreso de Almodóvar a la ficción narrativa, después de su trayectoria cinematográfica, convierte el libro en una novedad cultural singular. Es una oportunidad para observar cómo traslada a la escritura su universo de personajes, memoria y emociones.",
+      "press_context": "La presentación editorial y las reseñas previas lo sitúan como su regreso a la ficción tras El último sueño. La ficha bibliográfica confirma la publicación española el 29 de octubre de 2026.",
+      "sources": [
+        {
+          "name": "La Crónica del Henares",
+          "title": "Ocho libros de octubre de 2026 que merecen tu tiempo",
+          "url": "https://www.cronicadelhenares.com/2026/09/novedades-literarias-octubre-2026.html",
+          "date": "2026-09-27"
+        }
+      ],
+      "added_at": "2026-12-04",
+      "cover_url": "https://www.infobae.com/resizer/v2/AMFXQZKSBZFIVEP3U46JBAOZPE.jpg?auth=192b2844f1d869f911f78c6c25a5d8d7726420da63a90ef02909c2836179b08f&height=630&quality=85&smart=true&width=1200",
+      "cover_alt": "Cubierta española de El hombre que solo escribía en los aviones, de Pedro Almodóvar",
+      "cover_source": "https://www.casadellibro.com/libro-el-hombre-que-solo-escribia-en-los-aviones/9791387740566/18257408"
+    },
+    {
+      "id": "no-puedes-quedarte-aqui-eternamente-edurne-portela-2026",
+      "category": "no-ficcion",
+      "title": "No puedes quedarte aquí eternamente",
+      "author": "Edurne Portela",
+      "publisher": "Galaxia Gutenberg",
+      "publication_date": "2026-10-28",
+      "genre": "Ensayo biográfico / memoria histórica",
+      "isbn": "9791388236013",
+      "book_url": "https://www.galaxiagutenberg.com/producto/no-puedes-quedarte-aqui-eternamente/",
+      "why_selected": "Portela reconstruye la vida de Marie-Jeanne Echeverria, resistente vascofrancesa deportada a Ravensbrück, y examina qué significa sobrevivir a la deportación y transmitir esa memoria.",
+      "press_context": "Babelia lo incluyó entre sus títulos destacados de octubre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "el-mundo-de-juan-lobon-luis-berenguer-2026",
+      "category": "clasicos",
+      "title": "El mundo de Juan Lobón",
+      "author": "Luis Berenguer",
+      "publisher": "Libros del Asteroide",
+      "publication_date": "2026-10-26",
+      "original_year": 1967,
+      "genre": "Clásico recuperado / narrativa española",
+      "isbn": "9791388056222",
+      "book_url": "https://www.librosdelasteroide.com/public/libro/el-mundo-de-juan-lobon",
+      "why_selected": "Recuperación de una novela española publicada originalmente en 1967 y distinguida con el Premio de la Crítica. Su protagonista, un cazador furtivo andaluz, cuenta desde la cárcel la desaparición de un mundo rural y una forma de relacionarse con la naturaleza. La edición incorpora un prólogo de Ignacio Peyró.",
+      "press_context": "La editorial destaca la recreación del habla popular, la conexión del protagonista con la naturaleza y la vigencia de la novela. La recuperación fue señalada también por medios especializados como una de las reediciones relevantes del otoño.",
+      "sources": [
+        {
+          "name": "Libros del Asteroide",
+          "title": "El mundo de Juan Lobón",
+          "url": "https://www.librosdelasteroide.com/public/libro/el-mundo-de-juan-lobon",
+          "date": "2026-10-26"
+        },
+        {
+          "name": "Caza Libre",
+          "title": "El mundo de Juan Lobón regresa a las librerías el 26 de octubre",
+          "url": "https://cazalibre.com/noticias/el-mundo-juan-lobon-reedicion-26-octubre-2026",
+          "date": "2026-10-15"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "la-revuelta-de-los-copistas-xavier-nueno-2026",
+      "category": "no-ficcion",
+      "title": "La revuelta de los copistas",
+      "author": "Xavier Nueno",
+      "publisher": "Anagrama",
+      "publication_date": "2026-10-21",
+      "genre": "Ensayo / historia del conocimiento",
+      "isbn": "9788433951014",
+      "book_url": "https://www.anagrama-ed.es/libro/argumentos/premio-anagrama-de-ensayo/9788433951014/A_648",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788433951014-L.jpg",
+      "cover_alt": "Cubierta de La revuelta de los copistas, de Xavier Nueno",
+      "why_selected": "Premio Anagrama de Ensayo 2026. Una historia de la privatización del conocimiento y de su conversión en mercancía, desde las bibliotecas hasta las grandes empresas tecnológicas. Conecta historia cultural, política del saber y debates actuales sobre inteligencia artificial.",
+      "press_context": "La editorial presenta el ensayo como una investigación sobre la apropiación privada del patrimonio intelectual colectivo y los litigios por el uso de obras para entrenar modelos de inteligencia artificial. La selección se apoya en el premio y en el interés temático; no se atribuye una crítica independiente no localizada.",
+      "sources": [
+        {
+          "name": "Editorial Anagrama",
+          "title": "La revuelta de los copistas — ficha editorial",
+          "url": "https://www.anagrama-ed.es/libro/argumentos/premio-anagrama-de-ensayo/9788433951014/A_648",
+          "date": "2026-10-21"
+        },
+        {
+          "name": "Editorial Anagrama",
+          "title": "Empieza a leer La revuelta de los copistas",
+          "url": "https://www.anagrama-ed.es/noticias/empieza-a-leer/1720?empiezaLeer=true",
+          "date": "2026-10-21"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "mi-amor-no-muere-roberto-saviano-2026",
+      "category": "narrativa",
+      "title": "Mi amor no muere",
+      "author": "Roberto Saviano",
+      "publisher": "Alfaguara",
+      "publication_date": "2026-10-15",
+      "genre": "Narrativa basada en hechos reales",
+      "isbn": "9791387846794",
+      "book_url": "https://www.penguinlibros.com/es/libro-de-biografias/634618-libro-mi-amor-no-muere-9791387846794",
+      "why_selected": "Saviano reconstruye la historia real de Rossella Casini, desaparecida tras enamorarse de un hombre vinculado a la mafia calabresa.",
+      "press_context": "Babelia incluyó la obra entre las novedades de octubre.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Los 25 libros más esperados de octubre",
+          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "no-dejo-de-pensar-en-ti-con-amor-wittgenstein-richards-2026",
+      "category": "no-ficcion",
+      "title": "No dejo de pensar en ti con amor",
+      "author": "Ludwig Wittgenstein y Ben Richards",
+      "publisher": "Athenaica",
+      "publication_date": "2026-10-15",
+      "genre": "Correspondencia / filosofía y memoria",
+      "isbn": "9788419874771",
+      "book_url": "https://www.dykinson.com/libros/no-dejo-de-pensar-en-ti-con-amor-9788419874771/",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788419874771-L.jpg",
+      "cover_alt": "Cubierta de No dejo de pensar en ti con amor",
+      "why_selected": "Correspondencia entre Wittgenstein y Ben Richards, su último compañero sentimental, entre 1946 y 1951. Las cartas permiten acercarse a la intimidad del filósofo y a los últimos años de su vida, en diálogo con su pensamiento.",
+      "press_context": "Babelia publicó una crítica de la correspondencia el 4 de diciembre de 2026, centrada en la relación amorosa y en la personalidad de Wittgenstein durante los últimos años de su vida. La ficha bibliográfica confirma edición española y traducción de Carla Carmona.",
+      "sources": [
+        {
+          "name": "Babelia / EL PAÍS",
+          "title": "Las cartas del último amor de Wittgenstein",
+          "url": "https://elpais.com/babelia/2026-12-04/las-cartas-del-ultimo-amor-de-wittgenstein.html",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Dykinson",
+          "title": "No dejo de pensar en ti con amor — ficha bibliográfica",
+          "url": "https://www.dykinson.com/libros/no-dejo-de-pensar-en-ti-con-amor-9788419874771/",
+          "date": "2026-10-15"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "cosamala-alana-portero-2026",
+      "category": "narrativa",
+      "title": "Cosamala",
+      "author": "Alana S. Portero",
+      "publisher": "Seix Barral",
+      "publication_date": "2026-10-14",
+      "genre": "Novela gótica / histórica",
+      "isbn": "9788432251436",
+      "book_url": "https://www.planetadelibros.com/libros-primeros-capitulos/cosamala/458658",
+      "why_selected": "Novela gótica ambientada en la Andalucía de 1937, donde un grupo de mujeres recurre a la hechicería como forma de resistencia frente a la violencia franquista.",
+      "press_context": "Babelia y El Cultural destacaron el regreso de Portero tras La mala costumbre.",
       "sources": [
         {
           "name": "Babelia",
@@ -365,61 +559,17 @@
       "added_at": "2026-12-04"
     },
     {
-      "id": "cosamala-alana-portero-2026",
-      "category": "narrativa",
-      "title": "Cosamala",
-      "author": "Alana S. Portero",
-      "publisher": "Seix Barral",
-      "publication_date": "2026-10-14",
-      "genre": "Novela gótica / histórica",
-      "isbn": "9788432251436",
-      "book_url": "https://www.planetadelibros.com/libros-primeros-capitulos/cosamala/458658",
-      "why_selected": "Novela gótica ambientada en la Andalucía de 1937, donde un grupo de mujeres recurre a la hechicería como forma de resistencia frente a la violencia franquista.",
-      "press_context": "Babelia y El Cultural destacaron el regreso de Portero tras La mala costumbre.",
-      "sources": [
-        {
-          "name": "Babelia",
-          "title": "Los 25 libros más esperados de octubre",
-          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
-          "date": "2026-10-01"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "mi-amor-no-muere-roberto-saviano-2026",
-      "category": "narrativa",
-      "title": "Mi amor no muere",
-      "author": "Roberto Saviano",
-      "publisher": "Alfaguara",
-      "publication_date": "2026-10-15",
-      "genre": "Narrativa basada en hechos reales",
-      "isbn": "9791387846794",
-      "book_url": "https://www.penguinlibros.com/es/libro-de-biografias/634618-libro-mi-amor-no-muere-9791387846794",
-      "why_selected": "Saviano reconstruye la historia real de Rossella Casini, desaparecida tras enamorarse de un hombre vinculado a la mafia calabresa.",
-      "press_context": "Babelia incluyó la obra entre las novedades de octubre.",
-      "sources": [
-        {
-          "name": "Babelia",
-          "title": "Los 25 libros más esperados de octubre",
-          "url": "https://elpais.com/babelia/2026-10-01/los-25-libros-mas-esperados-de-octubre.html",
-          "date": "2026-10-01"
-        }
-      ],
-      "added_at": "2026-12-04"
-    },
-    {
-      "id": "no-puedes-quedarte-aqui-eternamente-edurne-portela-2026",
+      "id": "el-hervidero-simon-sebag-montefiore-2026",
       "category": "no-ficcion",
-      "title": "No puedes quedarte aquí eternamente",
-      "author": "Edurne Portela",
-      "publisher": "Galaxia Gutenberg",
-      "publication_date": "2026-10-28",
-      "genre": "Ensayo biográfico / memoria histórica",
-      "isbn": "9791388236013",
-      "book_url": "https://www.galaxiagutenberg.com/producto/no-puedes-quedarte-aqui-eternamente/",
-      "why_selected": "Portela reconstruye la vida de Marie-Jeanne Echeverria, resistente vascofrancesa deportada a Ravensbrück, y examina qué significa sobrevivir a la deportación y transmitir esa memoria.",
-      "press_context": "Babelia lo incluyó entre sus títulos destacados de octubre.",
+      "title": "El hervidero. Historia de Oriente Próximo, 1900-2026",
+      "author": "Simon Sebag Montefiore",
+      "publisher": "Crítica",
+      "publication_date": "2026-10-07",
+      "genre": "Historia",
+      "isbn": "9788491999195",
+      "book_url": "https://www.planetadelibros.com/libro-el-hervidero/458830",
+      "why_selected": "Ensayo histórico de amplio recorrido sobre Oriente Próximo desde comienzos del siglo XX hasta la actualidad, con contexto para comprender los conflictos contemporáneos.",
+      "press_context": "Babelia lo destacó en su selección de octubre y El País Exprés lo incluyó entre sus cinco recomendaciones del mes.",
       "sources": [
         {
           "name": "Babelia",
@@ -428,7 +578,40 @@
           "date": "2026-10-01"
         }
       ],
-      "added_at": "2026-12-04"
+      "added_at": "2026-12-04",
+      "cover_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/3b6e8994-ba93-476a-bd82-d0aebb3c086a/d_295_510/portada_el-hervidero_simon-sebag-montefiore_202606301711.webp",
+      "cover_alt": "Cubierta de El hervidero, de Simon Sebag Montefiore",
+      "cover_source": "https://www.planetadelibros.com/libro-el-hervidero/458830"
+    },
+    {
+      "id": "nostalgia-del-papel-mercedes-cabrera-2026",
+      "category": "no-ficcion",
+      "title": "Nostalgia del papel",
+      "author": "Mercedes Cabrera",
+      "publisher": "Galaxia Gutenberg",
+      "publication_date": "2026-10-07",
+      "genre": "Historia / medios de comunicación y política",
+      "isbn": "9791387605858",
+      "book_url": "https://www.marcialpons.es/libros/nostalgia-del-papel/9791387605858/",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9791387605858-L.jpg",
+      "cover_alt": "Cubierta de Nostalgia del papel, de Mercedes Cabrera",
+      "why_selected": "Una historia de las relaciones entre medios de comunicación y poder político en España desde 1915 hasta 2025. Examina la evolución tecnológica, las estructuras empresariales, la regulación y el papel del periodismo como contrapoder. Su interés para comprender la esfera pública justifica su presencia.",
+      "press_context": "La información bibliográfica y la descripción editorial detallan el recorrido histórico y los temas del ensayo. Se incorpora por su interés histórico y político, no por una crítica cultural individual que no se ha localizado.",
+      "sources": [
+        {
+          "name": "Marcial Pons",
+          "title": "Nostalgia del papel — ficha bibliográfica",
+          "url": "https://www.marcialpons.es/libros/nostalgia-del-papel/9791387605858/",
+          "date": "2026-10-07"
+        },
+        {
+          "name": "Casa del Libro",
+          "title": "Nostalgia del papel — ficha y sinopsis",
+          "url": "https://www.casadellibro.com/libro-nostalgia-del-papel/9791387605858/18758694",
+          "date": "2026-10-07"
+        }
+      ],
+      "added_at": "2026-12-05"
     },
     {
       "id": "la-mochila-ander-izagirre-2026",
@@ -453,17 +636,17 @@
       "added_at": "2026-12-04"
     },
     {
-      "id": "el-hervidero-simon-sebag-montefiore-2026",
-      "category": "no-ficcion",
-      "title": "El hervidero. Historia de Oriente Próximo, 1900-2026",
-      "author": "Simon Sebag Montefiore",
-      "publisher": "Crítica",
-      "publication_date": "2026-10-07",
-      "genre": "Historia",
-      "isbn": "9788491999195",
-      "book_url": "https://www.planetadelibros.com/libro-el-hervidero/458830",
-      "why_selected": "Ensayo histórico de amplio recorrido sobre Oriente Próximo desde comienzos del siglo XX hasta la actualidad, con contexto para comprender los conflictos contemporáneos.",
-      "press_context": "Babelia lo destacó en su selección de octubre y El País Exprés lo incluyó entre sus cinco recomendaciones del mes.",
+      "id": "hotel-vaim-jon-fosse-2026",
+      "category": "narrativa",
+      "title": "Hotel Vaim",
+      "author": "Jon Fosse",
+      "publisher": "Random House",
+      "publication_date": "2026-10-01",
+      "genre": "Novela",
+      "isbn": "9788439746607",
+      "book_url": "https://www.casadellibro.com/libro-vaim-hotel/9788439746607/18288206",
+      "why_selected": "Segunda entrega de la trilogía de Vaim: Fosse vuelve a explorar el tiempo, la identidad y la extrañeza de lo cotidiano con su prosa minimalista.",
+      "press_context": "Babelia la incluyó entre sus 25 libros más esperados de octubre.",
       "sources": [
         {
           "name": "Babelia",
@@ -472,10 +655,91 @@
           "date": "2026-10-01"
         }
       ],
-      "added_at": "2026-12-04",
-      "cover_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/3b6e8994-ba93-476a-bd82-d0aebb3c086a/d_295_510/portada_el-hervidero_simon-sebag-montefiore_202606301711.webp",
-      "cover_alt": "Cubierta de El hervidero, de Simon Sebag Montefiore",
-      "cover_source": "https://www.planetadelibros.com/libro-el-hervidero/458830"
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": "hijas-impertinentes-doris-lessing-2026",
+      "category": "no-ficcion",
+      "title": "Hijas impertinentes (Láurea)",
+      "author": "Doris Lessing",
+      "publisher": "Lumen",
+      "publication_date": "2026-10-01",
+      "genre": "Memorias",
+      "isbn": "9788426434814",
+      "book_url": "https://www.penguinlibros.com/es/libro-de-biografias/635024-libro-hijas-impertinentes-laurea-9788426434814",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788426434814-L.jpg",
+      "cover_alt": "Cubierta de Hijas impertinentes, de Doris Lessing",
+      "why_selected": "Memorias inéditas hasta ahora en castellano en las que la Nobel británica reconstruye sus orígenes y la compleja relación con su madre. La mirada autobiográfica permite leer una historia familiar como espejo de una época.",
+      "press_context": "La editorial presenta el texto como un memoir en el que Lessing examina sin indulgencia su historia familiar. Se incorpora por la relevancia de la autora y el interés de la recuperación; la cita crítica reproducida por la editorial procede de L’Hebdo y no se presenta como reseña de una de las publicaciones prioritarias.",
+      "sources": [
+        {
+          "name": "Penguin Libros / Lumen",
+          "title": "Hijas impertinentes — ficha editorial",
+          "url": "https://www.penguinlibros.com/es/libro-de-biografias/635024-libro-hijas-impertinentes-laurea-9788426434814",
+          "date": "2026-10-01"
+        },
+        {
+          "name": "Fnac",
+          "title": "Hijas impertinentes — ficha bibliográfica",
+          "url": "https://www.fnac.es/a13240687/Doris-Lessing-Hijas-impertinentes-Laurea",
+          "date": "2026-10-01"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "eeg-dasa-drndic-2026",
+      "category": "narrativa",
+      "title": "EEG",
+      "author": "Daša Drndić",
+      "publisher": "Automática Editorial",
+      "publication_date": "2026-09-09",
+      "genre": "Novela",
+      "isbn": "9788410141278",
+      "book_url": "https://www.automaticaeditorial.com/eeg",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788410141278-L.jpg",
+      "cover_alt": "Cubierta de EEG, de Daša Drndić",
+      "why_selected": "Una novela exigente que convoca a los olvidados de la historia y enfrenta al lector con la memoria de las víctimas, la violencia europea y la impunidad de los perpetradores. Su dimensión histórica y moral encaja con la línea de memoria y sociedad del catálogo.",
+      "press_context": "La ficha editorial describe el recorrido de Andreas Ban por la memoria europea y su empeño en recordar a quienes la historia deja sin nombre. No se incorpora aquí como título respaldado por una crítica individual localizada, sino por el interés literario e intelectual de la obra y su publicación española.",
+      "sources": [
+        {
+          "name": "Automática Editorial",
+          "title": "EEG — ficha editorial",
+          "url": "https://www.automaticaeditorial.com/eeg",
+          "date": "2026-09-09"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "pajaritos-prenados-andrea-abreu-2026",
+      "category": "narrativa",
+      "title": "Pajaritos preñados",
+      "author": "Andrea Abreu",
+      "publisher": "Anagrama",
+      "publication_date": "2026-09-02",
+      "genre": "Novela",
+      "isbn": "9788433950819",
+      "book_url": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/pajaritos-prenados/9788433950819/NH_795",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788433950819-L.jpg",
+      "cover_alt": "Cubierta de Pajaritos preñados, de Andrea Abreu",
+      "why_selected": "Una novela de lenguaje exuberante y musical que amplía el universo de Panza de burro. Su ambición formal y su mirada sobre los ambientes populares, sin idealizarlos, la convierten en una de las propuestas narrativas más singulares del periodo.",
+      "press_context": "Nadal Suau, en Babelia, destaca la musicalidad, la ambición estructural y la capacidad de la novela para hacer emerger lo político desde la atmósfera, el léxico y la gramática. Señala también ciertas irregularidades y momentos de agotamiento.",
+      "sources": [
+        {
+          "name": "Babelia / EL PAÍS",
+          "title": "'Pajaritos preñados', de Andrea Abreu: una novela exuberante, musical y descentralizadora",
+          "url": "https://elpais.com/babelia/2026-11-12/pajaritos-prenados-de-andrea-abreu-una-novela-exuberante-musical-y-descentralizadora.html",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "Editorial Anagrama",
+          "title": "Pajaritos preñados — ficha editorial",
+          "url": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/pajaritos-prenados/9788433950819/NH_795",
+          "date": "2026-09-02"
+        }
+      ],
+      "added_at": "2026-12-05"
     }
   ],
   "last_catalog_update": "2026-12-04",
