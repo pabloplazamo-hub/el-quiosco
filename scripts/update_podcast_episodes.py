@@ -140,7 +140,7 @@ def match_spotify_episode(title, podcast, existing_url=""):
     """Devuelve el episodio Spotify solo si coincide por ID o por título con alta confianza."""
     items = spotify_show_episodes(podcast)
     if existing_url:
-        match = re.search(r"open\\.spotify\\.com/episode/([A-Za-z0-9]+)", existing_url)
+        match = re.search(r"open\.spotify\.com/episode/([A-Za-z0-9]+)", existing_url)
         if match:
             for item in items:
                 if item.get("id") == match.group(1):
@@ -214,7 +214,7 @@ def main():
                     if spotify_item:
                         spotify_url = spotify_item.get("external_urls", {}).get("spotify", "")
                         if not episode.get("spotify_url") and re.match(
-                            r"https://open\\.spotify\\.com/episode/[A-Za-z0-9]+$", spotify_url
+                            r"https://open\.spotify\.com/episode/[A-Za-z0-9]+$", spotify_url
                         ):
                             episode["spotify_url"] = spotify_url
                         images = spotify_item.get("images") or []
