@@ -13,42 +13,19 @@ SECTIONS=[
 ("economia","Economía y sociedad","Macroeconomía, empleo, empresas, mercados, banca, vivienda, precios, energía, consumo, fiscalidad, pensiones, tecnología, ciencia, clima y tendencias sociales"),
 ("cultura","Cultura","Libros, literatura, artes, exposiciones, cine, series, música, patrimonio, pensamiento, arquitectura, escena, festivales y premios")]
 SOURCES="Reuters, AP, AFP, EFE, Europa Press, RTVE, El País, El Mundo, ABC, La Vanguardia, El Confidencial, elDiario.es, Público, Cadena SER, COPE, Onda Cero, Cinco Días, Expansión, Financial Times, The Guardian, BBC, Le Monde, Politico, Deutsche Welle; y para la Comunitat Valenciana Valencia Plaza, Levante-EMV, Las Provincias, À Punt, Valencia Extra y medios locales."
-LOCAL_FEEDS=[
- ("Levante-EMV · Comunitat Valenciana","https://www.levante-emv.com/rss/section/4511"),
- ("Levante-EMV · Política","https://www.levante-emv.com/rss/section/4509"),
- ("Las Provincias · Comunitat Valenciana","https://www.lasprovincias.es/rss/2.0/?section=/comunitat"),
- ("Las Provincias · Política","https://www.lasprovincias.es/rss/2.0/?section=/politica"),
- ("Las Provincias · Valencia ciudad","https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad")]
-def fetch_local_feeds():
- import xml.etree.ElementTree as ET
- collected=[]; statuses=[]
- for name,url in LOCAL_FEEDS:
-  try:
-   req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; ElQuiosco/1.0)","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
-   with urllib.request.urlopen(req,timeout=20) as r:
-    payload=r.read(2_000_000); status=getattr(r,"status",200)
-   root=ET.fromstring(payload); items=root.findall(".//item")
-   if not items: items=root.findall(".//{http://www.w3.org/2005/Atom}entry")
-   count=0
-   for item in items[:35]:
-    def get_text(names):
-     for tag in names:
-      el=item.find(tag)
-      if el is not None and (el.text or "").strip(): return (el.text or "").strip()
-     return ""
-    title=get_text(["title","{http://www.w3.org/2005/Atom}title"])
-    link=get_text(["link"])
-    if not link:
-     el=item.find("{http://www.w3.org/2005/Atom}link")
-     if el is not None: link=el.attrib.get("href","")
-    desc=get_text(["description","{http://www.w3.org/2005/Atom}summary","{http://www.w3.org/2005/Atom}content"])
-    date=get_text(["pubDate","{http://www.w3.org/2005/Atom}published","{http://www.w3.org/2005/Atom}updated"])
-    if title and valid_url(link):
-     collected.append({"feed":name,"title":html.unescape(re.sub("<[^>]+>"," ",title)).strip(),"url":link.strip(),"date":date,"description":html.unescape(re.sub("<[^>]+>"," ",desc)).strip()[:500]}); count+=1
-   statuses.append(f"{name}: HTTP {status}, {count} titulares")
-  except Exception as e: statuses.append(f"{name}: ERROR {type(e).__name__}: {str(e)[:180]}")
- print("Lectura de RSS valencianos: "+" | ".join(statuses))
- return collected,statuses
+def load_rss_inventory():
+ path=DATA/"rss_latest.json"
+ if not path.exists():
+  print("AVISO: no existe data/rss_latest.json; la ingesta RSS horaria aún no ha generado inventario.")
+  return []
+ try:
+  obj=json.loads(path.read_text(encoding="utf-8"))
+  items=obj.get("items",[])
+  print("Inventario RSS:",len(items),"artículos; generado:",obj.get("generated_at","fecha desconocida"))
+  return items if isinstance(items,list) else []
+ except Exception as e:
+  print("ERROR al leer el inventario RSS:",type(e).__name__,str(e)[:180])
+  return []
 def post(url,payload):
  req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+KEY,"Content-Type":"application/json"},method="POST")
  with urllib.request.urlopen(req,timeout=150) as r: return json.loads(r.read().decode())
@@ -58,11 +35,24 @@ def valid_url(u):
  try:
   p=urllib.parse.urlparse(u); return p.scheme in ("http","https") and bool(p.netloc)
  except Exception: return False
-def research(sid,name,scope,since,local_feed_items=None):
+def research(sid,name,scope,since,rss_items=None):
  feed_context=""
- if sid=="valencia" and local_feed_items:
-  lines=["- ["+x["feed"]+"] "+x["title"]+" | "+x["date"]+" | "+x["url"]+" | "+x["description"] for x in local_feed_items]
-  feed_context="\n\nTITULARES RECOGIDOS AUTOMÁTICAMENTE DE RSS (pistas de búsqueda, no hechos verificados; abre cada enlace y comprueba contenido, fecha y relevancia):\n"+"\n".join(lines)
+ if rss_items:
+  topic_map={
+   "espana":{"España","Política","Sociedad"},
+   "valencia":{"Comunitat Valenciana","Política","València"},
+   "internacional":{"Internacional","Geopolítica"},
+   "economia":{"Economía","Empresas","Sociedad","Tecnología","Ciencia"},
+   "cultura":{"Cultura","Libros","Crítica literaria","Narrativa","Ensayo"}
+  }
+  wanted=topic_map.get(sid,set())
+  selected=[x for x in rss_items if wanted.intersection(set(x.get("topics",[])))]
+  if sid=="valencia":
+   selected += [x for x in rss_items if x.get("group")=="Comunitat Valenciana" and x not in selected]
+  selected=selected[:100]
+  lines=["- ["+str(x.get("source",""))+" · "+", ".join(y.get("feed","") for y in x.get("feeds",[]))+"] "+str(x.get("title",""))+" | "+str(x.get("published_at",""))+" | "+str(x.get("url",""))+" | "+str(x.get("summary","")) for x in selected]
+  if lines:
+   feed_context="\n\nINVENTARIO RSS PREVIAMENTE RECOGIDO (prioridad de descubrimiento; pistas, no hechos verificados. Abre cada URL individual, verifica el artículo y conserva todas las coberturas pertinentes):\n"+"\n".join(lines)
  prompt=f"""
 Investiga en la web la cobertura más completa que puedas localizar para la sección {name}.
 Ventana: últimas 24 horas desde {since}. Hora local actual: {dt.datetime.now(TZ).isoformat()}.
@@ -99,9 +89,9 @@ def main():
  if not KEY: raise RuntimeError("Falta el secreto OPENAI_API_KEY en GitHub Actions.")
  now=dt.datetime.now(TZ); day=now.strftime("%Y-%m-%d"); since=(now-dt.timedelta(hours=24)).strftime("%Y-%m-%d %H:%M %Z")
  stories=[]; analyses=[]
- local_feed_items,feed_statuses=fetch_local_feeds()
+ rss_items=load_rss_inventory()
  for sid,name,scope in SECTIONS:
-  print("Buscando:",name); obj=research(sid,name,scope,since,local_feed_items)
+  print("Buscando:",name); obj=research(sid,name,scope,since,rss_items)
   analyses.append("## "+name+"\n\n"+str(obj.get("analysis","")).strip())
   for raw in obj["stories"]:
    if not isinstance(raw,dict): continue
