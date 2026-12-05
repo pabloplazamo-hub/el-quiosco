@@ -1,38 +1,37 @@
 {
   "date": "2026-12-05",
-  "updated_at": "06:03",
-  "edition_label": "Edición actualizada · sábado 5 de diciembre · 26 noticias",
+  "updated_at": "06:09",
+  "edition_label": "Nueva edición · sábado 5 de diciembre · 29 noticias",
   "stories": [
     {
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "El PSOE activa una gestora de consenso con 22 miembros para pilotar la transición tras la salida de Sánchez",
-      "summary": "La dirección interina del PSOE estará presidida por Francina Armengol y contará con doce mujeres y diez hombres propuestos por las federaciones territoriales. La propuesta pactada por los líderes regionales busca evitar una disputa interna inmediata y ordenar la transición orgánica del partido.",
-      "source": "EL PAÍS · elDiario.es · RTVE · EFE",
-      "author": "José Enrique Monrosi · Àlex Cabrera · EFE",
-      "published_at": "5 dic 2026 · portada de mañana y actualización de madrugada",
-      "url": "https://www.rtve.es/noticias/20261204/psoe-gestora-partido-dimision-sanchez/17344318.shtml",
+      "title": "El PSOE busca una tregua en la era del postsanchismo antes de ratificar la gestora de Armengol",
+      "summary": "Los socialistas afrontan su primera cita decisiva sin Pedro Sánchez en un comité federal que ratificará la gestora presidida por Francina Armengol. Los líderes territoriales han pactado aplazar el debate sobre la fecha del congreso que elegirá al próximo secretario general para evitar que la disputa interna fracture la reunión.",
+      "source": "EL PAÍS",
+      "author": "José Marcos",
+      "published_at": "5 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
       "type": "Política · PSOE",
       "coverage": [
         {
+          "source": "EL PAÍS",
+          "title": "El PSOE busca una tregua en la era del postsanchismo antes de ratificar la gestora de Armengol",
+          "author": "José Marcos",
+          "published_at": "5 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html"
+        },
+        {
           "source": "RTVE",
-          "title": "El PSOE incluye a Hereu, Lastra y al número dos de Page en la gestora",
-          "published_at": "4 dic 2026",
-          "url": "https://www.rtve.es/noticias/20261204/psoe-gestora-partido-dimision-sanchez/17344318.shtml"
+          "title": "El PSOE diseña una gestora con 12 mujeres y 10 hombres bajo la presidencia de Armengol",
+          "url": "https://www.rtve.es/noticias/"
         },
         {
           "source": "elDiario.es",
           "title": "El PSOE aparca el choque interno con una gestora de consenso en la que Torró blinda su poder orgánico",
-          "published_at": "5 dic 2026 · portada",
           "author": "José Enrique Monrosi",
           "url": "https://www.eldiario.es/adelanto/5-de-diciembre-de-2026/"
-        },
-        {
-          "source": "EFE",
-          "title": "Los 22 nombres de la gestora del PSOE",
-          "published_at": "4 dic 2026",
-          "url": "https://efe.com/portada-espana/"
         }
       ],
       "image": "",
@@ -662,6 +661,67 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía incorporada en esta actualización."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: los expertos ven inviable un ajuste ambicioso sin tocar pensiones o sanidad",
+      "summary": "El análisis de EL PAÍS examina las promesas de reducir el gasto público del bloque de derechas y recoge las objeciones de los expertos: un recorte de gran alcance resultaría difícil de compatibilizar con el mantenimiento de partidas como pensiones y sanidad.",
+      "source": "EL PAÍS",
+      "author": "Pablo Sempere",
+      "published_at": "5 dic 2026 · portada de mañana",
+      "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+      "type": "Economía pública · Programa de Gobierno",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+          "author": "Pablo Sempere",
+          "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Ione Belarra deja el liderazgo de Podemos y convoca una asamblea en marzo",
+      "summary": "La secretaria general anuncia que no se presentará como candidata a la Comunidad de Madrid y abre un proceso de reorganización en Podemos. La decisión llega tras los malos resultados electorales del 29-N y la renuncia de Irene Montero.",
+      "source": "EL PAÍS",
+      "author": "Paula Chouza",
+      "published_at": "5 dic 2026 · portada de mañana",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
+      "type": "Política · Podemos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
+          "author": "Paula Chouza",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html"
+        }
+      ]
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Fiscalía pide cinco años de cárcel para los responsables del hinchable en el que murieron dos niñas en Mislata",
+      "summary": "El ministerio público solicita cinco años de prisión para los dos responsables de la atracción y para el ingeniero técnico industrial por la muerte de dos niñas en el accidente ocurrido en enero de 2022. Para el ingeniero añade una petición de un año y nueve meses por presunta falsedad documental.",
+      "source": "EL PAÍS · EP",
+      "author": "Agencias",
+      "published_at": "4 dic 2026 · 18:57",
+      "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html",
+      "type": "Tribunales · Mislata",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Fiscalía pide cinco años de cárcel para los dueños del hinchable en el que murieron dos niñas en Mislata",
+          "author": "EP",
+          "published_at": "4 dic 2026 · 18:57",
+          "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html"
+        }
+      ]
     }
   ],
   "analysis": "## España\nLa jornada arranca con la puesta en marcha de la gestora del PSOE, que debe pilotar la transición interna tras la salida de Pedro Sánchez. La dirección interina, presidida por Francina Armengol, se ha pactado con los territorios para evitar una batalla orgánica inmediata. En paralelo, PP y Vox negocian un programa para formar Gobierno. En el frente judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO, mientras la Fiscalía del Supremo pide archivar la querella del PSPV contra Carlos Mazón por falso testimonio en la comisión del Congreso sobre la dana.\n\n## Comunitat Valenciana\nLa información local de cierre está marcada por la reorganización de Vox en el Ayuntamiento de València, con el cese de la mitad de sus asesores y la devolución de parte de la financiación municipal. También destaca el requerimiento del Consell de l'Audiovisual a À Punt para que establezca un protocolo de pluralidad en sus tertulias. En movilidad, el portavoz municipal Juan Carlos Caballero reclama más frecuencias de Metrovalencia y coordinación metropolitana. Las Provincias sitúa en portada las obras hidráulicas previstas en el barranco del Poyo para reducir el impacto de futuras riadas.\n\n## Internacional\nLa diplomacia europea, la OTAN y Ucrania vuelven a presionar a Rusia para que fije una fecha de negociación. En Oriente Próximo, Estados Unidos ha rescatado al piloto de un avión estrellado cerca del estrecho de Ormuz; las causas no están confirmadas. La actualidad internacional incluye también el naufragio mortal frente a Túnez y las negociaciones para un cambio de Gobierno en Israel sin Benjamin Netanyahu.\n\n## Economía\nLa OCDE mantiene una previsión de crecimiento relativamente sólida para España, aunque alerta de la inflación y de los problemas estructurales de vivienda. El encarecimiento de los pisos y las restricciones tecnológicas a la exportación de chips de Nvidia a China completan los asuntos económicos destacados.\n\n## Cultura\nLa temporada de premios cinematográficos empieza a tomar forma con las nominaciones de ‘La bola negra’ y ‘La Odisea’ a los Critics Choice Awards. La portada cultural recoge además una pieza sobre la cantaora La Niña de la Puebla y la propuesta escénica ‘EPITAP’, de Xavi Bobés.",
@@ -703,95 +763,84 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T06:03:00+01:00",
-    "total_stories": 26,
+    "checked_at": "2026-12-05T06:09:00+01:00",
+    "total_stories": 29,
     "stories_by_section": {
-      "espana": 6,
-      "valencia": 7,
+      "espana": 8,
+      "valencia": 8,
       "internacional": 6,
       "economia": 4,
       "cultura": 3
     },
-    "methodology": "Actualización de la edición del sábado 5 de diciembre, cerrada a las 06:03 (hora peninsular). Se mantienen las piezas ya verificadas y se incorporan dos informaciones de relevancia autonómica publicadas el 4 de diciembre: el convenio de financiación del Plan Estatal de Vivienda 2026-2030 y la segunda anulación por el Tribunal Supremo del nombramiento de la presidencia de la Sala de lo Contencioso-Administrativo del TSJCV. Se han contrastado los textos individuales de EL PAÍS y Valencia Plaza. La revisión no se presenta como exhaustiva de todas las portadas.",
+    "methodology": "Nueva pasada de edición a las 06:09 (hora peninsular) sobre las cabeceras prioritarias del usuario. Se ha revisado la portada de EL PAÍS y sus artículos individuales, junto con la portada de RTVE, La Vanguardia y las noticias localizadas de Las Provincias y prensa valenciana. Se han añadido piezas propias de EL PAÍS y corregido el enlace principal de la información sobre la transición del PSOE para que conduzca a su artículo original. No se considera exhaustiva la revisión de las cabeceras cuyo acceso o indexación ha sido limitado.",
     "sources": [
       {
         "publisher": "EL PAÍS",
         "urls": [
           "https://elpais.com/",
-          "https://elpais.com/espana/2026-12-04/el-supremo-rechaza-la-querella-de-vox-contra-sanchez-y-bolanos-por-el-informe-de-la-uco.html",
-          "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html"
+          "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
+          "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+          "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
+          "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html"
         ],
-        "status": "Portada consultada a primera hora del 5 de diciembre y piezas individuales del cierre anterior."
-      },
-      {
-        "publisher": "elDiario.es",
-        "urls": [
-          "https://www.eldiario.es/adelanto/5-de-diciembre-de-2026/",
-          "https://www.eldiario.es/comunitat-valenciana/politica/vox-reorganiza-valencia-echar-badenas-cesa-asesores-allanaron-sindicato-estudiantes-devolvera-dinero-ayuntamiento_1_13717455.html",
-          "https://www.eldiario.es/comunitat-valenciana/consell-l-audiovisual-abronca-punt-le-exige-equilibrio-ideologico-tertulianos_1_13716742.html",
-          "https://www.eldiario.es/comunitat-valenciana/fiscalia-supremo-pide-archivo-querella-falso-testimonio-mazon-mentiras-no-inducian-error_1_13716148.html"
-        ],
-        "status": "Portada del sábado y artículos individuales locales consultados."
+        "status": "Portada y artículos individuales consultados; se incorporan piezas propias con enlaces directos."
       },
       {
         "publisher": "RTVE",
         "urls": [
-          "https://www.rtve.es/noticias/",
-          "https://www.rtve.es/noticias/20261205/eeuu-rescata-piloto-avion-estrellado-cerca-del-estrecho-ormuz/17345942.shtml",
-          "https://www.rtve.es/noticias/20261204/menos-23-migrantes-mueren-naufragio-su-embarcacion-frente-costa-tunez/17345792.shtml",
-          "https://www.rtve.es/noticias/20261204/psoe-gestora-partido-dimision-sanchez/17344318.shtml"
+          "https://www.rtve.es/noticias/"
         ],
-        "status": "Portada nacional y piezas individuales de política, internacional y economía revisadas."
+        "status": "Portada nacional y piezas de política e internacional consultadas."
       },
       {
-        "publisher": "Europa Press",
+        "publisher": "La Vanguardia",
         "urls": [
-          "https://www.europapress.es/internacional/noticia-ue-e5-otan-ucrania-urgen-rusia-acuerde-fecha-negociaciones-cuanto-antes-20261205000139.html"
+          "https://www.lavanguardia.com/",
+          "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
         ],
-        "status": "Información individual publicada a las 00:01 del 5 de diciembre."
+        "status": "Portada digital y edición del 5 de diciembre consultadas."
       },
       {
         "publisher": "Las Provincias",
         "urls": [
           "https://www.lasprovincias.es/"
         ],
-        "status": "Portada del 5 de diciembre consultada mediante índice de búsqueda; no se ha podido verificar la URL individual de la noticia sobre el barranco del Poyo."
+        "status": "Titulares del 5 de diciembre localizados; no se ha podido confirmar enlace individual estable para todas las piezas."
       },
       {
-        "publisher": "La Vanguardia",
+        "publisher": "Levante-EMV",
         "urls": [
-          "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-05"
+          "https://www.levante-emv.com/"
         ],
-        "status": "Edición impresa del 5 de diciembre consultada para política nacional y formación de Gobierno."
+        "status": "Titulares indexados del 4 de diciembre localizados; acceso limitado a páginas individuales."
       },
       {
-        "publisher": "EFE",
+        "publisher": "El Mundo",
         "urls": [
-          "https://efe.com/portada-espana/"
+          "https://www.elmundo.es/"
         ],
-        "status": "Portada consultada para la composición de la gestora del PSOE y la actualidad judicial."
+        "status": "Acceso automatizado limitado; no se atribuyen artículos no verificados."
       },
       {
-        "publisher": "EL PAÍS",
+        "publisher": "El Confidencial",
         "urls": [
-          "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html"
+          "https://www.elconfidencial.com/"
         ],
-        "status": "Artículo individual consultado; cifras y distribución del convenio verificadas en el texto."
+        "status": "Acceso automatizado limitado; no se atribuyen artículos no verificados."
       },
       {
         "publisher": "Valencia Plaza",
         "urls": [
-          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-supremo-anula-por-segunda-vez-el-nombramiento-del-presidente-de-la-sala-de-lo-contencioso-administrativo-del-tsjcv"
+          "https://valenciaplaza.com/"
         ],
-        "status": "Artículo individual consultado; autor, fecha y fundamentos de la segunda anulación contrastados."
+        "status": "Se conserva la pieza individual ya contrastada de la edición anterior."
       }
     ],
     "limitations": [
-      "La revisión corresponde a las noticias localizadas hasta las 05:22 del 5 de diciembre; no incorpora publicaciones posteriores a esa hora.",
-      "Levante-EMV y algunas secciones de Las Provincias no han podido recorrerse íntegramente. En un caso se conserva el enlace a portada porque no se ha verificado la URL individual.",
-      "Las noticias económicas y culturales de portada sin ficha individual se enlazan a la portada del medio; no se ha inventado una URL.",
-      "No se han incorporado fotografías nuevas al no disponer de procedencia y crédito verificables para todas las piezas.",
-      "No se ha localizado un nuevo número del DOGV fechado el 5 de diciembre; se conserva sin cambios el análisis del último número comprobado, publicado el 4 de diciembre. La selección literaria no se modifica: last_catalog_update ya es 2026-12-05 y no corresponde una nueva revisión quincenal."
+      "El Mundo y El Confidencial bloquearon el acceso automatizado a sus páginas; no se han inventado titulares ni enlaces.",
+      "Levante-EMV se ha podido rastrear mediante titulares indexados, pero no se ha podido verificar la URL individual de las piezas.",
+      "Las Provincias ofrece titulares del 5 de diciembre, pero no se ha confirmado un enlace canónico individual para todas las informaciones.",
+      "La edición recoge las noticias verificadas hasta las 06:09; no incluye publicaciones posteriores."
     ],
     "image_status": "No se han añadido imágenes sin procedencia y crédito verificables.",
     "images_filled_this_update": 0
