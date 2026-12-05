@@ -34,22 +34,40 @@
  menu.append(profile,auth);host.append(trigger,menu);
  if(nav)nav.append(host);else document.body.append(host);
  const backdrop=document.createElement('div');backdrop.className='q-auth-backdrop';
- backdrop.innerHTML='<section class="q-auth-card" role="dialog" aria-modal="true" aria-labelledby="q-auth-title"><h2 id="q-auth-title">Tu cuenta en El Quiosco</h2><p>Un único perfil privado para guardar y organizar tus contenidos en todas las secciones.</p><form id="q-auth-form"><label for="q-auth-email">Correo electrónico</label><input id="q-auth-email" type="email" required autocomplete="email" placeholder="tu correo"><div class="q-auth-actions"><button type="submit">Enviar enlace de acceso</button><button type="button" class="secondary" id="q-auth-close">Cerrar</button></div></form><p class="q-auth-status" id="q-auth-status" aria-live="polite"></p></section>';
+ backdrop.innerHTML='<section class="q-auth-card" role="dialog" aria-modal="true" aria-labelledby="q-auth-title"><h2 id="q-auth-title">Tu cuenta en El Quiosco</h2><p>Accede con tu correo y contraseña. La sesión se mantiene iniciada en este dispositivo.</p><form id="q-auth-form"><label for="q-auth-email">Correo electrónico</label><input id="q-auth-email" type="email" required autocomplete="email" placeholder="tu correo"><label for="q-auth-password">Contraseña</label><input id="q-auth-password" type="password" required minlength="8" autocomplete="current-password" placeholder="Al menos 8 caracteres"><div class="q-auth-actions"><button type="submit" id="q-auth-submit">Iniciar sesión</button><button type="button" class="secondary" id="q-auth-register">Crear cuenta</button><button type="button" class="secondary" id="q-auth-close">Cerrar</button></div></form><p><button type="button" class="secondary" id="q-auth-reset" style="border:0;background:transparent;text-decoration:underline;cursor:pointer">He olvidado mi contraseña</button></p><p class="q-auth-status" id="q-auth-status" aria-live="polite"></p></section>';
  document.body.append(backdrop);
  const form=backdrop.querySelector('#q-auth-form'),status=backdrop.querySelector('#q-auth-status');
- const showAuth=()=>{menu.classList.remove('open');backdrop.classList.add('open');backdrop.querySelector('input').focus()};
+ const emailField=backdrop.querySelector('#q-auth-email'),passwordField=backdrop.querySelector('#q-auth-password'),submit=backdrop.querySelector('#q-auth-submit'),register=backdrop.querySelector('#q-auth-register');
+ let mode='login';
+ const showAuth=()=>{menu.classList.remove('open');backdrop.classList.add('open');emailField.focus()};
+ const setMode=next=>{mode=next;submit.textContent=mode==='login'?'Iniciar sesión':'Crear cuenta';register.hidden=mode==='register';passwordField.autocomplete=mode==='login'?'current-password':'new-password';status.textContent=mode==='register'?'Crea una cuenta con tu correo y una contraseña de al menos 8 caracteres.':'';};
  trigger.addEventListener('click',()=>menu.classList.toggle('open'));
  document.addEventListener('click',e=>{if(!host.contains(e.target))menu.classList.remove('open')});
  backdrop.querySelector('#q-auth-close').addEventListener('click',()=>backdrop.classList.remove('open'));
  backdrop.addEventListener('click',e=>{if(e.target===backdrop)backdrop.classList.remove('open')});
+ register.addEventListener('click',()=>setMode('register'));
  form.addEventListener('submit',async e=>{
-   e.preventDefault();const email=backdrop.querySelector('input').value.trim();status.textContent='Enviando enlace…';
-   const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+base+'/perfil/'}});
-   status.textContent=error?'No se ha podido enviar: '+error.message:'Te hemos enviado un enlace. Ábrelo para acceder a tu espacio personal.';
+   e.preventDefault();const email=emailField.value.trim(),password=passwordField.value;
+   if(password.length<8){status.textContent='La contraseña debe tener al menos 8 caracteres.';return;}
+   submit.disabled=true;status.textContent=mode==='login'?'Iniciando sesión…':'Creando tu cuenta…';
+   const result=mode==='login'
+     ?await client.auth.signInWithPassword({email,password})
+     :await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+base+'/perfil/'}});
+   submit.disabled=false;
+   if(result.error){status.textContent='No se ha podido '+(mode==='login'?'iniciar sesión: ':'crear la cuenta: ')+result.error.message;return;}
+   if(mode==='register'&&!result.data.session){status.textContent='Cuenta creada. Revisa tu correo para confirmar el registro y después podrás entrar con tu contraseña.';return;}
+   status.textContent='Sesión iniciada. Ya puedes entrar en tu espacio personal.';
+   setTimeout(()=>{backdrop.classList.remove('open');if(location.pathname.includes('/perfil'))location.reload();},700);
+ });
+ backdrop.querySelector('#q-auth-reset').addEventListener('click',async()=>{
+   const email=emailField.value.trim();if(!email){status.textContent='Escribe primero tu correo electrónico.';emailField.focus();return;}
+   status.textContent='Enviando instrucciones…';
+   const {error}=await client.auth.resetPasswordForEmail(email,{redirectTo:location.origin+base+'/perfil/'});
+   status.textContent=error?'No se ha podido enviar: '+error.message:'Te hemos enviado un correo para restablecer la contraseña.';
  });
  auth.addEventListener('click',async()=>{
    if(auth.dataset.signed==='1'){await client.auth.signOut();menu.classList.remove('open');}
-   else showAuth();
+   else {setMode('login');showAuth();}
  });
  client.auth.onAuthStateChange((_event,session)=>render(session));
  client.auth.getSession().then(({data})=>render(data.session));
