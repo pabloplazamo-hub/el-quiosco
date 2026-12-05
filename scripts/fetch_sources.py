@@ -161,7 +161,6 @@ def main():
         key=lambda x: (x.get("published_at") or "", x.get("first_seen_at") or ""),
         reverse=True,
     )[:MAX_TOTAL_ITEMS]
-    monitored = {row["source_id"] for row in feed_statuses}
     non_rss_sources = []
     for group in config.get("groups", []):
         for source in group.get("sources", []):
