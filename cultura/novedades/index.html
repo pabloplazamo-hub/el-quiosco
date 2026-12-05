@@ -56,6 +56,28 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 .archive-book-content a:hover{text-decoration:underline}
 .archive-sample-label{font:9px 'DM Mono';text-transform:uppercase;letter-spacing:.05em;color:var(--red)}
 @media(max-width:520px){.archive-demo{margin-top:32px}.archive-demo-head h2{font-size:22px}.archive-book>summary{font-size:12px}}
+
+/* Selección personal de libros: favoritos guardados en este navegador */
+.my-books-toolbar{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.my-books-toggle{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:8px 11px;font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+.my-books-toggle:hover,.my-books-toggle[aria-expanded="true"]{background:var(--ink);color:var(--paper)}
+.my-books-panel{display:none;padding:13px 15px;margin:0 0 12px;border:1px solid var(--line);background:rgba(255,255,255,.22)}
+.my-books-panel.is-open{display:block}
+.my-books-panel h3{font:700 19px 'Playfair Display';margin:0 0 8px}
+.my-books-empty{font-size:12px;color:var(--muted);margin:0}
+.my-books-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 22px}
+.my-books-list li{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-top:1px solid var(--line);padding:7px 0;font-size:12px}
+.my-books-list a{color:var(--ink);text-decoration:none;font-weight:700}
+.my-books-list a:hover{color:var(--red);text-decoration:underline}
+.my-books-list small{display:block;color:var(--muted);font-size:10px}
+.my-books-remove{border:0;background:transparent;color:var(--red);font-size:17px;line-height:1;cursor:pointer;padding:0 3px}
+.book h3{display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap}
+.book-favorite{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:25px;height:25px;padding:2px;border:0;background:transparent;color:var(--red);cursor:pointer;vertical-align:middle}
+.book-favorite svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:fill .15s ease,transform .15s ease}
+.book-favorite[aria-pressed="true"] svg{fill:currentColor}
+.book-favorite:hover svg{transform:scale(1.12)}
+.book-favorite:focus-visible,.my-books-toggle:focus-visible,.my-books-remove:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:520px){.my-books-list{grid-template-columns:1fr}.my-books-toolbar{padding:9px 0}}
 </style></head><body><div class="wrap"><div class="top"><span>El Quiosco · Cultura</span><span id="updated"></span></div><header class="mast"><h1>El Quiosco</h1><p>La actualidad, con contexto</p></header><nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/espana/">España</a><a href="/el-quiosco/valencia/">Comunitat Valenciana</a><a href="/el-quiosco/internacional/">Internacional</a><a href="/el-quiosco/economia/">Economía y sociedad</a><a href="/el-quiosco/dogv/">DOGV</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a></div></details><a href="/el-quiosco/cultura/cine/">Cine</a></nav><div class="edition"><a href="/el-quiosco/cultura/">← Volver a Cultura</a><span id="count"></span></div><section class="intro intro-with-legend"><h2>Novedades literarias</h2>
 <details class="tag-legend-compact">
  <summary>Cómo leer las etiquetas</summary>
@@ -67,6 +89,12 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
   <p><span class="editorial-tag tag-recuperacion">Recuperación</span> Una reedición, rescate o recuperación de una obra que merece volver a circular.</p>
  </div>
 </details></section>
+<div class="my-books-toolbar"><button type="button" class="my-books-toggle" id="my-books-toggle" aria-expanded="false" aria-controls="my-books-panel">♡ Mis libros <span id="my-books-count">0</span></button></div>
+<section class="my-books-panel" id="my-books-panel" aria-label="Mis libros seleccionados">
+ <h3>Mi lista de lectura</h3>
+ <p class="my-books-empty" id="my-books-empty">Todavía no has guardado ningún libro. Pulsa el corazón junto a un título para añadirlo.</p>
+ <ul class="my-books-list" id="my-books-list"></ul>
+</section>
 <div class="book-tabs">
 <input type="radio" name="literary-category" id="category-narrativa" checked>
 <input type="radio" name="literary-category" id="category-no-ficcion">
@@ -99,6 +127,55 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
  </details>
 </section>
 <footer><span>El Quiosco · Novedades literarias · Actualizado el 5 de diciembre de 2026</span><a href="/el-quiosco/">Volver a la portada</a></footer></div><script>
+
+const FAVORITES_KEY='el-quiosco-literary-favorites-v1';
+let favoriteIds=[];
+try{favoriteIds=JSON.parse(localStorage.getItem(FAVORITES_KEY)||'[]');if(!Array.isArray(favoriteIds))favoriteIds=[];}catch(e){favoriteIds=[];}
+let literaryBooks=[];
+const favoriteButton=(id,title)=>{
+ const button=document.createElement('button');button.type='button';button.className='book-favorite';
+ button.dataset.bookId=id;button.setAttribute('aria-label','Añadir '+title+' a Mis libros');
+ button.setAttribute('aria-pressed',favoriteIds.includes(id)?'true':'false');
+ button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>';
+ return button;
+};
+function saveFavorites(){try{localStorage.setItem(FAVORITES_KEY,JSON.stringify(favoriteIds));}catch(e){}}
+function renderFavoriteState(){
+ document.querySelectorAll('.book-favorite').forEach(button=>{
+  const selected=favoriteIds.includes(button.dataset.bookId);
+  button.setAttribute('aria-pressed',selected?'true':'false');
+  const title=button.dataset.bookTitle||'este libro';
+  button.setAttribute('aria-label',(selected?'Quitar ':'Añadir ')+title+' '+(selected?'de':'a')+' Mis libros');
+ });
+ const chosen=literaryBooks.filter(book=>favoriteIds.includes(book.id));
+ document.getElementById('my-books-count').textContent=chosen.length;
+ const list=document.getElementById('my-books-list'),empty=document.getElementById('my-books-empty');
+ list.replaceChildren();empty.hidden=chosen.length>0;
+ chosen.forEach(book=>{
+  const li=document.createElement('li'),info=document.createElement('div'),a=document.createElement('a'),small=document.createElement('small'),remove=document.createElement('button');
+  a.href=book.book_url||'#';a.target='_blank';a.rel='noopener';a.textContent=book.title;
+  small.textContent=[book.author,book.publisher].filter(Boolean).join(' · ');
+  info.append(a,small);remove.type='button';remove.className='my-books-remove';remove.textContent='×';remove.setAttribute('aria-label','Quitar '+book.title);remove.addEventListener('click',()=>toggleFavorite(book.id));
+  li.append(info,remove);list.append(li);
+ });
+}
+function toggleFavorite(id){
+ favoriteIds=favoriteIds.includes(id)?favoriteIds.filter(x=>x!==id):[...favoriteIds,id];
+ saveFavorites();renderFavoriteState();
+}
+document.getElementById('my-books-toggle').addEventListener('click',()=>{
+ const panel=document.getElementById('my-books-panel'),button=document.getElementById('my-books-toggle');
+ const open=!panel.classList.contains('is-open');panel.classList.toggle('is-open',open);button.setAttribute('aria-expanded',open?'true':'false');
+});
+document.addEventListener('click',event=>{
+ const button=event.target.closest('.book-favorite');if(button)toggleFavorite(button.dataset.bookId);
+});
+function addFavoriteControl(article,book){
+ const h3=article.querySelector('h3');if(!h3||h3.querySelector('.book-favorite'))return;
+ const id=book.id||('title-'+book.title.toLowerCase().replace(/[^a-z0-9]+/g,'-'));
+ const button=favoriteButton(id,book.title);button.dataset.bookTitle=book.title;h3.append(button);
+}
+
 document.getElementById('updated').textContent='Edición: 5 diciembre 2026';
 document.getElementById('count').textContent='27 títulos en el archivo';
 document.querySelectorAll('.book-meta').forEach(meta=>{const parts=meta.textContent.split(' · ');if(parts.length>1){meta.replaceChildren();const publisher=document.createElement('strong');publisher.textContent=parts.shift();meta.append(publisher,document.createTextNode(' · '+parts.join(' · ')));}});
@@ -113,6 +190,7 @@ document.querySelectorAll('.book img').forEach(img=>img.addEventListener('error'
 fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).then(data=>{
   if(!data)return;
   const books=data.books||[];
+  literaryBooks=books;
   const byTitle=new Map(books.map(b=>[b.title,b]));
   const categoryIds={narrativa:'narrativa','no-ficcion':'no-ficcion',clasicos:'clasicos'};
   document.querySelectorAll('.book').forEach(article=>{
@@ -143,6 +221,7 @@ fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).the
         li.append(a);ul.prepend(li);
       }
     }
+    addFavoriteControl(article,book);
     (book.editorial_tags||[]).slice(0,2).forEach(tag=>{
       const h3=article.querySelector('h3');
       if(h3&&![...h3.querySelectorAll('.editorial-tag')].some(x=>x.textContent===tag)){
@@ -169,5 +248,6 @@ fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).the
       return (byTitle.get(tb)?.publication_date||'').localeCompare(byTitle.get(ta)?.publication_date||'');
     }).forEach(node=>grid.append(node));
   });
+  renderFavoriteState();
 }).catch(()=>{});
 </script></body></html>
