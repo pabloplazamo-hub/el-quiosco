@@ -55,7 +55,9 @@
    const draw=(e)=>{
      const p=e.podcast||podcasts.find(x=>x.id===e.podcast_id);
      const href=e.episode_url||e.spotify_url||p?.spotify_url||'/el-quiosco/podcasts/';
-     return '<article class="home-podcast-episode"><a class="home-podcast-row" href="'+esc(href)+'" target="_blank" rel="noopener" aria-label="Reproducir episodio: '+esc(e.title)+'"><span class="home-podcast-play" aria-hidden="true">▶</span><span class="home-podcast-copy"><span class="home-podcast-chapter">'+esc(e.title)+'</span></span></a></article>';
+     const image=p?.image_url||e.image_url||'';
+     const cover=image?'<img class="home-podcast-cover" loading="lazy" src="'+esc(image)+'" alt="">':'<span class="home-podcast-cover home-podcast-cover-empty" aria-hidden="true"></span>';
+     return '<article class="home-podcast-episode"><a class="home-podcast-row" href="'+esc(href)+'" target="_blank" rel="noopener" aria-label="Reproducir episodio: '+esc(e.title)+'">'+cover+'<span class="home-podcast-copy"><span class="home-podcast-chapter">'+esc(e.title)+'</span></span><span class="home-podcast-play" aria-hidden="true">▶</span></a></article>';
    };
    show(draw(featured)+selected.slice(1).map(e=>draw(e)).join('')+'<a class="home-podcast-link" href="/el-quiosco/podcasts/">Explorar mis podcasts ↗</a>');
  }
