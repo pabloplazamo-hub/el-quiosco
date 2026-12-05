@@ -1,4 +1,60 @@
 {
-  "updated_at": null,
-  "podcasts": []
+  "updated_at": "2026-12-05",
+  "podcasts": [
+    {
+      "id": "un-tema-al-dia",
+      "title": "Un tema Al día",
+      "publisher": "elDiario.es",
+      "description": "Un asunto de actualidad explicado cada día por periodistas de la redacción de elDiario.es, con contexto y voces expertas.",
+      "category": "Actualidad y política",
+      "language": "Español",
+      "rss_url": "https://www.omnycontent.com/d/playlist/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/161b26db-5f85-42a9-abc8-ada6008a528b/podcast.rss",
+      "spotify_url": "https://open.spotify.com/show/54Vnd9qwrTaINwzCkTTIWO",
+      "website_url": "https://www.eldiario.es/podcast/"
+    },
+    {
+      "id": "no-es-el-fin-del-mundo",
+      "title": "No es el fin del mundo",
+      "publisher": "El Orden Mundial",
+      "description": "Análisis semanal de geopolítica, relaciones internacionales y actualidad global, con contexto y matices.",
+      "category": "Internacional y geopolítica",
+      "language": "Español",
+      "rss_url": "https://feeds.megaphone.fm/EOM2256929256",
+      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf",
+      "website_url": "https://elordenmundial.com/podcasts/no-es-el-fin-del-mundo/"
+    },
+    {
+      "id": "la-escobula-de-la-brujula",
+      "title": "La escóbula de la brújula",
+      "publisher": "Podium Podcast",
+      "description": "Historia, cultura, patrimonio, leyendas y curiosidades en una conversación semanal.",
+      "category": "Historia y cultura",
+      "language": "Español",
+      "rss_url": "https://www.omnycontent.com/d/playlist/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/fd25a142-cbf1-4f2b-9146-aead00a0bab7/podcast.rss",
+      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil",
+      "website_url": "https://www.podiumpodcast.com/"
+    },
+    {
+      "id": "todopoderosos",
+      "title": "Todopoderosos",
+      "publisher": "Espacio Fundación Telefónica",
+      "description": "Cine, libros, series y cómics en largas conversaciones con humor y conocimiento.",
+      "category": "Cine y literatura",
+      "language": "Español",
+      "rss_url": "https://feeds.feedburner.com/todopoderosos",
+      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU",
+      "website_url": "https://espacio.fundaciontelefonica.com/"
+    },
+    {
+      "id": "un-libro-una-hora",
+      "title": "Un libro una hora",
+      "publisher": "Cadena SER",
+      "description": "Antonio Martínez Asensio cuenta una obra literaria en una hora, con atención a los clásicos y a la narrativa contemporánea.",
+      "category": "Libros y literatura",
+      "language": "Español",
+      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/un-libro-una-hora/itunestfp",
+      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora",
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/un-libro-una-hora/"
+    }
+  ]
 }
