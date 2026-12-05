@@ -235,3 +235,26 @@ nav a,nav summary{font-size:inherit!important}
 }
 .mast-edition strong{font-weight:500!important}
 .mast h1{margin:0!important}
+
+/* Caja tipográfica: solo el titular de apertura en versales */
+.lead-main>h2{
+  text-transform:uppercase!important;
+}
+.section-head h2,
+.other-keys-head h2,
+.international-head h2,
+.other-key a,
+.international-card a,
+.story h3,
+.story h3 a,
+.analysis h2,
+.section-intro,
+.coverage-list a,
+.literary-head h2,
+.literary-book a,
+.book h3,
+.book-title-link,
+.release-heading,
+.intro h2{
+  text-transform:none!important;
+}
