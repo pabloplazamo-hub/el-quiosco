@@ -44,7 +44,9 @@
         }
       ],
       "added_at": "2026-12-04",
-      "editorial_tag": "Voz singular"
+      "editorial_tags": [
+        "Voz singular"
+      ]
     },
     {
       "id": "all-you-need-is-hate-daniel-sedcontra-2026",
@@ -185,7 +187,9 @@
         }
       ],
       "added_at": "2026-12-05",
-      "editorial_tag": "Para profundizar"
+      "editorial_tags": [
+        "Para profundizar"
+      ]
     },
     {
       "id": "el-primer-posmoderno-javier-cercas-2026",
@@ -298,7 +302,9 @@
         }
       ],
       "added_at": "2026-12-04",
-      "editorial_tag": "Para profundizar"
+      "editorial_tags": [
+        "Para profundizar"
+      ]
     },
     {
       "id": "el-vivo-anna-starobinets-2026",
@@ -328,7 +334,9 @@
         }
       ],
       "added_at": "2026-12-04",
-      "editorial_tag": "Recuperación"
+      "editorial_tags": [
+        "Recuperación"
+      ]
     },
     {
       "id": "mi-soniechka-marina-tsvietaieva-2026",
@@ -435,7 +443,9 @@
         }
       ],
       "added_at": "2026-12-04",
-      "editorial_tag": "Recuperación"
+      "editorial_tags": [
+        "Recuperación"
+      ]
     },
     {
       "id": "la-revuelta-de-los-copistas-xavier-nueno-2026",
@@ -466,7 +476,9 @@
         }
       ],
       "added_at": "2026-12-05",
-      "editorial_tag": "Debate"
+      "editorial_tags": [
+        "Debate"
+      ]
     },
     {
       "id": "mi-amor-no-muere-roberto-saviano-2026",
@@ -588,7 +600,9 @@
       "cover_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/3b6e8994-ba93-476a-bd82-d0aebb3c086a/d_295_510/portada_el-hervidero_simon-sebag-montefiore_202606301711.webp",
       "cover_alt": "Cubierta de El hervidero, de Simon Sebag Montefiore",
       "cover_source": "https://www.planetadelibros.com/libro-el-hervidero/458830",
-      "editorial_tag": "Actualidad"
+      "editorial_tags": [
+        "Actualidad"
+      ]
     },
     {
       "id": "nostalgia-del-papel-mercedes-cabrera-2026",
@@ -747,7 +761,9 @@
         }
       ],
       "added_at": "2026-12-05",
-      "editorial_tag": "Voz singular"
+      "editorial_tags": [
+        "Voz singular"
+      ]
     }
   ],
   "last_catalog_update": "2026-12-04",
