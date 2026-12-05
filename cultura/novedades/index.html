@@ -249,6 +249,8 @@ fetch('/el-quiosco/data/literary_releases.json?v=20261205-1',{cache:'no-store'})
   literaryBooks=books;
   const byTitle=new Map(books.map(b=>[b.title,b]));
   const categoryIds={narrativa:'narrativa','no-ficcion':'no-ficcion',clasicos:'clasicos'};
+  // El JSON es la única fuente del catálogo: descarta las fichas antiguas del HTML.
+  Object.values(categoryIds).forEach(id=>{const grid=document.querySelector('#'+id+' .grid');if(grid)grid.replaceChildren();});
   document.querySelectorAll('.book').forEach(article=>{
     const title=article.querySelector('h3')?.textContent.trim();
     if(!byTitle.has(title))article.remove();
@@ -259,7 +261,7 @@ fetch('/el-quiosco/data/literary_releases.json?v=20261205-1',{cache:'no-store'})
     let article=[...document.querySelectorAll('.book')].find(a=>a.querySelector('h3')?.textContent.trim()===book.title);
     if(!article){
       article=document.createElement('article');article.className='book';
-      if(book.cover_url){const img=document.createElement('img');img.loading='lazy';img.src=book.cover_url;img.alt=book.cover_alt||('Cubierta de '+book.title);article.append(img);}
+      if(book.cover_url){const img=document.createElement('img');img.loading='lazy';img.src=book.cover_url;img.alt=book.cover_alt||('Cubierta de '+book.title);article.append(img);}else{const placeholder=document.createElement('div');placeholder.className='cover-placeholder';placeholder.textContent='Cubierta no disponible';article.append(placeholder);}
       const h3=document.createElement('h3');const titleLink=document.createElement('a');titleLink.className='book-title-link';titleLink.href=book.book_url;titleLink.target='_blank';titleLink.rel='noopener';titleLink.textContent=book.title;h3.append(titleLink);article.append(h3);
       const author=document.createElement('div');author.className='author';author.textContent=book.author;article.append(author);
       const meta=document.createElement('div');meta.className='book-meta';meta.textContent=book.publisher+' · '+book.publication_date+' · '+(book.genre||'');article.append(meta);
@@ -268,7 +270,7 @@ fetch('/el-quiosco/data/literary_releases.json?v=20261205-1',{cache:'no-store'})
       const sources=document.createElement('div');sources.className='book-sources';const heading=document.createElement('h4');heading.textContent='Crítica y referencias';const ul=document.createElement('ul');sources.append(heading,ul);article.append(sources);
       category.append(article);
     }
-    // La ficha bibliográfica completa la selección editorial, sin sustituir sus textos.
+    // La cubierta se incorpora desde el catálogo editorial; nunca se inventa una imagen.
     let cover=article.querySelector('img');
     if(book.cover_url){
       if(!cover){cover=document.createElement('img');cover.loading='lazy';article.prepend(cover);}
@@ -277,26 +279,12 @@ fetch('/el-quiosco/data/literary_releases.json?v=20261205-1',{cache:'no-store'})
     }
     const meta=article.querySelector('.book-meta');
     if(meta&&book.publisher)meta.textContent=book.publisher+' · '+(book.publication_date||'')+' · '+(book.genre||'');
-    const bibliographic=book.bibliographic_metadata||{};
-    if(bibliographic.description&&!article.querySelector('.book-description')){
-      const description=document.createElement('p');description.className='book-description';description.textContent=bibliographic.description;
-      const why=article.querySelector('.why');if(why)why.after(description);else article.append(description);
-    }
-    if((bibliographic.page_count||bibliographic.language||bibliographic.preview_link)&&!article.querySelector('.book-bibliographic')){
-      const details=document.createElement('div');details.className='book-bibliographic';
-      const bits=[];if(bibliographic.page_count)bits.push(bibliographic.page_count+' páginas');if(bibliographic.language)bits.push(bibliographic.language.toUpperCase());
-      details.textContent=bits.join(' · ');
-      if(bibliographic.preview_link){const link=document.createElement('a');link.href=bibliographic.preview_link;link.target='_blank';link.rel='noopener';link.textContent='Vista previa bibliográfica';if(details.textContent)details.append(' · ');details.append(link);}
-      article.append(details);
-    }
-    const review=book.critical_review;
-    if(review){
-      const ul=article.querySelector('.book-sources ul');
-      if(ul&&!ul.querySelector('[data-critical-review]')){
-        const li=document.createElement('li');li.dataset.criticalReview='1';
-        const a=document.createElement('a');a.href=review.url;a.target='_blank';a.rel='noopener';a.textContent='Crítica: '+review.title+' — '+review.reviewer+' ('+review.outlet+')';
-        li.append(a);ul.prepend(li);
-      }
+    const ul=article.querySelector('.book-sources ul');
+    if(ul){
+      ul.replaceChildren();
+      const refs=[];if(book.critical_review)refs.push({name:book.critical_review.outlet,title:book.critical_review.title,url:book.critical_review.url});
+      (book.sources||[]).forEach(source=>{if(source.url&&!refs.some(ref=>ref.url===source.url))refs.push(source);});
+      refs.forEach(ref=>{const li=document.createElement('li');const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noopener';a.textContent=(ref.name?ref.name+': ':'')+(ref.title||'Consultar fuente');li.append(a);ul.append(li);});
     }
     setupBookReferences(article);
     addFavoriteControl(article,book);
