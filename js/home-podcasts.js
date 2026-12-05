@@ -7,7 +7,7 @@
    if(!value||Number.isNaN(d.getTime()))return '';
    const p=new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d);
    const get=t=>p.find(x=>x.type===t)?.value||'';
-   return get('weekday').replace(/[.,]$/,'')+'. '+get('day)+' · '+get('hour')+':'+get('minute');
+   return get('weekday').replace(/[.,]$/,'')+'. '+get('day')+' · '+get('hour')+':'+get('minute');
  };
  let podcasts=[],episodes=[],request=0;
  const show=(html)=>{root.innerHTML=html;};
