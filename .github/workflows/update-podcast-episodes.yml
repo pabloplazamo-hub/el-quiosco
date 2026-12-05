@@ -21,10 +21,10 @@ jobs:
         run: python scripts/update_podcast_episodes.py
       - name: Guardar cambios
         run: |
-          if [[ -n "$(git status --porcelain data/podcast-episodes.json)" ]]; then
+          if [[ -n "$(git status --porcelain data/podcast-episodes.json data/podcasts.json)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/podcast-episodes.json
+            git add data/podcast-episodes.json data/podcasts.json
             git commit -m "Actualizar últimos episodios de podcasts"
             git push
           else
