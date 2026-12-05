@@ -216,3 +216,8 @@ nav a,nav summary{
 @media(max-width:700px){
  nav{font-size:11px!important;gap:10px 16px!important}
 }
+
+/* Menú principal: tamaño definitivo */
+nav{font-size:14px!important}
+nav a,nav summary{font-size:inherit!important}
+@media(max-width:700px){nav{font-size:14px!important;gap:10px 14px!important}}
