@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "08:32",
-  "edition_label": "Edición ampliada · sábado 5 de diciembre · 44 noticias",
+  "updated_at": "13:18",
+  "edition_label": "Edición ampliada · sábado 5 de diciembre · 52 noticias",
   "stories": [
     {
       "section": "espana",
@@ -43,12 +43,12 @@
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Los líderes territoriales del PSOE proponen a cargos de su confianza para dirigir la gestora que pilotará el partido",
-      "summary": "La dirección interina que debe conducir al PSOE tras la dimisión de Pedro Sánchez estará formada por 22 dirigentes, con Francina Armengol como presidenta y Rebeca Torró como coordinadora. La propuesta, pactada con las federaciones territoriales, incluye a Adriana Lastra, Antonio Rodríguez Osuna y representantes de todos los territorios; el Comité Federal debe ratificarla este sábado.",
-      "source": "EL PAÍS",
-      "author": "José Marcos",
-      "published_at": "4 dic 2026 · 12:48",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
+      "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora presidida por Francina Armengol",
+      "summary": "El máximo órgano del partido entre congresos ha ratificado por unanimidad la comisión de 22 miembros que dirigirá la transición tras la dimisión de Pedro Sánchez. Francina Armengol presidirá la gestora y Rebeca Torró ejercerá como coordinadora. El órgano provisional deberá fijar el calendario del congreso extraordinario y decidir si la elección del nuevo secretario general se celebra antes o después de las autonómicas y municipales de mayo de 2027.",
+      "source": "Europa Press · EFE · EL PAÍS · elDiario.es",
+      "author": "Europa Press · EFE",
+      "published_at": "5 dic 2026 · 11:51",
+      "url": "https://www.europapress.es/nacional/noticia-comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol-20261205115100.html",
       "type": "Política · PSOE",
       "coverage": [
         {
@@ -71,6 +71,18 @@
           "author": "José Enrique Monrosi",
           "published_at": "4 dic 2026 · 22:14 · actualización 5 dic 05:30",
           "url": "https://www.eldiario.es/politica/psoe-aparca-choque-interno-gestora-consenso-torro-blinda-organico_1_13717380.html"
+        },
+        {
+          "source": "Europa Press",
+          "title": "El Comité Federal del PSOE aprueba por unanimidad la comisión gestora presidida por Armengol",
+          "published_at": "5 dic 2026 · 11:51",
+          "url": "https://www.europapress.es/nacional/noticia-comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol-20261205115100.html"
+        },
+        {
+          "source": "EFE",
+          "title": "El Comité Federal del PSOE aprueba este sábado a la gestora del partido",
+          "published_at": "5 dic 2026",
+          "url": "https://efe.com/espana/2026-12-05/comite-federal-psoe-gestora/"
         }
       ],
       "image": "",
@@ -1091,6 +1103,218 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La UE acusa a Rusia de aterrorizar a la población ucraniana con sus ataques contra objetivos civiles",
+      "summary": "La Unión Europea ha condenado los ataques rusos contra población e infraestructuras civiles de Ucrania y ha advertido de que podrían constituir crímenes de guerra. Bruselas sostiene que los bombardeos buscan sembrar el terror entre la población y reitera su respaldo a la independencia y la integridad territorial ucranianas.",
+      "source": "Europa Press",
+      "author": "Europa Press",
+      "published_at": "5 dic 2026 · 11:13",
+      "url": "https://www.europapress.es/internacional/noticia-ue-acusa-rusia-aterrorizar-poblacion-ucraniana-continuos-ataques-objetivos-civiles-20261205111301.html",
+      "type": "Internacional · Guerra de Ucrania",
+      "coverage": [
+        {
+          "source": "Europa Press",
+          "title": "La UE acusa a Rusia de 'aterrorizar' a la población ucraniana con sus 'continuos' ataques a objetivos civiles",
+          "published_at": "5 dic 2026 · 11:13",
+          "url": "https://www.europapress.es/internacional/noticia-ue-acusa-rusia-aterrorizar-poblacion-ucraniana-continuos-ataques-objetivos-civiles-20261205111301.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Trump asegura que Cuba «pronto será libre» y afirma que La Habana busca un acuerdo con Washington",
+      "summary": "El presidente estadounidense ha vuelto a elevar la presión retórica sobre Cuba al asegurar que la isla atraviesa una situación de falta de recursos y que su Gobierno quiere negociar con Washington. Las declaraciones coinciden con un nuevo episodio de tensión diplomática por el sobrevuelo de una avioneta que lanzó octavillas sobre La Habana y aterrizó después en Florida. Díaz-Canel denunció una violación del espacio aéreo cubano.",
+      "source": "EFE · Europa Press",
+      "author": "Agencia EFE",
+      "published_at": "5 dic 2026",
+      "url": "https://efe.com/mundo/2026-12-05/donald-trump-estados-unidos-cuba-la-habana-acuerdo-estados-unidos/",
+      "type": "Internacional · Estados Unidos y Cuba",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "Trump dice que Cuba «pronto será libre» y que La Habana busca un acuerdo con Estados Unidos",
+          "published_at": "5 dic 2026",
+          "url": "https://efe.com/mundo/2026-12-05/donald-trump-estados-unidos-cuba-la-habana-acuerdo-estados-unidos/"
+        },
+        {
+          "source": "Europa Press",
+          "title": "Trump afirma que Cuba «pronto será libre» y que La Habana quiere un acuerdo con Estados Unidos",
+          "published_at": "5 dic 2026 · 04:17",
+          "url": "https://www.europapress.es/internacional/noticia-trump-afirma-cuba-pronto-sera-libre-habana-quiere-acuerdo-estados-unidos-20261205041738.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un ataque insurgente contra una mina en Pakistán deja cinco muertos y más de veinte rehenes",
+      "summary": "Un grupo insurgente ha asaltado el campamento del proyecto minero de Reko Diq, en la provincia paquistaní de Baluchistán. El balance provisional comunicado por las autoridades incluye cinco fallecidos y 14 heridos; cerca de 950 trabajadores fueron evacuados y más de veinte personas, entre ellas extranjeros, permanecen retenidas mientras continúa la operación de rescate.",
+      "source": "Europa Press · EFE",
+      "author": "Europa Press · Agencia EFE",
+      "published_at": "5 dic 2026 · 10:24",
+      "url": "https://www.europapress.es/internacional/noticia-menos-cinco-muertos-14-heridos-cerca-1000-rescatados-ataque-mina-oro-pakistan-20261205102445.html",
+      "type": "Internacional · Pakistán",
+      "coverage": [
+        {
+          "source": "Europa Press",
+          "title": "Al menos cinco muertos, 14 heridos y cerca de 1.000 rescatados tras un ataque a una mina de oro en Pakistán",
+          "published_at": "5 dic 2026 · 10:24",
+          "url": "https://www.europapress.es/internacional/noticia-menos-cinco-muertos-14-heridos-cerca-1000-rescatados-ataque-mina-oro-pakistan-20261205102445.html"
+        },
+        {
+          "source": "EFE",
+          "title": "Insurgentes atacan una mina en Pakistán y toman rehenes, entre ellos varios extranjeros",
+          "published_at": "5 dic 2026",
+          "url": "https://efe.com/mundo/2026-12-05/mina-pakistan-rehenes/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Gobierno y la CNMC plantean rebajar la parte fija de la factura eléctrica en 2027",
+      "summary": "Transición Ecológica propone reducir un 5,65% los cargos eléctricos y la CNMC plantea una rebaja media del 3,7% en los peajes de acceso. Ambos conceptos forman parte de la parte fija del recibo, pero sus porcentajes no se suman porque se calculan sobre bases distintas. Las propuestas deberán pasar por audiencia pública y el efecto final dependerá también de la evolución del precio de la energía.",
+      "source": "CINCO DÍAS · EL PAÍS",
+      "author": "Carmen Monforte",
+      "published_at": "5 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+      "type": "Economía · Energía y hogares",
+      "coverage": [
+        {
+          "source": "CINCO DÍAS",
+          "title": "El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz",
+          "published_at": "5 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Wall Street se prepara para ampliar la negociación bursátil a 23 horas al día",
+      "summary": "El Nasdaq y otros cuatro mercados estadounidenses prevén operar durante 23 horas al día, cinco jornadas por semana, desde el 6 de diciembre. La ampliación busca atraer a inversores internacionales y competir con plataformas que funcionan de forma continua. Las firmas institucionales advierten, sin embargo, de que la menor liquidez de la negociación nocturna puede elevar los diferenciales y la volatilidad.",
+      "source": "EL PAÍS",
+      "author": "Jesús Sérvulo González",
+      "published_at": "5 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
+      "type": "Economía · Mercados financieros",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Wall Street se prepara para trasnochar",
+          "author": "Jesús Sérvulo González",
+          "published_at": "5 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las dudas sobre el negocio de la inteligencia artificial castigan a Nvidia y al resto de tecnológicas en Wall Street",
+      "summary": "Las acciones de Nvidia, Oracle y otras compañías vinculadas a la inteligencia artificial retrocedieron con fuerza ante las dudas sobre la capacidad de OpenAI para cumplir sus objetivos de ingresos y sostener el ritmo de inversión en infraestructura. El movimiento reaviva el debate sobre las valoraciones del sector y la rentabilidad de las inversiones multimillonarias en IA.",
+      "source": "MarketWatch · The Wall Street Journal",
+      "author": "MarketWatch",
+      "published_at": "5 dic 2026",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a",
+      "type": "Economía · Tecnología y mercados",
+      "coverage": [
+        {
+          "source": "MarketWatch",
+          "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances",
+          "published_at": "5 dic 2026",
+          "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a"
+        },
+        {
+          "source": "The Wall Street Journal",
+          "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+          "published_at": "5 dic 2026",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Letras Libres dedica su número de diciembre a Dios, Rilke y Marc Bloch",
+      "summary": "La edición española número 303 de la revista reúne un dossier titulado «Dios en nuestro tiempo» y artículos sobre el centenario de la muerte de Rainer Maria Rilke, el historiador Marc Bloch, el cine de Marguerite Duras y una defensa de la tolerancia de Enrique Krauze.",
+      "source": "LETRAS LIBRES",
+      "author": "Redacción",
+      "published_at": "Diciembre 2026",
+      "url": "https://letraslibres.com/",
+      "type": "Cultura · Revistas y ensayo",
+      "coverage": [
+        {
+          "source": "Letras Libres",
+          "title": "Número 303 · Diciembre de 2026: Dios en nuestro tiempo",
+          "published_at": "Diciembre 2026",
+          "url": "https://letraslibres.com/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Vanguardia explora nuevas fórmulas para fomentar la lectura en el siglo XXI",
+      "summary": "El Foro Lectura y Edición, celebrado en Barcelona con representantes del sector editorial y cultural, aborda cómo consolidar el hábito lector. El auge de las recomendaciones en redes sociales, las adaptaciones audiovisuales y las reading parties muestra que la lectura también se está convirtiendo en una práctica compartida y social.",
+      "source": "La Vanguardia",
+      "author": "Manu Medir · Gemma Martí",
+      "published_at": "4 dic 2026 · 15:01",
+      "url": "https://www.lavanguardia.com/cultura/20261204/11701071/mil-nuevas-maneras-llegar-libro-amazon-foro-lectura-brl.html",
+      "type": "Cultura · Industria editorial y lectura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Las mil nuevas maneras de llegar a un libro",
+          "author": "Manu Medir · Gemma Martí",
+          "published_at": "4 dic 2026 · 15:01",
+          "url": "https://www.lavanguardia.com/cultura/20261204/11701071/mil-nuevas-maneras-llegar-libro-amazon-foro-lectura-brl.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
   "analysis": "## España\nLa jornada está dominada por la transición del PSOE tras la dimisión de Pedro Sánchez, con una gestora de 22 miembros presidida por Francina Armengol, y por las conversaciones entre PP y Vox para formar Gobierno. La salida de Ione Belarra de la dirección de Podemos abre otro proceso interno. En los tribunales destacan el rechazo del Supremo a la querella de Vox contra Sánchez y Bolaños, la investigación de la Fiscalía sobre los pagos vinculados a la defensa de Koldo García y la decisión de la Audiencia Nacional sobre las joyas de José Luis Rodríguez Zapatero. También siguen la causa de Ceuta y las consecuencias laborales del caso Koldo.\n\n## Comunitat Valenciana\nLa agenda valenciana combina la reorganización de Vox en el Ayuntamiento de València, las exigencias del Consell de l'Audiovisual a À Punt sobre pluralismo y la situación judicial derivada de la dana. La capitalidad europea de la innovación 2027 sitúa a València en la agenda comunitaria. En el ámbito judicial, el Supremo ha anulado por segunda vez el nombramiento del presidente de la Sala de lo Contencioso-Administrativo del TSJCV. Se mantienen los asuntos de vivienda, movilidad, infraestructuras y la investigación del hinchable de Mislata.\n\n## Internacional\nLa diplomacia europea y atlántica presiona a Rusia para que acepte una fecha de negociación sobre Ucrania. En Oriente Próximo crece la tensión con los ataques hutíes sobre Arabia Saudí y las movilizaciones de Hizbulah en Beirut. En Estados Unidos, la condena de John Bolton añade un episodio de alto impacto a la batalla política sobre el manejo de información clasificada.\n\n## Economía\nLa OCDE mantiene una perspectiva de crecimiento relativamente sólida para España, pero alerta del incumplimiento de la senda de gasto y de una inflación más elevada. La edición recoge además los movimientos en grandes empresas, el mercado inmobiliario, el turismo y la situación de Plus Ultra.\n\n## Cultura\nLa selección cultural gana peso con la nueva entrega de Quimera, la selección semanal de Babelia, las propuestas de El Cultural y los estrenos cinematográficos. Se incorporan también las novedades de teatro, danza y cómic.",
@@ -1137,16 +1361,16 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T08:32:00+01:00",
-    "total_stories": 44,
+    "checked_at": "2026-12-05T13:18:00+01:00",
+    "total_stories": 52,
     "stories_by_section": {
       "espana": 13,
       "valencia": 8,
-      "internacional": 9,
-      "economia": 9,
-      "cultura": 5
+      "internacional": 12,
+      "economia": 12,
+      "cultura": 7
     },
-    "methodology": "Revisión de actualización de la edición del sábado 5 de diciembre de 2026, corte 08:32 (Europe/Madrid). Se parte de la edición ampliada previa; se añaden cuatro piezas nuevas verificadas con URL individual y se actualiza la cobertura de la negociación PP-Vox con el artículo de La Vanguardia publicado esta mañana. Se intentó consultar Feeder para recuperar los RSS conectados, pero el propio servicio rechazó la consulta por una restricción de plan (requiere Plus o Professional); no se puede afirmar que se hayan recorrido los feeds completos. Se contrastaron artículos individuales de EL PAÍS y La Vanguardia, búsquedas dirigidas y portadas disponibles. No se ha utilizado la API de OpenAI.",
+    "methodology": "Actualización de la edición del sábado 5 de diciembre de 2026, corte 13:18 (Europe/Madrid). Se conserva la selección de 44 noticias de la revisión de las 08:32, se actualiza la información sobre la aprobación unánime de la gestora del PSOE y se incorporan siete piezas nuevas de internacional, economía y cultura verificadas en sus páginas originales. Se ha utilizado la conexión de GitHub para leer y actualizar data/edition.json y búsquedas dirigidas para localizar y contrastar artículos individuales. No se ha utilizado la API de OpenAI. La revisión de RSS sigue pendiente: Feeder MCP devuelve un requisito de plan Plus o Professional; el workflow de ingesta RSS ya está activo, pero su primera ejecución programada aún no se ha producido y todavía no existen data/rss_latest.json ni data/source_health.json. Por tanto, esta actualización no se presenta como una lectura completa de los feeds.",
     "sources": [
       {
         "publisher": "Valencia Plaza",
@@ -1267,10 +1491,56 @@
           "https://www.dateas.com/es/docs/diario-oficial-de-la-generalidad-valenciana/2026/12"
         ],
         "status": "No hay número ordinario del sábado 5; la última edición localizada es el viernes 4 de diciembre, número 10508. No se modifica dogv_analysis."
+      },
+      {
+        "publisher": "Europa Press",
+        "urls": [
+          "https://www.europapress.es/nacional/noticia-comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol-20261205115100.html",
+          "https://www.europapress.es/internacional/noticia-ue-acusa-rusia-aterrorizar-poblacion-ucraniana-continuos-ataques-objetivos-civiles-20261205111301.html",
+          "https://www.europapress.es/internacional/noticia-trump-afirma-cuba-pronto-sera-libre-habana-quiere-acuerdo-estados-unidos-20261205041738.html",
+          "https://www.europapress.es/internacional/noticia-menos-cinco-muertos-14-heridos-cerca-1000-rescatados-ataque-mina-oro-pakistan-20261205102445.html"
+        ],
+        "status": "Cuatro artículos individuales del 5 de diciembre consultados para actualizar política nacional e internacional."
+      },
+      {
+        "publisher": "CINCO DÍAS",
+        "urls": [
+          "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html"
+        ],
+        "status": "Artículo individual sobre la propuesta de cargos y peajes eléctricos para 2027."
+      },
+      {
+        "publisher": "EL PAÍS",
+        "urls": [
+          "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html"
+        ],
+        "status": "Artículo individual sobre la ampliación de horarios de negociación bursátil."
+      },
+      {
+        "publisher": "MarketWatch · The Wall Street Journal",
+        "urls": [
+          "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a",
+          "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6"
+        ],
+        "status": "Cobertura financiera contrastada sobre la caída de valores tecnológicos y las dudas sobre la rentabilidad de la IA."
+      },
+      {
+        "publisher": "Letras Libres",
+        "urls": [
+          "https://letraslibres.com/"
+        ],
+        "status": "Número español 303 de diciembre de 2026 consultado."
+      },
+      {
+        "publisher": "La Vanguardia",
+        "urls": [
+          "https://www.lavanguardia.com/cultura/20261204/11701071/mil-nuevas-maneras-llegar-libro-amazon-foro-lectura-brl.html"
+        ],
+        "status": "Artículo individual sobre el Foro Lectura y Edición y los nuevos hábitos lectores."
       }
     ],
     "limitations": [
-      "La revisión manual no equivale a una descarga automatizada completa de todos los RSS.",
+      "Esta edición incorpora una revisión manual de artículos y páginas originales, pero no equivale todavía a una descarga automatizada completa de los RSS.",
       "El acceso directo a EL MUNDO, El Confidencial, Las Provincias y Levante-EMV presenta limitaciones; se han utilizado índices, feeds y fuentes complementarias. Se han excluido titulares cuando no se ha podido verificar un enlace individual.",
       "Los estrenos de cine conservan la selección de la actualización anterior y deberán revisarse en el siguiente ciclo semanal.",
       "No se han añadido imágenes sin procedencia y crédito verificables.",
@@ -1279,7 +1549,9 @@
       "La portada de Las Provincias muestra piezas de interés, pero no se ha recuperado una URL individual verificable.",
       "DOGV: al ser sábado, no se ha publicado número ordinario. La última edición localizada es la del 4 de diciembre (n.º 10508); se conserva intacto dogv_analysis.",
       "Novedades literarias: última actualización 5 de diciembre; no han transcurrido 14 días, por lo que no se modifica el catálogo.",
-      "Estrenos de cine: sábado; se conserva intacta la selección semanal."
+      "Estrenos de cine: sábado; se conserva intacta la selección semanal.",
+      "La primera ejecución programada del nuevo workflow de ingesta RSS está pendiente; hasta que se generen data/rss_latest.json y data/source_health.json no se pueden certificar los resultados feed por feed.",
+      "Feeder MCP no ha permitido recuperar los feeds conectados porque el servicio indica que requiere un plan Plus o Professional."
     ],
     "image_status": "No se han añadido imágenes sin procedencia y crédito verificables.",
     "images_filled_this_update": 0
