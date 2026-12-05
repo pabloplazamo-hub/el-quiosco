@@ -153,9 +153,37 @@ function renderFavoriteState(){
   if(original){const clone=original.cloneNode(true);grid.append(clone);}
  });
 }
+let cloudUser=null,cloudClient=null,cloudSyncBusy=false;
+async function syncFavoritesWithCloud(session){
+ cloudUser=session?.user||null;
+ cloudClient=window.QuioscoAccount?.client||null;
+ if(!cloudUser||!cloudClient||cloudSyncBusy)return;
+ cloudSyncBusy=true;
+ try{
+  const {data,error}=await cloudClient.from('book_favorites').select('book_id').eq('user_id',cloudUser.id);
+  if(error)throw error;
+  const remote=(data||[]).map(row=>row.book_id);
+  const merged=[...new Set([...favoriteIds,...remote])];
+  favoriteIds=merged;saveFavorites();renderFavoriteState();
+  if(merged.length){
+   const rows=merged.map(book_id=>({user_id:cloudUser.id,book_id}));
+   const {error:upsertError}=await cloudClient.from('book_favorites').upsert(rows,{onConflict:'user_id,book_id'});
+   if(upsertError)throw upsertError;
+  }
+ }catch(error){console.error('No se han podido sincronizar Mis libros:',error);}
+ finally{cloudSyncBusy=false;}
+}
+window.addEventListener('quiosco-auth-state',event=>syncFavoritesWithCloud(event.detail?.session));
 function toggleFavorite(id){
- favoriteIds=favoriteIds.includes(id)?favoriteIds.filter(x=>x!==id):[...favoriteIds,id];
+ const selected=favoriteIds.includes(id);
+ favoriteIds=selected?favoriteIds.filter(x=>x!==id):[...favoriteIds,id];
  saveFavorites();renderFavoriteState();
+ if(cloudUser&&cloudClient){
+  const task=selected
+   ?cloudClient.from('book_favorites').delete().eq('user_id',cloudUser.id).eq('book_id',id)
+   :cloudClient.from('book_favorites').upsert({user_id:cloudUser.id,book_id:id},{onConflict:'user_id,book_id'});
+  task.then(({error})=>{if(error)console.error('No se pudo guardar el favorito en la nube:',error);});
+ }
 }
 
 document.addEventListener('click',event=>{
