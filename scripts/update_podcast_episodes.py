@@ -136,13 +136,20 @@ def spotify_show_episodes(podcast):
         _spotify_shows[show_id] = []
         return []
 
-def match_spotify_episode(title, podcast):
-    """Exige una coincidencia de título muy alta para evitar enlazar otro capítulo."""
+def match_spotify_episode(title, podcast, existing_url=""):
+    """Devuelve el episodio Spotify solo si coincide por ID o por título con alta confianza."""
+    items = spotify_show_episodes(podcast)
+    if existing_url:
+        match = re.search(r"open\\.spotify\\.com/episode/([A-Za-z0-9]+)", existing_url)
+        if match:
+            for item in items:
+                if item.get("id") == match.group(1):
+                    return item
     target = normalize_title(title)
     if not target:
-        return ""
-    best_url, best_score = "", 0.0
-    for item in spotify_show_episodes(podcast):
+        return None
+    best_item, best_score = None, 0.0
+    for item in items:
         candidate = normalize_title(item.get("name", ""))
         if not candidate:
             continue
@@ -150,9 +157,8 @@ def match_spotify_episode(title, podcast):
         if target in candidate or candidate in target:
             score = max(score, min(len(target), len(candidate)) / max(len(target), len(candidate)))
         if score > best_score:
-            urls = item.get("external_urls", {})
-            best_url, best_score = urls.get("spotify", ""), score
-    return best_url if best_score >= 0.88 and re.match(r"https://open\.spotify\.com/episode/[A-Za-z0-9]+$", best_url) else ""
+            best_item, best_score = item, score
+    return best_item if best_score >= 0.88 else None
 
 def fetch_feed(podcast):
     request = urllib.request.Request(
@@ -201,8 +207,19 @@ def main():
             previous_image = podcast.get("image_url", "")
             found = fetch_feed(podcast)
             for episode in found:
-                if not episode.get("spotify_url") and spotify_enabled:
-                    episode["spotify_url"] = match_spotify_episode(episode["title"], podcast)
+                if spotify_enabled:
+                    spotify_item = match_spotify_episode(
+                        episode["title"], podcast, episode.get("spotify_url", "")
+                    )
+                    if spotify_item:
+                        spotify_url = spotify_item.get("external_urls", {}).get("spotify", "")
+                        if not episode.get("spotify_url") and re.match(
+                            r"https://open\\.spotify\\.com/episode/[A-Za-z0-9]+$", spotify_url
+                        ):
+                            episode["spotify_url"] = spotify_url
+                        images = spotify_item.get("images") or []
+                        if images and images[0].get("url"):
+                            episode["image_url"] = images[0]["url"]
             episodes.extend(found)
             if podcast.get("image_url", "") != previous_image:
                 catalog_changed = True
