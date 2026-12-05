@@ -13,24 +13,28 @@ SECTIONS=[
 ("economia","Economía y sociedad","Macroeconomía, empleo, empresas, mercados, banca, vivienda, precios, energía, consumo, fiscalidad, pensiones, tecnología, ciencia, clima y tendencias sociales"),
 ("cultura","Cultura","Libros, literatura, artes, exposiciones, cine, series, música, patrimonio, pensamiento, arquitectura, escena, festivales y premios")]
 SOURCES="Reuters, AP, AFP, EFE, Europa Press, RTVE, El País, El Mundo, ABC, La Vanguardia, El Confidencial, elDiario.es, Público, Cadena SER, COPE, Onda Cero, Cinco Días, Expansión, Financial Times, The Guardian, BBC, Le Monde, Politico, Deutsche Welle; y para la Comunitat Valenciana Valencia Plaza, Levante-EMV, Las Provincias, À Punt, Valencia Extra y medios locales."
-LOCAL_FEEDS=[
- ("Levante-EMV · Comunitat Valenciana","https://www.levante-emv.com/rss/section/4511"),
- ("Levante-EMV · Política","https://www.levante-emv.com/rss/section/4509"),
- ("Las Provincias · Comunitat Valenciana","https://www.lasprovincias.es/rss/2.0/?section=/comunitat"),
- ("Las Provincias · Política","https://www.lasprovincias.es/rss/2.0/?section=/politica"),
- ("Las Provincias · Valencia ciudad","https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad")]
-def fetch_local_feeds():
+def fetch_editorial_feeds():
  import xml.etree.ElementTree as ET
- collected=[]; statuses=[]
- for name,url in LOCAL_FEEDS:
+ catalog=json.loads((DATA/"sources.json").read_text(encoding="utf-8"))
+ feeds=[]
+ for group in catalog.get("groups",[]):
+  for source in group.get("sources",[]):
+   if source.get("id") in {"elpais","elmundo","lavanguardia","elconfidencial","levante","las-provincias"}:
+    for entry in source.get("urls",[]):
+     if valid_url(entry.get("url","")):
+      feeds.append((source.get("name",source.get("id","RSS"))+" · "+entry.get("label","Feed"),entry["url"]))
+ collected=[]; statuses=[]; seen_urls=set()
+ for name,url in feeds:
+  if url in seen_urls: continue
+  seen_urls.add(url)
   try:
    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; ElQuiosco/1.0)","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
-   with urllib.request.urlopen(req,timeout=20) as r:
+   with urllib.request.urlopen(req,timeout=22) as r:
     payload=r.read(2_000_000); status=getattr(r,"status",200)
    root=ET.fromstring(payload); items=root.findall(".//item")
    if not items: items=root.findall(".//{http://www.w3.org/2005/Atom}entry")
    count=0
-   for item in items[:35]:
+   for item in items[:25]:
     def get_text(names):
      for tag in names:
       el=item.find(tag)
@@ -43,11 +47,12 @@ def fetch_local_feeds():
      if el is not None: link=el.attrib.get("href","")
     desc=get_text(["description","{http://www.w3.org/2005/Atom}summary","{http://www.w3.org/2005/Atom}content"])
     date=get_text(["pubDate","{http://www.w3.org/2005/Atom}published","{http://www.w3.org/2005/Atom}updated"])
+    author=get_text(["author","{http://www.w3.org/2005/Atom}author","{http://purl.org/dc/elements/1.1/}creator"])
     if title and valid_url(link):
-     collected.append({"feed":name,"title":html.unescape(re.sub("<[^>]+>"," ",title)).strip(),"url":link.strip(),"date":date,"description":html.unescape(re.sub("<[^>]+>"," ",desc)).strip()[:500]}); count+=1
+     collected.append({"feed":name,"title":html.unescape(re.sub("<[^>]+>"," ",title)).strip(),"url":link.strip(),"date":date,"author":html.unescape(author),"description":html.unescape(re.sub("<[^>]+>"," ",desc)).strip()[:420]}); count+=1
    statuses.append(f"{name}: HTTP {status}, {count} titulares")
-  except Exception as e: statuses.append(f"{name}: ERROR {type(e).__name__}: {str(e)[:180]}")
- print("Lectura de RSS valencianos: "+" | ".join(statuses))
+  except Exception as e: statuses.append(f"{name}: ERROR {type(e).__name__}: {str(e)[:160]}")
+ print("Lectura de RSS editoriales: "+" | ".join(statuses))
  return collected,statuses
 def post(url,payload):
  req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+KEY,"Content-Type":"application/json"},method="POST")
@@ -58,16 +63,16 @@ def valid_url(u):
  try:
   p=urllib.parse.urlparse(u); return p.scheme in ("http","https") and bool(p.netloc)
  except Exception: return False
-def research(sid,name,scope,since,local_feed_items=None):
+def research(sid,name,scope,since,rss_items=None):
  feed_context=""
- if sid=="valencia" and local_feed_items:
-  lines=["- ["+x["feed"]+"] "+x["title"]+" | "+x["date"]+" | "+x["url"]+" | "+x["description"] for x in local_feed_items]
-  feed_context="\n\nTITULARES RECOGIDOS AUTOMÁTICAMENTE DE RSS (pistas de búsqueda, no hechos verificados; abre cada enlace y comprueba contenido, fecha y relevancia):\n"+"\n".join(lines)
+ if rss_items:
+  lines=["- ["+x["feed"]+"] "+x["title"]+" | "+x["date"]+" | "+x["url"]+" | "+x["description"] for x in rss_items]
+  feed_context="\n\nMATERIA PRIMA OBLIGATORIA — TITULARES DESCARGADOS DE LOS RSS DE LAS CABECERAS PRIORITARIAS Y FUENTES VALENCIANAS. Revisa esta lista completa para detectar candidatas de esta sección; no descartes un titular solo por proceder de un RSS ni te limites a las noticias que ya aparecen en otros medios. Abre y verifica cada artículo que selecciones. Estos titulares son pistas, no hechos confirmados:\n"+"\n".join(lines)
  prompt=f"""
 Investiga en la web la cobertura más completa que puedas localizar para la sección {name}.
-Ventana: últimas 24 horas desde {since}. Hora local actual: {dt.datetime.now(TZ).isoformat()}.
+Ventana: noticias publicadas o actualizadas durante la fecha local de la edición, con contexto de las últimas 24 horas desde {since}. Hora local actual: {dt.datetime.now(TZ).isoformat()}.
 Ámbito: {scope}.
-Busca activamente en varias cabeceras, no solo en agregadores. Contrasta entre otros: {SOURCES}.
+Busca activamente en varias cabeceras, no solo en agregadores. Contrasta entre otros: {SOURCES}. Los titulares de los RSS incluidos abajo son una parte central y obligatoria de la materia prima: examina todas las entradas disponibles, detecta las que correspondan a esta sección y no dejes fuera temas por no aparecer en otros medios.
 Incluye todas las noticias relevantes encontradas, sin cuota ni máximo fijo. Excluye piezas triviales, publirreportajes o contenidos no verificables.{feed_context}
 Agrupa coberturas del mismo acontecimiento en un dossier común; resume hechos compartidos y diferencias relevantes y conserva enlaces directos de cada medio. No dupliques una noticia porque aparezca en varias cabeceras.
 No inventes titulares, fuentes, fechas, declaraciones, datos ni enlaces. No uses portadas genéricas como si fueran artículos. Omite URLs no directas o no verificables.
@@ -99,9 +104,9 @@ def main():
  if not KEY: raise RuntimeError("Falta el secreto OPENAI_API_KEY en GitHub Actions.")
  now=dt.datetime.now(TZ); day=now.strftime("%Y-%m-%d"); since=(now-dt.timedelta(hours=24)).strftime("%Y-%m-%d %H:%M %Z")
  stories=[]; analyses=[]
- local_feed_items,feed_statuses=fetch_local_feeds()
+ rss_items,feed_statuses=fetch_editorial_feeds()
  for sid,name,scope in SECTIONS:
-  print("Buscando:",name); obj=research(sid,name,scope,since,local_feed_items)
+  print("Buscando:",name); obj=research(sid,name,scope,since,rss_items)
   analyses.append("## "+name+"\n\n"+str(obj.get("analysis","")).strip())
   for raw in obj["stories"]:
    if not isinstance(raw,dict): continue
