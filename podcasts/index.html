@@ -121,6 +121,25 @@ footer a{color:#171923}
  #episodes .episode-meta{font-size:10px;gap:6px}
  #episodes .episode-date{font-size:11px;padding:6px 8px}
 }
+
+/* Línea del tiempo vertical de episodios */
+#episodes.episode-list{display:flex;flex-direction:column;gap:0;position:relative;margin:18px 0 0;padding:0 0 0 0}
+#episodes .episode{display:grid;grid-template-columns:145px minmax(0,1fr);gap:26px;position:relative;background:transparent;border:0;border-bottom:1px solid #e8e7ed;border-radius:0;padding:22px 0 24px 24px;box-shadow:none}
+#episodes .episode:before{content:'';position:absolute;left:6px;top:0;bottom:-1px;width:1px;background:#dcd8ed}
+#episodes .episode:after{content:'';position:absolute;left:0;top:29px;width:13px;height:13px;border:3px solid #f7f7f5;border-radius:50%;background:#7657e8;box-shadow:0 0 0 1px #cfc7f5}
+#episodes .episode-image{display:none}
+#episodes .episode-content{display:contents}
+#episodes .episode-meta{grid-column:1;grid-row:1 / span 4;display:block;margin:0;padding:2px 0 0;color:#6c6780}
+#episodes .episode-date{display:inline-flex;background:transparent;color:#4935ad;padding:0;font:700 13px/1.35 'DM Sans',sans-serif}
+#episodes .episode-date:before{display:none}
+#episodes .episode h3,#episodes .episode h3 a{grid-column:2;font:600 22px/1.22 'DM Sans',sans-serif!important;letter-spacing:-.035em;margin:0 0 7px;color:#171923;text-decoration:none}
+#episodes .episode h3 a:hover{color:#7657e8}
+#episodes .episode-program{grid-column:2;margin:0 0 9px;color:#777386;font:500 11px/1.4 'DM Sans',sans-serif}
+#episodes .episode-program:before{content:''}
+#episodes .episode-description{grid-column:2;max-width:850px;font:14px/1.55 'DM Sans',sans-serif;color:#626471;margin:0 0 5px}
+#episodes .description-toggle{grid-column:2;justify-self:start}
+@media(max-width:700px){#episodes .episode{grid-template-columns:105px minmax(0,1fr);gap:14px;padding:19px 0 21px 20px}#episodes .episode h3,#episodes .episode h3 a{font-size:18px!important}#episodes .episode-date{font-size:11px}#episodes .episode-description{font-size:13px}}
+@media(max-width:430px){#episodes .episode{grid-template-columns:1fr;gap:6px;padding-left:22px}#episodes .episode-meta{grid-column:1;grid-row:auto;margin-bottom:2px}#episodes .episode h3,#episodes .episode h3 a,#episodes .episode-program,#episodes .episode-description,#episodes .description-toggle{grid-column:1}}
 </style>
 <link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-6">
 </head>
