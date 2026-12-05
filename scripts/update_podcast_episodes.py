@@ -26,7 +26,7 @@ _spotify_shows = {}
 
 def clean(value, limit=1200):
     value = html.unescape(re.sub(r"<[^>]+>", " ", value or ""))
-    return re.sub(r"\\s+", " ", value).strip()[:limit]
+    return re.sub(r"\s+", " ", value).strip()[:limit]
 
 def child_text(node, *names):
     for name in names:
@@ -47,7 +47,7 @@ def entry_link(node):
 def spotify_episode_link(node):
     """Solo acepta enlaces de episodio, nunca búsquedas ni páginas de programa."""
     raw = ET.tostring(node, encoding="unicode")
-    match = re.search(r"https?://open\\.spotify\\.com/episode/([A-Za-z0-9]+)", raw)
+    match = re.search(r"https?://open\.spotify\.com/episode/([A-Za-z0-9]+)", raw)
     if not match:
         match = re.search(r"spotify:episode:([A-Za-z0-9]+)", raw)
     return "https://open.spotify.com/episode/" + match.group(1) if match else ""
@@ -109,12 +109,12 @@ def spotify_access_token():
 
 def normalize_title(value):
     value = html.unescape(value or "").lower()
-    value = re.sub(r"\\([^)]*\\)", " ", value)
+    value = re.sub(r"\([^)]*\)", " ", value)
     value = re.sub(r"[^a-z0-9áéíóúüñ]+", " ", value)
     return " ".join(value.split())
 
 def spotify_show_id(podcast):
-    match = re.search(r"open\\.spotify\\.com/show/([A-Za-z0-9]+)", podcast.get("spotify_url", ""))
+    match = re.search(r"open\.spotify\.com/show/([A-Za-z0-9]+)", podcast.get("spotify_url", ""))
     return match.group(1) if match else ""
 
 def spotify_show_episodes(podcast):
@@ -152,7 +152,7 @@ def match_spotify_episode(title, podcast):
         if score > best_score:
             urls = item.get("external_urls", {})
             best_url, best_score = urls.get("spotify", ""), score
-    return best_url if best_score >= 0.88 and re.match(r"https://open\\.spotify\\.com/episode/[A-Za-z0-9]+$", best_url) else ""
+    return best_url if best_score >= 0.88 and re.match(r"https://open\.spotify\.com/episode/[A-Za-z0-9]+$", best_url) else ""
 
 def fetch_feed(podcast):
     request = urllib.request.Request(
@@ -212,14 +212,14 @@ def main():
             failures.append((podcast.get("title", podcast["id"]), str(exc)))
             print(f"ERROR {podcast.get('title', podcast['id'])}: {exc}")
     if catalog_changed:
-        CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     episodes.sort(key=lambda item: item.get("published_at", ""), reverse=True)
     payload = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "episodes": episodes[:500],
         "feed_errors": [{"podcast": name, "error": error[:240]} for name, error in failures],
     }
-    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Guardados {min(len(episodes), 500)} episodios; fuentes con error: {len(failures)}")
 
 if __name__ == "__main__":
