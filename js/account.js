@@ -76,6 +76,7 @@
    trigger.textContent=signed?'Mi perfil · '+(session.user.email||'cuenta').split('@')[0]:'Mi perfil';
    auth.textContent=signed?'Cerrar sesión':'Iniciar sesión';
    auth.dataset.signed=signed?'1':'0';
+   window.dispatchEvent(new CustomEvent('quiosco-auth-state',{detail:{session}}));
  }
  window.QuioscoAccount={client,base};
 })();
