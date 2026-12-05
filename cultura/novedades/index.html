@@ -50,16 +50,62 @@ document.querySelectorAll('.book img').forEach(img=>img.addEventListener('error'
 }));
 fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).then(data=>{
   if(!data)return;
-  const byTitle=new Map((data.books||[]).filter(b=>Array.isArray(b.editorial_tags)&&b.editorial_tags.length).map(b=>[b.title,b.editorial_tags.slice(0,2)]));
+  const books=data.books||[];
+  const byTitle=new Map(books.map(b=>[b.title,b]));
+  const categoryIds={narrativa:'narrativa','no-ficcion':'no-ficcion',clasicos:'clasicos'};
   document.querySelectorAll('.book').forEach(article=>{
     const title=article.querySelector('h3')?.textContent.trim();
-    const tags=byTitle.get(title)||[];
-    tags.slice(0,2).forEach(tag=>{
-      const badge=document.createElement('span');
-      badge.className='editorial-tag tag-'+({'Voz singular':'voz-singular','Debate':'debate','Actualidad':'actualidad','Para profundizar':'para-profundizar','Recuperación':'recuperacion'}[tag]||'');
-      badge.textContent=tag;
-      article.querySelector('h3')?.append(' ',badge);
+    if(!byTitle.has(title))article.remove();
+  });
+  books.forEach(book=>{
+    const category=document.querySelector('#'+categoryIds[book.category]+' .grid');
+    if(!category)return;
+    let article=[...document.querySelectorAll('.book')].find(a=>a.querySelector('h3')?.textContent.trim()===book.title);
+    if(!article){
+      article=document.createElement('article');article.className='book';
+      if(book.cover_url){const img=document.createElement('img');img.loading='lazy';img.src=book.cover_url;img.alt=book.cover_alt||('Cubierta de '+book.title);article.append(img);}
+      const h3=document.createElement('h3');const titleLink=document.createElement('a');titleLink.className='book-title-link';titleLink.href=book.book_url;titleLink.target='_blank';titleLink.rel='noopener';titleLink.textContent=book.title;h3.append(titleLink);article.append(h3);
+      const author=document.createElement('div');author.className='author';author.textContent=book.author;article.append(author);
+      const meta=document.createElement('div');meta.className='book-meta';meta.textContent=book.publisher+' · '+book.publication_date+' · '+(book.genre||'');article.append(meta);
+      const why=document.createElement('p');why.className='why';why.textContent=book.why_selected||'';article.append(why);
+      const context=document.createElement('p');context.textContent=book.press_context||'';article.append(context);
+      const sources=document.createElement('div');sources.className='book-sources';const heading=document.createElement('h4');heading.textContent='Crítica y referencias';const ul=document.createElement('ul');sources.append(heading,ul);article.append(sources);
+      category.append(article);
+    }
+    const review=book.critical_review;
+    if(review){
+      const ul=article.querySelector('.book-sources ul');
+      if(ul&&!ul.querySelector('[data-critical-review]')){
+        const li=document.createElement('li');li.dataset.criticalReview='1';
+        const a=document.createElement('a');a.href=review.url;a.target='_blank';a.rel='noopener';a.textContent='Crítica: '+review.title+' — '+review.reviewer+' ('+review.outlet+')';
+        li.append(a);ul.prepend(li);
+      }
+    }
+    (book.editorial_tags||[]).slice(0,2).forEach(tag=>{
+      const h3=article.querySelector('h3');
+      if(h3&&![...h3.querySelectorAll('.editorial-tag')].some(x=>x.textContent===tag)){
+        const badge=document.createElement('span');badge.className='editorial-tag tag-'+({'Voz singular':'voz-singular','Debate':'debate','Actualidad':'actualidad','Para profundizar':'para-profundizar','Recuperación':'recuperacion'}[tag]||'');badge.textContent=tag;h3.append(' ',badge);
+      }
     });
+  });
+  Object.entries(categoryIds).forEach(([key,id])=>{
+    const section=document.getElementById(id);if(!section)return;
+    const count=books.filter(b=>b.category===key).length;
+    section.querySelector('.section-head span').textContent=count+' libros';
+    const radio=document.getElementById('category-'+key);
+    const label=document.querySelector('label[for="category-'+key+'"]');
+    if(!count){if(radio)radio.disabled=true;if(label)label.hidden=true;section.hidden=true;}
+    else{if(radio)radio.disabled=false;if(label)label.hidden=false;section.hidden=false;}
+  });
+  document.getElementById('count').textContent=books.length+' títulos con respaldo crítico';
+  const active=document.querySelector('input[name="literary-category"]:checked');
+  if(active&&active.disabled){const first=document.querySelector('input[name="literary-category"]:not(:disabled)');if(first)first.checked=true;}
+  Object.values(categoryIds).forEach(id=>{
+    const grid=document.querySelector('#'+id+' .grid');if(!grid)return;
+    [...grid.children].sort((a,b)=>{
+      const ta=a.querySelector('h3')?.textContent.trim(),tb=b.querySelector('h3')?.textContent.trim();
+      return (byTitle.get(tb)?.publication_date||'').localeCompare(byTitle.get(ta)?.publication_date||'');
+    }).forEach(node=>grid.append(node));
   });
 }).catch(()=>{});
 </script></body></html>
