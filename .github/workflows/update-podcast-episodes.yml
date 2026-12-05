@@ -1,4 +1,5 @@
 name: Actualizar episodios de podcasts
+# Reejecución para verificar credenciales Spotify
 on:
   schedule:
     - cron: "17 */6 * * *"
