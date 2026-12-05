@@ -8,7 +8,8 @@
 .book>img,.book>.cover-placeholder{grid-column:1;grid-row:1 / span 20;width:64px;height:96px;max-width:64px;aspect-ratio:2/3;object-fit:cover;object-position:center top;background:var(--soft);}
 .book>*:not(img):not(.cover-placeholder){grid-column:2;min-width:0;}
 .book h3{font-size:21px;line-height:1.16;margin:0 0 3px;}
-.book .author{font-size:13px;}
+.book .author{font-size:13px;font-weight:700;color:var(--ink)}
+.book-meta strong{font-weight:700;color:var(--ink)}
 .book-meta{font-size:9px;margin:5px 0 7px;}
 .book p{font-size:13px;line-height:1.48;margin:6px 0;color:#465049;}
 .book .book-sources{margin-top:8px;padding-top:7px;}
@@ -38,6 +39,7 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 <footer><span>El Quiosco · Novedades literarias · Actualizado el 5 de diciembre de 2026</span><a href="/el-quiosco/">Volver a la portada</a></footer></div><script>
 document.getElementById('updated').textContent='Edición: 5 diciembre 2026';
 document.getElementById('count').textContent='27 títulos en el archivo';
+document.querySelectorAll('.book-meta').forEach(meta=>{const parts=meta.textContent.split(' · ');if(parts.length>1){meta.replaceChildren();const publisher=document.createElement('strong');publisher.textContent=parts.shift();meta.append(publisher,document.createTextNode(' · '+parts.join(' · '));}});
 document.querySelectorAll('.book img').forEach(img=>img.addEventListener('error',()=>{
   if(img.dataset.fallbackApplied)return;
   img.dataset.fallbackApplied='1';
