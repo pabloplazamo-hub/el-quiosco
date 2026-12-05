@@ -6,7 +6,7 @@
  const status=document.getElementById('profile-status'),email=document.getElementById('profile-email'),list=document.getElementById('profile-books'),out=document.getElementById('profile-signout');
  const cfg=window.QUIOSCO_SUPABASE||{};
  if(!window.supabase||!cfg.url||!cfg.anonKey){status.textContent='No se ha podido cargar la conexión de cuenta.';return;}
- const client=window.supabase.createClient(cfg.url,cfg.anonKey);
+ const client=window.QuioscoAccount?.client||window.supabase.createClient(cfg.url,cfg.anonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storage:window.localStorage,storageKey:'sb-ppkmwbldzyxnqgqrevqt-auth-token'}});
  const {data:{session}}=await client.auth.getSession();
  if(!session){status.textContent='No has iniciado sesión. Inicia sesión desde «Mi perfil» en la cabecera para consultar tus libros.';return;}
  status.textContent='Sesión privada activa';email.textContent=session.user.email||'';out.hidden=false;
