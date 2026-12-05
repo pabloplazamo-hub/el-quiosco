@@ -21,7 +21,8 @@
       "language": "Español",
       "rss_url": "https://feeds.megaphone.fm/EOM2256929256",
       "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf",
-      "website_url": "https://elordenmundial.com/podcasts/no-es-el-fin-del-mundo/"
+      "website_url": "https://elordenmundial.com/podcasts/no-es-el-fin-del-mundo/",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0ab3568a-6f1b-11ee-8778-eb814610226d/image/663ec525e82a6e9236f4d01bd0bf0ef3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
     },
     {
       "id": "la-escobula-de-la-brujula",
@@ -32,7 +33,8 @@
       "language": "Español",
       "rss_url": "https://www.omnycontent.com/d/playlist/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/fd25a142-cbf1-4f2b-9146-aead00a0bab7/podcast.rss",
       "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil",
-      "website_url": "https://www.podiumpodcast.com/"
+      "website_url": "https://www.podiumpodcast.com/",
+      "image_url": "https://www.omnycontent.com/d/playlist/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/fd25a142-cbf1-4f2b-9146-aead00a0bab7/image.jpg?t=1727868454&size=Large"
     },
     {
       "id": "todopoderosos",
@@ -43,7 +45,8 @@
       "language": "Español",
       "rss_url": "https://feeds.feedburner.com/todopoderosos",
       "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU",
-      "website_url": "https://espacio.fundaciontelefonica.com/"
+      "website_url": "https://espacio.fundaciontelefonica.com/",
+      "image_url": "https://static-1.ivoox.com/canales/2/1/6/1/5661525711612_XXL.jpg"
     },
     {
       "id": "un-libro-una-hora",
@@ -54,7 +57,8 @@
       "language": "Español",
       "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/un-libro-una-hora/itunestfp",
       "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/un-libro-una-hora/"
+      "website_url": "https://cadenaser.com/podcast/cadena-ser/un-libro-una-hora/",
+      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20244/10/1712744718917_318.jpeg"
     }
   ]
 }
