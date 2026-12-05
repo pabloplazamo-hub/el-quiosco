@@ -24,7 +24,7 @@
 .cover-placeholder{display:flex;align-items:center;justify-content:center;padding:5px;color:var(--muted);font:8px/1.3 'DM Mono',monospace;text-align:center;text-transform:uppercase;border:1px solid var(--line);}
 .editorial-key{padding:9px 0 12px;border-bottom:1px solid var(--line);font:9px/1.6 'DM Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;}
 @media(max-width:600px){.book{grid-template-columns:54px minmax(0,1fr);column-gap:12px;padding:14px 0;} .book-cover-column>img,.book-cover-column>.cover-placeholder{width:54px;height:81px;max-width:54px;}.book h3,.book h3 .book-title-link{font-size:22px!important}.book p{font-size:12px}.editorial-tag{margin:5px 0 0 0;}}
-@media(max-width:600px){.book>.book-reference-toggle{top:91px}}
+
 @media(max-width:700px){.book-panels>.book-category>.grid{grid-template-columns:1fr;column-gap:0;}}
 /* Menú desplegable de Cultura */
 nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relative;display:inline-block;font:inherit;text-transform:uppercase;letter-spacing:inherit}.nav-dropdown>summary{list-style:none;cursor:pointer;white-space:nowrap}.nav-dropdown>summary::-webkit-details-marker{display:none}.nav-dropdown>summary::after{content:"⌄";font-size:12px;padding-left:5px}.nav-dropdown[open]>summary{color:var(--red)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;min-width:155px;display:flex;flex-direction:column;gap:0;padding:6px;background:var(--paper);border:1px solid var(--ink);box-shadow:0 8px 18px rgba(23,32,29,.14);z-index:100}.nav-dropdown-menu a{display:block;padding:9px 10px;white-space:nowrap;color:var(--ink);text-decoration:none}.nav-dropdown-menu a:hover{background:var(--ink);color:var(--paper)}@media(max-width:700px){.nav-dropdown-menu{left:50%;transform:translateX(-50%)}}
@@ -76,7 +76,7 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 .my-books-remove{border:0;background:transparent;color:var(--red);font-size:17px;line-height:1;cursor:pointer;padding:0 3px}
 .book h3{display:block;margin:0 0 8px}.book h3 .author{display:inline;margin-left:10px;font-size:13px;font-weight:700;color:var(--ink)}.book h3 .book-meta{display:inline;margin-left:10px;font:9px/1.5 'DM Mono',monospace;color:var(--muted);text-transform:uppercase}.book h3 .book-favorite{vertical-align:baseline;margin-left:3px}
 .book{position:relative}
-.book>.book-reference-toggle{grid-column:1!important;grid-row:auto;position:absolute;top:106px;left:0;z-index:5;margin:0}
+.book-cover-column>.book-reference-toggle{position:relative;z-index:5;margin:0}
 .book-reference-toggle>summary{list-style:none;display:flex;align-items:center;justify-content:center;width:25px;height:25px;border:1px solid var(--line);border-radius:50%;color:var(--muted);font:18px/1 'DM Sans',sans-serif;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
 .book-reference-toggle>summary::-webkit-details-marker{display:none}
 .book-reference-toggle>summary:before{content:'+'}
