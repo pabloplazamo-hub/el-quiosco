@@ -165,6 +165,26 @@ footer a{color:#171923}
  font-variant:small-caps;letter-spacing:.045em;
 }
 
+/* Episodios: miniatura visible y nombre del podcast en mayúsculas */
+#episodes .episode{grid-template-columns:104px 68px minmax(0,1fr);column-gap:13px}
+#episodes .episode-image{display:block;grid-column:2;grid-row:1 / span 5;width:68px;height:52px;aspect-ratio:unset;object-fit:cover;border-radius:3px;background:#efeff3}
+#episodes .episode-meta{grid-column:1;grid-row:1 / span 5}
+#episodes .episode h3,#episodes .episode h3 a,
+#episodes .episode-description,#episodes .description-toggle{grid-column:3}
+#episodes .episode-meta .episode-program{color:#4935ad;font:600 9px/1.3 'DM Sans',sans-serif;font-variant:normal;text-transform:uppercase;letter-spacing:.055em;margin:3px 0 0}
+@media(max-width:700px){
+ #episodes .episode{grid-template-columns:78px 58px minmax(0,1fr);column-gap:9px}
+ #episodes .episode-image{width:58px;height:46px}
+ #episodes .episode h3,#episodes .episode h3 a{font-size:15px!important}
+}
+@media(max-width:430px){
+ #episodes .episode{grid-template-columns:70px 52px minmax(0,1fr);column-gap:7px;padding-left:20px}
+ #episodes .episode-image{width:52px;height:42px}
+ #episodes .episode-date{font-size:9px}
+ #episodes .episode-meta .episode-program{font-size:8px}
+ #episodes .episode h3,#episodes .episode h3 a{font-size:14px!important}
+}
+
 /* Agrupación editorial de episodios por día */
 #episodes .episode-day-group{margin:0 0 8px;border-bottom:1px solid #d8d6df}
 #episodes .episode-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 2px;cursor:pointer;list-style:none}
