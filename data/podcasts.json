@@ -59,6 +59,17 @@
       "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora",
       "website_url": "https://cadenaser.com/podcast/cadena-ser/un-libro-una-hora/",
       "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20244/10/1712744718917_318.jpeg"
+    },
+    {
+      "id": "kinotico",
+      "title": "Kinótico",
+      "publisher": "Kinótico / Onda Cero",
+      "description": "Actualidad cinematográfica y audiovisual, estrenos, festivales, premios, entrevistas y análisis de cine y series, dirigido por David Martos.",
+      "category": "Cine y audiovisual",
+      "language": "Español",
+      "spotify_url": "https://open.spotify.com/search/Kin%C3%B3tico",
+      "website_url": "https://kinotico.es/podcast",
+      "apple_url": "https://podcasts.apple.com/es/podcast/kin%C3%B3tico/id1130668118"
     }
   ]
 }
