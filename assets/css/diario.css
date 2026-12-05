@@ -160,3 +160,33 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
 .lead-main>h2{
  text-align:center!important;
 }
+
+/* Tres claves bajo el titular principal: composición editorial en tres columnas */
+.key-points{
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ gap:0!important;
+ margin:24px 0 30px!important;
+ border-top:1px solid var(--line)!important;
+ border-bottom:1px solid var(--line)!important;
+}
+.key-point{
+ padding:17px 20px!important;
+ font-family:'Source Serif 4',Georgia,serif!important;
+ font-size:16px!important;
+ font-weight:400!important;
+ line-height:1.45!important;
+ letter-spacing:.005em!important;
+ text-align:center!important;
+ color:#4e554f!important;
+}
+.key-point+.key-point{
+ border-left:1px solid var(--line)!important;
+ border-top:0!important;
+ padding-left:20px!important;
+}
+@media(max-width:650px){
+ .key-points{grid-template-columns:1fr!important}
+ .key-point{padding:13px 4px!important;text-align:left!important}
+ .key-point+.key-point{border-left:0!important;border-top:1px solid var(--line)!important}
+}
