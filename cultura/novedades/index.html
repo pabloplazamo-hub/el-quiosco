@@ -78,7 +78,7 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 .book-favorite:hover svg{transform:scale(1.12)}
 .book-favorite:focus-visible,.my-books-toggle:focus-visible,.my-books-remove:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media(max-width:520px){.my-books-list{grid-template-columns:1fr}.my-books-toolbar{padding:9px 0}}
-</style></head><body><div class="wrap"><div class="top"><span>El Quiosco · Cultura</span><span id="updated"></span></div><header class="mast"><h1>El Quiosco</h1><p>La actualidad, con contexto</p></header><nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/espana/">España</a><a href="/el-quiosco/valencia/">Comunitat Valenciana</a><a href="/el-quiosco/internacional/">Internacional</a><a href="/el-quiosco/economia/">Economía y sociedad</a><a href="/el-quiosco/dogv/">DOGV</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a></div></details><a href="/el-quiosco/cultura/cine/">Cine</a></nav><div class="edition"><a href="/el-quiosco/cultura/">← Volver a Cultura</a><span id="count"></span></div><section class="intro intro-with-legend"><h2>Novedades literarias</h2>
+\n/* Cuenta y sincronización en la nube */\n#cloud-account-panel.is-open{display:block}#cloud-login-form label{font:10px DM Mono,monospace;text-transform:uppercase;color:var(--muted)}#cloud-account-status{margin-bottom:10px}#cloud-account-toggle{border-color:var(--line)}\n</style></head><body><div class="wrap"><div class="top"><span>El Quiosco · Cultura</span><span id="updated"></span></div><header class="mast"><h1>El Quiosco</h1><p>La actualidad, con contexto</p></header><nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/espana/">España</a><a href="/el-quiosco/valencia/">Comunitat Valenciana</a><a href="/el-quiosco/internacional/">Internacional</a><a href="/el-quiosco/economia/">Economía y sociedad</a><a href="/el-quiosco/dogv/">DOGV</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a></div></details><a href="/el-quiosco/cultura/cine/">Cine</a></nav><div class="edition"><a href="/el-quiosco/cultura/">← Volver a Cultura</a><span id="count"></span></div><section class="intro intro-with-legend"><h2>Novedades literarias</h2>
 <details class="tag-legend-compact">
  <summary>Cómo leer las etiquetas</summary>
  <div class="tag-legend-panel" aria-label="Leyenda de etiquetas editoriales">
@@ -89,7 +89,7 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
   <p><span class="editorial-tag tag-recuperacion">Recuperación</span> Una reedición, rescate o recuperación de una obra que merece volver a circular.</p>
  </div>
 </details></section>
-<div class="my-books-toolbar"><button type="button" class="my-books-toggle" id="my-books-toggle" aria-expanded="false" aria-controls="my-books-panel">♡ Mis libros <span id="my-books-count">0</span></button></div>
+<div class="my-books-toolbar"><button type="button" class="my-books-toggle" id="my-books-toggle" aria-expanded="false" aria-controls="my-books-panel">♡ Mis libros <span id="my-books-count">0</span></button><button type="button" class="my-books-toggle" id="cloud-account-toggle">Iniciar sesión</button></div><section class="my-books-panel" id="cloud-account-panel" aria-label="Cuenta y sincronización"><h3>Sincroniza tus libros</h3><p class="my-books-empty" id="cloud-account-status">Inicia sesión con tu correo para tener la misma lista en todos tus dispositivos.</p><form id="cloud-login-form"><label for="cloud-email">Correo electrónico</label><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><input id="cloud-email" type="email" required autocomplete="email" placeholder="tu correo" style="min-width:220px;flex:1;padding:9px;border:1px solid var(--line);background:transparent;font:13px DM Sans"><button class="my-books-toggle" type="submit">Enviar enlace de acceso</button></div></form><button type="button" class="my-books-toggle" id="cloud-logout" hidden style="margin-top:10px">Cerrar sesión</button></section>
 <section class="my-books-panel" id="my-books-panel" aria-label="Mis libros seleccionados">
  <h3>Mi lista de lectura</h3>
  <p class="my-books-empty" id="my-books-empty">Todavía no has guardado ningún libro. Pulsa el corazón junto a un título para añadirlo.</p>
@@ -250,4 +250,78 @@ fetch('/el-quiosco/data/literary_releases.json').then(r=>r.ok?r.json():null).the
   });
   renderFavoriteState();
 }).catch(()=>{});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/el-quiosco/data/supabase-config.js"></script>
+<script>
+(()=>{
+ const cfg=window.QUIOSCO_SUPABASE||{};
+ const status=document.getElementById('cloud-account-status');
+ const accountPanel=document.getElementById('cloud-account-panel');
+ const accountToggle=document.getElementById('cloud-account-toggle');
+ const loginForm=document.getElementById('cloud-login-form');
+ const logoutButton=document.getElementById('cloud-logout');
+ const emailInput=document.getElementById('cloud-email');
+ let client=null,user=null,syncing=false;
+ const configured=cfg.url&&cfg.anonKey&&!cfg.url.includes('TU-PROYECTO')&&!cfg.anonKey.includes('TU-CLAVE');
+ const say=(message)=>{if(status)status.textContent=message;};
+ accountToggle.addEventListener('click',()=>{
+   const open=!accountPanel.classList.contains('is-open');
+   accountPanel.classList.toggle('is-open',open);
+   if(open)accountPanel.scrollIntoView({behavior:'smooth',block:'nearest'});
+ });
+ if(!configured||!window.supabase?.createClient){
+   say('La sincronización estará disponible cuando se conecte el proyecto de Supabase. Mientras tanto, tus favoritos siguen guardándose en este navegador.');
+   loginForm.hidden=true;
+   return;
+ }
+ client=window.supabase.createClient(cfg.url,cfg.anonKey);
+ const syncRemote=async()=>{
+   if(!user||syncing)return;
+   syncing=true;
+   try{
+     const {data,error}=await client.from('book_favorites').select('book_id').eq('user_id',user.id);
+     if(error)throw error;
+     const remote=(data||[]).map(row=>row.book_id);
+     const merged=[...new Set([...favoriteIds,...remote])];
+     favoriteIds=merged;saveFavorites();renderFavoriteState();
+     if(merged.length){
+       const rows=merged.map(book_id=>({user_id:user.id,book_id}));
+       const {error:upsertError}=await client.from('book_favorites').upsert(rows,{onConflict:'user_id,book_id'});
+       if(upsertError)throw upsertError;
+     }
+     say('Sesión iniciada: tu lista está sincronizada y tus favoritos anteriores se han incorporado.');
+   }catch(error){say('No se ha podido sincronizar. Comprueba la configuración de Supabase y las políticas de seguridad.');console.error(error);}
+   finally{syncing=false;}
+ };
+ const originalToggle=toggleFavorite;
+ toggleFavorite=function(id){
+   originalToggle(id);
+   if(user){
+     const selected=favoriteIds.includes(id);
+     const task=selected
+       ?client.from('book_favorites').upsert({user_id:user.id,book_id:id},{onConflict:'user_id,book_id'})
+       :client.from('book_favorites').delete().eq('user_id',user.id).eq('book_id',id);
+     task.then(({error})=>{if(error)say('No se ha podido guardar el último cambio en la nube. Se conserva localmente hasta que vuelva a sincronizarse.');});
+   }
+ };
+ const updateSession=async(session)=>{
+   user=session?.user||null;
+   loginForm.hidden=!!user;
+   logoutButton.hidden=!user;
+   accountToggle.textContent=user?'Mi cuenta':'Iniciar sesión';
+   if(user){say('Conectado como '+user.email+'. Sincronizando tu lista…');await syncRemote();}
+   else say('No has iniciado sesión. Tus favoritos se guardan en este navegador.');
+ };
+ loginForm.addEventListener('submit',async(event)=>{
+   event.preventDefault();
+   const email=emailInput.value.trim();if(!email)return;
+   say('Enviando enlace de acceso…');
+   const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:window.location.href}});
+   say(error?'No se ha podido enviar el enlace: '+error.message:'Te hemos enviado un enlace de acceso a '+email+'. Ábrelo desde este dispositivo para iniciar sesión.');
+ });
+ logoutButton.addEventListener('click',async()=>{const {error}=await client.auth.signOut();if(error)say('No se ha podido cerrar sesión.');});
+ client.auth.onAuthStateChange((_event,session)=>{updateSession(session);});
+ client.auth.getSession().then(({data})=>updateSession(data.session));
+})();
 </script></body></html>
