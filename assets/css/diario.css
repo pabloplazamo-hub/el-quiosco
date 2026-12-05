@@ -135,3 +135,16 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
  font-family:'Source Serif 4',Georgia,serif!important;
  font-weight:700!important;
 }
+
+/* Jerarquía tipográfica: principal en 700, secundarios en 500 */
+.lead-main>h2,.lead h2{
+ font-family:'Source Serif 4',Georgia,serif!important;
+ font-weight:700!important;
+}
+.section-head h2,.other-keys-head h2,.international-head h2,
+.other-key a,.international-card a,.story h3,.story h3 a,
+.analysis h2,.section-intro,.coverage-list a,.literary-head h2,
+.literary-book a,.book h3,.book-title-link,.release-heading,.intro h2{
+ font-family:'Source Serif 4',Georgia,serif!important;
+ font-weight:500!important;
+}
