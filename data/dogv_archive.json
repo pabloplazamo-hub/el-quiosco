@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "edition_label": "Sin edición DOGV · sábado 5 de diciembre de 2026",
+      "dogv_analysis": []
+    },
+    {
       "date": "2026-12-04",
       "edition_label": "Edición de noche · viernes 4 de diciembre · 94 noticias",
       "dogv_analysis": [
