@@ -1192,7 +1192,10 @@
         }
       ],
       "featured": false,
-      "importance": "seguimiento"
+      "importance": "seguimiento",
+      "book_cover": "https://www.nuevoslibros.com/covers/siruela-el-hechizo-del-frio-max-leonard.webp",
+      "book_cover_source": "nuevoslibros.com",
+      "book_cover_page": "https://www.nuevoslibros.com/libro/siruela-el-hechizo-del-frio-max-leonard/"
     },
     {
       "section": "cultura",
