@@ -73,7 +73,7 @@ nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relativ
 .my-books-list a:hover{color:var(--red);text-decoration:underline}
 .my-books-list small{display:block;color:var(--muted);font-size:10px}
 .my-books-remove{border:0;background:transparent;color:var(--red);font-size:17px;line-height:1;cursor:pointer;padding:0 3px}
-.book h3{display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap}
+.book h3{display:block;margin:0 0 8px}.book h3 .author{display:inline;margin-left:10px;font-size:13px;font-weight:700;color:var(--ink)}.book h3 .book-meta{display:inline;margin-left:10px;font:9px/1.5 'DM Mono',monospace;color:var(--muted);text-transform:uppercase}.book h3 .book-favorite{vertical-align:baseline;margin-left:3px}
 .book-favorite{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:25px;height:25px;padding:2px;border:0;background:transparent;color:var(--red);cursor:pointer;vertical-align:middle}
 .book-favorite svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:fill .15s ease,transform .15s ease}
 .book-favorite[aria-pressed="true"] svg{fill:currentColor}
@@ -196,6 +196,9 @@ function addFavoriteControl(article,book){
  const h3=article.querySelector('h3');if(!h3||h3.querySelector('.book-favorite'))return;
  const id=book.id||('title-'+book.title.toLowerCase().replace(/[^a-z0-9]+/g,'-'));
  const button=favoriteButton(id,book.title);button.dataset.bookTitle=book.title;button.dataset.bookId=id;h3.append(button);
+ const author=article.querySelector('.author'),meta=article.querySelector('.book-meta');
+ if(author)h3.append(author);
+ if(meta)h3.append(meta);
 }
 
 document.getElementById('updated').textContent='Edición: '+new Date().toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
