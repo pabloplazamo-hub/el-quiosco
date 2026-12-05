@@ -2,250 +2,301 @@
   "updated_at": "2026-12-05",
   "podcasts": [
     {
-      "id": "un-tema-al-dia",
-      "title": "Un tema Al día",
-      "publisher": "elDiario.es",
-      "description": "Un asunto de actualidad explicado cada día por periodistas de la redacción de elDiario.es, con contexto y voces expertas.",
-      "category": "Noticias",
+      "id": "un-libro-una-hora",
+      "title": "Un libro, una hora",
+      "publisher": "Cadena SER",
+      "description": "Antonio Martínez Asensio cuenta una obra literaria en una hora.",
+      "category": "Literatura",
       "language": "Español",
-      "rss_url": "https://www.omnycontent.com/d/playlist/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/161b26db-5f85-42a9-abc8-ada6008a528b/podcast.rss",
-      "spotify_url": "https://open.spotify.com/show/54Vnd9qwrTaINwzCkTTIWO",
-      "website_url": "https://www.eldiario.es/podcast/"
+      "spotify_query": "Un libro una hora Cadena SER"
     },
     {
-      "id": "no-es-el-fin-del-mundo",
-      "title": "No es el fin del mundo",
-      "publisher": "El Orden Mundial",
-      "description": "Análisis semanal de geopolítica, relaciones internacionales y actualidad global, con contexto y matices.",
-      "category": "Noticias",
+      "id": "la-estacion-azul",
+      "title": "La estación azul",
+      "publisher": "RNE",
+      "description": "Programa de literatura, poesía, autores y novedades editoriales.",
+      "category": "Literatura",
       "language": "Español",
-      "rss_url": "https://feeds.megaphone.fm/EOM2256929256",
-      "spotify_url": "https://open.spotify.com/show/5dbvpKwtqz3X3hcX1BSEzf",
-      "website_url": "https://elordenmundial.com/podcasts/no-es-el-fin-del-mundo/",
-      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0ab3568a-6f1b-11ee-8778-eb814610226d/image/663ec525e82a6e9236f4d01bd0bf0ef3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+      "spotify_query": "La estación azul RNE"
+    },
+    {
+      "id": "biblioteca-publica",
+      "title": "Biblioteca pública",
+      "publisher": "Podcast",
+      "description": "Conversaciones y recomendaciones en torno a los libros y la lectura.",
+      "category": "Literatura",
+      "language": "Español",
+      "spotify_query": "Biblioteca pública podcast libros"
+    },
+    {
+      "id": "babelia",
+      "title": "Babelia",
+      "publisher": "El País",
+      "description": "Actualidad literaria, crítica, entrevistas y novedades editoriales.",
+      "category": "Literatura",
+      "language": "Español",
+      "spotify_query": "Babelia El País podcast"
+    },
+    {
+      "id": "punzadas-sonoras",
+      "title": "Punzadas Sonoras",
+      "publisher": "Punzadas",
+      "description": "Conversaciones sobre literatura, filosofía, pensamiento y cultura.",
+      "category": "Literatura",
+      "language": "Español",
+      "spotify_query": "Punzadas Sonoras"
+    },
+    {
+      "id": "las-hijas-de-felipe",
+      "title": "Las hijas de Felipe",
+      "publisher": "Podcast",
+      "description": "Historia cultural, pensamiento y estudios de género.",
+      "category": "Literatura",
+      "language": "Español",
+      "spotify_query": "Las hijas de Felipe podcast"
+    },
+    {
+      "id": "el-ojo-critico",
+      "title": "El ojo crítico",
+      "publisher": "RNE",
+      "description": "Información y análisis de literatura, teatro, arte, ciencia y cultura.",
+      "category": "Literatura",
+      "language": "Español",
+      "spotify_query": "El ojo crítico RNE"
+    },
+    {
+      "id": "la-cultureta",
+      "title": "La Cultureta",
+      "publisher": "Onda Cero",
+      "description": "Conversaciones sobre libros, cine, historia y cultura.",
+      "category": "Literatura",
+      "language": "Español",
+      "spotify_query": "La Cultureta Onda Cero"
+    },
+    {
+      "id": "todo-concostrina",
+      "title": "Todo Concostrina",
+      "publisher": "Nieves Concostrina",
+      "description": "Historia y memoria contadas con rigor y sentido del humor.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "Todo Concostrina"
+    },
+    {
+      "id": "ser-historia",
+      "title": "SER Historia",
+      "publisher": "Cadena SER",
+      "description": "Un recorrido por personajes, acontecimientos y episodios históricos.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "SER Historia Cadena SER"
     },
     {
       "id": "la-escobula-de-la-brujula",
       "title": "La escóbula de la brújula",
       "publisher": "Podium Podcast",
-      "description": "Historia, cultura, patrimonio, leyendas y curiosidades en una conversación semanal.",
+      "description": "Historia, patrimonio, leyendas y curiosidades culturales.",
       "category": "Historia",
       "language": "Español",
-      "rss_url": "https://www.omnycontent.com/d/playlist/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/fd25a142-cbf1-4f2b-9146-aead00a0bab7/podcast.rss",
-      "spotify_url": "https://open.spotify.com/show/5lf8QBe0plyw4iM661oRil",
-      "website_url": "https://www.podiumpodcast.com/",
-      "image_url": "https://www.omnycontent.com/d/playlist/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/fd25a142-cbf1-4f2b-9146-aead00a0bab7/image.jpg?t=1727868454&size=Large"
+      "spotify_query": "La escóbula de la brújula"
+    },
+    {
+      "id": "la-rosa-de-los-vientos",
+      "title": "La rosa de los vientos",
+      "publisher": "Onda Cero",
+      "description": "Historia, ciencia, misterio y actualidad.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "La rosa de los vientos Onda Cero"
+    },
+    {
+      "id": "documentos-rne",
+      "title": "Documentos RNE",
+      "publisher": "RNE",
+      "description": "Documentales sonoros sobre acontecimientos y personajes de la historia contemporánea.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "Documentos RNE"
+    },
+    {
+      "id": "cualquier-tiempo-pasado",
+      "title": "Cualquier tiempo pasado fue anterior",
+      "publisher": "Nieves Concostrina",
+      "description": "Historia y memoria desde una mirada crítica y divulgativa.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "Cualquier tiempo pasado fue anterior"
+    },
+    {
+      "id": "el-abrazo-del-oso",
+      "title": "El abrazo del oso",
+      "publisher": "Podcast",
+      "description": "Divulgación histórica, científica y cultural.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "El abrazo del oso podcast"
+    },
+    {
+      "id": "histocast",
+      "title": "HistoCast",
+      "publisher": "HistoCast",
+      "description": "Divulgación y conversación sobre historia, conflictos y procesos históricos.",
+      "category": "Historia",
+      "language": "Español",
+      "spotify_query": "HistoCast"
     },
     {
       "id": "todopoderosos",
       "title": "Todopoderosos",
       "publisher": "Espacio Fundación Telefónica",
-      "description": "Cine, libros, series y cómics en largas conversaciones con humor y conocimiento.",
-      "category": "Cultura",
+      "description": "Cine, literatura y cultura popular en conversaciones largas.",
+      "category": "Cine",
       "language": "Español",
-      "rss_url": "https://feeds.feedburner.com/todopoderosos",
-      "spotify_url": "https://open.spotify.com/show/6SArrjVIOp56HVhQqoDdlU",
-      "website_url": "https://espacio.fundaciontelefonica.com/",
-      "image_url": "https://static-1.ivoox.com/canales/2/1/6/1/5661525711612_XXL.jpg"
+      "spotify_query": "Todopoderosos"
     },
     {
-      "id": "un-libro-una-hora",
-      "title": "Un libro una hora",
+      "id": "sucedio-una-noche",
+      "title": "Sucedió una noche",
       "publisher": "Cadena SER",
-      "description": "Antonio Martínez Asensio cuenta una obra literaria en una hora, con atención a los clásicos y a la narrativa contemporánea.",
-      "category": "Cultura",
+      "description": "Historia del cine, películas, intérpretes y grandes cineastas.",
+      "category": "Cine",
       "language": "Español",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/un-libro-una-hora/itunestfp",
-      "spotify_url": "https://open.spotify.com/search/Un%20libro%20una%20hora",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/un-libro-una-hora/",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20244/10/1712744718917_318.jpeg"
+      "spotify_query": "Sucedió una noche Cadena SER"
+    },
+    {
+      "id": "de-pelicula",
+      "title": "De película",
+      "publisher": "RNE",
+      "description": "Actualidad cinematográfica, estrenos, entrevistas y crítica.",
+      "category": "Cine",
+      "language": "Español",
+      "spotify_query": "De película RNE"
+    },
+    {
+      "id": "la-ventana-del-cine",
+      "title": "La ventana del cine, con Carlos Boyero",
+      "publisher": "Cadena SER",
+      "description": "Conversaciones y crítica cinematográfica con Carlos Boyero.",
+      "category": "Cine",
+      "language": "Español",
+      "spotify_query": "La ventana del cine Carlos Boyero"
     },
     {
       "id": "kinotico",
       "title": "Kinótico",
-      "publisher": "Kinótico / Onda Cero",
-      "description": "Actualidad cinematográfica y audiovisual, estrenos, festivales, premios, entrevistas y análisis de cine y series, dirigido por David Martos.",
+      "publisher": "Kinótico",
+      "description": "Actualidad de la industria audiovisual, festivales, premios y entrevistas.",
       "category": "Cine",
       "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/Kin%C3%B3tico",
-      "website_url": "https://kinotico.es/podcast",
-      "apple_url": "https://podcasts.apple.com/es/podcast/kin%C3%B3tico/id1130668118",
-      "rss_url": "https://www.ondacero.es/rss/podcast/3967515/podcast.xml",
-      "image_url": "https://image.ondacero.es/clipping/cmsimages02/2024/08/29/7E28D447-56B4-486D-9FD6-A664F41A6764/kinotico-david-martos_default.jpg"
+      "spotify_query": "Kinótico podcast"
+    },
+    {
+      "id": "cowboys-de-medianoche",
+      "title": "Cowboys de medianoche",
+      "publisher": "esRadio",
+      "description": "Conversaciones sobre cine clásico y cultura cinematográfica.",
+      "category": "Cine",
+      "language": "Español",
+      "spotify_query": "Cowboys de medianoche esRadio"
+    },
+    {
+      "id": "arte-compacto",
+      "title": "Arte compacto",
+      "publisher": "Arte compacto",
+      "description": "Historia del arte, museos, artistas y cultura visual.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_query": "Arte compacto podcast"
+    },
+    {
+      "id": "amiga-date-cuenta",
+      "title": "Amiga, date cuenta",
+      "publisher": "Podcast",
+      "description": "Cultura contemporánea, feminismo y análisis de fenómenos sociales.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_query": "Amiga date cuenta podcast"
+    },
+    {
+      "id": "deforme-semanal",
+      "title": "Deforme Semanal Ideal Total",
+      "publisher": "Radio Primavera Sound",
+      "description": "Cultura y crítica desde una perspectiva feminista.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_query": "Deforme Semanal Ideal Total"
+    },
+    {
+      "id": "la-sala-rne",
+      "title": "La sala",
+      "publisher": "RNE",
+      "description": "Actualidad, creación y artes escénicas.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_query": "La sala RNE"
+    },
+    {
+      "id": "vinetas-y-bocadillos",
+      "title": "Viñetas y bocadillos",
+      "publisher": "RNE",
+      "description": "Cómic, ilustración, autores y novedades editoriales.",
+      "category": "Arte y cultura",
+      "language": "Español",
+      "spotify_query": "Viñetas y bocadillos RNE"
+    },
+    {
+      "id": "un-tema-al-dia",
+      "title": "Un tema Al día",
+      "publisher": "elDiario.es",
+      "description": "Un asunto de actualidad explicado con contexto y voces expertas.",
+      "category": "Actualidad",
+      "language": "Español",
+      "spotify_query": "Un tema Al día elDiario.es"
+    },
+    {
+      "id": "no-es-el-fin-del-mundo",
+      "title": "No es el fin del mundo",
+      "publisher": "El Orden Mundial",
+      "description": "Geopolítica, relaciones internacionales y actualidad global.",
+      "category": "Actualidad",
+      "language": "Español",
+      "spotify_query": "No es el fin del mundo El Orden Mundial"
+    },
+    {
+      "id": "carne-cruda",
+      "title": "Carne Cruda",
+      "publisher": "Carne Cruda",
+      "description": "Actualidad, entrevistas, política y cultura.",
+      "category": "Actualidad",
+      "language": "Español",
+      "spotify_query": "Carne Cruda podcast"
     },
     {
       "id": "la-brujula",
       "title": "La Brújula",
       "publisher": "Onda Cero",
       "description": "Actualidad y análisis de la jornada.",
-      "category": "Noticias",
+      "category": "Actualidad",
       "language": "Español",
-      "rss_url": "https://www.ondacero.es/rss/podcast/triton/mount/ATRESMEDIA_LA_BRUJULA_AOD_P/origin/fastly",
-      "spotify_url": "https://open.spotify.com/search/La%20Br%C3%BAjula%20Onda%20Cero",
-      "website_url": "https://www.ondacero.es/programas/la-brujula/",
-      "image_url": "https://image.ondacero.es/clipping/cmsimages02/2026/08/28/B0015BC0-9C94-4F9F-BE10-8F6B2948C7CF/bruula-marta-garcia-aller-cuadrado-3000_default.jpg"
+      "spotify_query": "La Brújula Onda Cero"
     },
     {
       "id": "hora-25",
       "title": "Hora 25",
       "publisher": "Cadena SER",
-      "description": "Información y análisis de la actualidad política y social.",
-      "category": "Noticias",
+      "description": "Información, análisis y entrevistas sobre la actualidad.",
+      "category": "Actualidad",
       "language": "Español",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hora-25/itunestfp",
-      "spotify_url": "https://open.spotify.com/search/Hora%2025%20Cadena%20SER",
-      "website_url": "https://cadenaser.com/cadena-ser/hora-25/",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/202611/30/1796052924328_912.jpeg"
+      "spotify_query": "Hora 25 Cadena SER"
     },
     {
-      "id": "carne-cruda",
-      "title": "Carne Cruda",
-      "publisher": "Carne Cruda",
-      "description": "Actualidad, política, sociedad y cultura desde una mirada independiente.",
-      "category": "Cultura",
+      "id": "el-orden-mundial",
+      "title": "El orden mundial",
+      "publisher": "El Orden Mundial",
+      "description": "Análisis de geopolítica, economía internacional y relaciones globales.",
+      "category": "Actualidad",
       "language": "Español",
-      "rss_url": "https://feeds.acast.com/public/shows/6a6b0ff2a585d3be78ce0ba1",
-      "spotify_url": "https://open.spotify.com/search/Carne%20Cruda",
-      "website_url": "https://carnecruda.es/"
-    },
-    {
-      "id": "la-cultureta",
-      "title": "La Cultureta",
-      "publisher": "Onda Cero",
-      "description": "Cine, libros, música, series y pensamiento cultural.",
-      "category": "Cultura",
-      "language": "Español",
-      "rss_url": "https://www.ondacero.es/rss/podcast/triton/mount/ATRESMEDIA_LA_CULTURETA_AOD_P/origin/fastly",
-      "spotify_url": "https://open.spotify.com/search/La%20Cultureta",
-      "website_url": "https://www.ondacero.es/programas/cultureta/",
-      "image_url": "https://image.ondacero.es/clipping/cmsimages02/2018/04/09/61767AFB-38B3-41C5-B61A-F3CE1E1D6AD7/default.jpg"
-    },
-    {
-      "id": "el-ojo-critico",
-      "title": "El ojo crítico",
-      "publisher": "RNE",
-      "description": "Cine, literatura, teatro, cómic, ciencia, danza y artes.",
-      "category": "Cultura",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/El%20ojo%20cr%C3%ADtico%20RNE",
-      "website_url": "https://www.rtve.es/play/audios/el-ojo-critico/",
-      "rss_url": "https://api.rtve.es/api/programas/1957/audios.rss",
-      "image_url": "https://img.rtve.es/imagenes/el-ojo-critico/01785143691893.jpg"
-    },
-    {
-      "id": "todo-concostrina",
-      "title": "Todo Concostrina",
-      "publisher": "Cadena SER",
-      "description": "Historia contada con la mirada y el estilo de Nieves Concostrina.",
-      "category": "Historia",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/Todo%20Concostrina",
-      "website_url": "https://cadenaser.com/podcast/611/",
-      "rss_url": "https://fapi-top.prisasd.com/podcast/playser/todo_concostrina/itunestfp/podcast.xml",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20245/09/1715251788702_868.jpeg"
-    },
-    {
-      "id": "acontece-que-no-es-poco",
-      "title": "Acontece que no es poco",
-      "publisher": "Cadena SER",
-      "description": "Nieves Concostrina repasa episodios y personajes de la historia.",
-      "category": "Historia",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/Acontece%20que%20no%20es%20poco",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/1478/",
-      "rss_url": "https://fapi-top.prisasd.com/podcast/playser/acontece_que_no_es_poco_1478/itunestfp/podcast.xml",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20245/09/1715248515225_760.jpeg"
-    },
-    {
-      "id": "ser-historia",
-      "title": "SER Historia",
-      "publisher": "Cadena SER",
-      "description": "Historia, personajes, acontecimientos y patrimonio.",
-      "category": "Historia",
-      "language": "Español",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/ser-historia/itunestfp",
-      "spotify_url": "https://open.spotify.com/search/SER%20Historia",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/355/",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20245/09/1715250892125_295.jpeg"
-    },
-    {
-      "id": "la-rosa-de-los-vientos",
-      "title": "La rosa de los vientos",
-      "publisher": "Onda Cero",
-      "description": "Historia, investigación, ciencia y relatos.",
-      "category": "Historia",
-      "language": "Español",
-      "rss_url": "https://feeds.megaphone.fm/SDSDSDE9545131307",
-      "spotify_url": "https://open.spotify.com/search/La%20rosa%20de%20los%20vientos",
-      "website_url": "https://www.ondacero.es/programas/la-rosa-de-los-vientos/"
-    },
-    {
-      "id": "cualquier-tiempo-pasado",
-      "title": "Cualquier tiempo pasado fue anterior",
-      "publisher": "Cadena SER",
-      "description": "Nieves Concostrina recorre la historia a través de sus episodios menos conocidos.",
-      "category": "Historia",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/Cualquier%20tiempo%20pasado%20fue%20anterior",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/1631/"
-    },
-    {
-      "id": "sucedio-una-noche",
-      "title": "Sucedió una noche",
-      "publisher": "Cadena SER",
-      "description": "Cine clásico, estrellas, películas y anécdotas de la historia del cine.",
-      "category": "Cine",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/Sucedi%C3%B3%20una%20noche%20Cadena%20SER",
-      "website_url": "https://cadenaser.com/podcast/cadena-ser/sucedio-una-noche/624/",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/sucedio-una-noche/itunestfp",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20246/10/1718009904335_901.jpeg"
-    },
-    {
-      "id": "de-pelicula",
-      "title": "De película",
-      "publisher": "RNE",
-      "description": "Actualidad cinematográfica, estrenos, festivales y entrevistas.",
-      "category": "Cine",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/De%20pel%C3%ADcula%20RNE",
-      "website_url": "https://www.rtve.es/play/audios/de-pelicula-rne/"
-    },
-    {
-      "id": "el-cine-en-la-ser",
-      "title": "El cine en la SER",
-      "publisher": "Cadena SER",
-      "description": "Actualidad, estrenos y conversación sobre cine.",
-      "category": "Cine",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/El%20cine%20en%20la%20SER",
-      "website_url": "https://cadenaser.com/podcast/",
-      "rss_url": "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/el-cine-en-la-ser/itunestfp",
-      "image_url": "https://sdmedia.playser.cadenaser.com/playser/image/20246/05/1717597479200_760.jpeg"
-    },
-    {
-      "id": "efecto-doppler",
-      "title": "Efecto Doppler",
-      "publisher": "Radio 3 · RNE",
-      "description": "Arte, fotografía, ensayo, música y cultura contemporánea.",
-      "category": "Arte",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/Efecto%20Doppler%20Radio%203",
-      "website_url": "https://www.rtve.es/play/audios/efecto-doppler/",
-      "rss_url": "https://api.rtve.es/api/adapter/programas/111090/audios.rss",
-      "image_url": "https://img.rtve.es/imagenes/efecto-doppler/01788182303370.jpg"
-    },
-    {
-      "id": "la-sala-rne",
-      "title": "La sala",
-      "publisher": "RNE",
-      "description": "Artes escénicas, teatro, danza y creación contemporánea.",
-      "category": "Arte",
-      "language": "Español",
-      "spotify_url": "https://open.spotify.com/search/La%20sala%20RNE",
-      "website_url": "https://www.rtve.es/play/audios/la-sala-rne/",
-      "rss_url": "https://api.rtve.es/api/programas/79970/audios.rss",
-      "image_url": "https://img.rtve.es/imagenes/la-sala-rne/1621270213477.jpg"
+      "spotify_query": "El Orden Mundial podcast"
     }
   ]
 }
