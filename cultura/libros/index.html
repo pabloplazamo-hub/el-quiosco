@@ -34,6 +34,10 @@ body .subnav,body .culture-shortcuts,body .culture-tabs,body .tabs,body .tab-nav
 @media(max-width:900px){.books-layout{grid-template-columns:minmax(0,1fr) 250px;gap:18px}.books-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.books-layout{grid-template-columns:1fr}.books-layout #literary-sidebar{grid-row:2}.books-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.books-layout .grid{grid-template-columns:1fr}}
+
+/* Cubiertas de libros: imagen vertical pequeña, separada de la fotografía periodística */
+.story img.book-cover{width:76px!important;height:112px!important;aspect-ratio:auto!important;object-fit:cover;float:left;margin:8px 13px 8px 0;box-shadow:0 2px 7px rgba(0,0,0,.18);background:var(--soft)}
+.story:after{content:"";display:block;clear:both}
 </style></head><body><div class="wrap"><div class="top mono"><span>El Quiosco · Edición diaria</span><span id="edition-label"></span></div><header class="mast"><h1>El Quiosco</h1><p>La actualidad, con contexto</p></header><nav><a href="https://pabloplazamo-hub.github.io/el-quiosco/">Portada</a><a href="https://pabloplazamo-hub.github.io/el-quiosco/espana/">España</a><a href="https://pabloplazamo-hub.github.io/el-quiosco/valencia/">Comunitat Valenciana</a><a href="https://pabloplazamo-hub.github.io/el-quiosco/internacional/">Internacional</a><a href="https://pabloplazamo-hub.github.io/el-quiosco/economia/">Economía y sociedad</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="https://pabloplazamo-hub.github.io/el-quiosco/cultura/index.html">Cultura</a><a href="https://pabloplazamo-hub.github.io/el-quiosco/cultura/libros/index.html">Libros</a><a href="https://pabloplazamo-hub.github.io/el-quiosco/cultura/cine/index.html">Cine</a></div></details><a href="https://pabloplazamo-hub.github.io/el-quiosco/#archivo">Archivo</a></nav><div class="edition"><div><strong><a href="https://pabloplazamo-hub.github.io/el-quiosco/">← Portada</a> / Cultura</strong><span id="date"></span></div><div class="controls"><input id="search" type="search" placeholder="Buscar en cultura…" aria-label="Buscar noticias"><button class="btn" id="reload">Actualizar</button></div></div><div class="section-head"><h2>Libros</h2><span id="count"></span></div><div class="books-layout"><main id="stories"></main><aside class="film-sidebar literary-sidebar" id="literary-sidebar" aria-label="Novedades literarias" style="background:#26332e!important;background-color:#26332e!important;color:#f4f1e9!important;border:1px solid #394640!important;padding:14px!important;"><div class="literary-sidebar-head"><h2>Novedades literarias</h2><a href="/el-quiosco/cultura/novedades/">Ver selección ↗</a></div><div id="literary-list"></div></aside></div><footer><span>El Quiosco · Cultura</span><a href="https://pabloplazamo-hub.github.io/el-quiosco/">Volver a la portada</a></footer></div><script>
 const section="cultura";
 const wanted="libros";
@@ -49,10 +53,11 @@ function card(s){
  const seen=new Set([primary&&primary.url].filter(Boolean));
  const secondary=coverage.filter(c=>c.url&&c.url!==mainUrl&&!seen.has(c.url)&&seen.add(c.url));
  const photo=s.image?'<img loading="lazy" src="'+esc(s.image)+'" alt="'+esc(s.image_alt||s.title)+'">':'';
+ const cover=s.book_cover?'<img class="book-cover" loading="lazy" src="'+esc(s.book_cover)+'" alt="Cubierta de '+esc(s.title)+'" title="Cubierta: '+esc(s.book_cover_source||'fuente editorial')+'">':'';
  const list=secondary.length
   ? '<ul class="coverage-list">'+secondary.map(c=>'<li><a href="'+esc(c.url)+'">'+esc((c.source?c.source+(c.author?' · '+c.author:'')+(c.published_at?' · '+c.published_at:'')+' — ':'')+(c.title||'Ver noticia'))+'</a></li>').join('')+'</ul>'
   : '';
- return '<article class="story">'+photo+'<h3><a class="main-story-link" href="'+esc(mainUrl)+'">'+esc(s.title)+'</a></h3><div class="main-story-source">'+esc(byline)+'</div>'+list+'</article>';
+ return '<article class="story">'+photo+cover+'<h3><a class="main-story-link" href="'+esc(mainUrl)+'">'+esc(s.title)+'</a></h3><div class="main-story-source">'+esc(byline)+'</div>'+list+'</article>';
 }
 let stories=[];
 function subsectionOf(s){const v=String(s.subsection||'mas_cultura').toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[ -]/g,'_');if(v==='libros')return 'libros';if(v==='cine')return 'cine';return 'mas_cultura'}
