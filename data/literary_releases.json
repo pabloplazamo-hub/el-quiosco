@@ -786,9 +786,189 @@
         "Voz singular",
         "Debate"
       ]
+    },
+    {
+      "id": "a-lomos-de-mi-borrico-andrzej-stasiuk-2026",
+      "category": "no-ficcion",
+      "title": "A lomos de mi borrico",
+      "author": "Andrzej Stasiuk",
+      "publisher": "Acantilado",
+      "publication_date": "2026-11-11",
+      "genre": "Literatura de viajes / ensayo",
+      "isbn": "9791387964771",
+      "book_url": "https://www.acantilado.es/catalogo/a-lomos-de-mi-borrico/",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9791387964771-L.jpg",
+      "cover_alt": "Cubierta de A lomos de mi borrico, de Andrzej Stasiuk",
+      "why_selected": "Un viaje por Ucrania, Rusia, Kazajistán y Mongolia que combina crónica de carretera, observación cultural y reflexión sobre los prejuicios hacia Europa oriental. Aporta una mirada literaria y política sobre una región poco atendida en la selección.",
+      "press_context": "La editorial presenta el libro como un recorrido por Europa oriental y destaca la mirada crítica de Stasiuk sobre los prejuicios culturales.",
+      "sources": [
+        {
+          "name": "Editorial Acantilado",
+          "title": "A lomos de mi borrico — ficha editorial",
+          "url": "https://www.acantilado.es/catalogo/a-lomos-de-mi-borrico/",
+          "date": "2026-11-11"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "nadie-merece-nada-jahel-queralt-2026",
+      "category": "no-ficcion",
+      "title": "Nadie merece nada",
+      "author": "Jahel Queralt",
+      "publisher": "Anagrama",
+      "publication_date": "2026-09-16",
+      "genre": "Ensayo político / filosofía moral",
+      "isbn": "9788433950895",
+      "book_url": "https://www.anagrama-ed.es/libro/nuevos-cuadernos-anagrama/nadie-merece-nada/9788433950895/NCA_113",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788433950895-L.jpg",
+      "cover_alt": "Cubierta de Nadie merece nada, de Jahel Queralt",
+      "why_selected": "Un ensayo sobre meritocracia, desigualdad y oportunidades. Su propuesta —recuperar la idea de mérito sin convertirla en justificación de los privilegios— abre un debate político y filosófico relevante.",
+      "press_context": "Anagrama presenta el libro como una defensa crítica de una meritocracia compatible con la limitación de las desigualdades.",
+      "sources": [
+        {
+          "name": "Editorial Anagrama",
+          "title": "Nadie merece nada — ficha editorial",
+          "url": "https://www.anagrama-ed.es/libro/nuevos-cuadernos-anagrama/nadie-merece-nada/9788433950895/NCA_113",
+          "date": "2026-09-16"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "extranas-patricia-esteban-erles-2026",
+      "category": "narrativa",
+      "title": "Extrañas",
+      "author": "Patricia Esteban Erlés",
+      "publisher": "Páginas de Espuma",
+      "publication_date": "2026-11-11",
+      "genre": "Relatos / literatura fantástica",
+      "isbn": "9788483933893",
+      "book_url": "https://paginasdeespuma.com/libro/extranas/",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788483933893-L.jpg",
+      "cover_alt": "Cubierta de Extrañas, de Patricia Esteban Erlés",
+      "why_selected": "Un libro de cuentos que mezcla lo fantástico, lo inquietante y la memoria compartida. La escritura de Esteban Erlés aporta una voz singular a la narrativa breve y amplía la presencia del género fantástico en la selección.",
+      "press_context": "Páginas de Espuma describe una colección de relatos atravesados por la extrañeza, la memoria, los fantasmas y los vínculos familiares.",
+      "sources": [
+        {
+          "name": "Páginas de Espuma",
+          "title": "Extrañas — ficha editorial",
+          "url": "https://paginasdeespuma.com/libro/extranas/",
+          "date": "2026-11-11"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "glifo-ali-smith-2026",
+      "category": "narrativa",
+      "title": "Glifo",
+      "author": "Ali Smith",
+      "publisher": "Nórdica Libros",
+      "publication_date": "2026-09-21",
+      "genre": "Novela contemporánea",
+      "isbn": "9791388306174",
+      "book_url": "https://nordicalibros.com/product/glifo/",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9791388306174-L.jpg",
+      "cover_alt": "Cubierta de Glifo, de Ali Smith",
+      "why_selected": "Una novela sobre la memoria, la imaginación y la responsabilidad ante la historia, con una estructura experimental y una lectura del presente marcada por la guerra y la división social. Su dimensión formal y política encaja con la línea de narrativa exigente del Quiosco.",
+      "press_context": "Nórdica destaca la reflexión de Ali Smith sobre la historia, la solidaridad, la resistencia y la imaginación como respuesta a un tiempo convulso.",
+      "sources": [
+        {
+          "name": "Nórdica Libros",
+          "title": "Glifo — ficha editorial",
+          "url": "https://nordicalibros.com/product/glifo/",
+          "date": "2026-09-21"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "lar-bibiana-candia-2026",
+      "category": "narrativa",
+      "title": "Lar",
+      "author": "Bibiana Candia",
+      "publisher": "Alfaguara",
+      "publication_date": "2026-10-08",
+      "genre": "Novela histórica",
+      "isbn": "9791387975203",
+      "book_url": "https://www.penguinlibros.com/es/novela-historica/634624-libro-lar-9791387975203",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9791387975203-L.jpg",
+      "cover_alt": "Cubierta de Lar, de Bibiana Candia",
+      "why_selected": "Recrea la revuelta de las cigarreras de A Coruña en 1857 y convierte un episodio histórico poco conocido en una historia coral sobre el trabajo, la resistencia y la memoria de las mujeres. Continúa el interés por la narrativa histórica con perspectiva social.",
+      "press_context": "La ficha editorial sitúa la novela en la revuelta de las trabajadoras de la Fábrica de Tabacos de A Coruña y destaca su dimensión colectiva.",
+      "sources": [
+        {
+          "name": "Penguin Libros / Alfaguara",
+          "title": "Lar — ficha editorial",
+          "url": "https://www.penguinlibros.com/es/novela-historica/634624-libro-lar-9791387975203",
+          "date": "2026-10-08"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "nosotras-vicente-luis-mora-2026",
+      "category": "narrativa",
+      "title": "Nosotras",
+      "author": "Vicente Luis Mora",
+      "publisher": "Galaxia Gutenberg",
+      "publication_date": "2026-09-23",
+      "genre": "Novela / sátira literaria",
+      "isbn": "9791388236044",
+      "book_url": "https://www.galaxiagutenberg.com/libro/nosotras/",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9791388236044-L.jpg",
+      "cover_alt": "Cubierta de Nosotras, de Vicente Luis Mora",
+      "why_selected": "Una sátira del ecosistema editorial y cultural que convierte Sant Jordi en escenario de una jornada delirante. Su mirada sobre escritores, editores, periodistas y críticos añade una reflexión autoconsciente sobre el propio mundo literario.",
+      "press_context": "Ascensión Rivas, en El Cultural, destaca su audacia, su rareza y su sátira del sector editorial; la crítica valora también su capacidad para combinar entretenimiento y reflexión.",
+      "sources": [
+        {
+          "name": "El Cultural",
+          "title": "Crítica de 'Nosotras', la nueva novela de Vicente Luis Mora",
+          "url": "https://www.elespanol.com/el-cultural/letras/20261119/critica-nueva-novela-vicente-luis-mora-ganador-national-book-award/1003744463476_0.html",
+          "date": "2026-11-19"
+        },
+        {
+          "name": "Babelia / EL PAÍS",
+          "title": "'Nosotras', de Vicente Luis Mora: una sátira del mundillo literario y una fiesta para los lectores",
+          "url": "https://elpais.com/babelia/2026-11-28/nosotras-de-vicente-luis-mora-una-satira-del-mundillo-literario-y-una-fiesta-para-los-lectores.html",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "Galaxia Gutenberg",
+          "title": "Nosotras — ficha editorial",
+          "url": "https://www.galaxiagutenberg.com/libro/nosotras/",
+          "date": "2026-09-23"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "erguido-hacia-las-estrellas-lorenzo-silva-2026",
+      "category": "no-ficcion",
+      "title": "Erguido hacia las estrellas",
+      "author": "Lorenzo Silva",
+      "publisher": "Ediciones Destino",
+      "publication_date": "2026-11-18",
+      "genre": "Biografía histórica / historia del pensamiento",
+      "isbn": "9788423371327",
+      "book_url": "https://www.planetadelibros.com/libro-erguido-hacia-las-estrellas/460959",
+      "cover_url": "https://covers.openlibrary.org/b/isbn/9788423371327-L.jpg",
+      "cover_alt": "Cubierta de Erguido hacia las estrellas, de Lorenzo Silva",
+      "why_selected": "Una aproximación a Francisco de Vitoria y a su lugar en la historia del pensamiento, especialmente en las discusiones sobre la conquista, el derecho y la legitimidad del poder. Introduce una pieza de historia intelectual en la selección de no ficción.",
+      "press_context": "La editorial presenta a Francisco de Vitoria como una figura decisiva del pensamiento español y vincula el libro con el Renacimiento, la teología y la reflexión sobre la conquista.",
+      "sources": [
+        {
+          "name": "PlanetadeLibros / Ediciones Destino",
+          "title": "Erguido hacia las estrellas — ficha editorial",
+          "url": "https://www.planetadelibros.com/libro-erguido-hacia-las-estrellas/460959",
+          "date": "2026-11-18"
+        }
+      ],
+      "added_at": "2026-12-05"
     }
   ],
-  "last_catalog_update": "2026-12-04",
+  "last_catalog_update": "2026-12-05",
   "selection_window": {
     "from": "2026-10-04",
     "to": "2026-12-04",
