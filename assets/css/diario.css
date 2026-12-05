@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,450;6..72,500&family=Source+Sans+3:wght@400;500;600&display=swap');
 /* El Quiosco — rediseño editorial aplicado */
 :root{--paper:#fbfaf7;--ink:#202522;--muted:#70766f;--line:#deddd6;--red:#873b32;--soft:#f0eee7;--accent:#873b32}
 html{background:var(--paper);scroll-behavior:smooth}
@@ -109,3 +109,17 @@ nav,.top,.edition,.meta,.credit,.kicker,footer,.btn,.controls input{
  font-family:'Source Sans 3',Arial,sans-serif!important;
  font-weight:600!important;
 }
+
+/* Titulares: serif contemporánea, ligera y elegante */
+.lead-main>h2,.lead h2,.section-head h2,.other-keys-head h2,
+.international-head h2,.other-key a,.international-card a,
+.story h3,.story h3 a,.analysis h2,.section-intro,
+.coverage-list a,.literary-head h2,.literary-book a,
+.book h3,.book-title-link,.release-heading{
+ font-family:'Newsreader',Georgia,serif!important;
+ font-weight:400!important;
+ letter-spacing:-.012em!important;
+ font-optical-sizing:auto;
+}
+.lead-main>h2,.lead h2{font-weight:400!important;line-height:1.04!important;letter-spacing:-.02em!important}
+.story h3,.story h3 a,.other-key a,.international-card a{font-weight:400!important}
