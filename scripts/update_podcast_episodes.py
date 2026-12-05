@@ -51,6 +51,26 @@ def published(node):
         value = value.replace(tzinfo=dt.timezone.utc)
     return value.astimezone(dt.timezone.utc).isoformat()
 
+def feed_artwork(root):
+    """Devuelve la portada declarada por el editor en el canal RSS/Atom."""
+    candidates = [
+        root.find("./channel/" + ITUNES + "image"),
+        root.find("./" + ATOM + "icon"),
+        root.find("./" + ATOM + "logo"),
+    ]
+    for node in candidates:
+        if node is not None:
+            url = node.attrib.get("href", "") or (node.text or "").strip()
+            if url.startswith("https://") or url.startswith("http://"):
+                return url
+    image = root.find("./channel/image/url")
+    if image is not None and image.text:
+        url = image.text.strip()
+        if url.startswith("https://") or url.startswith("http://"):
+            return url
+    return ""
+
+
 def fetch_feed(podcast):
     request = urllib.request.Request(
         podcast["rss_url"],
@@ -59,6 +79,9 @@ def fetch_feed(podcast):
     with urllib.request.urlopen(request, timeout=30) as response:
         payload = response.read(4_000_000)
     root = ET.fromstring(payload)
+    artwork = feed_artwork(root)
+    if artwork:
+        podcast["image_url"] = artwork
     nodes = root.findall(".//item") or root.findall(".//" + ATOM + "entry")
     found = []
     for node in nodes[:30]:
@@ -82,6 +105,7 @@ def main():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     episodes = []
     failures = []
+    catalog_changed = False
     podcasts = [p for p in catalog.get("podcasts", []) if p.get("rss_url")]
     if not podcasts:
         print("El catálogo todavía no contiene fuentes RSS; no hay nada que actualizar.")
@@ -91,11 +115,16 @@ def main():
         if not feed:
             continue
         try:
+            previous_image = podcast.get("image_url", "")
             episodes.extend(fetch_feed(podcast))
+            if podcast.get("image_url", "") != previous_image:
+                catalog_changed = True
             print(f"OK {podcast.get('title', podcast['id'])}")
         except Exception as exc:
             failures.append((podcast.get("title", podcast["id"]), str(exc)))
             print(f"ERROR {podcast.get('title', podcast['id'])}: {exc}")
+    if catalog_changed:
+        CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     episodes.sort(key=lambda item: item.get("published_at", ""), reverse=True)
     payload = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
