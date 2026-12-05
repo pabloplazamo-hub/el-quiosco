@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05:22",
-  "edition_label": "Edición de apertura · sábado 5 de diciembre · 24 noticias",
+  "updated_at": "06:03",
+  "edition_label": "Edición actualizada · sábado 5 de diciembre · 26 noticias",
   "stories": [
     {
       "section": "espana",
@@ -613,6 +613,55 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Enlace a portada: URL individual no verificada."
+    },
+    {
+      "section": "valencia",
+      "importance": "principal",
+      "featured": true,
+      "title": "El Consell autoriza un plan de vivienda de 798 millones hasta 2030",
+      "summary": "La Generalitat ejecutará junto al Gobierno el Plan Estatal de Vivienda 2026-2030, financiado en un 40% por la administración autonómica y un 60% por el Estado. El acuerdo reserva el 40% a vivienda social y asequible, el 30% a rehabilitación y renovación urbana y el 30% a ayudas de acceso y emancipación. Incluye más de 66 millones para alquiler en 2026, 25 millones para alquiler joven y 15 millones para compra por jóvenes.",
+      "source": "EL PAÍS",
+      "author": "",
+      "published_at": "4 dic 2026 · 14:21",
+      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html",
+      "type": "Vivienda · Financiación pública",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Consell autoriza el convenio con el Gobierno para invertir en vivienda 798 millones hasta 2030",
+          "published_at": "4 dic 2026 · 14:21",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía incorporada en esta actualización."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Supremo anula por segunda vez el nombramiento del presidente de la Sala de lo Contencioso del TSJCV",
+      "summary": "El Tribunal Supremo vuelve a anular la elección de Antonio López Tomás para presidir la Sala de lo Contencioso-Administrativo del TSJCV al considerar que el CGPJ no justificó suficientemente su preferencia frente a la magistrada Ana Pérez Tórtola. La sentencia, dictada el 2 de diciembre, aprecia que el nuevo acuerdo no corrigió la falta de motivación sobre la antigüedad, la experiencia gubernativa y la valoración de los méritos de ambas candidaturas.",
+      "source": "Valencia Plaza",
+      "author": "Javier Alfonso",
+      "published_at": "4 dic 2026 · 06:48",
+      "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-supremo-anula-por-segunda-vez-el-nombramiento-del-presidente-de-la-sala-de-lo-contencioso-administrativo-del-tsjcv",
+      "type": "Justicia · TSJCV",
+      "coverage": [
+        {
+          "source": "Valencia Plaza",
+          "title": "El Supremo anula por segunda vez el nombramiento del presidente de la Sala de lo Contencioso-Administrativo del TSJCV",
+          "author": "Javier Alfonso",
+          "published_at": "4 dic 2026 · 06:48",
+          "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-supremo-anula-por-segunda-vez-el-nombramiento-del-presidente-de-la-sala-de-lo-contencioso-administrativo-del-tsjcv"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía incorporada en esta actualización."
     }
   ],
   "analysis": "## España\nLa jornada arranca con la puesta en marcha de la gestora del PSOE, que debe pilotar la transición interna tras la salida de Pedro Sánchez. La dirección interina, presidida por Francina Armengol, se ha pactado con los territorios para evitar una batalla orgánica inmediata. En paralelo, PP y Vox negocian un programa para formar Gobierno. En el frente judicial, el Supremo ha rechazado tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO, mientras la Fiscalía del Supremo pide archivar la querella del PSPV contra Carlos Mazón por falso testimonio en la comisión del Congreso sobre la dana.\n\n## Comunitat Valenciana\nLa información local de cierre está marcada por la reorganización de Vox en el Ayuntamiento de València, con el cese de la mitad de sus asesores y la devolución de parte de la financiación municipal. También destaca el requerimiento del Consell de l'Audiovisual a À Punt para que establezca un protocolo de pluralidad en sus tertulias. En movilidad, el portavoz municipal Juan Carlos Caballero reclama más frecuencias de Metrovalencia y coordinación metropolitana. Las Provincias sitúa en portada las obras hidráulicas previstas en el barranco del Poyo para reducir el impacto de futuras riadas.\n\n## Internacional\nLa diplomacia europea, la OTAN y Ucrania vuelven a presionar a Rusia para que fije una fecha de negociación. En Oriente Próximo, Estados Unidos ha rescatado al piloto de un avión estrellado cerca del estrecho de Ormuz; las causas no están confirmadas. La actualidad internacional incluye también el naufragio mortal frente a Túnez y las negociaciones para un cambio de Gobierno en Israel sin Benjamin Netanyahu.\n\n## Economía\nLa OCDE mantiene una previsión de crecimiento relativamente sólida para España, aunque alerta de la inflación y de los problemas estructurales de vivienda. El encarecimiento de los pisos y las restricciones tecnológicas a la exportación de chips de Nvidia a China completan los asuntos económicos destacados.\n\n## Cultura\nLa temporada de premios cinematográficos empieza a tomar forma con las nominaciones de ‘La bola negra’ y ‘La Odisea’ a los Critics Choice Awards. La portada cultural recoge además una pieza sobre la cantaora La Niña de la Puebla y la propuesta escénica ‘EPITAP’, de Xavi Bobés.",
@@ -654,16 +703,16 @@
     }
   ],
   "quality_control": {
-    "checked_at": "2026-12-05T05:22:00+01:00",
-    "total_stories": 24,
+    "checked_at": "2026-12-05T06:03:00+01:00",
+    "total_stories": 26,
     "stories_by_section": {
       "espana": 6,
-      "valencia": 5,
+      "valencia": 7,
       "internacional": 6,
       "economia": 4,
       "cultura": 3
     },
-    "methodology": "Nueva edición de apertura del sábado 5 de diciembre de 2026, cerrada a las 05:22 (hora peninsular). Se ha archivado la edición nocturna anterior de 94 noticias y se ha reconstruido la portada con las novedades verificadas en las fuentes consultadas hasta la hora de cierre. Se han priorizado EL PAÍS, EL MUNDO, El Confidencial, La Vanguardia y RTVE para información general; Levante-EMV, Las Provincias, Valencia Plaza y medios locales para la Comunitat Valenciana; y agencias y medios internacionales para contexto exterior. Se han separado hechos confirmados de hipótesis y se han evitado enlaces individuales no verificados cuando solo se ha podido consultar una portada.",
+    "methodology": "Actualización de la edición del sábado 5 de diciembre, cerrada a las 06:03 (hora peninsular). Se mantienen las piezas ya verificadas y se incorporan dos informaciones de relevancia autonómica publicadas el 4 de diciembre: el convenio de financiación del Plan Estatal de Vivienda 2026-2030 y la segunda anulación por el Tribunal Supremo del nombramiento de la presidencia de la Sala de lo Contencioso-Administrativo del TSJCV. Se han contrastado los textos individuales de EL PAÍS y Valencia Plaza. La revisión no se presenta como exhaustiva de todas las portadas.",
     "sources": [
       {
         "publisher": "EL PAÍS",
@@ -721,13 +770,28 @@
           "https://efe.com/portada-espana/"
         ],
         "status": "Portada consultada para la composición de la gestora del PSOE y la actualidad judicial."
+      },
+      {
+        "publisher": "EL PAÍS",
+        "urls": [
+          "https://elpais.com/espana/comunidad-valenciana/2026-12-04/el-consell-autoriza-el-convenio-con-el-gobierno-para-invertir-en-vivienda-798-millones-hasta-2030.html"
+        ],
+        "status": "Artículo individual consultado; cifras y distribución del convenio verificadas en el texto."
+      },
+      {
+        "publisher": "Valencia Plaza",
+        "urls": [
+          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-supremo-anula-por-segunda-vez-el-nombramiento-del-presidente-de-la-sala-de-lo-contencioso-administrativo-del-tsjcv"
+        ],
+        "status": "Artículo individual consultado; autor, fecha y fundamentos de la segunda anulación contrastados."
       }
     ],
     "limitations": [
       "La revisión corresponde a las noticias localizadas hasta las 05:22 del 5 de diciembre; no incorpora publicaciones posteriores a esa hora.",
       "Levante-EMV y algunas secciones de Las Provincias no han podido recorrerse íntegramente. En un caso se conserva el enlace a portada porque no se ha verificado la URL individual.",
       "Las noticias económicas y culturales de portada sin ficha individual se enlazan a la portada del medio; no se ha inventado una URL.",
-      "No se han incorporado fotografías nuevas al no disponer de procedencia y crédito verificables para todas las piezas."
+      "No se han incorporado fotografías nuevas al no disponer de procedencia y crédito verificables para todas las piezas.",
+      "No se ha localizado un nuevo número del DOGV fechado el 5 de diciembre; se conserva sin cambios el análisis del último número comprobado, publicado el 4 de diciembre. La selección literaria no se modifica: last_catalog_update ya es 2026-12-05 y no corresponde una nueva revisión quincenal."
     ],
     "image_status": "No se han añadido imágenes sin procedencia y crédito verificables.",
     "images_filled_this_update": 0
