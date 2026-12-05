@@ -4,14 +4,6 @@
 
 .literary-home{margin:18px 0 8px;padding:13px 0 10px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}.literary-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}.literary-head h2{font:700 22px 'Playfair Display';margin:0}.literary-controls{display:flex;align-items:center;gap:7px}.literary-controls button{width:30px;height:30px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:21px;cursor:pointer}.literary-controls button:hover{background:var(--ink);color:var(--paper)}.literary-controls a{font:9px 'DM Mono';text-transform:uppercase;text-decoration:none;color:var(--red);margin-left:7px}.literary-category{font:9px 'DM Mono';text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin:0 0 6px}.literary-slider{display:flex;overflow:hidden;scroll-behavior:smooth}.literary-slide{display:none;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.literary-slide.active{display:grid}.literary-book{padding:7px 12px 8px 0;border-right:1px solid var(--line);min-width:0}.literary-book:last-child{border:0}.literary-book a{font:600 17px/1.18 'Playfair Display';text-decoration:none;color:var(--ink)}.literary-book a:hover{color:var(--red)}.literary-book span{display:block;font:11px 'DM Sans';color:var(--muted);margin-top:4px}.literary-empty{font-size:11px;color:var(--muted);padding:5px 0}@media(max-width:700px){.literary-slide{grid-template-columns:1fr 1fr}.literary-book:nth-child(n+3){display:none}}@media(max-width:460px){.literary-slide{grid-template-columns:1fr}.literary-book:nth-child(n+2){display:none}.literary-head h2{font-size:20px}}
 
-/* Fondo oscuro forzado para las dos cajas culturales de portada */
-#film-sidebar,
-#literary-sidebar{background-color:#26332e!important;background-image:none!important;color:#f4f1e9!important;border:1px solid #394640!important;border-radius:4px;padding:14px!important;}
-#film-sidebar h2,#literary-sidebar h2{color:#e0b2a6!important;}
-#film-sidebar h3,#literary-sidebar h3{color:#c0c8bf!important;}
-#film-sidebar .film-item,#literary-sidebar .film-item{border-top-color:#526057!important;}
-#film-sidebar .film-item strong,#film-sidebar .film-item a,#literary-sidebar .film-item strong,#literary-sidebar .film-item a{color:#f4f1e9!important;}
-#film-sidebar .film-item span,#literary-sidebar .film-item span,#film-sidebar .film-empty,#literary-sidebar .film-empty{color:#c0c8bf!important;}
 
 /* Etiquetas editoriales discretas en la selección de portada */
 .literary-tag{display:inline-block;margin-left:5px;padding:1px 4px;border:1px solid #68756c;border-radius:2px;color:#d4d9d2;font:8px/1.2 'DM Mono',monospace;letter-spacing:.02em;text-transform:uppercase;vertical-align:middle;}/* Colores pastel por etiqueta editorial */
@@ -25,7 +17,76 @@
 .literary-group .film-item span{margin-left:0;font-size:9px;}
 
 /* Menú desplegable de Cultura */
-nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relative;display:inline-block;font:inherit;text-transform:uppercase;letter-spacing:inherit}.nav-dropdown>summary{list-style:none;cursor:pointer;white-space:nowrap}.nav-dropdown>summary::-webkit-details-marker{display:none}.nav-dropdown>summary::after{content:"⌄";font-size:12px;padding-left:5px}.nav-dropdown[open]>summary{color:var(--red)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;min-width:155px;display:flex;flex-direction:column;gap:0;padding:6px;background:var(--paper);border:1px solid var(--ink);box-shadow:0 8px 18px rgba(23,32,29,.14);z-index:100}.nav-dropdown-menu a{display:block;padding:9px 10px;white-space:nowrap;color:var(--ink);text-decoration:none}.nav-dropdown-menu a:hover{background:var(--ink);color:var(--paper)}@media(max-width:700px){.nav-dropdown-menu{left:50%;transform:translateX(-50%)}}</style><link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-3"></head><body><div class="wrap"><div class="top mono"><span>Una lectura reposada de la actualidad</span><span id="today">Edición diaria</span></div><header class="mast"><h1>El Quiosco</h1><p>La actualidad, con contexto</p></header><nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/espana/">España</a><a href="/el-quiosco/valencia/">Comunitat Valenciana</a><a href="/el-quiosco/internacional/">Internacional</a><a href="/el-quiosco/economia/">Economía y sociedad</a><a href="/el-quiosco/dogv/">DOGV</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a></div></details><a href="/el-quiosco/#archivo">Archivo</a></nav><div class="edition"><div><strong id="date">Última edición</strong><span id="updated"></span></div><div class="controls"><input id="search" type="search" placeholder="Buscar noticias…" aria-label="Buscar noticias"><span class="btn" aria-label="Preparación diaria en ChatGPT">Preparación diaria · 08:30</span></div></div><section class="lead"><div class="lead-main"><div class="kicker">El tema del día</div><h2 id="lead-title">Una selección diaria para entender qué ocurre.</h2><div class="key-points" id="lead-key-points"></div><section class="other-keys" aria-label="Otras claves del día"><div class="other-keys-head"><h2>Otras claves del día</h2><span>Lo que también importa</span></div><div id="other-keys-list" class="other-keys-list"></div></section><section class="international-strip" aria-label="Noticias internacionales"><div class="international-head"><h2>Internacional</h2><div class="international-controls"><button type="button" id="international-prev" aria-label="Noticias anteriores">‹</button><button type="button" id="international-next" aria-label="Noticias siguientes">›</button></div></div><div id="international-slider" class="international-slider"></div></section></div><aside class="editorial-sidebar" aria-label="Selecciones culturales"><section class="film-sidebar" id="film-sidebar" aria-label="Estrenos de cine" style="background:#26332e!important;background-color:#26332e!important;color:#f4f1e9!important;border:1px solid #394640!important;padding:14px!important;"><div><h2>Estrenos de cine</h2></div><div id="films-this-week" class="film-group"><h3>Esta semana</h3></div><div id="films-upcoming" class="film-group"><h3>Próximamente</h3></div></section><section class="film-sidebar literary-sidebar" id="literary-sidebar" aria-label="Novedades literarias" style="background:#26332e!important;background-color:#26332e!important;color:#f4f1e9!important;border:1px solid #394640!important;padding:14px!important;"><div class="literary-sidebar-head"><h2>Novedades literarias</h2><a href="/el-quiosco/cultura/novedades/">Ver selección ↗</a></div><div id="literary-list"></div></section></aside></section><main id="sections"></main><section id="archivo"><div class="section-head"><h2>Archivo de ediciones</h2><span>Entregas anteriores</span></div><div id="archive" class="empty">El archivo se formará con las sucesivas ediciones.</div></section><footer><span>El Quiosco · Edición personal</span><span>Fotografías con crédito · Fuentes originales enlazadas</span><a href="https://github.com/pabloplazamo-hub/el-quiosco">Proyecto y código</a></footer></div><script>
+nav{position:relative;z-index:20;overflow:visible}.nav-dropdown{position:relative;display:inline-block;font:inherit;text-transform:uppercase;letter-spacing:inherit}.nav-dropdown>summary{list-style:none;cursor:pointer;white-space:nowrap}.nav-dropdown>summary::-webkit-details-marker{display:none}.nav-dropdown>summary::after{content:"⌄";font-size:12px;padding-left:5px}.nav-dropdown[open]>summary{color:var(--red)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;min-width:155px;display:flex;flex-direction:column;gap:0;padding:6px;background:var(--paper);border:1px solid var(--ink);box-shadow:0 8px 18px rgba(23,32,29,.14);z-index:100}.nav-dropdown-menu a{display:block;padding:9px 10px;white-space:nowrap;color:var(--ink);text-decoration:none}.nav-dropdown-menu a:hover{background:var(--ink);color:var(--paper)}@media(max-width:700px){.nav-dropdown-menu{left:50%;transform:translateX(-50%)}}
+/* Portada: paleta editorial sobria y contraste cómodo */
+:root{--red:#87584c;--muted:#68716b;--line:#d2cec3;--soft:#ebe8df}
+.lead{gap:30px}
+.lead-main{max-width:100%}
+.lead-main>.kicker,.kicker{color:#87584c}
+.key-point{color:#303a34;line-height:1.55}
+.other-key{padding:14px 12px;border-bottom:1px solid #d5d1c7}
+.other-key:nth-child(odd){background:rgba(226,222,211,.24)}
+.other-key a{font-size:18px;line-height:1.3}
+.international-strip{border-top:1px solid #8e9188}
+.international-card{padding:10px 18px 12px 0}
+.international-card a{font-size:18px;line-height:1.3}
+.editorial-sidebar{gap:12px}
+#film-sidebar,#literary-sidebar{
+ background:#eeece4!important;
+ background-color:#eeece4!important;
+ color:#29332e!important;
+ border:1px solid #d4d0c5!important;
+ border-radius:0!important;
+ padding:15px 16px 13px!important;
+ box-shadow:none!important;
+}
+#film-sidebar h2,#literary-sidebar h2{
+ color:#805448!important;
+ font:500 10px/1.35 'DM Mono',monospace!important;
+ letter-spacing:.09em!important;
+ margin:0 0 11px!important;
+}
+#film-sidebar h3,#literary-sidebar h3{
+ color:#68716b!important;
+ font:9px/1.3 'DM Mono',monospace!important;
+ letter-spacing:.07em!important;
+ margin:0 0 5px!important;
+}
+#film-sidebar .film-item,#literary-sidebar .film-item{
+ border-top:1px solid #d7d3c9!important;
+ padding:6px 0!important;
+ line-height:1.35!important;
+}
+#film-sidebar .film-item strong,#film-sidebar .film-item a,
+#literary-sidebar .film-item strong,#literary-sidebar .film-item a{
+ color:#29332e!important;
+ font:600 13px/1.3 'Playfair Display',Georgia,serif!important;
+}
+#film-sidebar .film-item a:hover,#literary-sidebar .film-item a:hover{color:#87584c!important}
+#film-sidebar .film-item span,#literary-sidebar .film-item span,
+#film-sidebar .film-empty,#literary-sidebar .film-empty{
+ color:#68716b!important;
+ font:11px/1.35 'DM Sans',sans-serif!important;
+}
+.literary-sidebar{border-top:1px solid #d4d0c5!important}
+.literary-sidebar-head>a{color:#87584c!important;font-size:9px!important}
+.literary-tag{background:#e8e4da!important;border-color:#d4cfc3!important;color:#665d53!important}
+.story{padding:20px 12px 22px 0}
+.story h3{line-height:1.28}
+.story .main-story-source{font-size:9px;line-height:1.5;color:#68716b}
+.coverage-list{padding-left:17px}
+.coverage-list a{color:#805448;font:400 14px/1.45 'DM Sans',sans-serif}
+.section-head{border-bottom:1px solid #9a9b91}
+.section-head span{color:#68716b}
+.analysis{background:#ebe8df;border-left:2px solid #a17b6e}
+@media(max-width:900px){
+ .editorial-sidebar .film-sidebar{background:#eeece4!important;color:#29332e!important;border:1px solid #d4d0c5!important;padding:15px 16px 13px!important}
+}
+@media(max-width:700px){
+ .other-key{padding:12px 10px}
+ .story{padding-right:8px}
+}
+</style><link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-3"></head><body><div class="wrap"><div class="top mono"><span>Una lectura reposada de la actualidad</span><span id="today">Edición diaria</span></div><header class="mast"><h1>El Quiosco</h1><p>La actualidad, con contexto</p></header><nav><a href="/el-quiosco/">Portada</a><a href="/el-quiosco/espana/">España</a><a href="/el-quiosco/valencia/">Comunitat Valenciana</a><a href="/el-quiosco/internacional/">Internacional</a><a href="/el-quiosco/economia/">Economía y sociedad</a><a href="/el-quiosco/dogv/">DOGV</a><details class="nav-dropdown"><summary>Cultura</summary><div class="nav-dropdown-menu"><a href="/el-quiosco/cultura/">Cultura</a><a href="/el-quiosco/cultura/libros/">Libros</a><a href="/el-quiosco/cultura/cine/">Cine</a></div></details><a href="/el-quiosco/#archivo">Archivo</a></nav><div class="edition"><div><strong id="date">Última edición</strong><span id="updated"></span></div><div class="controls"><input id="search" type="search" placeholder="Buscar noticias…" aria-label="Buscar noticias"><span class="btn" aria-label="Preparación diaria en ChatGPT">Preparación diaria · 08:30</span></div></div><section class="lead"><div class="lead-main"><div class="kicker">El tema del día</div><h2 id="lead-title">Una selección diaria para entender qué ocurre.</h2><div class="key-points" id="lead-key-points"></div><section class="other-keys" aria-label="Otras claves del día"><div class="other-keys-head"><h2>Otras claves del día</h2><span>Lo que también importa</span></div><div id="other-keys-list" class="other-keys-list"></div></section><section class="international-strip" aria-label="Noticias internacionales"><div class="international-head"><h2>Internacional</h2><div class="international-controls"><button type="button" id="international-prev" aria-label="Noticias anteriores">‹</button><button type="button" id="international-next" aria-label="Noticias siguientes">›</button></div></div><div id="international-slider" class="international-slider"></div></section></div><aside class="editorial-sidebar" aria-label="Selecciones culturales"><section class="film-sidebar" id="film-sidebar" aria-label="Estrenos de cine"><div><h2>Estrenos de cine</h2></div><div id="films-this-week" class="film-group"><h3>Esta semana</h3></div><div id="films-upcoming" class="film-group"><h3>Próximamente</h3></div></section><section class="film-sidebar literary-sidebar" id="literary-sidebar" aria-label="Novedades literarias" style="background:#26332e!important;background-color:#26332e!important;color:#f4f1e9!important;border:1px solid #394640!important;padding:14px!important;"><div class="literary-sidebar-head"><h2>Novedades literarias</h2><a href="/el-quiosco/cultura/novedades/">Ver selección ↗</a></div><div id="literary-list"></div></section></aside></section><main id="sections"></main><section id="archivo"><div class="section-head"><h2>Archivo de ediciones</h2><span>Entregas anteriores</span></div><div id="archive" class="empty">El archivo se formará con las sucesivas ediciones.</div></section><footer><span>El Quiosco · Edición personal</span><span>Fotografías con crédito · Fuentes originales enlazadas</span><a href="https://github.com/pabloplazamo-hub/el-quiosco">Proyecto y código</a></footer></div><script>
 const sections=[["espana","España"],["valencia","Comunitat Valenciana"],["internacional","Internacional"],["economia","Economía y sociedad"],["dogv","DOGV"],["cultura","Cultura"]];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function card(s){
