@@ -140,6 +140,14 @@ footer a{color:#171923}
 #episodes .description-toggle{grid-column:2;justify-self:start}
 @media(max-width:700px){#episodes .episode{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:5px 0 6px 20px}#episodes .episode h3,#episodes .episode h3 a{font-size:16px!important}#episodes .episode-date{font-size:10px}#episodes .episode-description{font-size:12px}}
 @media(max-width:430px){#episodes .episode{grid-template-columns:1fr;gap:6px;padding-left:22px}#episodes .episode-meta{grid-column:1;grid-row:auto;margin-bottom:2px}#episodes .episode h3,#episodes .episode h3 a,#episodes .episode-program,#episodes .episode-description,#episodes .description-toggle{grid-column:1}}
+
+/* Agrupación editorial de episodios por día */
+#episodes .episode-day-group{margin:0 0 17px}
+#episodes .episode-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 0 7px;border-bottom:1px solid #d8d6df}
+#episodes .episode-day-head h3{margin:0;color:#49445a;font:700 12px/1.3 'DM Sans',sans-serif;letter-spacing:.045em}
+#episodes .episode-day-head span{flex:0 0 auto;color:#92909a;font:9px/1.3 'DM Mono',monospace;text-transform:uppercase}
+#episodes .episode-day-list{display:flex;flex-direction:column;gap:0}
+#episodes .episode-day-list .episode:first-child:before{top:0}
 </style>
 <link rel="stylesheet" href="/el-quiosco/assets/css/diario.css?v=20261205-6">
 </head>
@@ -166,7 +174,43 @@ const date=s=>{if(!s)return '';const d=new Date(s);return Number.isNaN(d.getTime
 function setTab(tab){state.tab=tab;$('tab-explore').setAttribute('aria-selected',tab==='explore');$('tab-following').setAttribute('aria-selected',tab==='following');$('explore-tools').hidden=tab!=='explore';render();}
 function visiblePodcasts(){const q=$('search').value.trim().toLocaleLowerCase('es');const cat=$('category').value;return state.podcasts.filter(p=>(state.tab!=='following'||state.follows.has(p.id))&&(!cat||p.category===cat)&&(!q||[p.title,p.publisher,p.description,p.category].join(' ').toLocaleLowerCase('es').includes(q)));}
 function podcastCard(p){const followed=state.follows.has(p.id);const cover=p.image_url?'<img class="cover" loading="lazy" src="'+esc(p.image_url)+'" alt="">':'<div class="cover cover-placeholder">P</div>';return '<article class="podcast"><div class="podcast-top">'+cover+'<div class="podcast-info"><h3><a href="'+esc(p.spotify_url||'#')+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">'+esc(p.title)+'</a></h3><div class="podcast-author">'+esc(p.publisher||'')+'</div><span class="podcast-category">'+esc(p.category||'Podcast')+'</span></div></div><div class="podcast-actions"><button data-follow="'+esc(p.id)+'" aria-label="'+(followed?'Dejar de seguir':'Seguir')+' '+esc(p.title)+'" title="'+(followed?'Dejar de seguir':'Seguir')+'" class="'+(followed?'following':'')+'">'+(followed?'♥':'♡')+'</button></div></article>';}
-function render(){const list=visiblePodcasts();$('podcasts').innerHTML=list.length?list.map(podcastCard).join(''):'<div class="empty">'+(state.tab==='following'?'Todavía no sigues ningún podcast. Explora el directorio y guarda los que te interesen.':'El catálogo se está preparando. Pronto podrás explorar programas por temática, medio e idioma.')+'</div>';$('status').textContent=state.tab==='following'?(state.session?state.follows.size+' podcasts en tu lista':'Inicia sesión para consultar y guardar tus podcasts'):(state.podcasts.length+' podcasts en el directorio');const followedEpisodes=state.episodes.filter(e=>state.follows.has(e.podcast_id));const episodes=(state.tab==='following'?followedEpisodes:[]).slice().sort((a,b)=>new Date(b.published_at||0)-new Date(a.published_at||0));$('episodes-section').hidden=state.tab!=='following';$('episode-count').textContent=episodes.length+' episodios';$('episodes').innerHTML=episodes.length?episodes.map(e=>{const p=state.podcasts.find(x=>x.id===e.podcast_id);const description=String(e.description||'').trim();const published=e.published_at?(()=>{const parts=new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(e.published_at));const get=type=>parts.find(part=>part.type===type)?.value||'';return get('weekday').replace(/[.,]$/,'')+'. '+get('day')+'. '+get('hour')+':'+get('minute');})():'Fecha no disponible';const image=e.image_url||e.image||p?.image_url||'';const imageHtml=image?'<img class="episode-image" loading="lazy" src="'+esc(image)+'" alt="Imagen del episodio '+esc(e.title)+'">':'';return '<article class="episode">'+imageHtml+'<div class="episode-content"><div class="episode-meta"><time class="episode-date" datetime="'+esc(e.published_at||'')+'">'+esc(published)+'</time></div><h3>'+(e.episode_url?'<a href="'+esc(e.episode_url)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>':esc(e.title))+'</h3><span class="episode-program">'+esc(p?.title||'Podcast')+'</span>'+(description?'<div class="episode-description is-collapsed" data-description-text>'+esc(description)+'</div><button class="description-toggle" type="button" data-description-toggle aria-label="Ampliar descripción" title="Ampliar descripción" aria-expanded="false">+</button>':'')+'</div></article>';}).join(''):'<div class="empty">Cuando sigas podcasts y se detecten nuevos capítulos, aparecerán aquí ordenados por fecha.</div>';}
+function render(){
+ const list=visiblePodcasts();
+ $('podcasts').innerHTML=list.length?list.map(podcastCard).join(''):'<div class="empty">'+(state.tab==='following'?'Todavía no sigues ningún podcast. Explora el directorio y guarda los que te interesen.':'El catálogo se está preparando. Pronto podrás explorar programas por temática, medio e idioma.')+'</div>';
+ $('status').textContent=state.tab==='following'?(state.session?state.follows.size+' podcasts en tu lista':'Inicia sesión para consultar y guardar tus podcasts'):(state.podcasts.length+' podcasts en el directorio');
+ const followedEpisodes=state.episodes.filter(e=>state.follows.has(e.podcast_id));
+ const episodes=(state.tab==='following'?followedEpisodes:[]).slice().sort((a,b)=>new Date(b.published_at||0)-new Date(a.published_at||0));
+ $('episodes-section').hidden=state.tab!=='following';
+ $('episode-count').textContent=episodes.length+' episodios';
+ const dayKey=value=>{if(!value)return 'unknown';const d=new Date(value);if(Number.isNaN(d.getTime()))return 'unknown';return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
+ const today=new Date();today.setHours(0,0,0,0);
+ const yesterday=new Date(today);yesterday.setDate(yesterday.getDate()-1);
+ const keyForDate=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+ const todayKey=keyForDate(today),yesterdayKey=keyForDate(yesterday);
+ const dayLabel=key=>{
+   if(key==='unknown')return 'Fecha no disponible';
+   const [y,m,d]=key.split('-').map(Number);
+   const date=new Date(y,m-1,d);
+   const long=new Intl.DateTimeFormat('es-ES',{weekday:'long',day:'numeric',month:'long'}).format(date).toLocaleUpperCase('es-ES');
+   return (key===todayKey?'HOY · ':key===yesterdayKey?'AYER · ':'')+long;
+ };
+ const episodeMarkup=e=>{
+   const p=state.podcasts.find(x=>x.id===e.podcast_id);
+   const description=String(e.description||'').trim();
+   const published=e.published_at?(()=>{const parts=new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(e.published_at));const get=type=>parts.find(part=>part.type===type)?.value||'';return get('weekday').replace(/[.,]$/,'')+'. '+get('day')+'. '+get('hour')+':'+get('minute');})():'Fecha no disponible';
+   const image=e.image_url||e.image||p?.image_url||'';
+   const imageHtml=image?'<img class="episode-image" loading="lazy" src="'+esc(image)+'" alt="Imagen del episodio '+esc(e.title)+'">':'';
+   return '<article class="episode">'+imageHtml+'<div class="episode-content"><div class="episode-meta"><time class="episode-date" datetime="'+esc(e.published_at||'')+'">'+esc(published)+'</time></div><h3>'+(e.episode_url?'<a href="'+esc(e.episode_url)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>':esc(e.title))+'</h3><span class="episode-program">'+esc(p?.title||'Podcast')+'</span>'+(description?'<div class="episode-description is-collapsed" data-description-text>'+esc(description)+'</div><button class="description-toggle" type="button" data-description-toggle aria-label="Ampliar descripción" title="Ampliar descripción" aria-expanded="false">+</button>':'')+'</div></article>';
+ };
+ const groups=[];
+ const byDay=new Map();
+ episodes.forEach(e=>{
+   const key=dayKey(e.published_at);
+   if(!byDay.has(key)){const group={key,items:[]};byDay.set(key,group);groups.push(group);}
+   byDay.get(key).items.push(e);
+ });
+ $('episodes').innerHTML=groups.length?groups.map(group=>'<section class="episode-day-group"><header class="episode-day-head"><h3>'+esc(dayLabel(group.key))+'</h3><span>'+group.items.length+(group.items.length===1?' episodio':' episodios')+'</span></header><div class="episode-day-list">'+group.items.map(episodeMarkup).join('')+'</div></section>').join(''):'<div class="empty">Cuando sigas podcasts y se detecten nuevos capítulos, aparecerán aquí ordenados por fecha.</div>';
+}
 async function loadFollows(){const client=window.QuioscoAccount?.client;if(!client||!state.session)return;const {data,error}=await client.from('podcast_follows').select('podcast_id');if(error){$('status').textContent='No se han podido cargar tus podcasts. Comprueba que has aplicado el esquema de Supabase.';return;}state.follows=new Set((data||[]).map(x=>x.podcast_id));render();}
 document.addEventListener('click',async e=>{const expand=e.target.closest('[data-description-toggle]');if(expand){const card=expand.closest('.episode');const description=card?.querySelector('[data-description-text]');if(description){const collapsed=description.classList.toggle('is-collapsed');expand.textContent=collapsed?'+':'−';expand.setAttribute('aria-label',collapsed?'Ampliar descripción':'Contraer descripción');expand.setAttribute('title',collapsed?'Ampliar descripción':'Contraer descripción');expand.setAttribute('aria-expanded',String(!collapsed));}return;}const b=e.target.closest('[data-follow]');if(!b)return;const client=window.QuioscoAccount?.client;if(!client){$('status').textContent='No se ha podido conectar con tu cuenta. Recarga la página.';return;}b.disabled=true;const {data,error:sessionError}=await client.auth.getSession();if(sessionError||!data?.session){state.session=null;$('status').textContent='No se ha detectado una sesión activa. Comprueba Mi perfil y vuelve a intentarlo.';b.disabled=false;return;}state.session=data.session;const id=b.dataset.follow;let result;if(state.follows.has(id))result=await client.from('podcast_follows').delete().eq('user_id',state.session.user.id).eq('podcast_id',id);else result=await client.from('podcast_follows').insert({user_id:state.session.user.id,podcast_id:id});if(result.error){$('status').textContent='No se ha podido actualizar tu lista: '+result.error.message;b.disabled=false;return;}if(state.follows.has(id))state.follows.delete(id);else state.follows.add(id);render();});
 $('tab-explore').addEventListener('click',()=>setTab('explore'));$('tab-following').addEventListener('click',()=>setTab('following'));$('search').addEventListener('input',render);$('category').addEventListener('change',render);$('clear').addEventListener('click',()=>{$('search').value='';$('category').value='';render();});
