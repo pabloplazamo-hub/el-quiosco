@@ -419,43 +419,6 @@
       }
     },
     {
-      "id": "eeg-dasa-drndic-2026",
-      "category": "narrativa",
-      "title": "EEG",
-      "author": "Daša Drndić",
-      "publisher": "Automática Editorial",
-      "publication_date": "2026-09-09",
-      "genre": "Novela",
-      "isbn": "9788410141278",
-      "book_url": "https://www.automaticaeditorial.com/eeg",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9788410141278-L.jpg",
-      "cover_alt": "Cubierta de EEG, de Daša Drndić",
-      "why_selected": "Una novela exigente que convoca a los olvidados de la historia y enfrenta al lector con la memoria de las víctimas, la violencia europea y la impunidad de los perpetradores. Su dimensión histórica y moral encaja con la línea de memoria y sociedad del catálogo.",
-      "press_context": "Reseña crítica de Crítica de Babelia en Babelia, publicada el 2026-10-31. La ficha editorial se conserva únicamente como referencia bibliográfica.",
-      "sources": [
-        {
-          "name": "Babelia",
-          "title": "Los ocho libros de la semana",
-          "url": "https://elpais.com/babelia/2026-10-31/los-ocho-libros-de-la-semana.html",
-          "date": "2026-10-31"
-        },
-        {
-          "name": "Automática Editorial",
-          "title": "EEG — ficha editorial",
-          "url": "https://www.automaticaeditorial.com/eeg",
-          "date": "2026-09-09"
-        }
-      ],
-      "added_at": "2026-12-05",
-      "critical_review": {
-        "outlet": "Babelia",
-        "reviewer": "Crítica de Babelia",
-        "date": "2026-10-31",
-        "title": "Los ocho libros de la semana",
-        "url": "https://elpais.com/babelia/2026-10-31/los-ocho-libros-de-la-semana.html"
-      }
-    },
-    {
       "id": "pajaritos-prenados-andrea-abreu-2026",
       "category": "narrativa",
       "title": "Pajaritos preñados",
@@ -723,6 +686,150 @@
         "title": "Crítica de 'Erguido hacia las estrellas': Lorenzo Silva contagia su admiración por Francisco de Vitoria",
         "url": "https://www.elespanol.com/el-cultural/letras/20261121/critica-erguido-estrellas-lorenzo-silva-contagia-admiracion-francisco-vitoria/1003744466302_0.html"
       }
+    },
+    {
+      "title": "La revuelta de los copistas",
+      "author": "Xavier Nueno",
+      "publisher": "Anagrama",
+      "publication_date": "2026-10-21",
+      "category": "no-ficcion",
+      "genre": "Ensayo",
+      "isbn": "9788433951014",
+      "book_url": "https://www.anagrama-ed.es/libro/argumentos/premio-anagrama-de-ensayo/9788433951014/A_648",
+      "why_selected": "Una investigación sobre la apropiación privada del patrimonio intelectual colectivo y los litigios por el uso de obras para entrenar modelos de inteligencia artificial.",
+      "editorial_tags": [
+        "Debate",
+        "Actualidad"
+      ],
+      "id": "la-revuelta-de-los-copistas-xavier-nueno-2026",
+      "critical_review": {
+        "outlet": "Babelia",
+        "reviewer": "Juan Arnau",
+        "date": "2026-12-04",
+        "title": "De cómo los tecnócratas robaron el conocimiento custodiado en las bibliotecas",
+        "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html"
+      },
+      "press_context": "Reseña crítica de Juan Arnau en Babelia, publicada el 2026-12-04.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "De cómo los tecnócratas robaron el conocimiento custodiado en las bibliotecas",
+          "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Anagrama",
+          "title": "Ficha bibliográfica",
+          "url": "https://www.anagrama-ed.es/libro/argumentos/premio-anagrama-de-ensayo/9788433951014/A_648",
+          "date": "2026-10-21"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "title": "Cuando oscurece",
+      "author": "Peter Stamm",
+      "publisher": "Acantilado",
+      "publication_date": "2026-09-09",
+      "category": "narrativa",
+      "genre": "Relatos",
+      "isbn": "9791387964672",
+      "book_url": "https://www.acantilado.es/catalogo/cuando-oscurece/",
+      "why_selected": "Once relatos sobre personajes que descubren la fragilidad de sus certezas y la complejidad de su vida interior. Patricio Pron destaca la capacidad de Stamm para iluminar brevemente la transformación de sus protagonistas.",
+      "id": "cuando-oscurece-peter-stamm-2026",
+      "critical_review": {
+        "outlet": "Babelia",
+        "reviewer": "Patricio Pron",
+        "date": "2026-12-02",
+        "title": "Personajes que se ven a sí mismos como nunca lo han hecho",
+        "url": "https://elpais.com/babelia/2026-12-02/personajes-que-se-ven-a-si-mismos-como-nunca-lo-han-hecho.html"
+      },
+      "press_context": "Reseña crítica de Patricio Pron en Babelia, publicada el 2026-12-02.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "Personajes que se ven a sí mismos como nunca lo han hecho",
+          "url": "https://elpais.com/babelia/2026-12-02/personajes-que-se-ven-a-si-mismos-como-nunca-lo-han-hecho.html",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Acantilado",
+          "title": "Ficha bibliográfica",
+          "url": "https://www.acantilado.es/catalogo/cuando-oscurece/",
+          "date": "2026-09-09"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "title": "Aske",
+      "author": "Mer Gómez",
+      "publisher": "Consonni",
+      "publication_date": "2026-09-21",
+      "category": "narrativa",
+      "genre": "Novela",
+      "isbn": "9791388471001",
+      "book_url": "https://viruseditorial.net/libreria/aske/",
+      "why_selected": "Una novela híbrida sobre la identidad, la experiencia intersexual y la búsqueda de una forma propia de libertad. Andrea Toribio señala tanto sus irregularidades formales como la fuerza de su experiencia personal.",
+      "id": "aske-mer-gomez-2026",
+      "critical_review": {
+        "outlet": "Babelia",
+        "reviewer": "Andrea Toribio",
+        "date": "2026-12-02",
+        "title": "¿Qué hace a una mujer una mujer?",
+        "url": "https://elpais.com/babelia/2026-12-02/que-hace-a-una-mujer-una-mujer.html"
+      },
+      "press_context": "Reseña crítica de Andrea Toribio en Babelia, publicada el 2026-12-02.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "¿Qué hace a una mujer una mujer?",
+          "url": "https://elpais.com/babelia/2026-12-02/que-hace-a-una-mujer-una-mujer.html",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Consonni",
+          "title": "Ficha bibliográfica",
+          "url": "https://viruseditorial.net/libreria/aske/",
+          "date": "2026-09-21"
+        }
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "title": "La llamada de los olores",
+      "author": "Ryoko Sekiguchi",
+      "publisher": "Periférica",
+      "publication_date": "2026-09-21",
+      "category": "no-ficcion",
+      "genre": "Ensayo literario",
+      "isbn": "9788410171916",
+      "book_url": "https://www.casadellibro.com/libro-la-llamada-de-los-olores/9788410171916/18582579",
+      "why_selected": "Un ensayo híbrido que explora el olfato como detonante de memoria y relato. Use Lahoz valora su elegancia y capacidad para acercarse a lo inefable, aunque advierte de que algunas asociaciones no sostienen del todo la narración.",
+      "id": "la-llamada-de-los-olores-ryoko-sekiguchi-2026",
+      "critical_review": {
+        "outlet": "Babelia",
+        "reviewer": "Use Lahoz",
+        "date": "2026-12-01",
+        "title": "¿A qué huele la vida? Un ensayo sobre un sentido inefable",
+        "url": "https://elpais.com/babelia/2026-12-01/a-que-huele-la-vida-un-ensayo-sobre-un-sentido-inefable.html"
+      },
+      "press_context": "Reseña crítica de Use Lahoz en Babelia, publicada el 2026-12-01.",
+      "sources": [
+        {
+          "name": "Babelia",
+          "title": "¿A qué huele la vida? Un ensayo sobre un sentido inefable",
+          "url": "https://elpais.com/babelia/2026-12-01/a-que-huele-la-vida-un-ensayo-sobre-un-sentido-inefable.html",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Periférica",
+          "title": "Ficha bibliográfica",
+          "url": "https://www.casadellibro.com/libro-la-llamada-de-los-olores/9788410171916/18582579",
+          "date": "2026-09-21"
+        }
+      ],
+      "added_at": "2026-12-05"
     }
   ],
   "last_catalog_update": "2026-12-05",
@@ -731,5 +838,5 @@
     "to": "2026-12-05",
     "description": "Obras publicadas en España en los dos últimos meses con crítica o reseña identificable en medios culturales."
   },
-  "critical_criterion": "Solo se incorporan títulos con una crítica, reseña o valoración literaria identificable y enlazada. Las fichas editoriales y las listas de novedades no bastan por sí solas."
+  "critical_criterion": "Solo se incorporan títulos con una reseña o crítica individual identificable, con crítico, medio, fecha y enlace directo. Las menciones en listas de novedades no bastan."
 }
