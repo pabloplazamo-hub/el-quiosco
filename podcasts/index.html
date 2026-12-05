@@ -141,6 +141,14 @@ footer a{color:#171923}
 @media(max-width:700px){#episodes .episode{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:5px 0 6px 20px}#episodes .episode h3,#episodes .episode h3 a{font-size:16px!important}#episodes .episode-date{font-size:10px}#episodes .episode-description{font-size:12px}}
 @media(max-width:430px){#episodes .episode{grid-template-columns:1fr;gap:6px;padding-left:22px}#episodes .episode-meta{grid-column:1;grid-row:auto;margin-bottom:2px}#episodes .episode h3,#episodes .episode h3 a,#episodes .episode-program,#episodes .episode-description,#episodes .description-toggle{grid-column:1}}
 
+
+/* Nombre del podcast bajo la fecha, como metadato en versalitas */
+#episodes .episode-meta .episode-program{
+ display:block;grid-column:auto;margin:2px 0 0;
+ color:#4935ad;font:500 10px/1.3 'DM Sans',sans-serif;
+ font-variant:small-caps;letter-spacing:.045em;
+}
+
 /* Agrupación editorial de episodios por día */
 #episodes .episode-day-group{margin:0 0 17px}
 #episodes .episode-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 0 7px;border-bottom:1px solid #d8d6df}
@@ -200,7 +208,7 @@ function render(){
    const published=e.published_at?(()=>{const parts=new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(e.published_at));const get=type=>parts.find(part=>part.type===type)?.value||'';return get('weekday').replace(/[.,]$/,'')+'. '+get('day')+'. '+get('hour')+':'+get('minute');})():'Fecha no disponible';
    const image=e.image_url||e.image||p?.image_url||'';
    const imageHtml=image?'<img class="episode-image" loading="lazy" src="'+esc(image)+'" alt="Imagen del episodio '+esc(e.title)+'">':'';
-   return '<article class="episode">'+imageHtml+'<div class="episode-content"><div class="episode-meta"><time class="episode-date" datetime="'+esc(e.published_at||'')+'">'+esc(published)+'</time></div><h3>'+(e.episode_url?'<a href="'+esc(e.episode_url)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>':esc(e.title))+'</h3><span class="episode-program">'+esc(p?.title||'Podcast')+'</span>'+(description?'<div class="episode-description is-collapsed" data-description-text>'+esc(description)+'</div><button class="description-toggle" type="button" data-description-toggle aria-label="Ampliar descripción" title="Ampliar descripción" aria-expanded="false">+</button>':'')+'</div></article>';
+   return '<article class="episode">'+imageHtml+'<div class="episode-content"><div class="episode-meta"><time class="episode-date" datetime="'+esc(e.published_at||'')+'">'+esc(published)+'</time><span class="episode-program">'+esc(p?.title||'Podcast')+'</span></div><h3>'+(e.episode_url?'<a href="'+esc(e.episode_url)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>':esc(e.title))+'</h3>'+(description?'<div class="episode-description is-collapsed" data-description-text>'+esc(description)+'</div><button class="description-toggle" type="button" data-description-toggle aria-label="Ampliar descripción" title="Ampliar descripción" aria-expanded="false">+</button>':'')+'</div></article>';
  };
  const groups=[];
  const byDay=new Map();
