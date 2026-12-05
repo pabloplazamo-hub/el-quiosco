@@ -143,13 +143,15 @@ def match_spotify_episode(title, podcast, existing_url=""):
         match = re.search(r"open\.spotify\.com/episode/([A-Za-z0-9]+)", existing_url)
         if match:
             for item in items:
-                if item.get("id") == match.group(1):
+                if isinstance(item, dict) and item.get("id") == match.group(1):
                     return item
     target = normalize_title(title)
     if not target:
         return None
     best_item, best_score = None, 0.0
     for item in items:
+        if not isinstance(item, dict):
+            continue
         candidate = normalize_title(item.get("name", ""))
         if not candidate:
             continue
@@ -166,7 +168,7 @@ def fetch_feed(podcast):
         headers={"User-Agent": "ElQuioscoPodcastDirectory/1.0 (+https://pabloplazamo-hub.github.io/el-quiosco/)"},
     )
     with urllib.request.urlopen(request, timeout=30) as response:
-        payload = response.read(4_000_000)
+        payload = response.read()
     root = ET.fromstring(payload)
     artwork = feed_artwork(root)
     if artwork:
@@ -225,7 +227,8 @@ def main():
                         episode["title"], podcast, episode.get("spotify_url", "")
                     )
                     if spotify_item:
-                        spotify_url = spotify_item.get("external_urls", {}).get("spotify", "")
+                        external_urls = spotify_item.get("external_urls") or {}
+                        spotify_url = external_urls.get("spotify", "")
                         if not episode.get("spotify_url") and re.match(
                             r"https://open\.spotify\.com/episode/[A-Za-z0-9]+$", spotify_url
                         ):
