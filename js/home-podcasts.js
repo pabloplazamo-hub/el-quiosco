@@ -52,16 +52,14 @@
      if(!selected.some(x=>x.id===candidate.id))selected.push(candidate);
    }
    const featured=selected[0];
-   const draw=(e,kind)=>{
+   const draw=(e)=>{
      const p=e.podcast||podcasts.find(x=>x.id===e.podcast_id);
      const href=e.episode_url||e.spotify_url||p?.spotify_url||'/el-quiosco/podcasts/';
-     const image=e.image_url||p?.image_url||'';
-     const cover=image?'<img class="home-podcast-cover" loading="lazy" src="'+esc(image)+'" alt="">':'';
-     const details='<div><div class="home-podcast-meta">'+esc(dateLabel(e.published_at))+'</div><a class="home-podcast-title" href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="home-podcast-name">'+esc(p?.title||'Podcast')+'</div>'+(kind==='feature'&&e.description?'<div class="home-podcast-description">'+esc(e.description)+'</div>':'')+'</div>';
-     const content=kind==='feature'?'<div class="home-podcast-feature-media">'+cover+details+'</div>':'<div class="home-podcast-secondary">'+cover+details+'</div>';
-     return '<article class="home-podcast-episode '+(kind==='feature'?'home-podcast-feature':'')+'">'+content+'</article>';
+     const image=p?.image_url||e.image_url||'';
+     const cover=image?'<img class="home-podcast-cover" loading="lazy" src="'+esc(image)+'" alt="">':'<span class="home-podcast-cover home-podcast-cover-empty" aria-hidden="true"></span>';
+     return '<article class="home-podcast-episode"><a class="home-podcast-row" href="'+esc(href)+'" target="_blank" rel="noopener">'+cover+'<span class="home-podcast-copy"><strong class="home-podcast-name">'+esc(p?.title||'Podcast')+'</strong><span class="home-podcast-chapter">'+esc(e.title)+'</span></span></a></article>';
    };
-   show(draw(featured,'feature')+selected.slice(1).map(e=>draw(e,'secondary')).join('')+'<a class="home-podcast-link" href="/el-quiosco/podcasts/">Explorar mis podcasts ↗</a>');
+   show(draw(featured)+selected.slice(1).map(e=>draw(e)).join('')+'<a class="home-podcast-link" href="/el-quiosco/podcasts/">Explorar mis podcasts ↗</a>');
  }
  loadData().then(()=>{
    const existing=window.QuioscoAccount;
