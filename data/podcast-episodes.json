@@ -1,6 +1,198 @@
 {
-  "updated_at": "2026-12-06T00:02:08.071516+00:00",
+  "updated_at": "2026-12-06T07:29:11.897290+00:00",
   "episodes": [
+    {
+      "id": "un-libro-una-hora-6gqCZgpwVoP4JvSQf5vksx",
+      "podcast_id": "un-libro-una-hora",
+      "title": "'Hambre', un libro completamente distinto al resto de libros",
+      "description": "Knut Hamsun (seudónimo de Knut Pedersen) (Lom, 1859-Grimstad, 1952) es un novelista noruego que en 1882 emigró a Estados Unidos y a su vuelta publicó su primera novela, 'Hambre', en 1890, que le proporcionó una celebridad inmediata. También es el autor de 'Pan' o 'La bendición de la tierra', por la que recibió en 1920 el Premio Nobel de Literatura.",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6gqCZgpwVoP4JvSQf5vksx",
+      "episode_url": "https://open.spotify.com/episode/6gqCZgpwVoP4JvSQf5vksx",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
+      "duration_ms": 3268008,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-4e8aERaTpCQxmLOU0NuFUl",
+      "podcast_id": "ser-historia",
+      "title": "Cronovisor | María Reiche: La dama del desierto de Nazca",
+      "description": "El misterio de las líneas de Nazca sigue llenando páginas de libros y horas de televisión. La recuperadora de ese patrimonio arqueológico en Perú es la arqueóloga alemana, María Reiche. Ella es la protagonista del cronovisor de esta semana junto a Jesús Callejo.",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4e8aERaTpCQxmLOU0NuFUl",
+      "episode_url": "https://open.spotify.com/episode/4e8aERaTpCQxmLOU0NuFUl",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8cb304b84018f60d455c2102",
+      "duration_ms": 2004610,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-2vMBHEudtQX75EWKoxHXpv",
+      "podcast_id": "ser-historia",
+      "title": "SER Historia | María Reiche y el misterio de las líneas de Nazca",
+      "description": "Lady Nazca es el título de una película que se acaba de estrenar en la que se aborda la vida de María Reiche, la arqueóloga alemana que estudió la cultura Nazca y las célebres líneas que de la pampa peruana. Ella es la protagonista de nuestro cronovisor. Elisa Castel, egiptóloga, nos abre las puertas del complejo mundo de la religión egipcia. Acaba de publicar Dioses, genios, demonios y epítetos en el antiguo Egipto (Alderabán, 2026). Candela Asenjo en una nueva entrega de su sección La Luna es un queso gigante, nos trae la historia del telescopio Nancy Grace Roman. Y acabamos el programa en Oceanía. Luis Tobajas, del canal de YouTube Desafío Viajero, nos lleva hasta Papúa Nueva Guinea.",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2vMBHEudtQX75EWKoxHXpv",
+      "episode_url": "https://open.spotify.com/episode/2vMBHEudtQX75EWKoxHXpv",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa3258654337c8e3bf64cf2c1",
+      "duration_ms": 5411863,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-0uLwxZ1sU1wFNcTdPGfgyJ",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Si no me crees, compruébalo | ¿Puede la comida ultraprocesada cambiar el cerebro en solo dos semanas?",
+      "description": "Un estudio de la Universidad Tecnológica de Virginia ha comparado dos dietas idénticas en nutrientes pero distintas en su grado de procesamiento para analizar su efecto sobre el cerebro de un grupo de jóvenes voluntarios. Los escáneres cerebrales revelaron cambios en la actividad de la corteza orbitofrontal tras solo dos semanas de consumo de ultraprocesados, aunque únicamente en los participantes menores de 22 años. Los investigadores apuntan a que el cerebro joven sería más vulnerable a este tipo de alimentación y ya preparan una nueva fase del experimento con adolescentes. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0uLwxZ1sU1wFNcTdPGfgyJ",
+      "episode_url": "https://open.spotify.com/episode/0uLwxZ1sU1wFNcTdPGfgyJ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3755f75a2cfe57791ee3635d",
+      "duration_ms": 324608,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-07avAG9HwaCUl4tAE0NNHS",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Lo que la mentira esconde | 'El Quijote', el libro de medicina que recomendaban Freud y un Premio Nobel",
+      "description": "Un estudio del CSIC publicado en la revista 'Anales Cervantinos' analiza la sorprendente relación entre 'El Quijote' de Cervantes y la medicina. La profesora de la Universidad Rey Juan Carlos Susana Collado Vázquez explica por qué el médico inglés Thomas Sydenham, conocido como el \"Hipócrates inglés\", recomendó la novela al también médico y poeta Richard Blackmore para aprender medicina. La investigadora repasa las abundantes referencias a plantas medicinales, traumatismos, trastornos neurológicos y enfermedades mentales que Cervantes incorporó con un rigor sorprendente para su época, y recuerda que figuras como William Osler, Paul Ehrlich o Sigmund Freud también se interesaron por la obra. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/07avAG9HwaCUl4tAE0NNHS",
+      "episode_url": "https://open.spotify.com/episode/07avAG9HwaCUl4tAE0NNHS",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a496d6d28d044a1679af1c957",
+      "duration_ms": 910720,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-3SRz8Nny9p5Y6ViC8CryMP",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Mujeres con alma | Laura Guglielmi: \"Mary Shelley tuvo que construirse a sí misma en un mundo que no estaba preparado para aceptar su talento\"",
+      "description": "La periodista y escritora italiana Laura Guglielmi, ganadora del Premio Carlo Bo-Giovanni Descalzo con su novela 'Mary Shelley', repasa la vida de la autora de 'Frankenstein', escrita con tan solo 18 años durante aquel verano sin sol junto a Lord Byron en el lago de Ginebra. Guglielmi desgrana la infancia marcada por la ausencia de su madre, Mary Wollstonecraft, su fuga con Percy Shelley a los 16 años, las pérdidas de varios hijos y la temprana viudedad que la dejó sola con 24 años. También recuerda el vínculo de la escritora con Italia, el enigmático episodio del corazón de Percy tras su muerte, y la sorprendente vigencia de su novela 'El último hombre', publicada hace dos siglos y hoy vista como una premonición de las pandemias. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3SRz8Nny9p5Y6ViC8CryMP",
+      "episode_url": "https://open.spotify.com/episode/3SRz8Nny9p5Y6ViC8CryMP",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a33d33a62d0f1be5db06e2935",
+      "duration_ms": 1958250,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4enYYeFQOhVb2UDvAMROdh",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Black Future | Amsterdam, 2080: una Europa congelada por el colapso de la corriente del Atlántico",
+      "description": "Mado Martínez imagina en 'Black Future' un 2080 en el que el colapso de la corriente del Atlántico ha sumido a Ámsterdam en un frío extremo, con escasez de electricidad y alimentos. La pareja protagonista, Clara y Erik, intenta huir hacia España buscando tierras cultivables, pero descubre que grandes fondos de inversión y multimillonarios ya controlan buena parte de las explotaciones agrícolas. El relato, basado en estudios científicos reales sobre el debilitamiento de esa corriente oceánica, plantea un éxodo climático inverso, con europeos buscando refugio en el sur mientras otras regiones del planeta enfrentan inundaciones y sequías. Martínez advierte que, aunque se trata de un ejercicio de ficción especulativa, varios de los fenómenos que describe ya están en marcha. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4enYYeFQOhVb2UDvAMROdh",
+      "episode_url": "https://open.spotify.com/episode/4enYYeFQOhVb2UDvAMROdh",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a26ca1b23e852e891b6bf3300",
+      "duration_ms": 946005,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-3eD7SAaQSzubE4OC8hCLc7",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Chispa nocturna | La inteligencia artificial logra que la cerveza sin alcohol sepa casi como la original",
+      "description": "Científicos belgas han recurrido a la inteligencia artificial para identificar los compuestos capaces de sustituir al etanol y reproducir el sabor característico de la cerveza con alcohol. Tras analizar químicamente 174 cervezas del mercado y someterlas a cientos de catas, lograron aislar una decena de sustancias que mejoran notablemente el sabor de las variedades sin alcohol. Aunque la igualdad perfecta todavía no se ha alcanzado, los investigadores ya negocian con varias cerveceras y planean crear una empresa para comercializar estas mezclas de aromas en uno o dos años. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3eD7SAaQSzubE4OC8hCLc7",
+      "episode_url": "https://open.spotify.com/episode/3eD7SAaQSzubE4OC8hCLc7",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a408ab3be7f20369158dfc1ab",
+      "duration_ms": 229845,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-5glJaQZy9f39DsHS1Ozif7",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "De tú a tú | Lara Ferreiro: \"Un amigo tóxico nos quita nueve meses de vida\"",
+      "description": "La psicóloga Lara Ferreiro, autora del superventas 'Adicta a un gilipollas', analiza por qué las cenas navideñas y las fiestas de empresa disparan los conflictos familiares y las infidelidades. Explica el papel de las neuronas espejo en la polarización y el acoso en redes sociales, y alerta sobre el impacto del móvil y las redes en la salud mental de los más jóvenes. También repasa las cifras de depresión, ansiedad y suicidio en España y ofrece claves para identificar relaciones tóxicas y rodearse de vínculos saludables. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5glJaQZy9f39DsHS1Ozif7",
+      "episode_url": "https://open.spotify.com/episode/5glJaQZy9f39DsHS1Ozif7",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7eed6be77036b8f27ab27538",
+      "duration_ms": 1712384,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-3MVNZS6Q3vKOcUUIvJoXSw",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La puerta del misterio | Margarita Torres: \"Si tuviéramos que buscar el origen de todo es el tronco abrahámico\"",
+      "description": "La historiadora Margarita Torres, profesora en la Universidad de León, repasa en su nuevo libro \"El poder de las reliquias\" la historia de algunos de los objetos sagrados más fascinantes y controvertidos de la humanidad. Desde el Arca de la Alianza, desaparecida tras la destrucción del primer Templo de Jerusalén, hasta la Sábana Santa de Turín, pasando por el Muro de las Lamentaciones o los innumerables fragmentos atribuidos a la Vera Cruz, Torres distingue entre tradición, leyenda y evidencia científica. La investigadora, que ya protagonizó la polémica sobre el cáliz de doña Urraca como posible Santo Grial, reclama además nuevos estudios sobre el sudario turinés que superen las limitaciones del famoso análisis de carbono 14 de los años 80. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3MVNZS6Q3vKOcUUIvJoXSw",
+      "episode_url": "https://open.spotify.com/episode/3MVNZS6Q3vKOcUUIvJoXSw",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8548b75a3df70c28308a2d60",
+      "duration_ms": 1209173,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4nAwphyxCLjlPVHk8RXCYJ",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "El argonauta del misterio | El fraude que escondía la mítica abducción de Vallgorguina",
+      "description": "Manuel Carballal repasa en \"El argonauta del misterio\" uno de los casos más famosos de la ufología española: la supuesta abducción sufrida por el fotógrafo Xavier Clarés en el dolmen de Pedra Gentil, en Vallgorguina (Barcelona), en julio de 1985, acompañada de unas fotografías de los presuntos captores que recorrieron medio mundo. Carballal explica cómo tardó años en localizar al protagonista, desaparecido de cualquier contacto desde que el caso saltó a la fama de la mano del ufólogo Antonio Ribera. El propio Xavier terminó confesándole la verdad sobre el origen de toda la historia, una revelación que Carballal contrasta después con varias fuentes de la época. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4nAwphyxCLjlPVHk8RXCYJ",
+      "episode_url": "https://open.spotify.com/episode/4nAwphyxCLjlPVHk8RXCYJ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aee3a06abae34c74a78a6ff7d",
+      "duration_ms": 1204352,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-27UYQJiHBoRC5DZl62amOg",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Materia reservada | Qué va a pasar con el CNI y Marruecos con el nuevo gobierno de Feijóo",
+      "description": "Fernando Rueda analiza los cambios que se avecinan en el espionaje español con la formación de un nuevo gobierno del PP, con la posible entrada de Vox y la salida de Esperanza Casteleiro al frente del CNI. El experto repasa cómo podrían reconfigurarse las relaciones con la CIA, el Mossad y los servicios rusos, y se detiene en el papel clave de Yassine Mansouri, jefe del espionaje marroquí y hombre de confianza de Mohamed VI. Rueda también advierte de la complicada relación con Marruecos por el Sáhara y Ceuta, un asunto que, según explica, marcará buena parte de la política exterior del futuro ejecutivo. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/27UYQJiHBoRC5DZl62amOg",
+      "episode_url": "https://open.spotify.com/episode/27UYQJiHBoRC5DZl62amOg",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad4dfff0815c41ec26f6a0786",
+      "duration_ms": 2119018,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4a6bG84SFvvJgWrFmCLHww",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Entrevistas de La Rosa de los Vientos | Concha Calleja: \"Yo te diría que Epstein era un psicópata, pero me quedo corta\"",
+      "description": "La criminóloga y periodista Concha Calleja presenta 'La lista de Epstein', una investigación sobre el entramado de poder, dinero e impunidad que rodeó a Jeffrey Epstein. La autora analiza el perfil psicológico del financiero, el origen de su fortuna a partir del poder que le otorgó el empresario Leslie Wexner y el papel de Ghislaine Maxwell en la captación de víctimas. Calleja repasa además los vínculos documentados de Epstein con España, desde su interés por acercarse al rey Juan Carlos I hasta un pago a nombre de José María Aznar, y menciona un controvertido dibujo atribuido a Donald Trump que este siempre ha negado haber enviado. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4a6bG84SFvvJgWrFmCLHww",
+      "episode_url": "https://open.spotify.com/episode/4a6bG84SFvvJgWrFmCLHww",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad134b307901870d3a5ebe27b",
+      "duration_ms": 1528512,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-2Q1EFLvr3JJ4wpVnwTUcly",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La Rosa de los Vientos 06/12/2026 | Un asteroide chino y la lista de Epstein",
+      "description": "En este programa: - En la apertura, Bruno Cardeñosa relató el exitoso descenso de la sonda china Tianwen-2 sobre el asteroide cercano a la Tierra Kamo'oalewa, de apenas 20 metros de longitud, del que logró recoger una muestra de tierra que enviará de vuelta a la Tierra mientras la otra parte de la nave continúa viaje hacia el cometa 311P/PANSTARRS, al que llegará en 2035. Cardeñosa destacó el avance silencioso del programa espacial chino y lo relacionó con una leyenda nabatea de Petra sobre un dios con forma de cubo volador. - 'Entrevistas de La Rosa de los Vientos': La criminóloga y periodista Concha Calleja presenta 'La lista de Epstein', una investigación sobre el entramado de poder, dinero e impunidad que rodeó a Jeffrey Epstein. La autora analiza el perfil psicológico del financiero, el origen de su fortuna a partir del poder que le otorgó el empresario Leslie Wexner y el papel de Ghislaine Maxwell en la captación de víctimas. Calleja repasa además los vínculos documentados de Eps",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2Q1EFLvr3JJ4wpVnwTUcly",
+      "episode_url": "https://open.spotify.com/episode/2Q1EFLvr3JJ4wpVnwTUcly",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0291c6059bd6115eb500a273",
+      "duration_ms": 13396906,
+      "explicit": false
+    },
+    {
+      "id": "sucedio-una-noche-2lJLUWZy94dMPxFPyW1XTs",
+      "podcast_id": "sucedio-una-noche",
+      "title": "‘Laura’, ‘El año de las luces’ y La mujer en el western",
+      "description": "“Laura”, el clásico de Otto Preminger es la película de cine negro que esta semana nos trae Jack Bourbon en su sección. También recordamos una película española de cuyo estreno se cumplen ahora 40 años: “El año de las luces”, un film que resultó clave en la carrera de su director, Fernando Trueba. Os hablamos también de un documental que se acaba de estrenar sobre el cine de José María Forqué y aprovechando otro estreno en pantalla grande, “Trinidad”, un western español en el que el protagonismo es de las mujeres, con Gabriela Andrada haciendo de forajida, el capítulo de nuestra “Enciclopedia curiosa del cine” gira en torno a las mujeres en el western.",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2lJLUWZy94dMPxFPyW1XTs",
+      "episode_url": "https://open.spotify.com/episode/2lJLUWZy94dMPxFPyW1XTs",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa6ac6895b7f81e6879a8b6ec",
+      "duration_ms": 3386256,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-2yIA5PVrYkE2YKD6MgTpcp",
+      "podcast_id": "un-tema-al-dia",
+      "title": "La España que viene: La Constitución no se toca [R] ",
+      "description": "Dentro de los contenidos especiales que hemos preparado en elDiario.es sobre la España que viene tras la llegada de la ultraderecha al Gobierno de España, en Un tema Al día te invitamos a aprovechar estos días de puente para revisitar algunos episodios que nos dan pistas de por dónde irán las cosas. Hoy, 6 de diciembre, día de la Constitución, lo emitimos en febrero de este año porque fue cuando se celebró en el Congreso que esta de hoy es la carta magna que más ha durado en nuestra historia. Y con ese marchamo de que las constituciones son casi un libro sagrado que no se puede ni tocar ni criticar, aprovechamos para recordar cómo este dogma empieza a resquebrajarse a partir del 15M no sólo por parte de la izquierda, sino también desde la derecha. Han pasado diez años y una reforma constitucional queda lejos. De hecho, los que la querían reformar, ahora presumen de conservarla frente a la amenaza de la extrema derecha. Analizamos aquel momento histórico en el que se habló de una reform",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2yIA5PVrYkE2YKD6MgTpcp",
+      "episode_url": "https://open.spotify.com/episode/2yIA5PVrYkE2YKD6MgTpcp",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8575261d0e5285a36a18ee2a",
+      "duration_ms": 1172549,
+      "explicit": false
+    },
     {
       "id": "la-estacion-azul-1qyvRUQyVZrlMPcwcfszil",
       "podcast_id": "la-estacion-azul",
@@ -2534,18 +2726,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-27sqk7RpBwi7UQVI4YmsnO",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Y chi no me enteré | China en la COP31: el líder climático que no renuncia al carbón",
-      "description": "China, el mayor emisor de gases de efecto invernadero del mundo, se presenta en la COP31 de Antalya, Turquía, como un referente en energías renovables, coches eléctricos y reforestación, con el objetivo de alcanzar el pico de emisiones antes de 2030 y la neutralidad de carbono antes de 2060. Sin embargo, su papel se ve cuestionado por seguir construyendo centrales de carbón y por reclamar su estatus de economía en desarrollo para evitar aportar a los fondos climáticos internacionales. A esto se suma su posición como principal importador y procesador de madera del mundo, buena parte procedente de países con leyes débiles o en conflicto, lo que lo vincula a la deforestación y a redes de corrupción asociadas a ese comercio. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/27sqk7RpBwi7UQVI4YmsnO",
-      "episode_url": "https://open.spotify.com/episode/27sqk7RpBwi7UQVI4YmsnO",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4b0a3cfda8a28edd76bc1dd9",
-      "duration_ms": 223680,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-0mHEGHfcSBmsQlY0izZcyj",
       "podcast_id": "el-abrazo-del-oso",
       "title": "Especial 30 aniversario de El Abrazo del Oso",
@@ -2654,30 +2834,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-4mIxHmCXNgbXWp3u5iRNTN",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Lo que la verdad esconde | Del Marqués de la Ensenada a Nvidia: la larga historia del espionaje industrial",
-      "description": "Nvidia ha perdido varios cientos de millones de euros en bolsa tras un escándalo que salpica a su consejero delegado y que podría estar relacionado con el espionaje industrial chino. La historiadora Marta García Cabrera y el catedrático Sebastián López Suárez, de la Universidad de Las Palmas de Gran Canaria, repasan los orígenes de esta práctica: desde los espías de la Revolución Industrial y la misión de Jorge Juan en la Inglaterra del siglo XVIII, hasta el caso Hitachi-IBM, el espionaje naval de Chi Mak o los llamados \"espías Romeo\" de la Guerra Fría. Un recorrido histórico que sitúa la actual batalla por los semiconductores y la inteligencia artificial en una tradición de siglos. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4mIxHmCXNgbXWp3u5iRNTN",
-      "episode_url": "https://open.spotify.com/episode/4mIxHmCXNgbXWp3u5iRNTN",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fa7fb311fe7fc4566899986",
-      "duration_ms": 1284053,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-4NX8M4gmQKWyHS4EqiRArk",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Encuentran ADN antiguo en las paredes de las cuevas | El ADN hallado en las paredes de las cuevas revela el protagonismo femenino en el arte rupestre",
-      "description": "El arqueólogo Hipólito Collado, impulsor del proyecto First Art en colaboración con el Instituto Max Planck de Antropología Evolutiva, explica cómo su equipo ha logrado extraer ADN humano antiguo directamente de las paredes de cuevas con arte rupestre, como la de Maltravieso, en Cáceres, o la de Escoural, en Portugal. El hallazgo, que sorprendió incluso a los propios investigadores al aparecer también en zonas sin pigmento, abre la puerta a identificar los grupos humanos que habitaron estos espacios sin necesidad de yacimientos arqueológicos. Collado detalla además cómo los análisis genéticos están replanteando el papel de la mujer en la autoría del arte prehistórico y adelanta los próximos retos del equipo, que ya trabaja en nuevos enclaves al aire libre en Turquía. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4NX8M4gmQKWyHS4EqiRArk",
-      "episode_url": "https://open.spotify.com/episode/4NX8M4gmQKWyHS4EqiRArk",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3daacaf3a84142573ce62672",
-      "duration_ms": 1547136,
-      "explicit": false
-    },
-    {
       "id": "un-tema-al-dia-059X94nPN2B6bVDB2jT89j",
       "podcast_id": "un-tema-al-dia",
       "title": "Núcleo Nacional: la nueva capa de la ultraderecha",
@@ -2735,42 +2891,6 @@
       "episode_url": "https://open.spotify.com/episode/41Gjfg9VPev6BaEf54eWGe",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
       "duration_ms": 889730,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-0SYRjfsemTede9LZkuzl2I",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Sin límites | El fármaco para el insomnio que está disparando los casos de parálisis del sueño",
-      "description": "Josep Guijarro repasa el fenómeno de los llamados \"visitantes de dormitorio\", que marcó la ufología de los años 80 y 90 con autores como Whitley Strieber y Budd Hopkins, y que hoy se explica en buena parte por la parálisis del sueño. Un estudio del Brain Health Institute de la Universidad Rutgers alerta de que una de cada cuatro personas que han probado el lemborexant, un medicamento para el insomnio comercializado como Dayvigo, abandona el tratamiento por sufrir angustia y episodios de parálisis mientras duerme. Guijarro explica por qué esa frontera entre sueño y vigilia genera visiones tan aterradoras y recuerda el trabajo del neurocientífico Baland Jalal, autor de 'The Phantom Mind', sobre este trastorno. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0SYRjfsemTede9LZkuzl2I",
-      "episode_url": "https://open.spotify.com/episode/0SYRjfsemTede9LZkuzl2I",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5e01758120f2015c805f7edc",
-      "duration_ms": 933482,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-5g7bjWxOA7TRT43XqA2nXo",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Tertulia Zona Cero | ¿Demuestra un estudio que Flavio Josefo certificó la resurrección de Jesús?",
-      "description": "Un nuevo estudio, todavía sin revisión por pares, del investigador Jesús Fernández-Pedrera Correa analiza las versiones griega, latina, árabe y siríaca del Testimonium Flavianum, el pasaje de Flavio Josefo sobre Jesús, y reabre el debate sobre si el historiador romano recogió testimonios de la resurrección o si el texto fue alterado por copistas cristianos. La tertulia también repasa el Reloj del Apocalipsis, situado en 85 segundos para la medianoche por el riesgo nuclear, y el nuevo proyecto del Pentágono para una guerra autónoma con drones e inteligencia artificial. Se analiza además el caso de un hombre que, tras una cirugía cerebral, percibe los rostros humanos con rasgos felinos, y se adelanta el histórico sobrevuelo del asteroide Apophis previsto para el 13 de abril de 2029. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5g7bjWxOA7TRT43XqA2nXo",
-      "episode_url": "https://open.spotify.com/episode/5g7bjWxOA7TRT43XqA2nXo",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0a22b3c6416f504b0f32e953",
-      "duration_ms": 5461034,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-2N3Bf1VdU2OtPOXRptjFl8",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La Rosa de los Vientos 16/11/2026 | 900 millones de galaxias y Apophis",
-      "description": "En este programa: - Apertura: El telescopio espacial europeo Euclid ha logrado componer una imagen que reúne 900 millones de galaxias, un hito que invita a reflexionar sobre la inmensidad del universo, con más estrellas que granos de arena en toda la Tierra, y sobre lo reciente que resulta, en términos cósmicos, la exploración humana del espacio. - 'Tertulia Zona Cero': Un nuevo estudio, todavía sin revisión por pares, del investigador Jesús Fernández-Pedrera Correa analiza las versiones griega, latina, árabe y siríaca del Testimonium Flavianum, el pasaje de Flavio Josefo sobre Jesús, y reabre el debate sobre si el historiador romano recogió testimonios de la resurrección o si el texto fue alterado por copistas cristianos. La tertulia también repasa el Reloj del Apocalipsis, situado en 85 segundos para la medianoche por el riesgo nuclear, y el nuevo proyecto del Pentágono para una guerra autónoma con drones e inteligencia artificial. Se analiza además el caso de un hombre que, tras una",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2N3Bf1VdU2OtPOXRptjFl8",
-      "episode_url": "https://open.spotify.com/episode/2N3Bf1VdU2OtPOXRptjFl8",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a304eefe5b974dbe1f6f1ee29",
-      "duration_ms": 13238633,
       "explicit": false
     },
     {
@@ -2879,66 +2999,6 @@
       "episode_url": "https://open.spotify.com/episode/4rpI1wm1a1oR869CDeq4Pv",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a5d89087f7cf29cdb42c5d1dd",
       "duration_ms": 3207028,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-4SUurvvoGoSCKGZQMNhkOx",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Chispa nocturna | El director fantasma que firmó más de setenta películas de Hollywood sin existir",
-      "description": "Detrás de más de setenta películas de Hollywood se esconde un nombre que nunca existió: Alan Smithee. El seudónimo nació en 1969 durante el rodaje de \"La ciudad sin ley\", cuando las desavenencias entre el actor Richard Widmark y el director Robert Totten obligaron a sustituirlo por Don Siegel, y ninguno de los dos quiso firmar el montaje final. Desde entonces, cineastas como Dennis Hopper, Martin Brest o David Lynch recurrieron a esa identidad ficticia para distanciarse de versiones de sus obras con las que no estaban de acuerdo, hasta que el sindicato de directores le retiró su validez oficial en el año 2000. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4SUurvvoGoSCKGZQMNhkOx",
-      "episode_url": "https://open.spotify.com/episode/4SUurvvoGoSCKGZQMNhkOx",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a76361ae5ccca01608f782ba1",
-      "duration_ms": 268416,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-266MW5YkhzUz5I2ygTjuWb",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Si no me crees, compruébalo | ¿Son las mujeres más friolentas que los hombres? La ciencia lo explica",
-      "description": "Un estudio del King's College London publicado en 'The Journal of Physiology', liderado por el profesor Peter McNaughton, ha analizado por qué hombres y mujeres perciben de forma distinta el frío y el calor. La investigación, realizada en ratones, descubrió que los canales iónicos TRPM2 (sensibles al calor) y TRPM8 (sensibles al frío) funcionan de manera diferente según el sexo: las hembras preferían superficies cercanas a los 36 grados, frente a los 32 grados de los machos, una diferencia vinculada a la testosterona. La sección repasa además otros factores que explican por qué las mujeres suelen sentir más frío en las extremidades, como la circulación sanguínea y la menor masa muscular. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/266MW5YkhzUz5I2ygTjuWb",
-      "episode_url": "https://open.spotify.com/episode/266MW5YkhzUz5I2ygTjuWb",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0e7fb5c52aa5fdbadecea750",
-      "duration_ms": 262549,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-5RcimG3CeZUnoB3DTZgJu9",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Black Future | ¿Puede un amigo ser legalmente tu familia? La ley ya lo contempla en varios países",
-      "description": "Mado Martínez analiza con Bruno Cardeñosa cómo la amistad podría convertirse en un vínculo con reconocimiento legal similar al de la familia de cara al año 2050, cuando crecerá el número de personas que viven solas o sin descendencia. A través de una historia imaginada sobre dos amigas colombianas que se acompañan durante toda su vida, repasa figuras ya existentes en países como Bélgica, Tasmania, Alemania, Francia y Suecia, donde se permite formalizar la convivencia, el cuidado mutuo o incluso ceder permisos parentales entre personas sin lazos de sangre ni relación de pareja. También señala los límites que tiene España en este terreno, donde solo la Ley de Dependencia reconoce parcialmente a los amigos como cuidadores, y siempre bajo el requisito de la convivencia. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5RcimG3CeZUnoB3DTZgJu9",
-      "episode_url": "https://open.spotify.com/episode/5RcimG3CeZUnoB3DTZgJu9",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8af67840d20852c312de72a40f",
-      "duration_ms": 1029013,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-1Mv0w4KTCCFyA6mHyeg0r4",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Mujeres con alma | Andrea Ros: \"Sandra Sánchez compite cada día para ser un poco mejor que ella misma\"",
-      "description": "La actriz Andrea Ros, protagonista de 'Karateka', la película sobre la campeona olímpica Sandra Sánchez, repasa en Mujeres con Alma el proceso de 16 meses de preparación física y emocional para meterse en la piel de la karateka de Talavera de la Reina. Ros explica cómo logró construir un vínculo de intimidad especial con Sandra Sánchez y su entrenador y marido, Jesús del Moral, y qué aprendizajes de determinación y autoexigencia se ha llevado a su propia vida. La conversación también aborda su faceta como madre y divulgadora a través de El Refugio de las Madres, el espacio que creó en Barcelona. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1Mv0w4KTCCFyA6mHyeg0r4",
-      "episode_url": "https://open.spotify.com/episode/1Mv0w4KTCCFyA6mHyeg0r4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac93e0a8618fa233a904d5b67",
-      "duration_ms": 1441429,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-1kqMdIYmj6mwwxv5jeAQ0q",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Xi Jinping y sus armas del futuro | China diseña un tanque transformable que podría invadir Taiwán por sorpresa",
-      "description": "Desde que llegó al poder en 2012, Xi Jinping ha impulsado purgas constantes en el aparato del Estado y las Fuerzas Armadas chinas de cara a asegurar su continuidad, al tiempo que ha disparado el presupuesto de defensa un 7% este año, hasta los 277.000 millones de dólares. En paralelo, ingenieros chinos, en colaboración con el Instituto Tecnológico de Pekín, desarrollan un tanque capaz de transformarse en apenas nueve segundos para combatir por tierra, mar y aire, incluyendo la posibilidad de sumergirse como un submarino. Según los datos publicados en una revista científica china, los prototipos habrían superado pruebas con un 98,3% de éxito y costarían un 40% menos que los blindados modulares actuales. La preocupación surge porque, aunque de momento no bastaría para cruzar el estrecho de Taiwán, sí podría facilitar un desembarco anfibio sin ser detectado. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1kqMdIYmj6mwwxv5jeAQ0q",
-      "episode_url": "https://open.spotify.com/episode/1kqMdIYmj6mwwxv5jeAQ0q",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aefa22ecd5be0c9d9a490a783",
-      "duration_ms": 332416,
       "explicit": false
     },
     {
@@ -6362,18 +6422,6 @@
       "explicit": false
     },
     {
-      "id": "ser-historia-5ZrAbL5wBzyqOBN41SBTbe",
-      "podcast_id": "ser-historia",
-      "title": "Vikingos: La era del lobo",
-      "description": "Con el historiador noruego Tore Skeie, autor de 'La era del lobo', descubrimos un periodo fascinante de la era vikinga que transformó la Europa medieval",
-      "published_at": "2026-10-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5ZrAbL5wBzyqOBN41SBTbe",
-      "episode_url": "https://open.spotify.com/episode/5ZrAbL5wBzyqOBN41SBTbe",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1008352,
-      "explicit": false
-    },
-    {
       "id": "kinotico-2V8xyq26ioes6R22TYxxko",
       "podcast_id": "kinotico",
       "title": "Kinótico 525. Primera quiniela para los Premios Goya 2026 tras lo visto en los festivales de otoño",
@@ -6479,18 +6527,6 @@
       "episode_url": "https://open.spotify.com/episode/6ERwkBprckrLGjDq5j8v6y",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
       "duration_ms": 923559,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-6TCL2yrGkbatCABkLDkojV",
-      "podcast_id": "ser-historia",
-      "title": "SER Historia |",
-      "description": "",
-      "published_at": "2026-09-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6TCL2yrGkbatCABkLDkojV",
-      "episode_url": "https://open.spotify.com/episode/6TCL2yrGkbatCABkLDkojV",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 152058,
       "explicit": false
     },
     {
@@ -6959,18 +6995,6 @@
       "episode_url": "https://open.spotify.com/episode/3GRX7DrxITgCHpUuId7fH7",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a6bc115ef6bdf689c08ee126d",
       "duration_ms": 2389952,
-      "explicit": false
-    },
-    {
-      "id": "un-tema-al-dia-2hyXsXbcqF1DdDZsoVj8k2",
-      "podcast_id": "un-tema-al-dia",
-      "title": "Del telemaratón solidario al odio a las ONG ",
-      "description": "🎟️¡Ven a ver Un tema Al día en directo! El 3 de octubre en el teatro Lope de Vega en Madrid. Consigue ya tus entradas. *** El ataque de un grupo de manifestantes este fin de semana en Ceuta a un pequeño grupo de trabajadores humanitarios que viajaban en un coche es solo el estallido más potente de algo mucho más general que ya está ocurriendo en España. Las ONG humanitarias, grandes y pequeñas, de Navarra, de Ceuta y de Madrid, de ecologistas y de ayuda a personas sin hogar, de asistencia a inmigrantes o de pura solidaridad a la antigua usanza, están sintiendo un odio nuevo, creciente desde hace años. Hablamos con Montse Santolino, de la Federación catalana de ONG, sobre cómo llega a España un fenómeno que ya ocurre en otros países, cuál es el patrón que sigue este hostigamiento y los objetivos que persigue. Escuchanos también la voz de Susana Domínguez, psicóloga de una entidad de defensa de los derechos del colectivo LGTBIQ+ en Jerez, sobre el incremento del hostigamiento que padece ",
-      "published_at": "2026-09-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2hyXsXbcqF1DdDZsoVj8k2",
-      "episode_url": "https://open.spotify.com/episode/2hyXsXbcqF1DdDZsoVj8k2",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a69a44c0144d35a88e409bdd0",
-      "duration_ms": 1093985,
       "explicit": false
     },
     {
@@ -11654,18 +11678,6 @@
       "explicit": false
     },
     {
-      "id": "un-libro-una-hora-1E1LLy5US7mGK7Xgnp46Lt",
-      "podcast_id": "un-libro-una-hora",
-      "title": "'Historia de una maestra', un tesoro feminista",
-      "description": "Josefina Aldecoa (La Robla, León, 1926-2011). Forma parte de la llamada «generación de los cincuenta». Es la autora de las novelas 'La enredadera' , 'Porque éramos jóvenes' , 'El vergel', 'El enigma', 'La Casa Gris' y 'Hermanas', y del ciclo que comienza con 'Historia de una maestra' y continúa con 'Mujeres de negro' y 'La fuerza del destino'. Sus relatos están recogidos en el volumen 'Fiebre'. 'Historia de una maestra' se publicó en el año 1990.",
-      "published_at": "2026-03-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1E1LLy5US7mGK7Xgnp46Lt",
-      "episode_url": "https://open.spotify.com/episode/1E1LLy5US7mGK7Xgnp46Lt",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
-      "duration_ms": 3240240,
-      "explicit": false
-    },
-    {
       "id": "sucedio-una-noche-4OoMLXoS4BdNjvfmqxLsiW",
       "podcast_id": "sucedio-una-noche",
       "title": "Paco Rabal, Frankenstein y ‘El temible burlón’",
@@ -12179,18 +12191,6 @@
       "episode_url": "https://open.spotify.com/episode/3WqZ1yx6k6UrcBIErIXB5P",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a218aa99923271e60cc797f10",
       "duration_ms": 12573888,
-      "explicit": false
-    },
-    {
-      "id": "sucedio-una-noche-5aiWTTv6YrBZJBIlR5DhDm",
-      "podcast_id": "sucedio-una-noche",
-      "title": "En recuerdo de Fernando Esteso",
-      "description": "Este domingo, 1 de febrero, ha fallecido el actor Fernando Esteso que fue muy popular en la televisión y en el cine español a finales de los años 70 y sobre todo en la década de los 80 del siglo pasado, haciendo pareja con Andrés Pajares y a las órdenes del director Mariano Ozores con películas como Los bingueros o Yo hice a Roque III. Nosotros en Sucedió una noche hablamos con Fernando Esteso en 2017, cuando volvió al cine de la mano de Agustí Villaronga con la película Incierta Gloria y nos contó como comenzó a trabajar en el mundo del espectáculo cuando tenía 2 años…",
-      "published_at": "2026-02-02T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5aiWTTv6YrBZJBIlR5DhDm",
-      "episode_url": "https://open.spotify.com/episode/5aiWTTv6YrBZJBIlR5DhDm",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa055e230295ef4d8aa1837ca",
-      "duration_ms": 528039,
       "explicit": false
     },
     {
