@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:29:11.897290+00:00",
+  "updated_at": "2026-12-06T20:29:23.050816+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-6gqCZgpwVoP4JvSQf5vksx",
@@ -11,6 +11,18 @@
       "episode_url": "https://open.spotify.com/episode/6gqCZgpwVoP4JvSQf5vksx",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
       "duration_ms": 3268008,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-44xp5dyRPbmgZKaWwDuMbG",
+      "podcast_id": "el-ojo-critico",
+      "title": "El buen momento de la animación en España",
+      "description": "Hablamos con Raúl García, director de \"La violinista\", Rocío Ayuso, productora ejecutiva, y la presidenta de Diboos, Nathalie Martínez. Más tarde, Iván Romero nos hace un repaso por la vida, Georges Harrison, guitarrita de The Beatles, con motivo del 25 aniversario de su fallecimiento. Terminamos Joaquín Pérez Azaustre, que rescata la figura de Pedro Garfias en su sección \"Gentes del 27\".",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/44xp5dyRPbmgZKaWwDuMbG",
+      "episode_url": "https://open.spotify.com/episode/44xp5dyRPbmgZKaWwDuMbG",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a89977bd2abbf0c25274f93fa",
+      "duration_ms": 3239168,
       "explicit": false
     },
     {
@@ -166,7 +178,7 @@
       "spotify_url": "https://open.spotify.com/episode/2Q1EFLvr3JJ4wpVnwTUcly",
       "episode_url": "https://open.spotify.com/episode/2Q1EFLvr3JJ4wpVnwTUcly",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a0291c6059bd6115eb500a273",
-      "duration_ms": 13396906,
+      "duration_ms": 13317028,
       "explicit": false
     },
     {
@@ -191,6 +203,18 @@
       "episode_url": "https://open.spotify.com/episode/2yIA5PVrYkE2YKD6MgTpcp",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a8575261d0e5285a36a18ee2a",
       "duration_ms": 1172549,
+      "explicit": false
+    },
+    {
+      "id": "el-orden-mundial-7ezsxJSsNLLEeiw1j0kwmz",
+      "podcast_id": "el-orden-mundial",
+      "title": "El orden mundial 6/12/2026",
+      "description": "Fernando Arancón y Eduardo Saldaña analizan la actualidad política mundial para entender por qué pasan las cosas. Escucha 'El orden mundial' en Julia en la Onda. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7ezsxJSsNLLEeiw1j0kwmz",
+      "episode_url": "https://open.spotify.com/episode/7ezsxJSsNLLEeiw1j0kwmz",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac954ff54cf3dae24fc47c86a",
+      "duration_ms": 508969,
       "explicit": false
     },
     {
@@ -5390,18 +5414,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-7b1ngi8fqSDiPPxbSh0d82",
-      "podcast_id": "el-ojo-critico",
-      "title": "Lori Meyers presenta \"Disonancia\", su octavo álbum de estudio",
-      "description": "Lori Meyers visita El Ojo Crítico para presentar “Disonancia”, su octavo álbum de estudio. Conversamos con Noni, Ale y Alfredo sobre las nuevas canciones de la banda granadina, su regreso a los sonidos de los noventa, la composición sin prisas y la presión de la industria musical. También hablamos de su próxima gira de salas, prevista para 2027.Nos acercamos al Festival Temporada Alta, que celebra su 35.ª edición en Girona y Salt, con 91 espectáculos y propuestas de grandes nombres de las artes escénicas.Nuestro colaborador Jonay Armas se inspira en “Grey”, el manga de Yoshihisa Tagami ambientado en un mundo gobernado por una inteligencia artificial, para componer “El soldado de los cuentos”, una nueva pieza para piano que estrena en el programa.Repasamos la actualidad cinematográfica con la Seminci de Valladolid, que prepara su 71.ª edición, y el Festival de Sitges, donde Danny DeVito recibe un premio honorífico.Celebramos los Premios Nacionales de Traducción 2026, concedidos a Olivia",
-      "published_at": "2026-10-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7b1ngi8fqSDiPPxbSh0d82",
-      "episode_url": "https://open.spotify.com/episode/7b1ngi8fqSDiPPxbSh0d82",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9836607cdd292ef4cc1e2be8",
-      "duration_ms": 2711041,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-5OIC5kDfPuwafYBrDMxLBu",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | La pérdida de la nacionalidad con las ultraderechas de Hitler, Franco y Feijóo",
@@ -7730,18 +7742,6 @@
       "explicit": false
     },
     {
-      "id": "todo-concostrina-1eAZ6UDOsKkUrIqzIUdAi2",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 15 septiembre de 1897: El obispo de Palma excomulga al ministro de Hacienda",
-      "description": "Nieves Concostrina relata como el 15 de septiembre de 1897, el obispo de Palma excomulgó sin autorización papal al ministro de Hacienda, Juan Navarro Reverter, tras expropiarle las rentables tierras del santuario de Lluc.",
-      "published_at": "2026-09-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1eAZ6UDOsKkUrIqzIUdAi2",
-      "episode_url": "https://open.spotify.com/episode/1eAZ6UDOsKkUrIqzIUdAi2",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 887562,
-      "explicit": false
-    },
-    {
       "id": "documentos-rne-0nGmiviIx0OJoyonBb79xu",
       "podcast_id": "documentos-rne",
       "title": "Prisioneras del Patronato de Protección a la Mujer",
@@ -9899,6 +9899,18 @@
       "episode_url": "https://open.spotify.com/episode/5aBab8WqLVyDhfcDSzW4HY",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
       "duration_ms": 3234432,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-6SzS9APMk52tadI6EwDca2",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Acoso, agonía y muerte de Miguel Hernández",
+      "description": "Nuevo ‘Cualquier tiempo pasado fue anterior’ dedicado al acoso, agonía y muerte de Miguel Hernández. Y de cómo acusaron al poeta de “Adhesión a la rebelión” unos militares rebeldes que dieron un golpe de estado contra el gobierno legítimo y salido de las urnas. Y ya saben el final, a Miguel Hernández “lo murieron” esos rebeldes fascistas por haber defendido la legalidad vigente. Es lo que hay.Gracias al periodista y escritor Mario Amorós hemos sabido que el franquismo reconoció que condenó a muerte al poeta por hemos de \"escasa trascendencia\". El nuevo dato está recogido en su último libro: \"Un poeta en la Historia. Vida de Miguel Hernández\". Con Nieves Concostrina y el resto del equipo de CTPFA: Emma Vallespinós, Ana Valtierra, Jesús Pozo, Pepe Rubio y en la técnica María Jesús Rodríguez. Y con nuestra invitada de hoy, la catedrática Carmen Alemany.",
+      "published_at": "2026-05-31T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6SzS9APMk52tadI6EwDca2",
+      "episode_url": "https://open.spotify.com/episode/6SzS9APMk52tadI6EwDca2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3227768,
       "explicit": false
     },
     {
@@ -12827,18 +12839,6 @@
       "episode_url": "https://open.spotify.com/episode/2ujBVZ7pyMUVzCoRiGi7Ip",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a42fa869c6219f23d90bc7cb3",
       "duration_ms": 4263742,
-      "explicit": false
-    },
-    {
-      "id": "el-orden-mundial-4GYpoj7DvXLNjgwstiYD9J",
-      "podcast_id": "el-orden-mundial",
-      "title": "El Orden Mundial: Alemania vuelve a la mili",
-      "description": "Europa empieza a tomar conciencia de que Estados Unidos ya no es un socio fiable y de que para defendernos ya no podemos contar con Washington. Prueba de ello es la cada vez más nutrida lista de países en Europa que están planteando volver a la mili. El viernes, el Parlamento de Alemania dio luz verde a este nuevo servicio militar -de momento voluntario- y hace unos días, Francia se planteaba dar el paso. ¿Estamos viendo una vuelta al servicio militar obligatorio en Europa? Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2025-12-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4GYpoj7DvXLNjgwstiYD9J",
-      "episode_url": "https://open.spotify.com/episode/4GYpoj7DvXLNjgwstiYD9J",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a957132156967da706a377809",
-      "duration_ms": 1530148,
       "explicit": false
     },
     {
