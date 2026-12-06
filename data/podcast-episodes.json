@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:36:40.905127+00:00",
+  "updated_at": "2026-12-06T00:02:08.071516+00:00",
   "episodes": [
     {
       "id": "la-estacion-azul-1qyvRUQyVZrlMPcwcfszil",
@@ -35,6 +35,18 @@
       "episode_url": "https://open.spotify.com/episode/6c9IDDC3fYe5LTrHxuVSiY",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a650ff3af6a9e68fd874296e6",
       "duration_ms": 5468949,
+      "explicit": false
+    },
+    {
+      "id": "el-abrazo-del-oso-5k6JACpKCjXqtmyPDfnp9o",
+      "podcast_id": "el-abrazo-del-oso",
+      "title": "El Imperio del hielo - Expediciones polares en el Siglo XIX",
+      "description": "Con la llegada del Siglo XIX las expediciones polares cobraron un fuerte carácter aventurero y científico. Países y corporaciones del nuevo mundo industrial en ciernes continuaron buscando pasos y rutas que mejoraran su posición comercial, pero las misiones se llenaron de un espíritu romántico que pretendía descubrir los secretos del planeta y alcanzar la gloria. Eso sí, con todo lo que esto supone, porque además no dudaban en poner sus vidas en riesgo adentrándose en el gran impero del hielo. Hoy, en El Abrazo del Oso, seguimos la búsqueda del paso del Noroeste y avanzamos en las primeras exploraciones de la Antártida con protagonistas hechos de otra pasta. Junto a Francisco García conoceremos a Edward Parry en su búsqueda del Polo Norte, John y James Clark Ross descubriendo el polo norte magnético o John Franklin y su misterioso final en algún punto de su viaje hacia ese paso del Noroeste que se convirtió en toda una historia de terror. Cogemos de nuevo los pertrechos, con un buen ab",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5k6JACpKCjXqtmyPDfnp9o",
+      "episode_url": "https://open.spotify.com/episode/5k6JACpKCjXqtmyPDfnp9o",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aad6e191b59cd2aacd02a6230",
+      "duration_ms": 6459456,
       "explicit": false
     },
     {
@@ -11675,18 +11687,6 @@
       "episode_url": "https://open.spotify.com/episode/1U6GUoYFWYxBel4lGpZM7x",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a57fe2c59d770e1c9db8f06cb",
       "duration_ms": 1314089,
-      "explicit": false
-    },
-    {
-      "id": "el-abrazo-del-oso-31XkdlFhIw6TYdqXeo0MfV",
-      "podcast_id": "el-abrazo-del-oso",
-      "title": "Hildegarda de Bingen - La madre de la historia natural",
-      "description": "En El Abrazo del Oso viajamos al siglo XII, un momento en que el conocimiento científico apenas comenzaba a sistematizarse. En un mundo donde buena parte del saber se escondía tras los muros de las abadías, surge Hildegarda de Bingen. Una mujer capaz de observar, describir y clasificar la naturaleza con una mirada inédita para su tiempo. Sus estudios sobre plantas, animales, elementos y enfermedades, basados en la experiencia y la observación, la llevaron a ser considerada la madre de la historia natural en Occidente. Mística, médica y pensadora, Hildegarda entendió la naturaleza como un todo armónico en el que cuerpo, alma y creación estaban profundamente unidos. Su obra constituye un testimonio excepcional del nacimiento del pensamiento científico medieval y del papel, a menudo silenciado, de las mujeres en la historia del saber. Hoy venimos a hacer justicia con su historia. El Abrazo del Oso 30x18 Guion: Yolanda Barreno Dirección y Producción: Eduardo Moreno Navarro Accede a más con",
-      "published_at": "2026-03-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/31XkdlFhIw6TYdqXeo0MfV",
-      "episode_url": "https://open.spotify.com/episode/31XkdlFhIw6TYdqXeo0MfV",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a14fe20fa2c260afa550eed0d",
-      "duration_ms": 5986080,
       "explicit": false
     },
     {
