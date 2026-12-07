@@ -11,6 +11,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: quiosco-rss-ingestion
   cancel-in-progress: false
@@ -27,9 +28,16 @@ jobs:
       - name: Leer todos los RSS declarados en data/sources.json
         run: python scripts/fetch_sources.py
       - name: Guardar inventario y diagnóstico
+        id: save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f data/rss_refresh_request.json ]; then
+            echo "requested=true" >> "$GITHUB_OUTPUT"
+            git rm data/rss_refresh_request.json
+          else
+            echo "requested=false" >> "$GITHUB_OUTPUT"
+          fi
           git add data/rss_latest.json data/source_health.json
           if git diff --cached --quiet; then
             echo "El inventario RSS no presenta cambios."
@@ -38,3 +46,8 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+      - name: Generar edición solicitada
+        if: steps.save.outputs.requested == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run editorial.yml --ref main
