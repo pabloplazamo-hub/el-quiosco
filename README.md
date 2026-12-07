@@ -15,7 +15,9 @@ Las piezas sobre un mismo acontecimiento, decisión o asunto concreto se agrupan
 - `data/edition.json`: edición vigente.
 - `data/archive/`: ediciones archivadas.
 - `scripts/build_edition.py`: generador alternativo basado en la API de OpenAI (opcional, de pago).
-- `.github/workflows/editorial.yml`: ejecución manual del generador alternativo; ya no tiene programación diaria.
+- `.github/workflows/editorial.yml`: ejecución manual del generador alternativo con API; puede generar costes.
+- `.github/workflows/manual-rss-edition.yml`: actualización manual de la edición mediante RSS y reglas, sin modelo ni API de pago.
+- `scripts/build_manual_edition.py`: clasifica y agrupa titulares RSS recientes mediante reglas conservadoras; conserva el análisis editorial, DOGV y contenidos culturales existentes.
 - `.github/workflows/pages.yml`: despliegue de GitHub Pages al actualizar el repositorio.
 
 ## Ingesta y control de fuentes RSS
@@ -28,12 +30,15 @@ Todos los canales declarados con `kind: "rss"` en `data/sources.json` se leen au
 - Las fuentes de tipo `homepage`, `section` o `publication` quedan identificadas como fuentes que requieren consulta web; no se presentan como feeds comprobados.
 - La ingesta RSS no sustituye la apertura y verificación del artículo original. Un feed vacío o fallido debe activar una vía alternativa de consulta y quedar reflejado en `quality_control`.
 
-Las actualizaciones del inventario RSS no provocan un redespliegue de la web pública, porque son datos de trabajo editorial.
+Las actualizaciones horarias del inventario RSS no provocan un redespliegue de la web pública, porque son datos de trabajo editorial. La ingesta horaria no inicia ninguna generación editorial ni ejecuta `editorial.yml`.
 
 ## Preparación y publicación sin API de pago
 La edición diaria se prepara mediante la tarea programada de ChatGPT «El Quiosco de la mañana», configurada para las 8:30 (Europe/Madrid). Sus instrucciones permanentes exigen revisar las portadas de sección de los cuatro periódicos, inventariar todas las piezas y agrupar por tema dentro de cada sección del Quiosco. La tarea intenta escribir directamente en este repositorio mediante la conexión autorizada de GitHub, sin usar `OPENAI_API_KEY` ni la API de OpenAI.
 
-La escritura de `data/edition.json` y del archivo diario de `data/archive/` activa el despliegue de GitHub Pages. La tarea debe comprobar por separado que los archivos se han guardado y que Pages ha terminado el despliegue. No es necesario crear una clave de API para esta vía.
+La escritura de `data/edition.json` y de un archivo en `data/archive/` activa el despliegue de GitHub Pages. La tarea debe comprobar por separado que los archivos se han guardado y que Pages ha terminado el despliegue. No es necesario crear una clave de API para esta vía.
+
+### Actualización manual desde la web
+El botón «Actualizar RSS manualmente» abre el workflow `manual-rss-edition.yml` en GitHub. Hay que iniciar sesión en GitHub y pulsar «Run workflow» para confirmar la ejecución; la web estática no puede lanzar una ejecución autenticada de GitHub Actions con un solo clic sin un intermediario seguro. El workflow vuelve a descargar los feeds, genera una edición mediante reglas, conserva `analysis`, `dogv_analysis` y `film_releases`, guarda un archivo histórico y activa Pages. No verifica el texto íntegro de los artículos ni redacta análisis nuevos. La edición identifica expresamente su origen como actualización manual RSS.
 
 ## Generación alternativa con API
 El script `scripts/build_edition.py` y el workflow manual `.github/workflows/editorial.yml` se conservan como alternativa. Su ejecución requiere una clave `OPENAI_API_KEY` y puede generar costes independientes de la suscripción de ChatGPT. No se ejecutan automáticamente. Si no se desea pagar la API, no hay que configurar ese secreto ni lanzar ese workflow.
@@ -45,7 +50,7 @@ El script intenta extraer la imagen Open Graph o Twitter de cada artículo origi
 Cada elemento de `stories` contiene sección, titular, resumen, fuente, fecha, enlace, tipo, imagen, texto alternativo, crédito y `coverage` (lista de enlaces de medios que cubren el mismo asunto).
 
 ## Publicación y límites
-La edición se genera mediante la API de OpenAI y se guarda en `data/edition.json` y `data/archive/AAAA-MM-DD.json`. GitHub Actions hace el commit y despliega GitHub Pages. La búsqueda procura una cobertura amplia, pero ningún buscador puede garantizar que se detecten absolutamente todas las noticias publicadas por todos los periódicos. Las fuentes y enlaces se deben poder comprobar en cada edición.
+El workflow alternativo `editorial.yml` ejecuta `scripts/build_edition.py`, que utiliza `OPENAI_API_KEY` y puede generar costes de API. No forma parte de la actualización manual RSS ni de la ingesta horaria. La cobertura de cualquier edición depende de la disponibilidad y calidad de los feeds y de la verificación de los enlaces.
 
 ## Sitio
 https://pabloplazamo-hub.github.io/el-quiosco/
