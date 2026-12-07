@@ -27,8 +27,8 @@
       "genre": "Novela",
       "isbn": "9788433952769",
       "book_url": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/premio-herralde-de-novela/9788433952769/NH_803",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9788433952769-L.jpg",
-      "cover_alt": "Cubierta de Querida Sharik, de Margarita García Robayo",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788433/978843395124.jpg",
+      "cover_alt": "Cubierta de Querida Sharik, edición española",
       "why_selected": "Una genealogía familiar que parte de una prueba genética y se convierte en una indagación sobre la esclavitud, la memoria de las mujeres y la herencia colonial. Combina una voz narrativa poderosa con humor e ironía.",
       "press_context": "Reseña crítica de Domingo Ródenas de Moya en Babelia, publicada el 2026-11-24. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -58,7 +58,8 @@
         "url": "https://elpais.com/babelia/2026-11-24/no-es-una-homilia-woke-margarita-garcia-robayo-invoca-el-sufrimiento-secular-de-las-mujeres.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433952769&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433952769&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/es/libros/querida-sharik-CIM0087535"
     },
     {
       "id": "rilke-vida-abierta-sandra-richter-2026",
@@ -104,7 +105,10 @@
         "url": "https://www.nuevarevista.net/rainer-maria-rilke-o-la-vida-abierta-de-sandra-richter/"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788413643687&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788413643687&maxResults=5&printType=books",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788413/978841364368.jpg",
+      "cover_source": "https://www.imosver.com/gl/libros/rainer-maria-rilke-o-la-vida-abierta-CIM0087156",
+      "cover_alt": "Cubierta de Rainer Maria Rilke o La vida abierta, edición española"
     },
     {
       "id": "mi-soniechka-marina-tsvietaieva-2026",
@@ -258,8 +262,8 @@
       "genre": "Correspondencia / filosofía y memoria",
       "isbn": "9788419874771",
       "book_url": "https://www.dykinson.com/libros/no-dejo-de-pensar-en-ti-con-amor-9788419874771/",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9788419874771-L.jpg",
-      "cover_alt": "Cubierta de No dejo de pensar en ti con amor",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788419/978841987477.jpg",
+      "cover_alt": "Cubierta de No dejo de pensar en ti con amor, edición española",
       "why_selected": "Correspondencia entre Wittgenstein y Ben Richards, su último compañero sentimental, entre 1946 y 1951. Las cartas permiten acercarse a la intimidad del filósofo y a los últimos años de su vida, en diálogo con su pensamiento.",
       "press_context": "Reseña crítica de Crítica de Babelia en Babelia, publicada el 2026-12-04. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -285,7 +289,8 @@
         "url": "https://elpais.com/babelia/2026-12-04/las-cartas-del-ultimo-amor-de-wittgenstein.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788419874771&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788419874771&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/es/libros/no-dejo-de-pensar-en-ti-con-amor-MAC0011095"
     },
     {
       "id": "cosamala-alana-portero-2026",
@@ -322,7 +327,10 @@
         "url": "https://www.elespanol.com/el-cultural/letras/20261019/violencia-mujeres-usa-arma-guerra-cosamala-nueva-novela-alana-portero/1003744423565_0.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788432251436&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788432251436&maxResults=5&printType=books",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788432/978843225143.jpg",
+      "cover_source": "https://www.imosver.com/ca/libros/cosamala-CIM0084647",
+      "cover_alt": "Cubierta de Cosamala, edición española"
     },
     {
       "id": "contenta-santiago-lorenzo-2026",
@@ -386,8 +394,8 @@
       "genre": "Historia / medios de comunicación y política",
       "isbn": "9791387605858",
       "book_url": "https://www.marcialpons.es/libros/nostalgia-del-papel/9791387605858/",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9791387605858-L.jpg",
-      "cover_alt": "Cubierta de Nostalgia del papel, de Mercedes Cabrera",
+      "cover_url": "https://static.imosver.com/imagenes_small/9791387/979138760585.jpg",
+      "cover_alt": "Cubierta de Nostalgia del papel, edición española",
       "why_selected": "Una historia de las relaciones entre medios de comunicación y poder político en España desde 1915 hasta 2025. Examina la evolución tecnológica, las estructuras empresariales, la regulación y el papel del periodismo como contrapoder. Su interés para comprender la esfera pública justifica su presencia.",
       "press_context": "Reseña crítica de Quino Petit en Babelia, publicada el 2026-11-05. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -423,7 +431,8 @@
         "url": "https://elpais.com/babelia/2026-11-05/nostalgia-del-papel-de-mercedes-cabrera-lo-que-queda-del-mundo-de-ayer-en-los-medios.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387605858&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791387605858&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/fr/libros/nostalgia-del-papel-0010797111"
     },
     {
       "id": "hijas-impertinentes-doris-lessing-2026",
@@ -435,8 +444,8 @@
       "genre": "Memorias",
       "isbn": "9788426434814",
       "book_url": "https://www.penguinlibros.com/es/libro-de-biografias/635024-libro-hijas-impertinentes-laurea-9788426434814",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9788426434814-L.jpg",
-      "cover_alt": "Cubierta de Hijas impertinentes, de Doris Lessing",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788426/978842643481.jpg",
+      "cover_alt": "Cubierta de Hijas impertinentes (Láurea), edición española",
       "why_selected": "Memorias inéditas hasta ahora en castellano en las que la Nobel británica reconstruye sus orígenes y la compleja relación con su madre. La mirada autobiográfica permite leer una historia familiar como espejo de una época.",
       "press_context": "Reseña crítica de Javier Aparicio Maydeu en Babelia, publicada el 2026-11-09. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -468,7 +477,8 @@
         "url": "https://elpais.com/babelia/2026-11-09/autorretrato-con-madre-de-doris-lessing.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788426434814&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788426434814&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/es/libros/hijas-impertinentes-CIM0083817"
     },
     {
       "id": "pajaritos-prenados-andrea-abreu-2026",
@@ -576,8 +586,8 @@
       "genre": "Relatos / literatura fantástica",
       "isbn": "9788483933893",
       "book_url": "https://paginasdeespuma.com/libro/extranas/",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9788483933893-L.jpg",
-      "cover_alt": "Cubierta de Extrañas, de Patricia Esteban Erlés",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788483/978848393389.jpg",
+      "cover_alt": "Cubierta de Extrañas, edición española",
       "why_selected": "Un libro de cuentos que mezcla lo fantástico, lo inquietante y la memoria compartida. La escritura de Esteban Erlés aporta una voz singular a la narrativa breve y amplía la presencia del género fantástico en la selección.",
       "press_context": "Reseña crítica de Ascensión Rivas en El Cultural, publicada el 2026-11-17. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -603,7 +613,8 @@
         "url": "https://www.elespanol.com/el-cultural/letras/20261117/extranas-retratos-femeninos-impactantes-relatos-patricia-esteban-erles/1003744457213_0.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788483933893&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788483933893&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/ca/libros/extranas-MAC0011056"
     },
     {
       "id": "glifo-ali-smith-2026",
@@ -615,8 +626,8 @@
       "genre": "Novela contemporánea",
       "isbn": "9791388306174",
       "book_url": "https://nordicalibros.com/product/glifo/",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9791388306174-L.jpg",
-      "cover_alt": "Cubierta de Glifo, de Ali Smith",
+      "cover_url": "https://static.imosver.com/imagenes_small/9791388/979138830617.jpg",
+      "cover_alt": "Cubierta de Glifo, edición española",
       "why_selected": "Una novela sobre la memoria, la imaginación y la responsabilidad ante la historia, con una estructura experimental y una lectura del presente marcada por la guerra y la división social. Su dimensión formal y política encaja con la línea de narrativa exigente del Quiosco.",
       "press_context": "Reseña crítica de Lourdes Ventura en El Cultural, publicada el 2026-11-14. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -642,7 +653,8 @@
         "url": "https://www.elespanol.com/el-cultural/letras/20261114/ali-smith-invoca-fantasmas-guerras-glifo-novela-antibelicista/1003744456906_0.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388306174&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388306174&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/fr/libros/glifo-0010795247"
     },
     {
       "id": "lar-bibiana-candia-2026",
@@ -693,8 +705,8 @@
       "genre": "Novela / sátira literaria",
       "isbn": "9791388236044",
       "book_url": "https://www.galaxiagutenberg.com/libro/nosotras/",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9791388236044-L.jpg",
-      "cover_alt": "Cubierta de Nosotras, de Vicente Luis Mora",
+      "cover_url": "https://static.imosver.com/imagenes_small/9791388/979138823604.jpg",
+      "cover_alt": "Cubierta de Nosotras, edición española",
       "why_selected": "Una sátira del ecosistema editorial y cultural que convierte Sant Jordi en escenario de una jornada delirante. Su mirada sobre escritores, editores, periodistas y críticos añade una reflexión autoconsciente sobre el propio mundo literario.",
       "press_context": "Reseña crítica de Ascensión Rivas en El Cultural, publicada el 2026-11-19. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -726,7 +738,8 @@
         "url": "https://www.elespanol.com/el-cultural/letras/20261119/critica-nueva-novela-vicente-luis-mora-ganador-national-book-award/1003744463476_0.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388236044&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388236044&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/ca/libros/nosotras-0010795155"
     },
     {
       "id": "erguido-hacia-las-estrellas-lorenzo-silva-2026",
@@ -738,8 +751,8 @@
       "genre": "Biografía histórica / historia del pensamiento",
       "isbn": "9788423371327",
       "book_url": "https://www.planetadelibros.com/libro-erguido-hacia-las-estrellas/460959",
-      "cover_url": "https://covers.openlibrary.org/b/isbn/9788423371327-L.jpg",
-      "cover_alt": "Cubierta de Erguido hacia las estrellas, de Lorenzo Silva",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788423/978842337091.jpg",
+      "cover_alt": "Cubierta de Erguido hacia las estrellas, edición española",
       "why_selected": "Una aproximación a Francisco de Vitoria y a su lugar en la historia del pensamiento, especialmente en las discusiones sobre la conquista, el derecho y la legitimidad del poder. Introduce una pieza de historia intelectual en la selección de no ficción.",
       "press_context": "Reseña crítica de Álvaro Cortina en El Cultural, publicada el 2026-11-21. La ficha editorial se conserva únicamente como referencia bibliográfica.",
       "sources": [
@@ -765,7 +778,8 @@
         "url": "https://www.elespanol.com/el-cultural/letras/20261121/critica-erguido-estrellas-lorenzo-silva-contagia-admiracion-francisco-vitoria/1003744466302_0.html"
       },
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788423371327&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788423371327&maxResults=5&printType=books",
+      "cover_source": "https://www.imosver.com/pt/libros/erguido-hacia-las-estrellas-0010793400"
     },
     {
       "title": "La revuelta de los copistas",
@@ -806,7 +820,10 @@
       ],
       "added_at": "2026-12-05",
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433951014&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788433951014&maxResults=5&printType=books",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788433/978843395101.jpg",
+      "cover_source": "https://www.imosver.com/gl/libros/la-revuelta-de-los-copistas-CIM0086964",
+      "cover_alt": "Cubierta de La revuelta de los copistas, edición española"
     },
     {
       "title": "Cuando oscurece",
@@ -880,7 +897,10 @@
       ],
       "added_at": "2026-12-05",
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388471001&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9791388471001&maxResults=5&printType=books",
+      "cover_url": "https://static.imosver.com/imagenes_small/9791388/979138847100.jpg",
+      "cover_source": "https://www.imosver.com/ca/libros/aske-0010795252",
+      "cover_alt": "Cubierta de Aske, edición española"
     },
     {
       "title": "La llamada de los olores",
@@ -917,7 +937,10 @@
       ],
       "added_at": "2026-12-05",
       "metadata_status": "not_found",
-      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788410171916&maxResults=5&printType=books"
+      "metadata_error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9788410171916&maxResults=5&printType=books",
+      "cover_url": "https://static.imosver.com/imagenes_small/9788410/978841017191.jpg",
+      "cover_source": "https://www.imosver.com/ca/libros/la-llamada-de-los-olores-CIM0085828",
+      "cover_alt": "Cubierta de La llamada de los olores, edición española"
     }
   ],
   "last_catalog_update": "2026-12-05",
@@ -928,5 +951,5 @@
   },
   "critical_criterion": "Solo se incorporan títulos con una reseña o crítica individual identificable, con crítico, medio, fecha y enlace directo. Las menciones en listas de novedades no bastan.",
   "metadata_updated_at": "2026-12-05",
-  "covers_updated_at": "2026-12-05"
+  "covers_updated_at": "2026-12-07"
 }
