@@ -1,0 +1,37 @@
+name: Actualización manual de El Quiosco (RSS, sin API)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: read
+concurrency:
+  group: quiosco-manual-rss-edition
+  cancel-in-progress: false
+jobs:
+  update-edition:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Actualizar inventario RSS
+        run: python scripts/fetch_sources.py
+      - name: Construir edición manual mediante reglas
+        run: python scripts/build_manual_edition.py
+      - name: Guardar edición e inventario
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rss_latest.json data/source_health.json data/edition.json data/archive/
+          if git diff --cached --quiet; then
+            echo "No hay cambios que guardar."
+          else
+            git commit -m "Actualiza manualmente El Quiosco desde RSS"
+            git pull --rebase origin main
+            git push
+          fi
