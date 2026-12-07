@@ -1,26 +1,71 @@
 {
   "date": "2026-12-07",
-  "updated_at": "08:26",
-  "edition_label": "Edición de la mañana · lunes 7 de diciembre · 12 noticias",
+  "updated_at": "12:32",
+  "edition_label": "Edición ampliada · 12:32",
   "stories": [
     {
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
-      "summary": "El líder del PP se implica personalmente en la negociación con Vox y sitúa como fórmula prioritaria un Gobierno de coalición. Ambos partidos quieren avanzar hacia un preacuerdo programático antes de la constitución de las Cortes, el 23 de diciembre; la investidura se aplazaría previsiblemente hasta después de Reyes.",
+      "title": "Feijóo presiona a Abascal para cerrar una coalición antes de Navidad",
+      "summary": "El líder del PP sitúa como fórmula prioritaria un Gobierno de coalición con Vox y quiere cerrar un acuerdo programático antes de la constitución de las Cortes, prevista para el 23 de diciembre. La investidura se aplazaría previsiblemente hasta después de Reyes.",
       "source": "EL PAÍS",
-      "author": "Elsa García de Blas · Virginia Martínez",
       "published_at": "7 dic 2026 · 05:30",
       "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
       "type": "Política · Formación de Gobierno",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
-          "author": "Elsa García de Blas · Virginia Martínez",
+          "title": "Feijóo presiona a Abascal para cerrar una coalición antes de Navidad",
           "published_at": "7 dic 2026 · 05:30",
           "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html"
+        },
+        {
+          "source": "El Confidencial",
+          "title": "La hoja de ruta de PP y Vox: programa antes de Nochebuena, investidura después de Reyes y priorizar una coalición",
+          "published_at": "7 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/espana/2026-12-07/la-hoja-de-ruta-de-pp-y-vox-programa-antes-de-nochebuena-investidura-despues-reyes-y-prioridad-a-una_4479656/"
+        },
+        {
+          "source": "Cadena SER",
+          "title": "Feijóo insiste en una coalición bien fundada como prioridad para la formación de Gobierno con Vox",
+          "published_at": "7 dic 2026 · 07:48",
+          "url": "https://cadenaser.com/actualidad/politica/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "principal",
+      "featured": true,
+      "title": "PP y Vox pactan una comisión de investigación sobre el sistema electoral tras las elecciones del 29-N",
+      "summary": "Ambos partidos impulsarán en el Congreso una investigación sobre las garantías del proceso electoral y acudirán a la Junta Electoral Central para revisar el censo, el voto exterior y las nacionalizaciones. La iniciativa llega después de que la Junta Electoral de Melilla rechazara sus reclamaciones.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 11:39",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+      "type": "Política · Sistema electoral",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "PP y Vox pactan una comisión de investigación sobre el sistema electoral tras las elecciones del 29-N",
+          "published_at": "7 dic 2026 · 11:39",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html"
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las irregularidades de la victoria del PSOE en Melilla",
+          "published_at": "7 dic 2026 · 11:36",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html"
+        },
+        {
+          "source": "Las Provincias",
+          "title": "PP y Vox sellan su primer acuerdo postelectoral para investigar las garantías del sistema electoral e impugnar Melilla",
+          "published_at": "7 dic 2026 · 13:01",
+          "url": "https://www.lasprovincias.es/politica/pp-vox-sellan-primer-acuerdo-postelectoral-investigar-20261207102738-ntrc.html"
         }
       ],
       "image": "",
@@ -32,20 +77,47 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "La Constitución, punto de encuentro",
-      "summary": "La conmemoración del 48.º aniversario de la Constitución dejó una imagen de transición entre Pedro Sánchez y Alberto Núñez Feijóo. El presidente en funciones ofreció un traspaso de poderes modélico y el líder popular reiteró su preferencia por una coalición con Vox y su previsión de una investidura a mediados de enero.",
+      "title": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox por supuestas anomalías en el 29-N",
+      "summary": "El órgano considera que no existen datos suficientes para trasladar las reclamaciones a la Fiscalía y descarta repetir los comicios en la ciudad autónoma. La resolución se produce mientras ambas formaciones preparan una comisión parlamentaria sobre el sistema electoral.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 09:20",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-junta-electoral-de-melilla-rechaza-las-quejas-del-pp-y-vox-por-supuestas-anomalias-en-las-elecciones-del-29-n.html",
+      "type": "Política · Justicia electoral",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox por supuestas anomalías en el 29-N",
+          "published_at": "7 dic 2026 · 09:20",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-junta-electoral-de-melilla-rechaza-las-quejas-del-pp-y-vox-por-supuestas-anomalias-en-las-elecciones-del-29-n.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El PP traslada a Sánchez un documento con 93 exigencias para el traspaso de poder",
+      "summary": "El equipo de Alberto Núñez Feijóo reclama conocer con antelación las decisiones que el Gobierno en funciones llevará al Consejo de Ministros y pide, entre otras condiciones, que no se concedan indultos ni se comprometan gastos extraordinarios.",
       "source": "La Vanguardia",
-      "author": "Juan Carlos Merino",
-      "published_at": "7 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html",
+      "published_at": "7 dic 2026 · 10:31",
+      "url": "https://www.lavanguardia.com/politica/20261207/11702542/pp-envia-gobierno-documento-93-exigencias-traspaso.html",
       "type": "Política · Transición institucional",
       "coverage": [
         {
           "source": "La Vanguardia",
-          "title": "La Constitución, punto de encuentro",
-          "author": "Juan Carlos Merino",
-          "published_at": "7 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html"
+          "title": "El PP traslada a Sánchez un documento con 93 exigencias para el traspaso de poder",
+          "published_at": "7 dic 2026 · 10:31",
+          "url": "https://www.lavanguardia.com/politica/20261207/11702542/pp-envia-gobierno-documento-93-exigencias-traspaso.html"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+          "published_at": "7 dic 2026 · 10:38",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html"
         }
       ],
       "image": "",
@@ -57,18 +129,39 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "El PSOE se queda con el legado legislativo de Sánchez",
-      "summary": "Tras la derrota electoral y la dimisión de Pedro Sánchez, los socialistas preparan la defensa de las 80 normas aprobadas durante la legislatura y buscan reconstruir su proyecto y liderazgo desde la oposición. La pieza analiza el relato político con el que el partido afrontará la transición.",
+      "title": "El Gobierno en funciones rechaza las peticiones del PP que considera ilegales o insidiosas",
+      "summary": "La Moncloa prepara un dossier con expedientes abiertos e información relevante para el nuevo Ejecutivo, pero recuerda que las competencias del Gobierno en funciones están delimitadas por la Ley del Gobierno de 1997. Emiliano García-Page cuestiona, por su parte, la comisión que PP y Vox quieren impulsar sobre las elecciones de Melilla.",
       "source": "EL PAÍS",
-      "author": "Anabel Díez",
+      "published_at": "7 dic 2026 · 12:08",
+      "url": "https://elpais.com/espana/2026-12-07/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "type": "Política · Gobierno en funciones",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Gobierno en funciones rechaza las peticiones del PP que considera ilegales o insidiosas",
+          "published_at": "7 dic 2026 · 12:08",
+          "url": "https://elpais.com/espana/2026-12-07/ultima-hora-de-la-actualidad-politica-en-directo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El PSOE prepara la defensa de su legado legislativo tras la derrota electoral",
+      "summary": "Los socialistas afrontan la pérdida del Gobierno y la dimisión de Pedro Sánchez con la intención de reivindicar las normas aprobadas durante la legislatura y reconstruir su proyecto desde la oposición. La dirección del partido busca también recomponer su liderazgo tras el 29-N.",
+      "source": "EL PAÍS",
       "published_at": "7 dic 2026 · 05:30",
       "url": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html",
       "type": "Política · PSOE",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "El PSOE se queda con el legado legislativo de Sánchez",
-          "author": "Anabel Díez",
+          "title": "El PSOE prepara la defensa de su legado legislativo tras la derrota electoral",
           "published_at": "7 dic 2026 · 05:30",
           "url": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html"
         }
@@ -79,22 +172,297 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "comunitat",
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Dos homicidios en el distrito madrileño de Tetuán quedan bajo investigación policial",
+      "summary": "La Policía Nacional investiga dos muertes ocurridas en episodios distintos y sin relación aparente entre sí. Una de las hipótesis apunta a un posible asunto de drogas y la otra a una pelea nocturna.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 09:30",
+      "url": "https://elpais.com/espana/madrid/2026-12-07/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-homicidios-de-madrugada-sin-relacion-entre-si.html",
+      "type": "Sucesos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Dos homicidios en el distrito madrileño de Tetuán quedan bajo investigación policial",
+          "published_at": "7 dic 2026 · 09:30",
+          "url": "https://elpais.com/espana/madrid/2026-12-07/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-homicidios-de-madrugada-sin-relacion-entre-si.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Sito Miñanco vuelve al foco policial tras una nueva detención en Galicia",
+      "summary": "El perfil repasa la trayectoria del narcotraficante gallego y su relación con las redes de tráfico de cocaína, después de que su nombre reapareciera en una operación policial en Cambados.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/2026-12-07/sito-minanco-lo-dejo-cuando-quiera.html",
+      "type": "Tribunales · Sucesos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Sito Miñanco vuelve al foco policial tras una nueva detención en Galicia",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/2026-12-07/sito-minanco-lo-dejo-cuando-quiera.html"
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Retrato de Sito Miñanco, el último gran barón de la droga",
+          "published_at": "7 dic 2026 · 10:13",
+          "url": "https://www.lasprovincias.es/politica/retrato-sito-minanco-ultimo-gran-baron-droga-20261207091305-ntrc.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "principal",
+      "featured": true,
+      "title": "València logra la Capitalidad Europea de la Innovación 2027",
+      "summary": "La ciudad se impone a Madrid y Montpellier en la elección europea y obtiene el reconocimiento por su estrategia de innovación urbana, colaboración público-privada y desarrollo de soluciones tecnológicas para los retos de la ciudad.",
+      "source": "20minutos",
+      "published_at": "7 dic 2026 · 11:56",
+      "url": "https://www.20minutos.es/valencia/valencia-se-impone-madrid-montpellier-como-capital-europea-innovacion-2027_6900000_0.html",
+      "type": "Ciudad · Innovación",
+      "coverage": [
+        {
+          "source": "20minutos",
+          "title": "València logra la Capitalidad Europea de la Innovación 2027",
+          "published_at": "7 dic 2026 · 11:56",
+          "url": "https://www.20minutos.es/valencia/valencia-se-impone-madrid-montpellier-como-capital-europea-innovacion-2027_6900000_0.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "principal",
+      "featured": true,
+      "title": "La Generalitat ha terminado el 78% de las actuaciones en encauzamientos dañados por la dana",
+      "summary": "La Conselleria de Agricultura cifra en 32 las actuaciones finalizadas de las 41 impulsadas para reparar encauzamientos, con una inversión de 48 millones de euros. Nueve intervenciones continúan en ejecución.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 12:14",
+      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-07/la-generalitat-finaliza-el-78-de-las-actuaciones-en-encauzamientos-danados-por-la-dana-con-una-inversion-de-48-millones.html",
+      "type": "Dana · Reconstrucción",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Generalitat ha terminado el 78% de las actuaciones en encauzamientos dañados por la dana",
+          "published_at": "7 dic 2026 · 12:14",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-07/la-generalitat-finaliza-el-78-de-las-actuaciones-en-encauzamientos-danados-por-la-dana-con-una-inversion-de-48-millones.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "PP y Vox, ¿a la valenciana?",
-      "summary": "Salvador Enguix analiza la fórmula de colaboración entre PP y Vox en la Comunitat Valenciana y el posible papel del partido de Santiago Abascal en un futuro Consell, en un momento en que ambas formaciones negocian la coalición que puede llevar a Alberto Núñez Feijóo a la Moncloa.",
+      "title": "La Sindicatura alerta de carencias en los planes municipales de emergencias dos años después de la dana",
+      "summary": "El órgano fiscalizador señala que el 83% de los 117 municipios encuestados no ha realizado simulacros, que el 67% carece de protocolos para colectivos vulnerables y que siguen pendientes 76 planes municipales obligatorios. También advierte de retrasos en el Plan Endavant y de deficiencias de coordinación.",
+      "source": "eldiario.es",
+      "published_at": "6 dic 2026 · 23:01",
+      "url": "https://www.eldiario.es/comunitat-valenciana/ocho-puntos-debiles-emergencias-anos-dana-falta-planes-municipales-retrasos-plan-gan-pampols_1_13716820.html",
+      "type": "Dana · Emergencias",
+      "coverage": [
+        {
+          "source": "eldiario.es",
+          "title": "La Sindicatura alerta de carencias en los planes municipales de emergencias dos años después de la dana",
+          "published_at": "6 dic 2026 · 23:01",
+          "url": "https://www.eldiario.es/comunitat-valenciana/ocho-puntos-debiles-emergencias-anos-dana-falta-planes-municipales-retrasos-plan-gan-pampols_1_13716820.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Fe tendrá en febrero de 2028 un nuevo edificio de infecciosos para pacientes de alto riesgo",
+      "summary": "El centro contará con laboratorio propio, ventilación independiente para purificar el aire, sistemas de esterilización de aguas y tratamiento de residuos. Está diseñado para atender casos como el ébola y otras enfermedades infecciosas de alto riesgo.",
+      "source": "Las Provincias",
+      "published_at": "7 dic 2026 · 13:05",
+      "url": "https://www.lasprovincias.es/comunitat/nuevo-edificio-infecciosos-casos-ebola-listo-febrero-20261208120544-nt.html",
+      "type": "Sanidad · Infraestructuras",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "La Fe tendrá en febrero de 2028 un nuevo edificio de infecciosos para pacientes de alto riesgo",
+          "published_at": "7 dic 2026 · 13:05",
+          "url": "https://www.lasprovincias.es/comunitat/nuevo-edificio-infecciosos-casos-ebola-listo-febrero-20261208120544-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "València registra una de las jornadas de diciembre más lluviosas de su historia",
+      "summary": "La ciudad acumuló 81 litros por metro cuadrado durante la jornada de la Maratón y algunos barrios registraron hasta 114,6 litros. Aemet mantiene avisos por precipitaciones en distintos puntos de la Comunitat, especialmente en el litoral de Valencia y Alicante.",
+      "source": "Las Provincias",
+      "published_at": "7 dic 2026 · 12:01",
+      "url": "https://www.lasprovincias.es/comunitat/valencia-registra-segundo-dia-lluvioso-historia-diciembre-20261207110139-nt.html",
+      "type": "Meteorología · Lluvias",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "València registra una de las jornadas de diciembre más lluviosas de su historia",
+          "published_at": "7 dic 2026 · 12:01",
+          "url": "https://www.lasprovincias.es/comunitat/valencia-registra-segundo-dia-lluvioso-historia-diciembre-20261207110139-nt.html"
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Una tromba de agua en Valencia: el barrio donde cayeron 114,6 l/m2 este domingo",
+          "published_at": "7 dic 2026 · 10:46",
+          "url": "https://www.lasprovincias.es/comunitat/tromba-agua-valencia-barrio-cayeron-1146-lm2-20261207094626-nt.html"
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Aemet anuncia más lluvias este lunes en la Comunitat y señala las zonas donde caerán",
+          "published_at": "7 dic 2026 · 12:06",
+          "url": "https://www.lasprovincias.es/comunitat/el-tiempo/aemet-anuncia-lluvias-lunes-comunitat-senala-zonas-20261206145803-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "València instalará toldos en la plaza de Manises y la calle de la Paz para crear refugios climáticos",
+      "summary": "El Ayuntamiento ha aprobado una veintena de emplazamientos en los que habilitará zonas de sombra. La actuación busca reducir la exposición al calor en espacios urbanos especialmente transitados.",
+      "source": "Las Provincias",
+      "published_at": "7 dic 2026 · 12:57",
+      "url": "https://www.lasprovincias.es/valencia-ciudad/plaza-manises-calle-paz-toldos-crear-refugios-20261207103623-nt.html",
+      "type": "València · Urbanismo",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "València instalará toldos en la plaza de Manises y la calle de la Paz para crear refugios climáticos",
+          "published_at": "7 dic 2026 · 12:57",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/plaza-manises-calle-paz-toldos-crear-refugios-20261207103623-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Magro ganará capacidad hidráulica y tendrá nuevas balsas para reducir el riesgo de avenidas",
+      "summary": "El proyecto prevé ampliar el cauce y habilitar zonas de almacenamiento en la cuenca del Magro, tanto en cabecera como aguas abajo de la presa de Forata. Utiel, La Torre y Caudete de las Fuentes contarán además con un sistema local de avisos de crecidas basado en medidores de lluvia y caudal.",
+      "source": "Las Provincias",
+      "published_at": "7 dic 2026 · 02:08",
+      "url": "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html",
+      "type": "Dana · Prevención",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "El Magro ganará capacidad hidráulica y tendrá nuevas balsas para reducir el riesgo de avenidas",
+          "published_at": "7 dic 2026 · 02:08",
+          "url": "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html"
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Un sistema local de avisos alertará de crecidas en la cabecera del Magro",
+          "published_at": "7 dic 2026 · 02:07",
+          "url": "https://www.lasprovincias.es/comunitat/sistema-local-avisos-alertara-crecidas-cabecera-magro-20261207010746-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Francis Puig niega las acusaciones y pide declarar en último lugar en el juicio",
+      "summary": "El hermano del expresident presenta su escrito de defensa, solicita prestar declaración al final de la vista y propone a uno de sus hermanos como testigo. El calendario del procedimiento podría coincidir con las próximas elecciones autonómicas.",
+      "source": "Las Provincias",
+      "published_at": "7 dic 2026 · 10:27",
+      "url": "https://www.lasprovincias.es/politica/francis-puig-niega-acusaciones-pide-declarar-ultimo-20261206092633-nt.html",
+      "type": "Tribunales · Política valenciana",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Francis Puig niega las acusaciones y pide declarar en último lugar en el juicio",
+          "published_at": "7 dic 2026 · 10:27",
+          "url": "https://www.lasprovincias.es/politica/francis-puig-niega-acusaciones-pide-declarar-ultimo-20261206092633-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un exconseller de Zaplana, procesado por mediar en el amaño de contratos de alumbrado",
+      "summary": "La causa afecta a un antiguo miembro del Consell y alcanza también a la familia del diputado Fernando Castelló y a tres exalcaldes de la provincia de Castellón, según la información publicada por Las Provincias.",
+      "source": "Las Provincias",
+      "published_at": "7 dic 2026 · 10:24",
+      "url": "https://www.lasprovincias.es/politica/exconseller-zaplana-procesado-cobrar-comisiones-mediar-amano-20261206161348-nt.html",
+      "type": "Tribunales · Corrupción",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Un exconseller de Zaplana, procesado por mediar en el amaño de contratos de alumbrado",
+          "published_at": "7 dic 2026 · 10:24",
+          "url": "https://www.lasprovincias.es/politica/exconseller-zaplana-procesado-cobrar-comisiones-mediar-amano-20261206161348-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "PP y Vox negocian en clave valenciana el alcance de su futura coalición",
+      "summary": "El análisis de Salvador Enguix aborda si Vox entrará en un eventual Gobierno de Alberto Núñez Feijóo y qué consecuencias tendría para la Comunitat Valenciana, donde la formación sostiene al Consell desde Les Corts sin formar parte del Ejecutivo.",
       "source": "La Vanguardia",
-      "author": "Salvador Enguix",
-      "published_at": "7 dic 2026 · 05:00",
+      "published_at": "7 dic 2026 · 06:00",
       "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html",
-      "type": "Política valenciana · PP y Vox",
+      "type": "Política valenciana",
       "coverage": [
         {
           "source": "La Vanguardia",
-          "title": "PP y Vox, ¿a la valenciana?",
-          "author": "Salvador Enguix",
-          "published_at": "7 dic 2026 · 05:00",
+          "title": "PP y Vox negocian en clave valenciana el alcance de su futura coalición",
+          "published_at": "7 dic 2026 · 06:00",
           "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html"
         }
       ],
@@ -104,54 +472,205 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "comunitat",
-      "importance": "relevante",
+      "section": "valencia",
+      "importance": "seguimiento",
       "featured": false,
-      "title": "El Magro tendrá más espacio de desagüe y balsas para reducir el riesgo de avenidas en Utiel y Algemesí",
-      "summary": "El proyecto plantea ampliar la capacidad hidráulica del río Magro y habilitar zonas de almacenamiento aguas arriba y abajo de la presa de Forata. La información se completa con un sistema local de avisos de crecidas para Utiel, La Torre y Caudete de las Fuentes, basado en medidores de lluvia y caudal. Los dos artículos proceden del RSS de Las Provincias; sus páginas originales no han podido abrirse en esta revisión.",
-      "source": "Las Provincias",
-      "author": "No consta en el inventario RSS",
-      "published_at": "7 dic 2026 · 01:07-01:08",
-      "url": "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html",
-      "type": "Agua · Prevención de inundaciones",
+      "title": "La Generalitat activa la preemergencia hidrológica en el Baix Túria por el riesgo de inundaciones",
+      "summary": "Emergencias pide a los ayuntamientos de la cuenca que activen sus planes municipales de inundaciones y refuercen la vigilancia de barrancos y puntos conflictivos ante las lluvias registradas en la zona.",
+      "source": "eldiario.es",
+      "published_at": "6 dic 2026 · 20:21",
+      "url": "https://www.eldiario.es/comunitat-valenciana/generalitat-activa-preemergencia-hidrologica-baix-turia-aconseja-intensificar-vigilancia_1_13720478.html",
+      "type": "Dana · Emergencias",
       "coverage": [
         {
-          "source": "Las Provincias",
-          "title": "Un Magro más ancho en Utiel y Algemesí tendrá balsas para ayudar a Forata a frenar las avenidas",
-          "published_at": "7 dic 2026 · 01:08",
-          "url": "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html"
-        },
-        {
-          "source": "Las Provincias",
-          "title": "Un sistema local de avisos alertará de crecidas en la cabecera del Magro",
-          "published_at": "7 dic 2026 · 01:07",
-          "url": "https://www.lasprovincias.es/comunitat/sistema-local-avisos-alertara-crecidas-cabecera-magro-20261207010746-nt.html"
+          "source": "eldiario.es",
+          "title": "La Generalitat activa la preemergencia hidrológica en el Baix Túria por el riesgo de inundaciones",
+          "published_at": "6 dic 2026 · 20:21",
+          "url": "https://www.eldiario.es/comunitat-valenciana/generalitat-activa-preemergencia-hidrologica-baix-turia-aconseja-intensificar-vigilancia_1_13720478.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición.",
-      "verification_note": "Titulares, fecha, URL y extractos comprobados en RSS; página original no accesible en la consulta."
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "Zelenski pide al Reino Unido que Ucrania quede bajo su paraguas nuclear",
+      "summary": "El presidente ucraniano plantea reforzar las garantías de seguridad británicas en una cumbre parlamentaria sobre Crimea celebrada en Londres. Zelenski tiene previsto reunirse también con el primer ministro británico, Andy Burnham.",
+      "source": "EL MUNDO",
+      "published_at": "7 dic 2026 · 13:16",
+      "url": "https://www.elmundo.es/internacional/2026/12/07/6b169471fdddff87508b4585.html",
+      "type": "Ucrania · Seguridad europea",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Zelenski pide al Reino Unido que Ucrania quede bajo su paraguas nuclear",
+          "published_at": "7 dic 2026 · 13:16",
+          "url": "https://www.elmundo.es/internacional/2026/12/07/6b169471fdddff87508b4585.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+      "summary": "El dirigente centrista israelí asegura haber reunido apoyos para un Ejecutivo en minoría, lo que podría poner fin al actual ciclo político de Benjamin Netanyahu si supera la votación parlamentaria prevista en los próximos días.",
+      "source": "EL MUNDO",
+      "published_at": "7 dic 2026 · 03:11",
+      "url": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+      "type": "Israel · Política",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+          "published_at": "7 dic 2026 · 03:11",
+          "url": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
     },
     {
       "section": "internacional",
       "importance": "relevante",
       "featured": false,
-      "title": "La economía de Gaza acumula un retroceso de décadas por la devastación de la guerra",
-      "summary": "Una evaluación de Naciones Unidas cifra en un 84% la contracción del PIB de Gaza en 2025 respecto a 2023 y estima un retroceso de 77 años en desarrollo humano. El análisis aborda las consecuencias económicas y sociales de la destrucción y la ocupación israelí.",
+      "title": "La retirada de los cascos azules del sur del Líbano despierta temor a un nuevo vacío de seguridad",
+      "summary": "El mandato de la misión Unifil expira el 31 de diciembre y no hay un reemplazo definido. Residentes y responsables sobre el terreno temen que la salida de los efectivos facilite una nueva escalada en la zona ocupada por Israel.",
       "source": "EL PAÍS",
-      "author": "Andreu Missé",
-      "published_at": "7 dic 2026 · 05:45",
-      "url": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
-      "type": "Oriente Próximo · Economía y sociedad",
+      "published_at": "7 dic 2026 · 10:32",
+      "url": "https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html",
+      "type": "Oriente Próximo · ONU",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Economía del genocidio en Gaza",
-          "author": "Andreu Missé",
+          "title": "La retirada de los cascos azules del sur del Líbano despierta temor a un nuevo vacío de seguridad",
+          "published_at": "7 dic 2026 · 10:32",
+          "url": "https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La carrera por suceder a Guterres en la ONU queda marcada por las divisiones entre potencias",
+      "summary": "Estados Unidos impulsa a la emiratí Lana Nusseibeh, cuestionada por el papel de su país en la guerra de Sudán, frente a la costarricense Rebeca Grynspan, que ha recibido más apoyos en el Consejo de Seguridad.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
+      "type": "ONU · Diplomacia",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La carrera por suceder a Guterres en la ONU queda marcada por las divisiones entre potencias",
           "published_at": "7 dic 2026 · 05:45",
-          "url": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html"
+          "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los hutíes vuelven a golpear Riad mientras Irán advierte de una posible escalada regional",
+      "summary": "Un dron ha alcanzado la Torre Al-Faisaliah, en la capital saudí, en un episodio que aumenta la tensión en la región. Teherán sostiene que la situación puede salirse de control en cualquier momento.",
+      "source": "EL MUNDO",
+      "published_at": "7 dic 2026 · 11:38",
+      "url": "https://www.elmundo.es/internacional/2026/12/06/6b158509fc6c83d82d8b457d.html",
+      "type": "Oriente Próximo · Seguridad",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Los hutíes vuelven a golpear Riad mientras Irán advierte de una posible escalada regional",
+          "published_at": "7 dic 2026 · 11:38",
+          "url": "https://www.elmundo.es/internacional/2026/12/06/6b158509fc6c83d82d8b457d.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La hipótesis Narva: la OTAN refuerza la vigilancia ante el temor a una provocación rusa",
+      "summary": "Las defensas del flanco báltico se preparan ante la posibilidad de una operación híbrida en la frontera entre Rusia y Estonia que ponga a prueba la cohesión de la Alianza Atlántica.",
+      "source": "El Confidencial",
+      "published_at": "7 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/mundo/2026-12-07/narva-rusia-otan-estonia-amenaza-1hms_4479626/",
+      "type": "Rusia · OTAN",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "La hipótesis Narva: la OTAN refuerza la vigilancia ante el temor a una provocación rusa",
+          "published_at": "7 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-07/narva-rusia-otan-estonia-amenaza-1hms_4479626/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un incendio en una tubería de hidrógeno paraliza parte del puerto de Róterdam",
+      "summary": "Una fuga en un conducto de Gasunie ha provocado un incendio y el cierre de accesos por carretera, tren y barco a la zona de Maasvlakte. Los equipos de emergencia trabajan con drones térmicos y no se han comunicado heridos.",
+      "source": "El Confidencial",
+      "published_at": "7 dic 2026 · 11:32",
+      "url": "https://www.elconfidencial.com/mundo/europa/2026-12-07/incendio-fuga-hidrogeno-llamas-invisibles-puerto-roterdam_4479837/",
+      "type": "Europa · Infraestructuras",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Un incendio en una tubería de hidrógeno paraliza parte del puerto de Róterdam",
+          "published_at": "7 dic 2026 · 11:32",
+          "url": "https://www.elconfidencial.com/mundo/europa/2026-12-07/incendio-fuga-hidrogeno-llamas-invisibles-puerto-roterdam_4479837/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La ONU alerta de que más de 900 millones de personas tienen dificultades para acceder al agua",
+      "summary": "El organismo advierte de la presión añadida que ejercen los centros de datos de inteligencia artificial, los fenómenos meteorológicos extremos y los ataques a infraestructuras esenciales sobre los recursos hídricos.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 12:16",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html",
+      "type": "Clima · Recursos hídricos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La ONU alerta de que más de 900 millones de personas tienen dificultades para acceder al agua",
+          "published_at": "7 dic 2026 · 12:16",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html"
         }
       ],
       "image": "",
@@ -163,19 +682,18 @@
       "section": "internacional",
       "importance": "seguimiento",
       "featured": false,
-      "title": "Un tornado deja decenas de heridos en Arkansas y las tormentas avanzan por el sur de Estados Unidos",
-      "summary": "Las tormentas que atraviesan el sur estadounidense han causado daños en Arkansas y mantienen la alerta meteorológica en varios estados. EL PAÍS recoge un balance provisional de al menos 25 heridos y daños en la localidad de Siloam Springs.",
+      "title": "Las grandes compañías armamentísticas baten su récord de ingresos en plena escalada bélica",
+      "summary": "Las cien mayores empresas del sector ingresaron 724.000 millones de euros el pasado año, según un informe del Instituto Internacional de Estudios para la Paz de Estocolmo. El dato refleja el crecimiento del negocio de defensa en un contexto de conflictos y rearme.",
       "source": "EL PAÍS",
-      "author": "No consta en el RSS",
-      "published_at": "7 dic 2026 · 01:04 GMT",
-      "url": "https://elpais.com/us/2026-12-07/un-tornado-deja-al-menos-25-heridos-en-arkansas-y-las-tormentas-avanzan-por-el-sur-de-ee-uu.html",
-      "type": "Sucesos · Meteorología",
+      "published_at": "7 dic 2026 · 05:45",
+      "url": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html",
+      "type": "Geopolítica · Industria de defensa",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Un tornado deja al menos 25 heridos en Arkansas y las tormentas avanzan por el sur de EE UU",
-          "published_at": "7 dic 2026 · 01:04 GMT",
-          "url": "https://elpais.com/us/2026-12-07/un-tornado-deja-al-menos-25-heridos-en-arkansas-y-las-tormentas-avanzan-por-el-sur-de-ee-uu.html"
+          "title": "Las grandes compañías armamentísticas baten su récord de ingresos en plena escalada bélica",
+          "published_at": "7 dic 2026 · 05:45",
+          "url": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html"
         }
       ],
       "image": "",
@@ -187,25 +705,47 @@
       "section": "economia",
       "importance": "principal",
       "featured": true,
-      "title": "El Gobierno autoriza al gasoducto argelino de Medgaz su máxima capacidad de transporte",
-      "summary": "El Ejecutivo ha autorizado provisionalmente que Medgaz eleve su capacidad hasta 10.900 millones de metros cúbicos anuales. La ampliación, que depende de pruebas hasta abril, refuerza el suministro desde Argelia y la seguridad energética española; el gasoducto representó el 31% de las importaciones de gas entre enero y septiembre.",
-      "source": "Cinco Días",
-      "author": "No consta en el extracto consultado",
-      "published_at": "7 dic 2026",
-      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html",
-      "type": "Energía · Suministro de gas",
+      "title": "Bruselas culmina la reforma que facilitará las fusiones para crear grandes empresas europeas",
+      "summary": "La Comisión Europea presentará nuevos criterios para examinar las operaciones corporativas. La innovación, la sostenibilidad y la resiliencia de las cadenas de suministro ganarán peso para permitir que las compañías comunitarias compitan a escala global.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
+      "type": "Empresas · Competencia",
       "coverage": [
         {
-          "source": "Cinco Días",
-          "title": "El Gobierno autoriza al gasoducto argelino de Medgaz su máxima capacidad de transporte",
-          "url": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html"
+          "source": "EL PAÍS",
+          "title": "Bruselas culmina la reforma que facilitará las fusiones para crear grandes empresas europeas",
+          "published_at": "7 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html"
         },
         {
-          "source": "El Español · Invertia",
-          "title": "El gasoducto Medgaz exprime al máximo su capacidad y bate un récord histórico para asegurar el suministro desde Argelia",
-          "author": "Laura Ojea",
-          "published_at": "7 dic 2026 · 05:00",
-          "url": "https://www.elespanol.com/invertia/empresas/energia/20261207/gasoducto-medgaz-exprime-maximo-capacidad-bate-record-historico-asegurar-suministro-argelia/1003744483638_0.html"
+          "source": "El Confidencial",
+          "title": "Bruselas facilitará la creación de campeones europeos que compitan globalmente",
+          "published_at": "7 dic 2026 · 12:28",
+          "url": "https://www.elconfidencial.com/empresas/2026-12-07/comision-europea-reforma-control-fusiones-1hms_4479860/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "principal",
+      "featured": true,
+      "title": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+      "summary": "El exgobernador del Banco de España comparece ante la Eurocámara en un trámite clave para su candidatura. La respuesta ante una eventual crisis de deuda francesa y la estrategia para contener la inflación figuran entre los asuntos centrales.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
+      "type": "Finanzas · Banco Central Europeo",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+          "published_at": "7 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html"
         }
       ],
       "image": "",
@@ -217,20 +757,64 @@
       "section": "economia",
       "importance": "relevante",
       "featured": false,
-      "title": "El Gobierno confía en convalidar antes de Navidad el impuesto a la banca y otros decretos pendientes",
-      "summary": "La Diputación Permanente del Congreso podría reunirse el 22 de diciembre para votar cuatro reales decretos ley: la prórroga del impuesto bancario, los permisos por duelo y nacimiento, la regulación del crédito al consumo y las ayudas al transporte. El voto del PNV será determinante para algunas medidas.",
-      "source": "La Vanguardia",
-      "author": "Iñaki de las Heras",
-      "published_at": "7 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-convalidar-in-extremis-impuesto-banca.html",
-      "type": "Fiscalidad · Legislación económica",
+      "title": "El plan del PP para vender su participación pública en CaixaBank tropieza con el desinterés de la banca de inversión",
+      "summary": "El concurso para elegir un asesor que diseñe la operación ha quedado desierto después de que Alvarez & Marsal rechazara participar. La venta de la participación del Estado en la entidad figura entre las propuestas económicas del próximo Gobierno.",
+      "source": "Cinco Días",
+      "published_at": "7 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
+      "type": "Banca · Empresas",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "El Gobierno confía en convalidar in extremis el impuesto a la banca",
-          "author": "Iñaki de las Heras",
-          "published_at": "7 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-convalidar-in-extremis-impuesto-banca.html"
+          "source": "Cinco Días",
+          "title": "El plan del PP para vender su participación pública en CaixaBank tropieza con el desinterés de la banca de inversión",
+          "published_at": "7 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El automóvil español se acerca a las ventas prepandemia, pero frena la producción",
+      "summary": "Las matriculaciones se aproximan a los niveles de 2019, mientras las plantas nacionales atraviesan su peor ejercicio desde 2022. La divergencia entre ventas y fabricación apunta a la pérdida de ritmo de la industria española.",
+      "source": "Cinco Días",
+      "published_at": "7 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
+      "type": "Industria · Automoción",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "El automóvil español se acerca a las ventas prepandemia, pero frena la producción",
+          "published_at": "7 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Seguridad Social cambiará el cálculo de las pensiones de jubilación en 2027",
+      "summary": "Las personas que se jubilen podrán elegir entre dos fórmulas para calcular su prestación. El sistema dual forma parte de la reforma de pensiones aprobada en marzo de 2023 y busca adaptar el cálculo al historial de cotización.",
+      "source": "El Confidencial",
+      "published_at": "7 dic 2026 · 12:38",
+      "url": "https://www.elconfidencial.com/economia/2026-12-07/reforma-pensiones-calculo-jubilacion-1hms_4479858/",
+      "type": "Pensiones · Seguridad Social",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "La Seguridad Social cambiará el cálculo de las pensiones de jubilación en 2027",
+          "published_at": "7 dic 2026 · 12:38",
+          "url": "https://www.elconfidencial.com/economia/2026-12-07/reforma-pensiones-calculo-jubilacion-1hms_4479858/"
         }
       ],
       "image": "",
@@ -243,17 +827,15 @@
       "importance": "relevante",
       "featured": false,
       "title": "Redeia prepara una inversión récord de más de 17.000 millones para adaptar las redes eléctricas",
-      "summary": "La empresa participada por el Estado prevé un fuerte esfuerzo inversor para responder a la demanda de los centros de datos y a la electrificación del transporte. El plan incluye nuevas interconexiones con Francia y decisiones pendientes sobre el diseño del mercado eléctrico y la gobernanza de la red.",
+      "summary": "La compañía participada por el Estado prevé un fuerte esfuerzo inversor para responder al crecimiento de los centros de datos y a la electrificación del transporte. El plan incluye nuevas interconexiones y la modernización de la red.",
       "source": "EL PAÍS",
-      "author": "María Fernández",
       "published_at": "7 dic 2026 · 05:30",
       "url": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
-      "type": "Empresas · Energía e infraestructuras",
+      "type": "Energía · Infraestructuras",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "El cambio se abre paso en Redeia",
-          "author": "María Fernández",
+          "title": "Redeia prepara una inversión récord de más de 17.000 millones para adaptar las redes eléctricas",
           "published_at": "7 dic 2026 · 05:30",
           "url": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html"
         }
@@ -267,20 +849,254 @@
       "section": "economia",
       "importance": "relevante",
       "featured": false,
-      "title": "Una comunicación irresponsable de los avances criptográficos de la inteligencia artificial",
-      "summary": "Carmela Troncoso advierte de las implicaciones para la seguridad digital y la concentración de conocimiento derivadas de la comunicación restringida de avances criptográficos logrados con IA. El artículo plantea quién controla la información crítica sobre la seguridad de los sistemas.",
-      "source": "EL PAÍS",
-      "author": "Carmela Troncoso",
+      "title": "El gasoducto con Argelia amplía su capacidad ante el invierno europeo",
+      "summary": "El Medgaz podrá transportar hasta un 17% más de gas natural hasta marzo si las necesidades del mercado lo requieren. La ampliación refuerza el suministro argelino en un contexto de tensión energética en Europa.",
+      "source": "La Vanguardia",
+      "published_at": "7 dic 2026 · 07:00",
+      "url": "https://www.lavanguardia.com/economia/20261207/11702272/gasoducto-argelia-amplia-caudal-tenso-invierno-europeo.html",
+      "type": "Energía · Gas",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El gasoducto con Argelia amplía su capacidad ante el invierno europeo",
+          "published_at": "7 dic 2026 · 07:00",
+          "url": "https://www.lavanguardia.com/economia/20261207/11702272/gasoducto-argelia-amplia-caudal-tenso-invierno-europeo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El petróleo apunta a los 80 dólares en 2027 entre el exceso de oferta y los riesgos geopolíticos",
+      "summary": "Los analistas anticipan un aumento de la producción mundial, aunque la reposición de reservas y la incertidumbre sobre el estrecho de Ormuz pueden limitar la caída de los precios. El escenario dependerá también de la evolución de la demanda.",
+      "source": "Cinco Días",
       "published_at": "7 dic 2026 · 05:30",
-      "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
-      "type": "Tecnología · Ciberseguridad e IA",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html",
+      "type": "Mercados · Petróleo",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "El petróleo apunta a los 80 dólares en 2027 entre el exceso de oferta y los riesgos geopolíticos",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Wall Street abre una nueva etapa con la negociación de acciones durante 23 horas al día",
+      "summary": "La ampliación de los horarios de negociación apunta a transformar el acceso a los mercados estadounidenses. Los primeros movimientos siguen concentrados en los grandes valores tecnológicos.",
+      "source": "La Vanguardia",
+      "published_at": "7 dic 2026 · 11:31",
+      "url": "https://www.lavanguardia.com/economia/20261207/11702533/wall-street-acciones-negociar-23-horas.html",
+      "type": "Mercados · Bolsa",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Wall Street abre una nueva etapa con la negociación de acciones durante 23 horas al día",
+          "published_at": "7 dic 2026 · 11:31",
+          "url": "https://www.lavanguardia.com/economia/20261207/11702533/wall-street-acciones-negociar-23-horas.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Los centros de datos y la inteligencia artificial elevan la presión sobre el agua y las infraestructuras",
+      "summary": "La ONU advierte de que más de 900 millones de personas afrontan dificultades para obtener agua y apunta a la demanda de los centros de datos, los fenómenos extremos y los ataques a infraestructuras como factores de presión.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 12:16",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html",
+      "type": "Economía · Clima",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Una comunicación irresponsable de los avances criptográficos de la IA",
-          "author": "Carmela Troncoso",
+          "title": "Los centros de datos y la inteligencia artificial elevan la presión sobre el agua y las infraestructuras",
+          "published_at": "7 dic 2026 · 12:16",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "principal",
+      "featured": true,
+      "title": "‘La bola negra’ gana el premio a mejor película internacional en los BIFA",
+      "summary": "La película de Javier Calvo y Javier Ambrossi obtiene el reconocimiento del cine independiente británico y refuerza su posición en la carrera internacional. El filme, inspirado en una obra inacabada de Federico García Lorca, representará a España en los Oscar.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 11:38",
+      "url": "https://elpais.com/cultura/cine/2026-12-07/la-bola-negra-mejor-pelicula-internacional-en-premios-del-cine-independiente-britanico.html",
+      "type": "Cine · Premios",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "‘La bola negra’ gana el premio a mejor película internacional en los BIFA",
+          "published_at": "7 dic 2026 · 11:38",
+          "url": "https://elpais.com/cultura/cine/2026-12-07/la-bola-negra-mejor-pelicula-internacional-en-premios-del-cine-independiente-britanico.html"
+        },
+        {
+          "source": "El Confidencial",
+          "title": "‘La bola negra’, mejor película internacional en los premios del cine independiente británico",
+          "published_at": "7 dic 2026 · 09:48",
+          "url": "https://www.elconfidencial.com/cultura/2026-12-07/bola-negra-mejor-pelicula-bifa-1tna-1tps_4479779/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "principal",
+      "featured": true,
+      "title": "El valenciano Javier Zamora debuta con una novela de espionaje basada en hechos reales",
+      "summary": "El escritor presenta ‘Nunca fui uno de ellos’, una novela que define como un thriller con alma y que, según explica, está basada en hechos reales. El autor asegura que la inteligencia artificial intervino en torno al 70% del proceso de escritura.",
+      "source": "EFE",
+      "published_at": "7 dic 2026",
+      "url": "https://efe.com/cultura/2026/12/07/javier-zamora-debuta-con-una-novela-de-espionaje-con-alma-y-basada-en-hechos-reales/",
+      "type": "Libros · Narrativa",
+      "coverage": [
+        {
+          "source": "EFE",
+          "title": "El valenciano Javier Zamora debuta con una novela de espionaje basada en hechos reales",
+          "published_at": "7 dic 2026",
+          "url": "https://efe.com/cultura/2026/12/07/javier-zamora-debuta-con-una-novela-de-espionaje-con-alma-y-basada-en-hechos-reales/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "‘El mal padre’ y ‘La Pietà’ se reparten los grandes premios de los IX Premis Lola Gaos",
+      "summary": "Los galardones del audiovisual valenciano reconocen a las dos producciones en una edición que vuelve a poner el foco en el cine realizado en la Comunitat. La ceremonia distingue también el trabajo de profesionales y equipos del sector.",
+      "source": "eldiario.es",
+      "published_at": "7 dic 2026",
+      "url": "https://www.eldiario.es/comunitat-valenciana/cultura/mal-padre-pieta-llevan-grandes-premios-ix-premis-lola-gaos_1_13720500.html",
+      "type": "Cine · Premios valencianos",
+      "coverage": [
+        {
+          "source": "eldiario.es",
+          "title": "‘El mal padre’ y ‘La Pietà’ se reparten los grandes premios de los IX Premis Lola Gaos",
+          "published_at": "7 dic 2026",
+          "url": "https://www.eldiario.es/comunitat-valenciana/cultura/mal-padre-pieta-llevan-grandes-premios-ix-premis-lola-gaos_1_13720500.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Les Arts estrena una nueva producción de ‘Lohengrin’ de Damiano Michieletto",
+      "summary": "El Palau de les Arts presenta una nueva puesta en escena de la ópera de Wagner, con dirección musical de Sir Mark Elder. La producción se incorpora a la programación de la temporada del coliseo valenciano.",
+      "source": "eldiario.es",
+      "published_at": "7 dic 2026",
+      "url": "https://www.eldiario.es/comunitat-valenciana/cultura/arts-estrena-lohengrin-nueva-produccion-damiano-michieletto-direccion-sir-mark-elder_1_13720400.html",
+      "type": "Música · Ópera",
+      "coverage": [
+        {
+          "source": "eldiario.es",
+          "title": "Les Arts estrena una nueva producción de ‘Lohengrin’ de Damiano Michieletto",
+          "published_at": "7 dic 2026",
+          "url": "https://www.eldiario.es/comunitat-valenciana/cultura/arts-estrena-lohengrin-nueva-produccion-damiano-michieletto-direccion-sir-mark-elder_1_13720400.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Violeta Niebla reúne trece años de confesiones anónimas en un libro que invita a rascar sus páginas",
+      "summary": "La escritora y artista publica un volumen construido a partir de testimonios anónimos recogidos durante más de una década. El proyecto convierte la intimidad y los secretos cotidianos en materia literaria y visual.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/2026-12-07/trece-anos-de-confesiones-en-un-solo-libro-la-infidelidad-es-el-secreto-nacional.html",
+      "type": "Libros · Ensayo",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Violeta Niebla reúne trece años de confesiones anónimas en un libro que invita a rascar sus páginas",
           "published_at": "7 dic 2026 · 05:30",
-          "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html"
+          "url": "https://elpais.com/cultura/2026-12-07/trece-anos-de-confesiones-en-un-solo-libro-la-infidelidad-es-el-secreto-nacional.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Vanguardia selecciona los veinte mejores cómics infantiles y juveniles de 2026",
+      "summary": "La selección reúne títulos destacados del año en literatura gráfica para lectores jóvenes y ofrece un recorrido por distintas propuestas narrativas y estilos de ilustración.",
+      "source": "La Vanguardia",
+      "published_at": "7 dic 2026 · 07:00",
+      "url": "https://www.lavanguardia.com/cultura/culturas/20261207/11701703/20-mejores-comics-infantiles-juveniles-dejado-2026.html",
+      "type": "Libros · Cómic",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La Vanguardia selecciona los veinte mejores cómics infantiles y juveniles de 2026",
+          "published_at": "7 dic 2026 · 07:00",
+          "url": "https://www.lavanguardia.com/cultura/culturas/20261207/11701703/20-mejores-comics-infantiles-juveniles-dejado-2026.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La música canaria gana presencia en las listas españolas y consolida una nueva escena cultural",
+      "summary": "Tres artistas de las islas, encabezados por Quevedo, se sitúan entre los más escuchados del país. La tendencia se extiende también a la literatura, con nuevas voces que reivindican la identidad regional.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/2026-12-07/la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural-en-las-islas.html",
+      "type": "Música · Cultura popular",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La música canaria gana presencia en las listas españolas y consolida una nueva escena cultural",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/cultura/2026-12-07/la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural-en-las-islas.html"
         }
       ],
       "image": "",
@@ -292,20 +1108,18 @@
       "section": "cultura",
       "importance": "seguimiento",
       "featured": false,
-      "title": "Ídolos, ¿de quiénes?",
-      "summary": "Mamen Polaino cuestiona el respaldo institucional a los premios Ídolo y reflexiona sobre la influencia cultural y política de los creadores de contenido, la meritocracia de las redes y los modelos de reconocimiento público que se ofrecen a los jóvenes.",
-      "source": "La Vanguardia",
-      "author": "Mamen Polaino",
-      "published_at": "7 dic 2026 · 00:30",
-      "url": "https://www.lavanguardia.com/opinion/20261207/11700235/idolos-quienes.html",
-      "type": "Cultura · Opinión",
+      "title": "Erik Martínez publica un libro sobre las víctimas de la guerra, la dictadura y la Transición",
+      "summary": "El director y guionista escribe junto a su padre, secuestrado en 1976, una obra que utiliza las cicatrices y las secuelas físicas para cuestionar los relatos idealizados sobre la historia reciente de España.",
+      "source": "EL PAÍS",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/2026-12-07/erik-martinez-con-sus-cicatrices-y-huesos-rotos-las-victimas-de-la-guerra-la-dictadura-y-la-transicion-rompen-el-mito-de-un-pais-fantastico.html",
+      "type": "Libros · Memoria histórica",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "Ídolos, ¿de quiénes?",
-          "author": "Mamen Polaino",
-          "published_at": "7 dic 2026 · 00:30",
-          "url": "https://www.lavanguardia.com/opinion/20261207/11700235/idolos-quienes.html"
+          "source": "EL PAÍS",
+          "title": "Erik Martínez publica un libro sobre las víctimas de la guerra, la dictadura y la Transición",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/2026-12-07/erik-martinez-con-sus-cicatrices-y-huesos-rotos-las-victimas-de-la-guerra-la-dictadura-y-la-transicion-rompen-el-mito-de-un-pais-fantastico.html"
         }
       ],
       "image": "",
@@ -314,8 +1128,14 @@
       "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
-  "analysis": "## España\nLa negociación entre PP y Vox entra en una fase decisiva, con Feijóo defendiendo una coalición y un preacuerdo antes de la constitución de las Cortes. El PSOE empieza a construir el relato de su legado legislativo y a preparar la transición orgánica.\n\n## Comunitat Valenciana\nLa agenda combina la negociación nacional y sus posibles efectos sobre el Consell con dos actuaciones de prevención de inundaciones en la cuenca del Magro, en Utiel y Algemesí. Las piezas de Las Provincias se han identificado mediante RSS, pero sus páginas originales no han podido leerse.\n\n## Internacional\nLa devastación de Gaza tiene también una dimensión económica y de desarrollo humano documentada por Naciones Unidas. En Estados Unidos, las tormentas severas dejan daños y heridos en Arkansas.\n\n## Economía\nMedgaz eleva provisionalmente su capacidad técnica hasta 10.900 millones de metros cúbicos anuales. El Gobierno saliente intenta convalidar antes del cierre de legislatura varios decretos relevantes, mientras Redeia prepara inversiones de gran escala para la red eléctrica.\n\n## Cultura\nLa Vanguardia publica una reflexión sobre la institucionalización de los premios a creadores de contenido y el papel de los influencers en la cultura pública.",
+  "analysis": "## España\nLa jornada está dominada por la transición política abierta tras las elecciones del 29-N. PP y Vox avanzan hacia una coalición, acuerdan impulsar una comisión sobre el sistema electoral y elevan la presión sobre el Gobierno en funciones con un documento de 93 exigencias. La Junta Electoral de Melilla ha rechazado las reclamaciones de ambos partidos, un dato relevante para contextualizar el nuevo choque institucional.\n## Comunitat Valenciana\nLa actualidad valenciana combina reconstrucción y prevención tras la dana, con el avance de las obras de encauzamiento, las advertencias de la Sindicatura sobre los planes municipales y nuevos proyectos en la cuenca del Magro. Las lluvias extraordinarias dejan registros destacados en València, mientras la ciudad obtiene la Capitalidad Europea de la Innovación 2027.\n## Internacional\nLa guerra de Ucrania, la tensión en Oriente Próximo y la incertidumbre sobre el futuro de la misión de la ONU en Líbano concentran la atención. También destacan la formación de un posible Gobierno israelí sin Netanyahu, la carrera por la sucesión de António Guterres y el temor europeo a nuevas operaciones híbridas rusas.\n## Economía y sociedad\nBruselas prepara cambios en el control de fusiones para favorecer la escala empresarial europea. En España, la candidatura de Hernández de Cos al BCE, el debate sobre la participación pública en CaixaBank, la evolución del automóvil y los planes de inversión en redes eléctricas marcan la agenda económica.\n## Cultura\n‘La bola negra’ suma un nuevo reconocimiento internacional y refuerza su recorrido hacia los Oscar. La edición incorpora también novedades del audiovisual valenciano, la programación de Les Arts y varios títulos de narrativa, cómic y memoria histórica.",
   "archive": [
+    {
+      "date": "7 diciembre 2026",
+      "date_iso": "2026-12-07",
+      "title": "Edición ampliada · lunes 7 de diciembre · 46 noticias",
+      "url": "./data/archive/2026-12-07.json"
+    },
     {
       "date": "6 diciembre 2026",
       "title": "Edición de la mañana · domingo 6 de diciembre · 8 noticias",
