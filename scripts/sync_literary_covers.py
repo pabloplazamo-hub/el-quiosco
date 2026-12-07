@@ -62,7 +62,7 @@ def main():
             try:
                 blob = request(url)
                 target.write_bytes(blob)
-                book["cover_url"] = f"../assets/covers/{target.name}"
+                book["cover_url"] = f"assets/covers/{target.name}"
                 book["cover_source"] = url
                 book["cover_alt"] = f"Cubierta de {book.get('title','')}, edición española"
                 downloaded.append(book.get("title"))
