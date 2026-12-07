@@ -134,6 +134,27 @@ def main():
             continue
         unmatched.append((published, item))
 
+    # Merge strongly similar RSS headlines into existing editorial dossiers
+    # before creating new clusters, so different outlets do not duplicate a
+    # story already selected by the daily editorial process.
+    remaining = []
+    for published, item in unmatched:
+        section = section_for(item)
+        existing = next((s for s in stories
+                         if s.get("section") == section and similar(s.get("title"), item.get("title"))), None)
+        if existing:
+            coverage = existing.setdefault("coverage", [])
+            key = normalize_url(item.get("url"))
+            known = {normalize_url(entry.get("url")) for entry in coverage}
+            if key and key not in known:
+                coverage.append(build_coverage(item))
+                coverage_updates += 1
+            if len({entry.get("source") for entry in coverage if entry.get("source")}) > 1:
+                existing["importance"] = "principal"
+        else:
+            remaining.append((published, item))
+    unmatched = remaining
+
     # Group only strongly similar headlines within the same section. This is
     # intentionally conservative: uncertain matches remain separate stories.
     clusters = []
