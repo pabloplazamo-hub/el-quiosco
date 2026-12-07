@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "08:26",
+  "edition_label": "Edición de la mañana · lunes 7 de diciembre · 12 noticias",
+  "stories": [
+    {
+      "section": "espana",
+      "importance": "principal",
+      "featured": true,
+      "title": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
+      "summary": "El líder del PP se implica personalmente en la negociación con Vox y sitúa como fórmula prioritaria un Gobierno de coalición. Ambos partidos quieren avanzar hacia un preacuerdo programático antes de la constitución de las Cortes, el 23 de diciembre; la investidura se aplazaría previsiblemente hasta después de Reyes.",
+      "source": "EL PAÍS",
+      "author": "Elsa García de Blas · Virginia Martínez",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
+      "type": "Política · Formación de Gobierno",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
+          "author": "Elsa García de Blas · Virginia Martínez",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El PSOE se queda con el legado legislativo de Sánchez",
+      "summary": "Tras la derrota electoral y la dimisión de Pedro Sánchez, los socialistas preparan la defensa de las 80 normas aprobadas durante la legislatura y buscan reconstruir su proyecto y liderazgo desde la oposición. La pieza analiza el relato político con el que el partido afrontará la transición.",
+      "source": "EL PAÍS",
+      "author": "Anabel Díez",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html",
+      "type": "Política · PSOE",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El PSOE se queda con el legado legislativo de Sánchez",
+          "author": "Anabel Díez",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Constitución, punto de encuentro",
+      "summary": "La conmemoración del 48.º aniversario de la Constitución dejó una imagen de transición entre Pedro Sánchez y Alberto Núñez Feijóo. El presidente en funciones ofreció un traspaso de poderes modélico y el líder popular reiteró su preferencia por una coalición con Vox y su previsión de una investidura a mediados de enero.",
+      "source": "La Vanguardia",
+      "author": "Juan Carlos Merino",
+      "published_at": "7 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html",
+      "type": "Política · Transición institucional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La Constitución, punto de encuentro",
+          "author": "Juan Carlos Merino",
+          "published_at": "7 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "comunitat",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Magro tendrá más espacio de desagüe y balsas para reducir el riesgo de avenidas en Utiel y Algemesí",
+      "summary": "El proyecto plantea ampliar la capacidad hidráulica del río Magro y habilitar zonas de almacenamiento aguas arriba y abajo de la presa de Forata. La información se completa con un sistema local de avisos de crecidas para Utiel, La Torre y Caudete de las Fuentes, basado en medidores de lluvia y caudal. Los dos artículos proceden del RSS de Las Provincias; sus páginas originales no han podido abrirse en esta revisión.",
+      "source": "Las Provincias",
+      "author": "No consta en el inventario RSS",
+      "published_at": "7 dic 2026 · 01:07-01:08",
+      "url": "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html",
+      "type": "Agua · Prevención de inundaciones",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Un Magro más ancho en Utiel y Algemesí tendrá balsas para ayudar a Forata a frenar las avenidas",
+          "published_at": "7 dic 2026 · 01:08",
+          "url": "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html"
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Un sistema local de avisos alertará de crecidas en la cabecera del Magro",
+          "published_at": "7 dic 2026 · 01:07",
+          "url": "https://www.lasprovincias.es/comunitat/sistema-local-avisos-alertara-crecidas-cabecera-magro-20261207010746-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición.",
+      "verification_note": "Titulares, fecha, URL y extractos comprobados en RSS; página original no accesible en la consulta."
+    },
+    {
+      "section": "comunitat",
+      "importance": "relevante",
+      "featured": false,
+      "title": "PP y Vox, ¿a la valenciana?",
+      "summary": "Salvador Enguix analiza la fórmula de colaboración entre PP y Vox en la Comunitat Valenciana y el posible papel del partido de Santiago Abascal en un futuro Consell, en un momento en que ambas formaciones negocian la coalición que puede llevar a Alberto Núñez Feijóo a la Moncloa.",
+      "source": "La Vanguardia",
+      "author": "Salvador Enguix",
+      "published_at": "7 dic 2026 · 05:00",
+      "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html",
+      "type": "Política valenciana · PP y Vox",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "PP y Vox, ¿a la valenciana?",
+          "author": "Salvador Enguix",
+          "published_at": "7 dic 2026 · 05:00",
+          "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La economía de Gaza acumula un retroceso de décadas por la devastación de la guerra",
+      "summary": "Una evaluación de Naciones Unidas cifra en un 84% la contracción del PIB de Gaza en 2025 respecto a 2023 y estima un retroceso de 77 años en desarrollo humano. El análisis aborda las consecuencias económicas y sociales de la destrucción y la ocupación israelí.",
+      "source": "EL PAÍS",
+      "author": "Andreu Missé",
+      "published_at": "7 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
+      "type": "Oriente Próximo · Economía y sociedad",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Economía del genocidio en Gaza",
+          "author": "Andreu Missé",
+          "published_at": "7 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Un tornado deja decenas de heridos en Arkansas y las tormentas avanzan por el sur de Estados Unidos",
+      "summary": "Las tormentas que atraviesan el sur estadounidense han causado daños en Arkansas y mantienen la alerta meteorológica en varios estados. EL PAÍS recoge un balance provisional de al menos 25 heridos y daños en la localidad de Siloam Springs.",
+      "source": "EL PAÍS",
+      "author": "No consta en el RSS",
+      "published_at": "7 dic 2026 · 01:04 GMT",
+      "url": "https://elpais.com/us/2026-12-07/un-tornado-deja-al-menos-25-heridos-en-arkansas-y-las-tormentas-avanzan-por-el-sur-de-ee-uu.html",
+      "type": "Sucesos · Meteorología",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Un tornado deja al menos 25 heridos en Arkansas y las tormentas avanzan por el sur de EE UU",
+          "published_at": "7 dic 2026 · 01:04 GMT",
+          "url": "https://elpais.com/us/2026-12-07/un-tornado-deja-al-menos-25-heridos-en-arkansas-y-las-tormentas-avanzan-por-el-sur-de-ee-uu.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "principal",
+      "featured": true,
+      "title": "El Gobierno autoriza al gasoducto argelino de Medgaz su máxima capacidad de transporte",
+      "summary": "El Ejecutivo ha autorizado provisionalmente que Medgaz eleve su capacidad hasta 10.900 millones de metros cúbicos anuales. La ampliación, que depende de pruebas hasta abril, refuerza el suministro desde Argelia y la seguridad energética española; el gasoducto representó el 31% de las importaciones de gas entre enero y septiembre.",
+      "source": "Cinco Días",
+      "author": "No consta en el extracto consultado",
+      "published_at": "7 dic 2026",
+      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html",
+      "type": "Energía · Suministro de gas",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "El Gobierno autoriza al gasoducto argelino de Medgaz su máxima capacidad de transporte",
+          "url": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html"
+        },
+        {
+          "source": "El Español · Invertia",
+          "title": "El gasoducto Medgaz exprime al máximo su capacidad y bate un récord histórico para asegurar el suministro desde Argelia",
+          "author": "Laura Ojea",
+          "published_at": "7 dic 2026 · 05:00",
+          "url": "https://www.elespanol.com/invertia/empresas/energia/20261207/gasoducto-medgaz-exprime-maximo-capacidad-bate-record-historico-asegurar-suministro-argelia/1003744483638_0.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Gobierno confía en convalidar antes de Navidad el impuesto a la banca y otros decretos pendientes",
+      "summary": "La Diputación Permanente del Congreso podría reunirse el 22 de diciembre para votar cuatro reales decretos ley: la prórroga del impuesto bancario, los permisos por duelo y nacimiento, la regulación del crédito al consumo y las ayudas al transporte. El voto del PNV será determinante para algunas medidas.",
+      "source": "La Vanguardia",
+      "author": "Iñaki de las Heras",
+      "published_at": "7 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-convalidar-in-extremis-impuesto-banca.html",
+      "type": "Fiscalidad · Legislación económica",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El Gobierno confía en convalidar in extremis el impuesto a la banca",
+          "author": "Iñaki de las Heras",
+          "published_at": "7 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-convalidar-in-extremis-impuesto-banca.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Redeia prepara una inversión récord de más de 17.000 millones para adaptar las redes eléctricas",
+      "summary": "La empresa participada por el Estado prevé un fuerte esfuerzo inversor para responder a la demanda de los centros de datos y a la electrificación del transporte. El plan incluye nuevas interconexiones con Francia y decisiones pendientes sobre el diseño del mercado eléctrico y la gobernanza de la red.",
+      "source": "EL PAÍS",
+      "author": "María Fernández",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
+      "type": "Empresas · Energía e infraestructuras",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El cambio se abre paso en Redeia",
+          "author": "María Fernández",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Una comunicación irresponsable de los avances criptográficos de la inteligencia artificial",
+      "summary": "Carmela Troncoso advierte de las implicaciones para la seguridad digital y la concentración de conocimiento derivadas de la comunicación restringida de avances criptográficos logrados con IA. El artículo plantea quién controla la información crítica sobre la seguridad de los sistemas.",
+      "source": "EL PAÍS",
+      "author": "Carmela Troncoso",
+      "published_at": "7 dic 2026 · 05:30",
+      "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
+      "type": "Tecnología · Ciberseguridad e IA",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Una comunicación irresponsable de los avances criptográficos de la IA",
+          "author": "Carmela Troncoso",
+          "published_at": "7 dic 2026 · 05:30",
+          "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Ídolos, ¿de quiénes?",
+      "summary": "Mamen Polaino cuestiona el respaldo institucional a los premios Ídolo y reflexiona sobre la influencia cultural y política de los creadores de contenido, la meritocracia de las redes y los modelos de reconocimiento público que se ofrecen a los jóvenes.",
+      "source": "La Vanguardia",
+      "author": "Mamen Polaino",
+      "published_at": "7 dic 2026 · 00:30",
+      "url": "https://www.lavanguardia.com/opinion/20261207/11700235/idolos-quienes.html",
+      "type": "Cultura · Opinión",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Ídolos, ¿de quiénes?",
+          "author": "Mamen Polaino",
+          "published_at": "7 dic 2026 · 00:30",
+          "url": "https://www.lavanguardia.com/opinion/20261207/11700235/idolos-quienes.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    }
+  ],
+  "analysis": "## España\nLa negociación entre PP y Vox entra en una fase decisiva, con Feijóo defendiendo una coalición y un preacuerdo antes de la constitución de las Cortes. El PSOE empieza a construir el relato de su legado legislativo y a preparar la transición orgánica.\n\n## Comunitat Valenciana\nLa agenda combina la negociación nacional y sus posibles efectos sobre el Consell con dos actuaciones de prevención de inundaciones en la cuenca del Magro, en Utiel y Algemesí. Las piezas de Las Provincias se han identificado mediante RSS, pero sus páginas originales no han podido leerse.\n\n## Internacional\nLa devastación de Gaza tiene también una dimensión económica y de desarrollo humano documentada por Naciones Unidas. En Estados Unidos, las tormentas severas dejan daños y heridos en Arkansas.\n\n## Economía\nMedgaz eleva provisionalmente su capacidad técnica hasta 10.900 millones de metros cúbicos anuales. El Gobierno saliente intenta convalidar antes del cierre de legislatura varios decretos relevantes, mientras Redeia prepara inversiones de gran escala para la red eléctrica.\n\n## Cultura\nLa Vanguardia publica una reflexión sobre la institucionalización de los premios a creadores de contenido y el papel de los influencers en la cultura pública.",
+  "film_releases": [
+    {
+      "title": "Dos + Dos",
+      "release_date": "2026-12-11",
+      "genre": "Comedia · Romance",
+      "director": "Gracia Querejeta",
+      "cast": "Diego Martín, Natalia Verbeke, Marta Hazas, Sebastián Martínez, Lina Castrillón, Adriana Ozores",
+      "synopsis": "Una pareja en crisis se replantea su relación tras conocer que sus amigos practican el intercambio de parejas.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film613750.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film613750.html"
+    },
+    {
+      "title": "Cartas de Estado (Yellow Letters)",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "İlker Çatak",
+      "cast": "Özgü Namal, Tansu Biçer, Leyla Smyrna Cabas",
+      "synopsis": "Una pareja de artistas de Ankara pierde sus trabajos y debe rehacer su vida familiar en Estambul.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film487202.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film487202.html"
+    },
+    {
+      "title": "Jasmine & Jambo",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Música · Familiar",
+      "director": "Sílvia Cortés",
+      "cast": "Anna Moliner, Alex Warner, Tomeu Penya",
+      "synopsis": "Una partitura misteriosa conduce a Jasmine a Soundland, donde tratará de recuperar la armonía musical y afrontar su pérdida.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film973660.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film973660.html"
+    },
+    {
+      "title": "We Are Aliens",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Drama",
+      "director": "Kohei Kadowaki",
+      "cast": "Ryôta Bandô, Harumi Edo",
+      "synopsis": "La amistad rota entre dos compañeros de escuela persigue a uno de ellos durante su juventud.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film357282.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film357282.html"
+    },
+    {
+      "title": "Charlie, el superperro",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Comedia · Familiar",
+      "director": "Shea Wageman",
+      "cast": "Owen Wilson, Dawson Littman, Ruairi MacDonald",
+      "synopsis": "Un perro con superpoderes une fuerzas con un niño para detener los planes de un gato que amenaza a la humanidad.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film459110.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film459110.html"
+    },
+    {
+      "title": "Gurú",
+      "release_date": "2026-12-11",
+      "genre": "Drama · Suspense",
+      "director": "Yann Gozlan",
+      "cast": "Pierre Niney, Marion Barbeau, Anthony Bajon",
+      "synopsis": "Un exitoso gurú del desarrollo personal ve cómo su influencia y su negocio quedan bajo sospecha.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film293691.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film293691.html"
+    },
+    {
+      "title": "Lejos de los árboles",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Meritxell Colell",
+      "cast": "Angélica Castelló, José Luis López Cama, Teresita Sánchez",
+      "synopsis": "Una artista sonora viaja desde la selva hasta los Andes peruanos en un recorrido marcado por el duelo y la memoria.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film385436.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film385436.html"
+    },
+    {
+      "title": "Salen las lobas",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Claudia Estrada Tarascó",
+      "cast": "Valeria Estrada, Houda Marrouch Laamarti, Nessa Badji",
+      "synopsis": "Una adolescente es enviada a un centro de internamiento juvenil tras ser acusada por su padre.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film837486.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film837486.html"
+    },
+    {
+      "title": "El día que ella volvió",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Hong Sang-soo",
+      "cast": "Song Seon-mi, Cho Yun-hee, Park Mi-so",
+      "synopsis": "Una actriz que regresa al cine concede entrevistas que no consigue recordar con precisión, revelando las distorsiones de la memoria.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film752081.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film752081.html"
+    },
+    {
+      "title": "Censurada",
+      "release_date": "2026-12-11",
+      "genre": "Drama · Romance",
+      "director": "Mario Garza",
+      "cast": "Nerea Rodríguez, Sena Ortiz de Zárate, Marta Juániz",
+      "synopsis": "En la España de 1969, una joven organista inicia un romance prohibido que despierta su creatividad y deseo de rebelarse.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film440626.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film440626.html"
+    },
+    {
+      "title": "Hansel y Gretel: Misión Bella Durmiente",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Comedia · Familiar",
+      "director": "Vladimir Nikolaev",
+      "cast": "Polina Avdeyenko, Irina Chumantyeva",
+      "synopsis": "Hansel y Gretel, agentes de una agencia mágica, deben proteger a una princesa de una antigua maldición.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film789066.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film789066.html"
+    },
+    {
+      "title": "Kiro",
+      "release_date": "2026-12-11",
+      "genre": "Documental · Música",
+      "director": "María Yáñez",
+      "cast": "Ana Kiro, Brigitte Vasallo",
+      "synopsis": "Retrato de Ana Kiro, figura de la cultura popular gallega, su trayectoria musical y su relación con el público.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film635674.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film635674.html"
+    }
+  ],
+  "dogv_analysis": [],
+  "quality_control": {
+    "cutoff_local": "2026-12-07 08:26 Europe/Madrid",
+    "rss_ingestion": {
+      "generated_at": "2026-12-07T03:34:40+01:00",
+      "declared_feeds": 26,
+      "ok_feeds": 24,
+      "empty_feeds": 0,
+      "failed_feeds": 2,
+      "articles_received": 798,
+      "items_published_on_edition_date": 12,
+      "notes": "El inventario se generó a las 03:34 y sí contiene 12 entradas fechadas el 7 de diciembre. Sin embargo, la mayoría del total de 798 entradas son anteriores; no se ha tratado el total como actualidad del día.",
+      "feeds": [
+        {
+          "source": "EL PAÍS",
+          "feed": "Últimas noticias",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "España",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 19,
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Internacional",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 23,
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Economía",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 40,
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Cultura",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 40,
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Babelia",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 28,
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 26,
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "España",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 49,
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Internacional",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Economía",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://estaticos.elmundo.es/elmundo/rss/economia.xml"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Cultura",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Ciencia",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 49,
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 9,
+          "url": "http://rss.elconfidencial.com/"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "España",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "url": "https://rss.elconfidencial.com/espana/"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Internacional",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "url": "https://rss.elconfidencial.com/mundo/"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Economía",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "url": "https://rss.elconfidencial.com/economia/"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Cultura",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "url": "https://rss.elconfidencial.com/cultura/"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Sociedad",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "url": "https://rss.elconfidencial.com/sociedad/"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Tecnología",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "url": "https://rss.elconfidencial.com/tecnologia/"
+        },
+        {
+          "source": "La Vanguardia",
+          "feed": "Portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://www.lavanguardia.com/rss/home.xml"
+        },
+        {
+          "source": "La Vanguardia",
+          "feed": "Economía",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://www.lavanguardia.com/rss/economia.xml"
+        },
+        {
+          "source": "Levante-EMV",
+          "feed": "Comunitat Valenciana",
+          "status": "error",
+          "http_status": 406,
+          "item_count": 0,
+          "url": "https://www.levante-emv.com/rss/section/4511"
+        },
+        {
+          "source": "Levante-EMV",
+          "feed": "Política",
+          "status": "error",
+          "http_status": 406,
+          "item_count": 0,
+          "url": "https://www.levante-emv.com/rss/section/4509"
+        },
+        {
+          "source": "Las Provincias",
+          "feed": "Comunitat Valenciana",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://www.lasprovincias.es/rss/2.0/?section=/comunitat"
+        },
+        {
+          "source": "Las Provincias",
+          "feed": "Política",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://www.lasprovincias.es/rss/2.0/?section=/politica"
+        },
+        {
+          "source": "Las Provincias",
+          "feed": "Valencia ciudad",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "url": "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad"
+        }
+      ],
+      "priority_headers": {
+        "EL PAÍS": "6 feeds correctos; piezas individuales del día verificadas mediante artículos y buscador.",
+        "EL MUNDO": "6 feeds correctos; los artículos individuales consultados devuelven bloqueo; no se incorporan piezas no contrastadas.",
+        "La Vanguardia": "2 feeds correctos; portada, política y economía consultadas; artículos individuales abiertos.",
+        "El Confidencial": "7 feeds correctos; páginas originales bloqueadas; se han excluido sus piezas no contrastadas."
+      }
+    },
+    "sources_consulted": [
+      "https://elpais.com/",
+      "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
+      "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html",
+      "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html",
+      "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html",
+      "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-en-convalidar-in-extremis-impuesto-banca.html",
+      "https://www.lavanguardia.com/opinion/20261207/11700235/idolos-quienes.html",
+      "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
+      "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
+      "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
+      "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html",
+      "https://www.elespanol.com/invertia/empresas/energia/20261207/gasoducto-medgaz-exprime-maximo-capacidad-bate-record-historico-asegurar-suministro-argelia/1003744483638_0.html",
+      "https://www.lasprovincias.es/comunitat/magro-ancho-utiel-algemesi-balsas-ayudar-forata-20261207010807-nt.html",
+      "https://www.lasprovincias.es/comunitat/sistema-local-avisos-alertara-crecidas-cabecera-magro-20261207010746-nt.html",
+      "https://www.filmaffinity.com/es/rdcat.php?id=upc_th_es",
+      "https://www.cultura.gob.es/cultura/areas/cine/industria-cine/trailers.html"
+    ],
+    "reviewed_counts": {
+      "espana": 3,
+      "comunitat": 3,
+      "internacional": 2,
+      "economia": 4,
+      "cultura": 1
+    },
+    "included_counts": {
+      "espana": 3,
+      "comunitat": 2,
+      "internacional": 2,
+      "economia": 4,
+      "cultura": 1
+    },
+    "grouped_duplicates": 1,
+    "access_limitations": "Las páginas de EL MUNDO y El Confidencial devolvieron bloqueo al abrirse; se excluyeron los titulares de sus RSS que no pudieron contrastarse. Las dos piezas de Las Provincias sobre el Magro se conservaron con enlace y metadatos RSS, pero no se pudo leer el artículo original. Los dos RSS de Levante-EMV fallaron con HTTP 406. No se ha conseguido revisar íntegramente la cobertura cultural ni las secciones locales de todas las cabeceras.",
+    "priority_headers": {
+      "EL PAÍS": "Feeds correctos; 3 artículos de hoy consultados; cobertura parcial de secciones.",
+      "EL MUNDO": "Feeds correctos; página individual bloqueada; no se declara revisión completa.",
+      "La Vanguardia": "Feeds correctos; política, economía, Comunitat y opinión consultadas.",
+      "El Confidencial": "Feeds correctos; páginas individuales bloqueadas; no se declara revisión completa."
+    },
+    "dogv": "No se ha localizado edición del DOGV fechada el 7 de diciembre. El último número localizable es el 10508, de 4 de diciembre. No se modifica dogv_analysis ni dogv_archive ante la ausencia de nuevo número.",
+    "cine": "Actualizado el lunes 7 de diciembre para los estrenos del 11 de diciembre. Se han enlazado fichas individuales de FilmAffinity verificadas.",
+    "literary_releases": "Sin cambios: last_catalog_update es 2026-12-05; no han transcurrido 14 días."
+  }
+}
