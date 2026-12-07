@@ -32,6 +32,31 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
+      "title": "La Constitución, punto de encuentro",
+      "summary": "La conmemoración del 48.º aniversario de la Constitución dejó una imagen de transición entre Pedro Sánchez y Alberto Núñez Feijóo. El presidente en funciones ofreció un traspaso de poderes modélico y el líder popular reiteró su preferencia por una coalición con Vox y su previsión de una investidura a mediados de enero.",
+      "source": "La Vanguardia",
+      "author": "Juan Carlos Merino",
+      "published_at": "7 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html",
+      "type": "Política · Transición institucional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La Constitución, punto de encuentro",
+          "author": "Juan Carlos Merino",
+          "published_at": "7 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
       "title": "El PSOE se queda con el legado legislativo de Sánchez",
       "summary": "Tras la derrota electoral y la dimisión de Pedro Sánchez, los socialistas preparan la defensa de las 80 normas aprobadas durante la legislatura y buscan reconstruir su proyecto y liderazgo desde la oposición. La pieza analiza el relato político con el que el partido afrontará la transición.",
       "source": "EL PAÍS",
@@ -54,23 +79,23 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "espana",
+      "section": "comunitat",
       "importance": "relevante",
       "featured": false,
-      "title": "La Constitución, punto de encuentro",
-      "summary": "La conmemoración del 48.º aniversario de la Constitución dejó una imagen de transición entre Pedro Sánchez y Alberto Núñez Feijóo. El presidente en funciones ofreció un traspaso de poderes modélico y el líder popular reiteró su preferencia por una coalición con Vox y su previsión de una investidura a mediados de enero.",
+      "title": "PP y Vox, ¿a la valenciana?",
+      "summary": "Salvador Enguix analiza la fórmula de colaboración entre PP y Vox en la Comunitat Valenciana y el posible papel del partido de Santiago Abascal en un futuro Consell, en un momento en que ambas formaciones negocian la coalición que puede llevar a Alberto Núñez Feijóo a la Moncloa.",
       "source": "La Vanguardia",
-      "author": "Juan Carlos Merino",
-      "published_at": "7 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html",
-      "type": "Política · Transición institucional",
+      "author": "Salvador Enguix",
+      "published_at": "7 dic 2026 · 05:00",
+      "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html",
+      "type": "Política valenciana · PP y Vox",
       "coverage": [
         {
           "source": "La Vanguardia",
-          "title": "La Constitución, punto de encuentro",
-          "author": "Juan Carlos Merino",
-          "published_at": "7 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/politica/20261207/11702298/constitucion-punto-encuentro.html"
+          "title": "PP y Vox, ¿a la valenciana?",
+          "author": "Salvador Enguix",
+          "published_at": "7 dic 2026 · 05:00",
+          "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html"
         }
       ],
       "image": "",
@@ -108,31 +133,6 @@
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición.",
       "verification_note": "Titulares, fecha, URL y extractos comprobados en RSS; página original no accesible en la consulta."
-    },
-    {
-      "section": "comunitat",
-      "importance": "relevante",
-      "featured": false,
-      "title": "PP y Vox, ¿a la valenciana?",
-      "summary": "Salvador Enguix analiza la fórmula de colaboración entre PP y Vox en la Comunitat Valenciana y el posible papel del partido de Santiago Abascal en un futuro Consell, en un momento en que ambas formaciones negocian la coalición que puede llevar a Alberto Núñez Feijóo a la Moncloa.",
-      "source": "La Vanguardia",
-      "author": "Salvador Enguix",
-      "published_at": "7 dic 2026 · 05:00",
-      "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html",
-      "type": "Política valenciana · PP y Vox",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "PP y Vox, ¿a la valenciana?",
-          "author": "Salvador Enguix",
-          "published_at": "7 dic 2026 · 05:00",
-          "url": "https://www.lavanguardia.com/local/valencia/20261207/11702114/pp-vox-valenciana.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
     },
     {
       "section": "internacional",
