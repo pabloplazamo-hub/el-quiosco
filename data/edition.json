@@ -25,12 +25,6 @@
           "title": "La hoja de ruta de PP y Vox: programa antes de Nochebuena, investidura después de Reyes y priorizar una coalición",
           "published_at": "7 dic 2026 · 05:00",
           "url": "https://www.elconfidencial.com/espana/2026-12-07/la-hoja-de-ruta-de-pp-y-vox-programa-antes-de-nochebuena-investidura-despues-reyes-y-prioridad-a-una_4479656/"
-        },
-        {
-          "source": "Cadena SER",
-          "title": "Feijóo insiste en una coalición bien fundada como prioridad para la formación de Gobierno con Vox",
-          "published_at": "7 dic 2026 · 07:48",
-          "url": "https://cadenaser.com/actualidad/politica/"
         }
       ],
       "image": "",
@@ -229,16 +223,28 @@
       "featured": true,
       "title": "València logra la Capitalidad Europea de la Innovación 2027",
       "summary": "La ciudad se impone a Madrid y Montpellier en la elección europea y obtiene el reconocimiento por su estrategia de innovación urbana, colaboración público-privada y desarrollo de soluciones tecnológicas para los retos de la ciudad.",
-      "source": "20minutos",
-      "published_at": "7 dic 2026 · 11:56",
-      "url": "https://www.20minutos.es/valencia/valencia-se-impone-madrid-montpellier-como-capital-europea-innovacion-2027_6900000_0.html",
+      "source": "Valencia Plaza",
+      "published_at": "3 dic 2026 · 11:40",
+      "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027",
       "type": "Ciudad · Innovación",
       "coverage": [
         {
-          "source": "20minutos",
-          "title": "València logra la Capitalidad Europea de la Innovación 2027",
-          "published_at": "7 dic 2026 · 11:56",
-          "url": "https://www.20minutos.es/valencia/valencia-se-impone-madrid-montpellier-como-capital-europea-innovacion-2027_6900000_0.html"
+          "source": "Valencia Plaza",
+          "title": "València gana la Capitalidad Europea de la Innovación 2027",
+          "published_at": "3 dic 2026 · 11:40",
+          "url": "https://valenciaplaza.com/valenciaplaza/valencia/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027"
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Valencia gana la capitalidad europea de la innovación 2027 entre más de 20 ciudades",
+          "published_at": "3 dic 2026 · 16:25",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-03/valencia-gana-la-capitalidad-europea-de-la-innovacion-2027-entre-mas-de-20-ciudades.html"
+        },
+        {
+          "source": "eldiario.es",
+          "title": "València gana la Capitalidad Europea de la Innovación 2027 entre más de 20 ciudades",
+          "published_at": "3 dic 2026 · 18:22",
+          "url": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-gana-capitalidad-europea-innovacion-2027-20-ciudades_1_13715264.html"
         }
       ],
       "image": "",
@@ -974,14 +980,14 @@
       "summary": "El escritor presenta ‘Nunca fui uno de ellos’, una novela que define como un thriller con alma y que, según explica, está basada en hechos reales. El autor asegura que la inteligencia artificial intervino en torno al 70% del proceso de escritura.",
       "source": "EFE",
       "published_at": "7 dic 2026",
-      "url": "https://efe.com/cultura/2026/12/07/javier-zamora-debuta-con-una-novela-de-espionaje-con-alma-y-basada-en-hechos-reales/",
+      "url": "https://efe.com/comunidad-valenciana/2026-12-07/javier-zamora-debuta-con-una-novela-de-espionaje-con-alma-y-basada-en-hechos-reales/",
       "type": "Libros · Narrativa",
       "coverage": [
         {
           "source": "EFE",
-          "title": "El valenciano Javier Zamora debuta con una novela de espionaje basada en hechos reales",
+          "title": "Javier Zamora debuta con una novela de espionaje «con alma» y basada en hechos reales",
           "published_at": "7 dic 2026",
-          "url": "https://efe.com/cultura/2026/12/07/javier-zamora-debuta-con-una-novela-de-espionaje-con-alma-y-basada-en-hechos-reales/"
+          "url": "https://efe.com/comunidad-valenciana/2026-12-07/javier-zamora-debuta-con-una-novela-de-espionaje-con-alma-y-basada-en-hechos-reales/"
         }
       ],
       "image": "",
@@ -997,14 +1003,20 @@
       "summary": "Los galardones del audiovisual valenciano reconocen a las dos producciones en una edición que vuelve a poner el foco en el cine realizado en la Comunitat. La ceremonia distingue también el trabajo de profesionales y equipos del sector.",
       "source": "eldiario.es",
       "published_at": "7 dic 2026",
-      "url": "https://www.eldiario.es/comunitat-valenciana/cultura/mal-padre-pieta-llevan-grandes-premios-ix-premis-lola-gaos_1_13720500.html",
+      "url": "https://www.eldiario.es/comunitat-valenciana/cultura/mal-padre-pieta-llevan-grandes-premios-ix-premis-lola-gaos_1_13719541.html",
       "type": "Cine · Premios valencianos",
       "coverage": [
         {
           "source": "eldiario.es",
-          "title": "‘El mal padre’ y ‘La Pietà’ se reparten los grandes premios de los IX Premis Lola Gaos",
-          "published_at": "7 dic 2026",
-          "url": "https://www.eldiario.es/comunitat-valenciana/cultura/mal-padre-pieta-llevan-grandes-premios-ix-premis-lola-gaos_1_13720500.html"
+          "title": "‘El mal padre’ y ‘La Pietà’ se llevan los grandes premios de los IX Premis Lola Gaos",
+          "published_at": "5 dic 2026 · 21:59",
+          "url": "https://www.eldiario.es/comunitat-valenciana/cultura/mal-padre-pieta-llevan-grandes-premios-ix-premis-lola-gaos_1_13719541.html"
+        },
+        {
+          "source": "À Punt",
+          "title": "‘El mal padre’ i ‘La Pietà’ s’emporten els principals guardons dels IX Premis Lola Gaos",
+          "published_at": "5 dic 2026 · 21:06",
+          "url": "https://www.apuntmedia.es/noticies/cultura/mal-padre-pieta-s-emporten-principals-guardons-ix-premis-lola-gaos_1_1913869.html"
         }
       ],
       "image": "",
@@ -1019,15 +1031,15 @@
       "title": "Les Arts estrena una nueva producción de ‘Lohengrin’ de Damiano Michieletto",
       "summary": "El Palau de les Arts presenta una nueva puesta en escena de la ópera de Wagner, con dirección musical de Sir Mark Elder. La producción se incorpora a la programación de la temporada del coliseo valenciano.",
       "source": "eldiario.es",
-      "published_at": "7 dic 2026",
-      "url": "https://www.eldiario.es/comunitat-valenciana/cultura/arts-estrena-lohengrin-nueva-produccion-damiano-michieletto-direccion-sir-mark-elder_1_13720400.html",
+      "published_at": "3 dic 2026 · 17:08",
+      "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/les-arts-estrena-lohengrin-nueva-produccion-damiano-michieletto-direccion-sir-mark-elder_132_13714948.html",
       "type": "Música · Ópera",
       "coverage": [
         {
           "source": "eldiario.es",
-          "title": "Les Arts estrena una nueva producción de ‘Lohengrin’ de Damiano Michieletto",
-          "published_at": "7 dic 2026",
-          "url": "https://www.eldiario.es/comunitat-valenciana/cultura/arts-estrena-lohengrin-nueva-produccion-damiano-michieletto-direccion-sir-mark-elder_1_13720400.html"
+          "title": "Les Arts estrena ‘Lohengrin’ en una nueva producción de Damiano Michieletto y con dirección de Sir Mark Elder",
+          "published_at": "3 dic 2026 · 17:08",
+          "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/les-arts-estrena-lohengrin-nueva-produccion-damiano-michieletto-direccion-sir-mark-elder_132_13714948.html"
         }
       ],
       "image": "",
