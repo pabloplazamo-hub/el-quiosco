@@ -1,5 +1,9 @@
 name: Build and publish El Quiosco
 on:
+  push:
+    branches: [main]
+    paths:
+      - "data/rss_latest.json"
   workflow_dispatch:
 permissions:
   contents: write
