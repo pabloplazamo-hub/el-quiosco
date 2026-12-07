@@ -5,6 +5,7 @@ on:
       - "data/sources.json"
       - "scripts/fetch_sources.py"
       - ".github/workflows/rss-ingestion.yml"
+      - "data/rss_refresh_request.json"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
