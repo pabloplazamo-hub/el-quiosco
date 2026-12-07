@@ -121,7 +121,7 @@ def main():
  archive=old.get("archive",[]) if isinstance(old.get("archive"),list) else []
  archive=[a for a in archive if a.get("date_iso")!=day]
  archive.insert(0,{"date":now.strftime("%-d %B %Y"),"date_iso":day,"title":f"Edición diaria · {len(unique)} noticias y dossiers","url":f"./data/archive/{day}.json"})
- data={"date":day,"updated_at":now.strftime("%H:%M"),"edition_label":f"Edición diaria · {now.strftime('%H:%M')}","stories":unique,"analysis":"\n\n".join(analyses),"archive":archive}
+ data={"date":day,"updated_at":now.strftime("%H:%M"),"edition_label":f"Edición diaria · {now.strftime('%H:%M')}","stories":unique,"film_releases":old.get("film_releases",[]) if isinstance(old.get("film_releases"),list) else [],"analysis":"\n\n".join(analyses),"archive":archive}
  DATA.mkdir(parents=True,exist_ok=True); ARCHIVE.mkdir(parents=True,exist_ok=True)
  raw=json.dumps(data,ensure_ascii=False,indent=2)+"\n"
  EDITION.write_text(raw,encoding="utf-8"); (ARCHIVE/(day+".json")).write_text(raw,encoding="utf-8")
