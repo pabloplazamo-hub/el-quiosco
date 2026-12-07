@@ -364,17 +364,6 @@
   ],
   "film_releases": [
     {
-      "title": "Dos + Dos",
-      "release_date": "2026-12-11",
-      "genre": "Comedia · Romance",
-      "director": "Gracia Querejeta",
-      "cast": "Diego Martín, Natalia Verbeke, Marta Hazas, Sebastián Martínez, Lina Castrillón, Adriana Ozores",
-      "synopsis": "Una pareja en crisis se replantea su relación tras conocer que sus amigos practican el intercambio de parejas.",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film613750.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film613750.html"
-    },
-    {
       "title": "Cartas de Estado (Yellow Letters)",
       "release_date": "2026-12-11",
       "genre": "Drama",
@@ -386,26 +375,15 @@
       "filmaffinity_url": "https://www.filmaffinity.com/es/film487202.html"
     },
     {
-      "title": "Jasmine & Jambo",
+      "title": "Censurada",
       "release_date": "2026-12-11",
-      "genre": "Animación · Música · Familiar",
-      "director": "Sílvia Cortés",
-      "cast": "Anna Moliner, Alex Warner, Tomeu Penya",
-      "synopsis": "Una partitura misteriosa conduce a Jasmine a Soundland, donde tratará de recuperar la armonía musical y afrontar su pérdida.",
+      "genre": "Drama · Romance",
+      "director": "Mario Garza",
+      "cast": "Nerea Rodríguez, Sena Ortiz de Zárate, Marta Juániz",
+      "synopsis": "En la España de 1969, una joven organista inicia un romance prohibido que despierta su creatividad y deseo de rebelarse.",
       "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film973660.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film973660.html"
-    },
-    {
-      "title": "We Are Aliens",
-      "release_date": "2026-12-11",
-      "genre": "Animación · Drama",
-      "director": "Kohei Kadowaki",
-      "cast": "Ryôta Bandô, Harumi Edo",
-      "synopsis": "La amistad rota entre dos compañeros de escuela persigue a uno de ellos durante su juventud.",
-      "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film357282.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film357282.html"
+      "source_url": "https://www.filmaffinity.com/es/film440626.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film440626.html"
     },
     {
       "title": "Charlie, el superperro",
@@ -419,6 +397,28 @@
       "filmaffinity_url": "https://www.filmaffinity.com/es/film459110.html"
     },
     {
+      "title": "Dos + Dos",
+      "release_date": "2026-12-11",
+      "genre": "Comedia · Romance",
+      "director": "Gracia Querejeta",
+      "cast": "Diego Martín, Natalia Verbeke, Marta Hazas, Sebastián Martínez, Lina Castrillón, Adriana Ozores",
+      "synopsis": "Una pareja en crisis se replantea su relación tras conocer que sus amigos practican el intercambio de parejas.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film613750.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film613750.html"
+    },
+    {
+      "title": "El día que ella volvió",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Hong Sang-soo",
+      "cast": "Song Seon-mi, Cho Yun-hee, Park Mi-so",
+      "synopsis": "Una actriz que regresa al cine concede entrevistas que no consigue recordar con precisión, revelando las distorsiones de la memoria.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film752081.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film752081.html"
+    },
+    {
       "title": "Gurú",
       "release_date": "2026-12-11",
       "genre": "Drama · Suspense",
@@ -428,6 +428,39 @@
       "source": "FilmAffinity",
       "source_url": "https://www.filmaffinity.com/es/film293691.html",
       "filmaffinity_url": "https://www.filmaffinity.com/es/film293691.html"
+    },
+    {
+      "title": "Hansel y Gretel: Misión Bella Durmiente",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Comedia · Familiar",
+      "director": "Vladimir Nikolaev",
+      "cast": "Polina Avdeyenko, Irina Chumantyeva",
+      "synopsis": "Hansel y Gretel, agentes de una agencia mágica, deben proteger a una princesa de una antigua maldición.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film789066.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film789066.html"
+    },
+    {
+      "title": "Jasmine & Jambo",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Música · Familiar",
+      "director": "Sílvia Cortés",
+      "cast": "Anna Moliner, Alex Warner, Tomeu Penya",
+      "synopsis": "Una partitura misteriosa conduce a Jasmine a Soundland, donde tratará de recuperar la armonía musical y afrontar su pérdida.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film973660.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film973660.html"
+    },
+    {
+      "title": "Kiro",
+      "release_date": "2026-12-11",
+      "genre": "Documental · Música",
+      "director": "María Yáñez",
+      "cast": "Ana Kiro, Brigitte Vasallo",
+      "synopsis": "Retrato de Ana Kiro, figura de la cultura popular gallega, su trayectoria musical y su relación con el público.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film635674.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film635674.html"
     },
     {
       "title": "Lejos de los árboles",
@@ -452,48 +485,125 @@
       "filmaffinity_url": "https://www.filmaffinity.com/es/film837486.html"
     },
     {
-      "title": "El día que ella volvió",
+      "title": "We Are Aliens",
       "release_date": "2026-12-11",
+      "genre": "Animación · Drama",
+      "director": "Kohei Kadowaki",
+      "cast": "Ryôta Bandô, Harumi Edo",
+      "synopsis": "La amistad rota entre dos compañeros de escuela persigue a uno de ellos durante su juventud.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film357282.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film357282.html"
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "release_date": "2026-12-17",
+      "genre": "Acción · Ciencia ficción",
+      "director": "Anthony y Joe Russo",
+      "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal",
+      "synopsis": "Los héroes de distintos universos se enfrentan a la amenaza de Victor von Doom.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film302450.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film302450.html"
+    },
+    {
+      "title": "Desmadre en la granja",
+      "release_date": "2026-12-18",
+      "genre": "Animación · Comedia",
+      "director": "Andy Serkis",
+      "cast": "Seth Rogen, Woody Harrelson, Glenn Close",
+      "synopsis": "Los animales de una granja se rebelan y desencadenan una aventura animada.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film970668.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film970668.html"
+    },
+    {
+      "title": "Dune: Parte Tres",
+      "release_date": "2026-12-18",
+      "genre": "Ciencia ficción · Aventuras",
+      "director": "Denis Villeneuve",
+      "cast": "Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson",
+      "synopsis": "Paul Atreides afronta nuevas conspiraciones y amenazas tras consolidar su poder en Arrakis.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film766877.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film766877.html"
+    },
+    {
+      "title": "Talento para matar",
+      "release_date": "2026-12-18",
+      "genre": "Thriller · Drama",
+      "director": "Anton Corbijn",
+      "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke",
+      "synopsis": "Un joven agente literario viaja a Suiza para convencer a Patricia Highsmith de que escriba una nueva novela.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film685783.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film685783.html"
+    },
+    {
+      "title": "Año cero: El nacimiento de Cristo",
+      "release_date": "2026-12-25",
       "genre": "Drama",
-      "director": "Hong Sang-soo",
-      "cast": "Song Seon-mi, Cho Yun-hee, Park Mi-so",
-      "synopsis": "Una actriz que regresa al cine concede entrevistas que no consigue recordar con precisión, revelando las distorsiones de la memoria.",
+      "director": "Alejandro Monteverde",
+      "cast": "Deva Cassel, Sam Worthington, Ben Mendelsohn",
+      "synopsis": "La amenaza de Herodes obliga a María a proteger al niño anunciado por las profecías.",
       "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film752081.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film752081.html"
+      "source_url": "https://www.filmaffinity.com/es/film492442.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film492442.html"
     },
     {
-      "title": "Censurada",
-      "release_date": "2026-12-11",
-      "genre": "Drama · Romance",
-      "director": "Mario Garza",
-      "cast": "Nerea Rodríguez, Sena Ortiz de Zárate, Marta Juániz",
-      "synopsis": "En la España de 1969, una joven organista inicia un romance prohibido que despierta su creatividad y deseo de rebelarse.",
+      "title": "Jumanji: Mundo abierto",
+      "release_date": "2026-12-25",
+      "genre": "Aventuras · Fantástico · Comedia",
+      "director": "Jake Kasdan",
+      "cast": "Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan",
+      "synopsis": "Jumanji abandona la consola y lleva el caos al mundo real.",
       "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film440626.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film440626.html"
+      "source_url": "https://www.filmaffinity.com/es/film592449.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film592449.html"
     },
     {
-      "title": "Hansel y Gretel: Misión Bella Durmiente",
-      "release_date": "2026-12-11",
+      "title": "Puedes verlo todo (You Can See Everything)",
+      "release_date": "2026-12-25",
+      "genre": "Documental",
+      "director": "Nathan Fielder y Lance Oppenheim",
+      "cast": "Elizabeth Holmes, Nathan Fielder, Amanda Seyfried",
+      "synopsis": "Un equipo de rodaje documenta la vida de Elizabeth Holmes antes de su ingreso en prisión.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film757838.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film757838.html"
+    },
+    {
+      "title": "Sucederá esta noche",
+      "release_date": "2026-12-25",
+      "genre": "Romance · Drama",
+      "director": "Nanni Moretti",
+      "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro",
+      "synopsis": "Varias historias sentimentales se cruzan en una película inspirada en relatos de Eshkol Nevo.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film822886.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film822886.html"
+    },
+    {
+      "title": "Angry Birds 3: La película",
+      "release_date": "2027-01-01",
       "genre": "Animación · Comedia · Familiar",
-      "director": "Vladimir Nikolaev",
-      "cast": "Polina Avdeyenko, Irina Chumantyeva",
-      "synopsis": "Hansel y Gretel, agentes de una agencia mágica, deben proteger a una princesa de una antigua maldición.",
+      "director": "John Rice",
+      "cast": "Jason Sudeikis, Josh Gad, Emma Myers",
+      "synopsis": "Un Angry Bird afronta la paternidad y una nueva amenaza para el mundo.",
       "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film789066.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film789066.html"
+      "source_url": "https://www.filmaffinity.com/es/film105531.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film105531.html"
     },
     {
-      "title": "Kiro",
-      "release_date": "2026-12-11",
-      "genre": "Documental · Música",
-      "director": "María Yáñez",
-      "cast": "Ana Kiro, Brigitte Vasallo",
-      "synopsis": "Retrato de Ana Kiro, figura de la cultura popular gallega, su trayectoria musical y su relación con el público.",
+      "title": "Perfectos conocidos",
+      "release_date": "2027-01-01",
+      "genre": "Comedia · Drama",
+      "director": "Javier Fesser",
+      "cast": "Ernesto Alterio, Juana Acosta, Elena Irureta, Miguel Rellán",
+      "synopsis": "Tres generaciones de una familia quedan aisladas en una isla tras la erupción de un volcán.",
       "source": "FilmAffinity",
-      "source_url": "https://www.filmaffinity.com/es/film635674.html",
-      "filmaffinity_url": "https://www.filmaffinity.com/es/film635674.html"
+      "source_url": "https://www.filmaffinity.com/es/film826748.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film826748.html"
     }
   ],
   "dogv_analysis": [
