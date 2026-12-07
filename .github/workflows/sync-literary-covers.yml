@@ -1,0 +1,32 @@
+name: Descargar y alojar cubiertas literarias
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: quiosco-literary-covers
+  cancel-in-progress: false
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar, validar y descargar cubiertas
+        run: python scripts/sync_literary_covers.py
+      - name: Guardar cubiertas locales y catálogo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/literary_releases.json assets/covers/
+          if git diff --cached --quiet; then
+            echo "No hay cambios que guardar."
+          else
+            git commit -m "Download and pin literary book covers locally"
+            git pull --rebase origin main
+            git push
+          fi
