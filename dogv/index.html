@@ -110,7 +110,7 @@ async function load(){
  const response=await fetch('/el-quiosco/data/dogv_archive.json?t='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('No se pudo recuperar el archivo ('+response.status+')');
  const archive=await response.json();dogvEditions=(archive.editions||[]).filter(x=>x.date).sort((a,b)=>b.date.localeCompare(a.date));
  if(!dogvEditions.length){document.getElementById('calendar-month').textContent='Sin fechas archivadas';document.getElementById('analysis-content').innerHTML='<div class="empty">Todavía no hay análisis archivados.</div>';return;}
- const requested=new URLSearchParams(location.search).get('fecha'),selected=dogvEditions.find(x=>x.date===requested)||dogvEditions[0];selectedDate=selected.date;
+ const requested=new URLSearchParams(location.search).get('fecha'),selected=dogvEditions.find(x=>x.date===requested)||dogvEditions.find(x=>(x.dogv_analysis||[]).length>0)||dogvEditions[0];selectedDate=selected.date;
  const [y,m]=selectedDate.split('-').map(Number);calendarMonth=new Date(y,m-1,1);renderCalendar();selectEdition(selectedDate);
  const trigger=document.getElementById('calendar-trigger'),popup=document.getElementById('dogv-calendar');
  trigger.addEventListener('click',()=>{popup.hidden=!popup.hidden;trigger.setAttribute('aria-expanded',String(!popup.hidden));});
