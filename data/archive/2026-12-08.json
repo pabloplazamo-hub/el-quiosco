@@ -33,52 +33,6 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Marlaska no recogerá su acta de diputado y se reincorporará a la carrera judicial",
-      "summary": "El ministro del Interior en funciones abandona la política tras más de ocho años al frente del departamento y prevé regresar a la carrera judicial. La decisión despeja una de las incógnitas sobre el futuro de los miembros del Ejecutivo saliente.",
-      "source": "EL MUNDO",
-      "published_at": "8 dic 2026 · 01:07",
-      "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
-      "type": "Gobierno · Relevo institucional",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Marlaska no recogerá su acta de diputado y se reincorporará a la carrera judicial",
-          "published_at": "8 dic 2026 · 01:07",
-          "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Las dos vías de entrada laboral de inmigrantes que Vox quiere suprimir aportan casi 900.000 cotizantes",
-      "summary": "La información analiza el peso en la afiliación a la Seguridad Social de dos mecanismos de acceso al empleo que Vox plantea eliminar: el arraigo y las regularizaciones extraordinarias. El dato sitúa el debate migratorio también en el terreno del mercado laboral y de la financiación del sistema.",
-      "source": "EL MUNDO",
-      "published_at": "8 dic 2026 · 01:07",
-      "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html",
-      "type": "Economía · Inmigración y empleo",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Las dos vías de entrada laboral de inmigrantes que Vox quiere suprimir aportan casi 900.000 cotizantes",
-          "published_at": "8 dic 2026 · 01:07",
-          "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
       "section": "valencia",
       "importance": "principal",
       "featured": true,
@@ -102,21 +56,67 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "valencia",
+      "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "El aeropuerto de València ampliará su red de drenaje para protegerse de inundaciones",
-      "summary": "Aena proyecta reforzar el drenaje del aeropuerto de Manises frente a posibles desbordamientos del barranco del Pozalet. La memoria técnica de la CHJ contempla un muro defensivo, recuperación de agua para riego y mayor capacidad de evacuación hacia el Salt de l'Aigua. El proyecto figura entre los sometidos a exposición pública hasta el 11 de enero.",
-      "source": "Las Provincias",
-      "published_at": "8 dic 2026 · 00:04",
-      "url": "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html",
-      "type": "Infraestructuras · Prevención de inundaciones",
+      "title": "Marlaska no recogerá su acta de diputado y se reincorporará a la carrera judicial",
+      "summary": "El ministro del Interior en funciones abandona la política tras más de ocho años al frente del departamento y prevé regresar a la carrera judicial. La decisión despeja una de las incógnitas sobre el futuro de los miembros del Ejecutivo saliente.",
+      "source": "EL MUNDO",
+      "published_at": "8 dic 2026 · 01:07",
+      "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
+      "type": "Gobierno · Relevo institucional",
       "coverage": [
         {
-          "source": "Las Provincias",
-          "title": "El aeropuerto de València ampliará su red de drenaje para protegerse de inundaciones",
-          "published_at": "8 dic 2026 · 00:04",
-          "url": "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html"
+          "source": "EL MUNDO",
+          "title": "Marlaska no recogerá su acta de diputado y se reincorporará a la carrera judicial",
+          "published_at": "8 dic 2026 · 01:07",
+          "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las dos vías de entrada laboral de inmigrantes que Vox quiere suprimir aportan casi 900.000 cotizantes",
+      "summary": "La información analiza el peso en la afiliación a la Seguridad Social de dos mecanismos de acceso al empleo que Vox plantea eliminar: el arraigo y las regularizaciones extraordinarias. El dato sitúa el debate migratorio también en el terreno del mercado laboral y de la financiación del sistema.",
+      "source": "EL MUNDO",
+      "published_at": "8 dic 2026 · 01:07",
+      "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html",
+      "type": "Economía · Inmigración y empleo",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Las dos vías de entrada laboral de inmigrantes que Vox quiere suprimir aportan casi 900.000 cotizantes",
+          "published_at": "8 dic 2026 · 01:07",
+          "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
+      "summary": "La transición encabezada por Ahmed al Sharaa ha logrado avances diplomáticos y el retorno de millones de desplazados, pero la crisis económica, la inseguridad alimentaria, la concentración del poder y las incursiones israelíes siguen condicionando el futuro del país. La ONU reclama una transición inclusiva y advierte de que el regreso de refugiados no significa que hayan desaparecido las necesidades humanitarias.",
+      "source": "EL MUNDO",
+      "published_at": "8 dic 2026 · 01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
+      "type": "Oriente Próximo · Transición siria",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
+          "published_at": "8 dic 2026 · 01:00",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html"
         }
       ],
       "image": "",
@@ -148,21 +148,21 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "internacional",
+      "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
-      "summary": "La transición encabezada por Ahmed al Sharaa ha logrado avances diplomáticos y el retorno de millones de desplazados, pero la crisis económica, la inseguridad alimentaria, la concentración del poder y las incursiones israelíes siguen condicionando el futuro del país. La ONU reclama una transición inclusiva y advierte de que el regreso de refugiados no significa que hayan desaparecido las necesidades humanitarias.",
-      "source": "EL MUNDO",
-      "published_at": "8 dic 2026 · 01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
-      "type": "Oriente Próximo · Transición siria",
+      "title": "El aeropuerto de València ampliará su red de drenaje para protegerse de inundaciones",
+      "summary": "Aena proyecta reforzar el drenaje del aeropuerto de Manises frente a posibles desbordamientos del barranco del Pozalet. La memoria técnica de la CHJ contempla un muro defensivo, recuperación de agua para riego y mayor capacidad de evacuación hacia el Salt de l'Aigua. El proyecto figura entre los sometidos a exposición pública hasta el 11 de enero.",
+      "source": "Las Provincias",
+      "published_at": "8 dic 2026 · 00:04",
+      "url": "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html",
+      "type": "Infraestructuras · Prevención de inundaciones",
       "coverage": [
         {
-          "source": "EL MUNDO",
-          "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
-          "published_at": "8 dic 2026 · 01:00",
-          "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html"
+          "source": "Las Provincias",
+          "title": "El aeropuerto de València ampliará su red de drenaje para protegerse de inundaciones",
+          "published_at": "8 dic 2026 · 00:04",
+          "url": "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html"
         }
       ],
       "image": "",
@@ -809,7 +809,33 @@
       "https://www.lasprovincias.es/comunitat/gobierno-funciones-acelera-deslindes-cumple-plazo-derribo-20261208095256-nt.html",
       "https://www.rtve.es/noticias/",
       "https://www.rtve.es/temas/europa/1021/",
-      "https://dogv.gva.es/es/"
+      "https://dogv.gva.es/es/",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+      "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
+      "http://rss.elconfidencial.com/",
+      "https://rss.elconfidencial.com/espana/",
+      "https://rss.elconfidencial.com/mundo/",
+      "https://rss.elconfidencial.com/economia/",
+      "https://rss.elconfidencial.com/cultura/",
+      "https://rss.elconfidencial.com/sociedad/",
+      "https://rss.elconfidencial.com/tecnologia/",
+      "https://www.lavanguardia.com/rss/home.xml",
+      "https://www.lavanguardia.com/rss/economia.xml",
+      "https://www.levante-emv.com/rss/section/4511",
+      "https://www.levante-emv.com/rss/section/4509",
+      "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
+      "https://www.lasprovincias.es/rss/2.0/?section=/politica",
+      "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad"
     ],
     "reviewed_counts": {
       "espana": 5,
@@ -819,10 +845,10 @@
       "cultura": 3
     },
     "included_counts": {
-      "espana": 3,
+      "espana": 2,
       "comunitat": 3,
       "internacional": 1,
-      "economia": 2,
+      "economia": 3,
       "cultura": 0
     },
     "grouped_duplicates": 1,
@@ -838,18 +864,18 @@
     "literary_releases": "Sin cambios: last_catalog_update es 2026-12-05; no han transcurrido 14 días.",
     "dogv_checked_at": "2026-12-08 08:26 Europe/Madrid",
     "rss_added_by_source": {
-      "EL PAÍS": 0,
-      "EL MUNDO": 0,
-      "El Confidencial": 0,
-      "La Vanguardia": 0,
-      "Las Provincias": 0,
+      "EL PAÍS": 1,
+      "EL MUNDO": 3,
+      "El Confidencial": 1,
+      "La Vanguardia": 1,
+      "Las Provincias": 3,
       "Levante-EMV": 0
     },
     "rss_added_by_section": {
-      "espana": 3,
+      "espana": 2,
       "valencia": 3,
       "internacional": 1,
-      "economia": 2,
+      "economia": 3,
       "cultura": 0
     }
   }
