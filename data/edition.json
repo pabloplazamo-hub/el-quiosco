@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "updated_at": "08:56",
-  "edition_label": "Edición ampliada · martes 8 de diciembre · 28 noticias",
+  "updated_at": "12:23",
+  "edition_label": "Edición ampliada · martes 8 de diciembre · DOGV sin edición",
   "stories": [
     {
       "section": "internacional",
@@ -985,32 +985,7 @@
       "filmaffinity_url": "https://www.filmaffinity.com/es/film826748.html"
     }
   ],
-  "dogv_analysis": [
-    {
-      "heading": "📌 Síntesis del DOGV núm. 10.509",
-      "body": "El número publicado el **7 de diciembre de 2026** concentra principalmente convocatorias y movimientos de personal. Las disposiciones con mayor interés público son la segunda ampliación de los fondos de Labora para incentivar la contratación indefinida de colectivos prioritarios y la creación de una bolsa urgente de personal técnico para Ferrocarrils de la Generalitat Valenciana. También aparecen contrataciones de investigación, procesos selectivos locales y resoluciones de personal sanitario y de la Administración autonómica.\n\n**Lectura editorial:** no se identifica en el sumario consultado una nueva ley o reforma general de gran alcance. El interés del número está en la financiación de políticas activas de empleo y en la cobertura de necesidades concretas de personal público."
-    },
-    {
-      "heading": "💼 Labora: segunda ampliación de las ayudas a la contratación indefinida",
-      "body": "La Dirección General de **Labora** vuelve a incrementar el importe global máximo de la convocatoria de 2026 destinada a fomentar la contratación indefinida de personas desempleadas pertenecientes a colectivos de atención prioritaria. La resolución es de 30 de noviembre y se publica mediante el extracto **2026/38302** y la resolución **2026/38244**.\n\n- **Qué cambia:** aumenta por segunda vez la dotación máxima de una convocatoria ya existente.\n- **A quién afecta:** a las entidades empleadoras que pueden acogerse a las bases originales y a las personas desempleadas de los colectivos prioritarios cuya contratación indefinida se incentiva.\n- **Qué no supone:** no crea una ayuda general nueva ni permite concluir que se haya abierto un nuevo plazo de solicitudes.\n- **Cuantía:** el importe concreto de esta segunda ampliación no se ha podido verificar en el texto íntegro accesible durante esta revisión; no se consigna una cifra para evitar atribuir una cantidad no comprobada.\n\n**Seguimiento:** recuperar el texto íntegro para confirmar el incremento exacto y la dotación acumulada tras las dos ampliaciones."
-    },
-    {
-      "heading": "🚆 Ferrocarrils: bolsa urgente de empleo temporal para puestos técnicos",
-      "body": "**Ferrocarrils de la Generalitat Valenciana (FGV)** publica las bases de un proceso selectivo para constituir una bolsa urgente de empleo temporal destinada a cubrir necesidades técnicas en las demarcaciones de Valencia y Alicante (referencia **2026/36132**).\n\n- **Finalidad:** disponer de personal técnico para coberturas temporales y garantizar la continuidad del servicio ferroviario.\n- **Ámbitos profesionales:** las bases agrupan titulaciones en doce familias, entre ellas ingeniería y obra civil, industria, electricidad y telecomunicaciones, informática, economía y empresa, ciencias sociales, comunicación, derecho, psicología, medicina del trabajo, enfermería del trabajo y prevención de riesgos laborales.\n- **Selección:** concurso de méritos, conforme al régimen de bolsas urgentes del sector público instrumental.\n- **Naturaleza:** es una bolsa para futuras necesidades temporales, no una convocatoria de plazas fijas ni una oferta pública de empleo ordinaria.\n\nLas bases completas deben consultarse para comprobar documentación, méritos, titulaciones admitidas y calendario de cada grupo."
-    },
-    {
-      "heading": "🔬 Universidades: contratación vinculada a proyectos de investigación",
-      "body": "El número incluye varios procesos de la **Universidad de Alicante** para incorporar personal investigador y tecnólogo a proyectos concretos, entre ellos monitorización de edificios singulares para mejorar el pronóstico y la alerta ante fenómenos sísmicos y meteorológicos extremos; investigación sobre microbiomas marinos; microextracción ecológica; y entrenamiento de operaciones de seguridad, defensa y emergencias. Las convocatorias distinguen entre contratación indefinida y procesos de preselección temporal, por lo que no deben presentarse como una única oferta homogénea.\n\nLa **Universitat de València** publica la ampliación de una bolsa temporal A2 de la escala técnica media de investigación, en las áreas de biología, química o sanitaria, para puestos del animalario (referencia **2026/37998**). La resolución justifica la ampliación por el agotamiento de la bolsa existente y la necesidad urgente de realizar nombramientos o contratos temporales.\n\n**A quién afecta:** a personas con las titulaciones y requisitos específicos de cada proyecto o escala. Las condiciones y plazos son distintos en cada resolución."
-    },
-    {
-      "heading": "👮 Catarroja y otros procesos de empleo público",
-      "body": "El Ayuntamiento de **Catarroja** publica las bases para cubrir un puesto de agente de la Policía Local adscrito al sistema **VioGén** (referencia **2026/37989**). Es una convocatoria municipal específica, no una ampliación general de plantilla. El mismo número recoge otros anuncios de provisión y coordinación de puestos municipales, una oferta de empleo del Consorcio para la Gestión de Residuos Zonal V5 y convocatorias de personal en Meliana.\n\nEn el ámbito autonómico aparecen, entre otros asuntos, la elección de destino para personas que han superado el proceso de acceso a la escala de ingeniería de minas de la Generalitat, y la publicación de la lista definitiva de personas admitidas y excluidas para un puesto de contratación del Institut Valencià de Cultura."
-    },
-    {
-      "heading": "🔎 Qué conviene seguir",
-      "body": "1. **Labora:** importe exacto de la segunda ampliación y dotación total resultante de la convocatoria de contratación indefinida.\n2. **FGV:** desarrollo del concurso de méritos, grupos profesionales y llamamientos de la bolsa urgente.\n3. **Universidades:** requisitos y plazos de cada contrato o bolsa de investigación, sin confundir los puestos temporales con los indefinidos.\n4. **Catarroja:** calendario y condiciones de la selección del agente de Policía Local VioGén.\n\n**Conclusión:** la principal novedad económica del número es la nueva ampliación de las ayudas de Labora; la de mayor alcance organizativo es la bolsa técnica urgente de FGV, que busca reforzar la capacidad de cobertura de puestos especializados en la red ferroviaria."
-    }
-  ],
+  "dogv_analysis": [],
   "quality_control": {
     "cutoff_local": "2026-12-08 08:56 Europe/Madrid",
     "rss_ingestion": {
