@@ -117,6 +117,25 @@ def topics_for_feed(source, group, label):
         return ["España", "Política"]
     return list(source.get("topics", []))
 
+def publication_sort_key(item):
+    value = (item.get("published_at") or "").strip()
+    if not value:
+        return float("-inf")
+    try:
+        from email.utils import parsedate_to_datetime
+        parsed = parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.timestamp()
+    except (TypeError, ValueError, OverflowError):
+        try:
+            parsed = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=TZ)
+            return parsed.timestamp()
+        except (TypeError, ValueError, OverflowError):
+            return float("-inf")
+
 def main():
     now = dt.datetime.now(TZ)
     stamp = now.isoformat(timespec="seconds")
@@ -181,7 +200,7 @@ def main():
 
     items = sorted(
         items_by_url.values(),
-        key=lambda x: (x.get("published_at") or "", x.get("first_seen_at") or ""),
+        key=publication_sort_key,
         reverse=True,
     )[:MAX_TOTAL_ITEMS]
     non_rss_sources = []
