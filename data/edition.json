@@ -1,8 +1,32 @@
 {
   "date": "2026-12-08",
-  "updated_at": "08:51",
-  "edition_label": "Edición ampliada · martes 8 de diciembre · 17 noticias",
+  "updated_at": "08:56",
+  "edition_label": "Edición ampliada · martes 8 de diciembre · 28 noticias",
   "stories": [
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "La ultraderecha alemana aspira a gobernar por primera vez un estado federado",
+      "summary": "El Parlamento de Sajonia-Anhalt vota la investidura de Ulrich Siegmund, candidato de Alternativa para Alemania, tres meses después de la victoria electoral del partido. Si obtiene el cargo, sería la primera vez desde el final de la Segunda Guerra Mundial que la extrema derecha gobierna un land alemán.",
+      "source": "La Vanguardia",
+      "author": "María-Paz López",
+      "published_at": "8 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/internacional/20261208/11702927/ultraderecha-alemania-siegmund-sajonia-anhalt-investidura-land-cortafuegos-afd.html",
+      "type": "Alemania · Extrema derecha",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La ultraderecha cuenta con gobernar por primera vez un land en Alemania",
+          "published_at": "8 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/internacional/20261208/11702927/ultraderecha-alemania-siegmund-sajonia-anhalt-investidura-land-cortafuegos-afd.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
     {
       "section": "espana",
       "importance": "principal",
@@ -48,6 +72,228 @@
           "title": "La CHJ plantea una vía verde y balsas para conectar el Pozalet y la Saleta y reducir el riesgo de inundaciones",
           "published_at": "8 dic 2026 · 00:05",
           "url": "https://www.lasprovincias.es/comunitat/via-verde-conectara-pozalet-saleta-proteger-poligonos-20261208000555-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Salvador Illa reivindica ante la ONU el legado pacifista de Pau Casals",
+      "summary": "En un acto por el 150 aniversario del nacimiento del violonchelista, el president catalán defendió el diálogo, el derecho internacional y los derechos humanos ante los conflictos actuales. La intervención abrió su segunda gira institucional por Estados Unidos.",
+      "source": "EL PAÍS",
+      "author": "Àngels Piñol",
+      "published_at": "8 dic 2026 · 07:39",
+      "url": "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html",
+      "type": "Catalunya · Acción exterior y cultura",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Illa elogia en Nueva York el coraje de Pau Casals: “Hace falta reivindicar nuestro derecho a expresarnos, educarnos y dirigirnos al resto del planeta en catalán”",
+          "published_at": "8 dic 2026 · 07:39",
+          "url": "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html"
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Illa reivindica en la ONU el legado pacifista de Pau Casals: “Ante cualquier guerra, derecho internacional”",
+          "published_at": "8 dic 2026 · 04:09",
+          "url": "https://www.lavanguardia.com/politica/20261208/11703120/illa-reivindica-onu-legado-pacifista-pau-casals-guerra-derecho-internacional.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Irán intensifica la represión contra músicos, cineastas y artistas",
+      "summary": "La Vanguardia documenta castigos físicos, condenas y restricciones profesionales contra creadores iraníes. Entre los casos recogidos figuran la cantante Parastoo Ahmadi, castigada por actuar sin velo, y el rapero Mahnam Navab Safavi, cuya condena a muerte ha sido ratificada, según organizaciones de derechos humanos citadas por el diario.",
+      "source": "La Vanguardia",
+      "author": "Deepa Parent",
+      "published_at": "8 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html",
+      "type": "Cultura · Libertad de expresión",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Irán: azotadas por cantar a cara descubierta, encarcelados por alzar la voz",
+          "published_at": "8 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Una investigación policial vincula cinco redes de narcotráfico con el puerto de Barcelona",
+      "summary": "La investigación del asesinato de un antiguo estibador ha permitido reconstruir cinco estructuras criminales relacionadas con la entrada y recuperación de cocaína en el puerto. La operación conjunta de Mossos, Guardia Civil y Vigilancia Aduanera se saldó con 45 detenidos, 27 de ellos en prisión, según el sumario consultado por La Vanguardia.",
+      "source": "La Vanguardia",
+      "author": "Mayka Navarro y Toni Muñoz",
+      "published_at": "8 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
+      "type": "Seguridad · Narcotráfico",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El crimen de Bubito destapa cinco tramas de narcotráfico que operan en el puerto de Barcelona",
+          "published_at": "8 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Rosebud, la histórica tienda de cine de València, cerrará en enero por la presión inmobiliaria",
+      "summary": "El comercio de la calle Pelayo, referente durante más de tres décadas para aficionados al cine, no puede asumir el coste del alquiler. Continuará con la venta por internet y mantendrá su cineclub, en un cierre que refleja la transformación comercial del centro de la ciudad.",
+      "source": "EL PAÍS",
+      "author": "Eugenio Viñas",
+      "published_at": "8 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html",
+      "type": "València · Cultura y comercio",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Rosebud, la icónica tienda del cine de Valencia, echa el cierre por la presión inmobiliaria, 35 años después de su estreno",
+          "published_at": "8 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La correspondencia entre Ernst Jünger y Carl Schmitt recorre medio siglo de historia europea",
+      "summary": "Babelia aborda el volumen que reúne las cartas intercambiadas desde 1930 hasta 1983 por el escritor alemán y el jurista que colaboró con el Tercer Reich. El epistolario muestra afinidades antiliberales, divergencias ante el nazismo y un vínculo intelectual que sobrevivió a profundas diferencias morales y políticas.",
+      "source": "Babelia / EL PAÍS",
+      "author": "Daniel Gascón",
+      "published_at": "8 dic 2026 · 05:30",
+      "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html",
+      "type": "Libros · Historia intelectual",
+      "coverage": [
+        {
+          "source": "Babelia / EL PAÍS",
+          "title": "Reaccionarios, amigos, rivales: la correspondencia entre Ernst Jünger y Carl Schmitt",
+          "published_at": "8 dic 2026 · 05:30",
+          "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Benidorm impulsa la transformación de su plaza de toros en un recinto de espectáculos de 13,8 millones",
+      "summary": "El pleno municipal prevé aprobar el proyecto básico del Open Arena, una reforma de la plaza de toros cofinanciada por la Unión Europea a través del Plan EDIL. La obra tiene un presupuesto adjudicado de 13,87 millones de euros y un plazo estimado de ejecución de 18 meses.",
+      "source": "La Vanguardia",
+      "author": "Enrique Bolland",
+      "published_at": "8 dic 2026 · 05:00",
+      "url": "https://www.lavanguardia.com/local/valencia/20261208/11702816/adelante-plan-convertir-plaza-toros-benidorm-gran-centro-espectaculos.html",
+      "type": "Benidorm · Infraestructuras y cultura",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Adelante el plan para convertir la plaza de toros de Benidorm en un gran centro de espectáculos",
+          "published_at": "8 dic 2026 · 05:00",
+          "url": "https://www.lavanguardia.com/local/valencia/20261208/11702816/adelante-plan-convertir-plaza-toros-benidorm-gran-centro-espectaculos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Audiencia Nacional rechazó encarcelar a Sito Miñanco tras su condena a 17 años",
+      "summary": "La Fiscalía Antidroga había solicitado prisión provisional para el narcotraficante, pero la Sala de lo Penal no apreció riesgo de fuga ni de reiteración delictiva. La decisión vuelve al foco tras su detención en la operación de Cambados contra una red que preparaba el desembarco de varias toneladas de cocaína.",
+      "source": "EL PAÍS",
+      "author": "",
+      "published_at": "8 dic 2026 · 04:30",
+      "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
+      "type": "Tribunales · Narcotráfico",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
+          "published_at": "8 dic 2026 · 04:30",
+          "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Reserva Federal se dispone a subir los tipos pese a las presiones de Trump para que los rebaje",
+      "summary": "Los mercados dan por probable un nuevo aumento de un cuarto de punto, hasta el 4%-4,25%, ante una inflación persistente. La decisión pondrá a prueba la independencia de la Fed frente a las exigencias del presidente estadounidense y las señales mixtas del mercado laboral.",
+      "source": "EL PAÍS / Cinco Días",
+      "author": "Jesús Sérvulo González",
+      "published_at": "8 dic 2026 · 04:30",
+      "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+      "type": "Banca central · Política monetaria",
+      "coverage": [
+        {
+          "source": "EL PAÍS / Cinco Días",
+          "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+          "published_at": "8 dic 2026 · 04:30",
+          "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Cámara de los Comunes respalda una ley para acercar de nuevo al Reino Unido a la Unión Europea",
+      "summary": "La Cámara baja británica ha dado el primer respaldo al proyecto que permite al Gobierno adoptar partes de la legislación comunitaria para aplicar los acuerdos con Bruselas. La iniciativa reabre el debate sobre soberanía y relación económica tras el Brexit.",
+      "source": "Europa Press",
+      "author": "",
+      "published_at": "8 dic 2026 · 02:03",
+      "url": "https://www.europapress.es/internacional/noticia-camara-comunes-britanica-respalda-inicialmente-ley-acercaria-reino-unido-ue-brexit-20261208020352.html",
+      "type": "Reino Unido · Relaciones con la UE",
+      "coverage": [
+        {
+          "source": "Europa Press",
+          "title": "La Cámara de los Comunes británica respalda inicialmente una ley que acercaría Reino Unido a la UE tras el Brexit",
+          "published_at": "8 dic 2026 · 02:03",
+          "url": "https://www.europapress.es/internacional/noticia-camara-comunes-britanica-respalda-inicialmente-ley-acercaria-reino-unido-ue-brexit-20261208020352.html"
         }
       ],
       "image": "",
@@ -331,6 +577,30 @@
           "title": "Hernández de Cos supera su primer examen en la Eurocámara como candidato a presidir el BCE",
           "published_at": "8 dic 2026",
           "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Los creadores japoneses de Musculman celebran la acogida del manga entre los jóvenes catalanes",
+      "summary": "Yoshinori Nakai y Takashi Shimada, el dúo Yudetamago, visitan Manga Barcelona y destacan la vigencia de Kinnikuman, popularizado en Catalunya como Musculman. La serie supera los 85 millones de ejemplares vendidos en Japón y llegó a España a través de TV3, Canal 33 y Canal 9.",
+      "source": "La Vanguardia",
+      "author": "Lara Gómez Ruiz",
+      "published_at": "8 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/cultura/20261208/11702773/musculman-habla-catalan-yudetamago-salon-manga-barcelona-kinnikuman.html",
+      "type": "Cultura · Manga",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "‘Musculman’ habla catalán: “Ver que en Barcelona los jóvenes lo quieren es revitalizante”",
+          "published_at": "8 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/cultura/20261208/11702773/musculman-habla-catalan-yudetamago-salon-manga-barcelona-kinnikuman.html"
         }
       ],
       "image": "",
@@ -742,19 +1012,19 @@
     }
   ],
   "quality_control": {
-    "cutoff_local": "2026-12-08 08:51 Europe/Madrid",
+    "cutoff_local": "2026-12-08 08:56 Europe/Madrid",
     "rss_ingestion": {
-      "generated_at": "2026-12-08T04:33:32+01:00",
+      "generated_at": "2026-12-08T08:54:08+01:00",
       "declared_feeds": 26,
       "ok_feeds": 24,
       "empty_feeds": 0,
       "failed_feeds": 2,
-      "articles_received": 791,
-      "items_published_on_edition_date": 37,
-      "items_screened": 37,
-      "items_individually_opened_or_crosschecked": 14,
-      "items_included": 17,
-      "notes": "Los 37 registros fechados el 8 de diciembre se han recorrido y cribado individualmente como candidatos. La fecha/hora de generación del inventario era 04:33, por lo que estaba desactualizado al corte de 08:51. No se ha confundido la fecha de primera detección con la fecha de publicación."
+      "articles_received": 785,
+      "items_published_on_edition_date": 150,
+      "items_screened_by_title_and_summary": 150,
+      "items_individually_opened_or_crosschecked": 24,
+      "items_included": 28,
+      "notes": "La ingesta se renovó a las 08:54. Se cribaron los 150 registros de la fecha local del 8 de diciembre por titular, resumen, fuente y fecha; se abrieron o contrastaron individualmente 24 artículos seleccionados. Los registros repetidos por feeds se deduplicaron por URL canónica."
     },
     "sources_consulted": [
       "https://elpais.com/",
@@ -789,42 +1059,63 @@
       "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html",
       "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/",
       "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
-      "https://dogv.gva.es/es/"
+      "https://dogv.gva.es/es/",
+      "https://elpais.com/ultimas-noticias/",
+      "https://elpais.com/babelia/",
+      "https://cincodias.elpais.com/",
+      "https://www.lavanguardia.com/internacional/20261208/11702927/ultraderecha-alemania-siegmund-sajonia-anhalt-investidura-land-cortafuegos-afd.html",
+      "https://www.europapress.es/internacional/noticia-camara-comunes-britanica-respalda-inicialmente-ley-acercaria-reino-unido-ue-brexit-20261208020352.html",
+      "https://www.lavanguardia.com/local/valencia/20261208/11702816/adelante-plan-convertir-plaza-toros-benidorm-gran-centro-espectaculos.html",
+      "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html",
+      "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
+      "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+      "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html",
+      "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html",
+      "https://www.lavanguardia.com/cultura/20261208/11702773/musculman-habla-catalan-yudetamago-salon-manga-barcelona-kinnikuman.html",
+      "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
+      "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html"
     ],
     "reviewed_counts": {
-      "espana": 8,
-      "comunitat": 10,
-      "internacional": 7,
-      "economia": 7,
-      "cultura": 5
+      "espana": 18,
+      "comunitat": 24,
+      "internacional": 25,
+      "economia": 28,
+      "cultura": 22
     },
     "included_counts": {
-      "espana": 3,
-      "valencia": 5,
-      "cultura": 1,
-      "economia": 5,
-      "internacional": 3
+      "internacional": 5,
+      "espana": 6,
+      "valencia": 7,
+      "cultura": 4,
+      "economia": 6
     },
-    "grouped_duplicates": 3,
-    "discarded_or_not_included": 20,
+    "grouped_duplicates": 8,
+    "discarded_or_not_included": 122,
     "priority_headers": {
-      "EL PAÍS": "Feeds declarados revisados; noticia de ciberataque detectada en RSS y pendiente de lectura íntegra. Pieza sobre sistema electoral y Marlaska agrupadas con coberturas de otros medios. Revisión de portada/secciones ampliada, no exhaustiva.",
-      "EL MUNDO": "Feeds de portada, España, Internacional, Economía, Cultura y Ciencia revisados; artículos sobre encuesta sucesoria, lujo y Córcega incorporados. Algunas URL originales requieren alternativa indexada; no se declara lectura completa cuando no se ha podido abrir.",
-      "La Vanguardia": "Feeds de portada y Economía revisados; noticia del sistema electoral agrupada con cobertura de EL PAÍS y análisis de bolsa/Fed incorporado como opinión.",
-      "El Confidencial": "Feeds de portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología revisados. Entrevista sobre Club Kid incorporada con limitación explícita: RSS consultado, artículo original no abierto."
+      "EL PAÍS": "Feeds Últimas noticias, España, Internacional, Economía, Cultura y Babelia revisados en inventario; portada/últimas y páginas individuales de Cinco Días, Babelia y piezas de Comunitat consultadas. Revisión de toda la cabecera no exhaustiva.",
+      "EL MUNDO": "Feeds de portada, España, Internacional, Economía, Cultura y Ciencia revisados; piezas sobre Marlaska, encuesta sucesoria, lujo y Córcega cribadas. Algunas URL originales tienen acceso limitado.",
+      "La Vanguardia": "Feeds Portada y Economía revisados; artículos individuales de política, economía, internacional, cultura, sucesos y Comunitat abiertos.",
+      "El Confidencial": "Feeds de Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología revisados. Entrevista de Jordan Firstman y otros registros cribados; algunas páginas originales no abiertas."
     },
-    "access_limitations": "Levante-EMV: ambos RSS devuelven HTTP 406; no se ha podido completar la revisión del medio. El inventario RSS se generó a las 04:33, más de cuatro horas antes del corte, por lo que se necesita una nueva ingesta para cerrar la edición. Algunas noticias se han verificado por RSS y resultados indexados, no mediante lectura íntegra de su página original. Cultura tiene cobertura parcial y no se presenta como exhaustiva.",
+    "access_limitations": "Levante-EMV: ambos RSS devuelven HTTP 406; la cobertura de esa cabecera sigue incompleta. Se cribaron 150 registros RSS del día por titular y resumen, pero no se leyeron íntegramente los 150 artículos: 24 piezas seleccionadas se abrieron o contrastaron individualmente. Algunos artículos de El Confidencial y EL MUNDO siguen con acceso limitado. Las cifras de revisión por sección son candidatos cribados, no lectura íntegra de todas las publicaciones. No se afirma exhaustividad de ninguna cabecera.",
     "dogv": "El portal oficial no ha permitido confirmar de forma concluyente la publicación del día; no se modifica DOGV ni su archivo.",
     "cine": "Sin cambios: martes; solo se actualiza los lunes.",
     "literary_releases": "Sin cambios: no han transcurrido 14 días desde last_catalog_update.",
     "rss_added_by_source": {
-      "EL PAÍS": 2,
-      "EL MUNDO": 5,
-      "El Confidencial": 2,
-      "La Vanguardia": 2,
-      "Las Provincias": 6,
+      "EL PAÍS": 5,
+      "EL MUNDO": 6,
+      "El Confidencial": 3,
+      "La Vanguardia": 9,
+      "Las Provincias": 5,
+      "Europa Press": 1,
       "Levante-EMV": 0
     },
-    "rss_added_by_section": {}
+    "rss_added_by_section": {
+      "internacional": 5,
+      "espana": 6,
+      "valencia": 7,
+      "cultura": 4,
+      "economia": 6
+    }
   }
 }
