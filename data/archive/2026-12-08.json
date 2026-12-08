@@ -1024,7 +1024,8 @@
       "items_screened_by_title_and_summary": 150,
       "items_individually_opened_or_crosschecked": 24,
       "items_included": 28,
-      "notes": "La ingesta se renovó a las 08:54. Se cribaron los 150 registros de la fecha local del 8 de diciembre por titular, resumen, fuente y fecha; se abrieron o contrastaron individualmente 24 artículos seleccionados. Los registros repetidos por feeds se deduplicaron por URL canónica."
+      "notes": "La ingesta se renovó a las 08:54. Se cribaron los 150 registros de la fecha local del 8 de diciembre por titular, resumen, fuente y fecha; se abrieron o contrastaron individualmente 24 artículos seleccionados. Los registros repetidos por feeds se deduplicaron por URL canónica.",
+      "items_not_included_or_grouped": 122
     },
     "sources_consulted": [
       "https://elpais.com/",
@@ -1075,13 +1076,6 @@
       "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
       "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html"
     ],
-    "reviewed_counts": {
-      "espana": 18,
-      "comunitat": 24,
-      "internacional": 25,
-      "economia": 28,
-      "cultura": 22
-    },
     "included_counts": {
       "internacional": 5,
       "espana": 6,
@@ -1090,7 +1084,6 @@
       "economia": 6
     },
     "grouped_duplicates": 8,
-    "discarded_or_not_included": 122,
     "priority_headers": {
       "EL PAÍS": "Feeds Últimas noticias, España, Internacional, Economía, Cultura y Babelia revisados en inventario; portada/últimas y páginas individuales de Cinco Días, Babelia y piezas de Comunitat consultadas. Revisión de toda la cabecera no exhaustiva.",
       "EL MUNDO": "Feeds de portada, España, Internacional, Economía, Cultura y Ciencia revisados; piezas sobre Marlaska, encuesta sucesoria, lujo y Córcega cribadas. Algunas URL originales tienen acceso limitado.",
@@ -1102,13 +1095,14 @@
     "cine": "Sin cambios: martes; solo se actualiza los lunes.",
     "literary_releases": "Sin cambios: no han transcurrido 14 días desde last_catalog_update.",
     "rss_added_by_source": {
-      "EL PAÍS": 5,
-      "EL MUNDO": 6,
-      "El Confidencial": 3,
-      "La Vanguardia": 9,
+      "La Vanguardia": 7,
       "Las Provincias": 5,
+      "EL PAÍS": 5,
+      "Babelia / EL PAÍS": 1,
+      "EL PAÍS / Cinco Días": 1,
       "Europa Press": 1,
-      "Levante-EMV": 0
+      "El Confidencial": 2,
+      "EL MUNDO": 6
     },
     "rss_added_by_section": {
       "internacional": 5,
