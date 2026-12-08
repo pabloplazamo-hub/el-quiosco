@@ -1,11 +1,83 @@
 {
-  "updated_at": "2026-12-08T01:58:47.468887+00:00",
+  "updated_at": "2026-12-08T18:22:07.110804+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-7ipzqyEcYFuTsOBxbgYhqa",
+      "podcast_id": "el-ojo-critico",
+      "title": "Abrapalabra, un oasis para la literatura",
+      "description": "Nos metemos de lleno en La casa encendida de Madrid donde se celebra el festival de literatura infanltil, Abrapalabra, charlamos con Ana Cristina Herreros, directora artística del festival; Elena Odriozola, ilustradora, Premio Nacional de Ilustración y Bernardo Atxaga, esritor, Premio Nacional de las Letras Españolas 2019 y Premio Internacional Ostana 2023. Seuimos con más literatura, en esta ocasión cómics, con Javi Alonso que está en el Salón del Manga de Barcelona. Además, conocemos la intrahistoria del nuevo podcast de RNE Aduio, Tebeo, de la mano de sus creadores Marcos Díaz Martín y Carlos G. Fernández y cerramos con Enrique Mejías quien desgrana la obra trágica Salómé de Oscar Wilde.",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7ipzqyEcYFuTsOBxbgYhqa",
+      "episode_url": "https://open.spotify.com/episode/7ipzqyEcYFuTsOBxbgYhqa",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abd94e26ff1d1e85a100ce482",
+      "duration_ms": 2832353,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-2or0X7KAyJZkyD4eAIai2t",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | Isabel II, sus reliquias y la Concha de su madre",
+      "description": "Nieves Concostrina analiza el papel de Isabel II en la promoción del dogma de la Inmaculada Concepción y su estrecha relación con el papa Pío IX, a quien enviaba grandes sumas de dinero a cambio de supuestas reliquias.",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2or0X7KAyJZkyD4eAIai2t",
+      "episode_url": "https://open.spotify.com/episode/2or0X7KAyJZkyD4eAIai2t",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 1003311,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-68ovt2p45svBSbPoH5Z0gg",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Lo que la verdad esconde | Ángel Domingo: \"El que convierte en propaganda es terrible y peligrosísimo\"",
+      "description": "Tras las elecciones del pasado 29 de noviembre, el profesor de Retórica, Oratoria y Argumentación de la Universidad Nebrija y cofundador de la Liga Española de Debate Universitario, Ángel Domingo, analiza cómo el lenguaje condiciona la forma en que se interpretan los resultados electorales y la realidad política. El experto repasa el papel creciente de las redes sociales en la comunicación política, desde Obama hasta las recientes campañas en Brasil y España, y advierte sobre la deshumanización del adversario que conlleva el uso de un lenguaje bélico y \"zascas\" en el debate público. Domingo reivindica un discurso más respetuoso y argumentado frente a la espectacularización de la política al estilo \"reality show\". Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/68ovt2p45svBSbPoH5Z0gg",
+      "episode_url": "https://open.spotify.com/episode/68ovt2p45svBSbPoH5Z0gg",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abf68f633d800f7a45a8069a9",
+      "duration_ms": 1361856,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-0Ch8u57kz2dViwJt2YVSv5",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La noche oscura | Joan Garriga: \"Hay que resistir usar las heridas como pasaportes para cerrar el corazón\"",
+      "description": "El psicólogo Joan Garriga, autor del libro \"Cambiar\", recorre las etapas de transformación vital que describía Nietzsche —la ameba, el camello, el búho, el león y el niño— para explicar cómo afrontar las crisis personales y procesar el dolor sin convertirlo en sufrimiento añadido. Garriga comparte también experiencias propias, como un divorcio que describe como \"extraordinariamente terapéutico\", y reflexiona sobre los límites de la terapia a partir del caso de una paciente con una enfermedad grave. El amor, asegura, es el eje central que da sentido a una vida bien vivida. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0Ch8u57kz2dViwJt2YVSv5",
+      "episode_url": "https://open.spotify.com/episode/0Ch8u57kz2dViwJt2YVSv5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aaa892cd20553214490b22fac",
+      "duration_ms": 1724330,
+      "explicit": false
+    },
+    {
+      "id": "kinotico-0XlP5jse705XuEuMngj5b1",
+      "podcast_id": "kinotico",
+      "title": "Mesa redonda de actores de cine de Kinótico 2026",
+      "description": "En la mesa redonda dedicada a los actores de cine por Kinótico en 2026 se sientan junto a David Martos nombres como Francesco Carril, Antonio De la Torre, Tomás del Estal, Alberto San Juan, Milo Quifes, Miguel Bernardeau y Julián Villagrán, candidatos a la temporada de premios que han estrenado este año 'Tres adioses' (Isabel Coixet) y 'El mal padre' (Roberto Bueso), 'Sacamantecas' (David Pérez Sañudo), 'Yo no moriré de amor' (Marta Matute), 'La luz' (Fernando Franco), 'La bola negra' (Javier Calvo y Javier Ambrossi) y 'La buena hija' (Júlia de Paz), respectivamente.",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0XlP5jse705XuEuMngj5b1",
+      "episode_url": "https://open.spotify.com/episode/0XlP5jse705XuEuMngj5b1",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac866d74834e5389e336e2cf4",
+      "duration_ms": 3684778,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-48ztqWIS1QSIjpriJWAjXo",
+      "podcast_id": "un-tema-al-dia",
+      "title": "La España que viene: Bienvenidos a la era de La Desregulación [R]",
+      "description": "Te proponemos volver a escuchar un episodio en el que abordamos una de las patas del programa de Vox y palabra fetiche de la derecha neoliberal: la desregulación. Una teoría política y económica que ya van conociendo en las comunidades autónomas donde gobiernan y que ahora previsiblemente dará el salto al ámbito nacional. ¿Qué es esto de la desregulación? ¿Es la teoría liberal, neoliberal, de toda la vida, con otro nombre? ¿Tiene otros matices, otras consecuencias? Lo analizamos con Eduardo Garzón, economista, y con Franco Delle Donne, experto en movimientos de ultraderecha. Con Antonio Vega, director de elDiario.es en Castilla y León, recordamos uno de los episodios más sintomáticos de estas políticas. *** Este episodio se emitió por primera vez el 14 de septiembre de este año *** *** ESPECIAL: La tele en la era PP-Vox, con Manu Sánchez: https://cutt.ly/qyGl4COq *** Envíanos una nota de voz por Whatsapp contándonos alguna historia que conozcas o algún sonido que tengas cerca y que te ",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/48ztqWIS1QSIjpriJWAjXo",
+      "episode_url": "https://open.spotify.com/episode/48ztqWIS1QSIjpriJWAjXo",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a895208bcb498dfa2d270a7b7",
+      "duration_ms": 1146311,
+      "explicit": false
+    },
     {
       "id": "el-ojo-critico-0b1DsOgzuE3iXpe9qRlcdT",
       "podcast_id": "el-ojo-critico",
-      "title": "\"La revuelta de los copistas\" de Xavier Nueno, Premio Anagrama de Ensayo",
-      "description": "Charlamos con Xavier Nueno, Premio Anagrama de Ensayo por su último libro 'La revuelta de los copistas'. Además, como cada lunes Vicente Monroy vuelve a habalr de cine, en esta ocasión recupera la película de meido Scream, de Wes Craven.",
+      "title": "'La revuelta de los copistas' de Xavier Nueno, Premio Anagrama de Ensayo",
+      "description": "Charlamos con Xavier Nueno, Premio Anagrama de Ensayo por su último libro, La revuelta de los copistas. Además, como cada lunes Vicente Monroy vuelve a hablar de cine, en esta ocasión recupera la película de meido Scream, de Wes Craven.",
       "published_at": "2026-12-07T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/0b1DsOgzuE3iXpe9qRlcdT",
       "episode_url": "https://open.spotify.com/episode/0b1DsOgzuE3iXpe9qRlcdT",
@@ -359,6 +431,18 @@
       "episode_url": "https://open.spotify.com/episode/6ZEjKBXdC563CwIRegYERo",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a227b49e7b46f4bfc6f5ec5cc",
       "duration_ms": 3311530,
+      "explicit": false
+    },
+    {
+      "id": "la-cultureta-2qgWZ5gnAifXoSIWmMqCWK",
+      "podcast_id": "la-cultureta",
+      "title": "Mi caniquilla negra",
+      "description": "Mi caniquilla negra",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2qgWZ5gnAifXoSIWmMqCWK",
+      "episode_url": "https://open.spotify.com/episode/2qgWZ5gnAifXoSIWmMqCWK",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c696828b653f41ac447b0f1",
+      "duration_ms": 179879,
       "explicit": false
     },
     {
@@ -2471,30 +2555,6 @@
       "episode_url": "https://open.spotify.com/episode/2tCxrQj67Q6spgNaqmiBBs",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad829d5ddeff973e44d8cae3a",
       "duration_ms": 1537088,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-17YfFNIRGWezSElVUkyXAV",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "El argonauta del misterio | Muere Miguel Lens Astray, el piloto que persiguió un ovni gigante en 1979: \"Yo era como un mosquito\"",
-      "description": "Manuel Carballal rinde homenaje a Miguel Lens Astray, el piloto de combate recientemente fallecido cuyo encuentro con un objeto no identificado sobre Motril en 1979 se considera uno de los casos ovni más relevantes de la historia de España. El periodista, que llevaba más de treinta años detrás de su testimonio, repasa cómo el caza Mirage F1 regresó con remaches saltados y antenas dobladas tras acercarse a un artefacto gigantesco, mientras el piloto escuchaba voces infantiles por radio durante la persecución. Carballal recuerda también la discreta y condecorada carrera militar de Lens Astray, que llegó a dirigir el Gabinete Técnico del Ministerio de Defensa sin que trascendiera públicamente su papel en el caso hasta ahora. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/17YfFNIRGWezSElVUkyXAV",
-      "episode_url": "https://open.spotify.com/episode/17YfFNIRGWezSElVUkyXAV",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8af43917ef464ea4d343e5b2cf",
-      "duration_ms": 2140885,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-37jg31gOixanhGAW2y6qBs",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Materia reservada | Así cayeron los dos agentes del CNI investigados por reunirse en secreto con un espía de la CIA",
-      "description": "El periodista Fernando Rueda repasa el caso judicial que afecta a dos agentes del CNI: un capitán de fragata, jefe del área de contrainteligencia rusa conocido como \"UP\", y un agente operativo identificado con el número 7887. Según el sumario, ambos accedieron a archivos internos a los que no estaban autorizados y fueron detectados reuniéndose en un parque con un hombre que resultó ser agente de la CIA, tras adoptar medidas de contravigilancia como dejar sus teléfonos en casa. En los registros se halló documentación sobre Rusia, la Unión Europea, la OTAN, Turquía, China, Venezuela, Marruecos y Arabia Saudí. Rueda compara el caso con el del agente Roberto Flórez, condenado en 2007 por espiar para Rusia, y señala diferencias en el trato judicial entre ambos procesos. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/37jg31gOixanhGAW2y6qBs",
-      "episode_url": "https://open.spotify.com/episode/37jg31gOixanhGAW2y6qBs",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a837e9d68d04ae84e3bbb6901",
-      "duration_ms": 1381418,
       "explicit": false
     },
     {
@@ -5306,18 +5366,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-0b0jZPjnTlpM8txqtrxcqa",
-      "podcast_id": "el-ojo-critico",
-      "title": "Bermúdez de Castro, paleoantropólogo: “El término raza está obsoleto”",
-      "description": "Recibimos al paleoantropólogo José María Bermúdez de Castro, galardonado con el Premio de Ensayo Jovellanos por su libro “Hijos de África”, en el que demuestra que el concepto de raza no es más que una invención interesada. En la segunda parte del programa, conectamos con Laura Martínez, directora del Ojo Crítico diario, para hablar de la ampliación del Museo Sorolla. Terminamos con Carla Serrano, nuestra maestra del arte, que nos habla de las mujeres en la Bauhaus.",
-      "published_at": "2026-10-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0b0jZPjnTlpM8txqtrxcqa",
-      "episode_url": "https://open.spotify.com/episode/0b0jZPjnTlpM8txqtrxcqa",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acedbd8e084edd8bfab7ca3d1",
-      "duration_ms": 3162724,
-      "explicit": false
-    },
-    {
       "id": "la-cultureta-4lFPkTLRr9YI7YnPQTrhzM",
       "podcast_id": "la-cultureta",
       "title": "Murakami, Fosse, Cabaret, Cleo Sol",
@@ -6926,18 +6974,6 @@
       "explicit": false
     },
     {
-      "id": "un-tema-al-dia-1fMuQb3GYPp4XALcQCVK4W",
-      "podcast_id": "un-tema-al-dia",
-      "title": "La España del gas pimienta",
-      "description": "🎟️¡Ven a ver Un tema Al día en directo! El 3 de octubre en el teatro Lope de Vega en Madrid. Consigue ya tus entradas. *** Tres escenas, a priori separadas a kilómetros por kilómetros de distancia. El desahucio de Maricarmen. Una sesión del Congreso. Una crisis humanitaria en Ceuta. Tres momentos diferentes… unidos por un elemento común: el gas pimienta. Del uso que hicieron los antidisturbios contra los activistas de la vivienda, al recorrido que tuvo la acción de la diputada del PP Ana Vázquez, a la información de elDiario.es en exclusiva: Militares rocían con gas pimienta a menores migrantes en Ceuta mientras caminan o vuelven de comprar comida. Toda esa intoxicación provocada por el gas pimienta nos da un retrato de la España actual. Lo contamos con los tres periodistas de elDiario.es que estuvieron en esos tres momentos: Guillermo Hormigo, Aitor Riveiro y Gabriela Sánchez. *** Envíanos una nota de voz por Whatsapp contándonos alguna historia que conozcas o algún sonido que tengas ",
-      "published_at": "2026-09-25T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1fMuQb3GYPp4XALcQCVK4W",
-      "episode_url": "https://open.spotify.com/episode/1fMuQb3GYPp4XALcQCVK4W",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a413bb364bc6d0eb51d3fa953",
-      "duration_ms": 1129058,
-      "explicit": false
-    },
-    {
       "id": "carne-cruda-72Mzktnk2YbJLCSiX83c9l",
       "podcast_id": "carne-cruda",
       "title": "Derroteros: Los humanos, ¿somos buenos o malos?, con Santiago Alba Rico (CARNE CRUDA EXTRA)",
@@ -8486,18 +8522,6 @@
       "explicit": false
     },
     {
-      "id": "la-estacion-azul-5Kt0Bn2uUI0eiNvtk9dxlR",
-      "podcast_id": "la-estacion-azul",
-      "title": "Debuts salvajes",
-      "description": "En el programa monográfico de hoy, rescatamos de nuestro archivo dos de los debuts más salvajes que nos ha dejado esta temporada literaria.El primero lo firma Ángela Segovia, poeta muy laureada que había coqueteado ya con la narrativa, pero que por fin se ha probado en las distancias largas con Joi (Ed. La uña rota), una novela que trasciende con mucho las fronteras del thriller para ofrecernos una pesadilla adictiva, llena de belleza y crueldad, que creemos haría las delicias del mismísimo Davida Lynch.Luego, escuchamos a la artista Estela Sanchís, que ha irrumpido en el panorama literario con Hasta aquí todo va bien (Ed. Candaya), una historia llena de violencia y de sexo que invita a pensar en los límites de la intimidad y que se siente como uno de los muchos puñetazos que se reparten en sus páginas.",
-      "published_at": "2026-08-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5Kt0Bn2uUI0eiNvtk9dxlR",
-      "episode_url": "https://open.spotify.com/episode/5Kt0Bn2uUI0eiNvtk9dxlR",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a61e583caf30cc40fd9499323",
-      "duration_ms": 3324161,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-2atQOrumgj6v3wWrlK7MHl",
       "podcast_id": "el-abrazo-del-oso",
       "title": "Humboldt - El hombre que inventó el Planeta Tierra",
@@ -8507,18 +8531,6 @@
       "episode_url": "https://open.spotify.com/episode/2atQOrumgj6v3wWrlK7MHl",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a68e9e0c6e8e9e80cfebe4032",
       "duration_ms": 7729008,
-      "explicit": false
-    },
-    {
-      "id": "la-sala-rne-6coQmIajBEmvVWDaME1eEq",
-      "podcast_id": "la-sala-rne",
-      "title": "'La dama boba', con Carolina Rubio; 43º Sagunt a Escena y 33º Araia-Asparrena; Julia Varela y Marina Romero",
-      "description": "La dama boba, de Lope de Vega, llega de nuevo a los escenarios bajo la dirección de Josep María Mestres y en versión de Xus de la Cruz. Entre los intérpretes, Carolina Rubio, Pablo Béjar y Markos Marín, con quienes charlamos acerca del verso, el teatro, textos anhelados y giras, como la que lleva a este montaje por festivales como Sagunt a Escena y Castillo de Niebla.Hasta el 23 de agosto se celebra el 43º Festival Sagunt a Escena y su directora artística, María José Mora, habla de una programación que apuesta por la creación con denominación de origen valencia y todas las disciplinas en el Teatro Romano de Sagunto y otros enclaves de esta localidad, Sagunt, y espacios urbanos de Port de Sagunt. Hacemos un guiño a la iniciativa Coloms per la Pau (Palomas por la Paz), del colectivo La Tira de Dones.Del 13 al 16 de agosto se celebra el 33º Festival de Teatro de Humor Araia – Asparrena, en la provincia de Álava (Araba), con Jaione Azkona como directora de una programación que incluye prop",
-      "published_at": "2026-08-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6coQmIajBEmvVWDaME1eEq",
-      "episode_url": "https://open.spotify.com/episode/6coQmIajBEmvVWDaME1eEq",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a86e87cb7304d26fb9a5dd58d",
-      "duration_ms": 7946633,
       "explicit": false
     },
     {
@@ -8639,18 +8651,6 @@
       "episode_url": "https://open.spotify.com/episode/1cIPaQXxDyTGUfzvlNBFky",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a9cc31906bb666d3bfca95226",
       "duration_ms": 4009940,
-      "explicit": false
-    },
-    {
-      "id": "kinotico-5uKhuERPsbuy9yCBo614MY",
-      "podcast_id": "kinotico",
-      "title": "Kinótico 523. El funcionamiento y el valor de los festivales en pequeñas y medianas ciudades",
-      "description": "Último observatorio de la temporada y último programa de Kinótico en la antena de Onda Cero. En este episodio tan especial, el 523, Luisa N. Jabato, Marina Such, Iñaki Mayora y David Martos hablan con Susana Abaitua y Juan Dávila, protagonistas de la comedia romántica más 'woke' del verano, 'El último mono', dirigida por Joaquín Mazón, escrita por Joaquín Oristrell y Yolanda García Serrano y que llega a los cines el 7 de agosto. Después, despedimos a Iñaki Mayora y se unen a la mesa Luis Fernández y Dani Mantilla para charlar sobre las descentralización de la cultura y la trascendencia de los festivales de cine fuera de las grandes ciudades con Antonio Miguel Arenas, codirector del Festival Jóvenes Realizadores de Granada y miembro del comité de selección del Festival Punto de Vista de Navarra, y con Beatriz Hernández García, directora del Festival Skyline Benidorm y jefa de contenido de Cinema Jove. Contenidos del programa 00:00.- La portada, con David Martos 01:35.- Una escena... y a",
-      "published_at": "2026-07-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5uKhuERPsbuy9yCBo614MY",
-      "episode_url": "https://open.spotify.com/episode/5uKhuERPsbuy9yCBo614MY",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac72d4575f276f5eb1aa503ee",
-      "duration_ms": 5133034,
       "explicit": false
     },
     {
@@ -9035,18 +9035,6 @@
       "episode_url": "https://open.spotify.com/episode/5qZaAQnq1Y45bRqTJn2T2b",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8acc500dee54aa4d8ea3b422f1",
       "duration_ms": 3152640,
-      "explicit": false
-    },
-    {
-      "id": "la-cultureta-4niKYJRWiNktoydBgZRorP",
-      "podcast_id": "la-cultureta",
-      "title": "Irene Pardo reivindica un Festival de Almagro abierto a nuevas miradas: \"Los clásicos no han cambiado; cambiamos nosotros\"",
-      "description": "La directora del Festival Internacional de Teatro Clásico de Almagro defiende en La Cultureta Gran Reserva un modelo que combina el respeto por los textos del Siglo de Oro con nuevas formas de creación escénica. A las puertas del 50.º aniversario, apuesta por un festival \"con vocación pública\" y orientado al futuro.",
-      "published_at": "2026-07-11T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4niKYJRWiNktoydBgZRorP",
-      "episode_url": "https://open.spotify.com/episode/4niKYJRWiNktoydBgZRorP",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a397e39f768e490cc6d61d5fb",
-      "duration_ms": 2155128,
       "explicit": false
     },
     {
@@ -9911,18 +9899,6 @@
       "episode_url": "https://open.spotify.com/episode/5aBab8WqLVyDhfcDSzW4HY",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
       "duration_ms": 3234432,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-6SzS9APMk52tadI6EwDca2",
-      "podcast_id": "todo-concostrina",
-      "title": "Cualquier tiempo pasado fue anterior | Acoso, agonía y muerte de Miguel Hernández",
-      "description": "Nuevo ‘Cualquier tiempo pasado fue anterior’ dedicado al acoso, agonía y muerte de Miguel Hernández. Y de cómo acusaron al poeta de “Adhesión a la rebelión” unos militares rebeldes que dieron un golpe de estado contra el gobierno legítimo y salido de las urnas. Y ya saben el final, a Miguel Hernández “lo murieron” esos rebeldes fascistas por haber defendido la legalidad vigente. Es lo que hay.Gracias al periodista y escritor Mario Amorós hemos sabido que el franquismo reconoció que condenó a muerte al poeta por hemos de \"escasa trascendencia\". El nuevo dato está recogido en su último libro: \"Un poeta en la Historia. Vida de Miguel Hernández\". Con Nieves Concostrina y el resto del equipo de CTPFA: Emma Vallespinós, Ana Valtierra, Jesús Pozo, Pepe Rubio y en la técnica María Jesús Rodríguez. Y con nuestra invitada de hoy, la catedrática Carmen Alemany.",
-      "published_at": "2026-05-31T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6SzS9APMk52tadI6EwDca2",
-      "episode_url": "https://open.spotify.com/episode/6SzS9APMk52tadI6EwDca2",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
-      "duration_ms": 3227768,
       "explicit": false
     },
     {
@@ -14400,6 +14376,30 @@
       "image_url": "https://i.scdn.co/image/ab6765630000ba8acd91d3f6ea33f4f20acf1942",
       "duration_ms": 23256298,
       "explicit": false
+    },
+    {
+      "id": "arte-compacto-3vy8DWK6UxlWSaL2DZMfjL",
+      "podcast_id": "arte-compacto",
+      "title": "84. Catalina de Aragón, reina, espía e hija de madre helicóptero",
+      "description": "Todo sobre la reina Catalina de A̴r̴a̴g̴ó̴n̴ España en este episodio con Emma Luisa Cahill Marrón, doctora en Historia del Arte de nuestro amado grupo de investigación Arte, Poder y Género (APEGÉ) de la Universidad de Murcia.Catalina, pelirroja de ojos azules, fue la hija pequeña de los Reyes Católicos, Fernando de Aragón e Isabel de Castilla, una madre helicóptero que se aseguró de que la niña, muy parecida físicamente a ella, tuviese una educación humanista lo más completa posible .Casada primero brevemente con Arturo Tudor y después con Enrique VIII, Catalina supo ser la perfecta esposa en su etapa power couple con Enrique y ejerció como regente férrea y consciente de la imagen de una líder cuando los escoceses invadieron Inglaterra en 1513. Emma Cahill nos cuenta, entre otras muchas historias, que fue embajadora española por iniciativa propia o cómo encargó a Rodrigo de Cuero una de las primeras traducciones al español de la historia de Inglaterra e hizo que la historia terminase c",
+      "published_at": "2025-03-16T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3vy8DWK6UxlWSaL2DZMfjL",
+      "episode_url": "https://open.spotify.com/episode/3vy8DWK6UxlWSaL2DZMfjL",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a18b361fc61047906485a1ab9",
+      "duration_ms": 5526025,
+      "explicit": false
+    },
+    {
+      "id": "biblioteca-publica-12K6EHotx5V4O6qJPmT0Ux",
+      "podcast_id": "biblioteca-publica",
+      "title": "HISTORIAS PARA ANORMALES 05",
+      "description": "El libro de Jason Offutt está repleto de historias que van desde lo espeluznante hasta lo escalofriante, y desde lo extraño hasta lo sorprendente. Los cuentos de hombres lobo arrasadores se combinan cómodamente con relatos salvajes de monstruos de lago de cuello largo. Historias de mamuts vivos y poderosos; de feroces humanoides alados; de gnomos malvados y espeluznantes; y de los hombres salvajes de los bosques, te hará reflexionar sobre cuánto sabemos (o no sabemos) sobre los Estados Unidos y lo que realmente se esconde en sus bosques, ríos, lagos, bosques y cuevas.Nos encantan los libros y compartimos nuestro gusto por la lectura. Hablamos de cómics y libros, también publicamos noticias del mundo literario y lo que se nos ocurra sobre lo que amamos, los libros.Tienda: https://www.redbubble.com/people/bpmundial/shop?asc=uApóyenos con una donación en:https://www.patreon.com/bpmundialhttps://ko-fi.com/bpmundialhttps://www.paypal.me/bpmundialhttps://streamlabs.com/bpmundialhttps://strea",
+      "published_at": "2025-03-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/12K6EHotx5V4O6qJPmT0Ux",
+      "episode_url": "https://open.spotify.com/episode/12K6EHotx5V4O6qJPmT0Ux",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8adf62020ad148689ff2bde1e5",
+      "duration_ms": 4468062,
+      "explicit": true
     }
   ],
   "feed_errors": []
