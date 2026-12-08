@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-07T08:06:14.876486+00:00",
+  "updated_at": "2026-12-08T01:58:47.468887+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-0b1DsOgzuE3iXpe9qRlcdT",
+      "podcast_id": "el-ojo-critico",
+      "title": "\"La revuelta de los copistas\" de Xavier Nueno, Premio Anagrama de Ensayo",
+      "description": "Charlamos con Xavier Nueno, Premio Anagrama de Ensayo por su último libro 'La revuelta de los copistas'. Además, como cada lunes Vicente Monroy vuelve a habalr de cine, en esta ocasión recupera la película de meido Scream, de Wes Craven.",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0b1DsOgzuE3iXpe9qRlcdT",
+      "episode_url": "https://open.spotify.com/episode/0b1DsOgzuE3iXpe9qRlcdT",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5ef03a1781ec79f7683c221a",
+      "duration_ms": 2882639,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-4AxAUxeIA6dOLRvHFCUk8u",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | Mozart, un prodigio en el limbo",
+      "description": "Nieves Concostrina reflexiona sobre las altas capacidades y los niños prodigio, tomando como ejemplo a Mozart para desmontar mitos sobre su muerte, su entierro austero por normativa imperial y las falsas reliquias analizadas con ADN.",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4AxAUxeIA6dOLRvHFCUk8u",
+      "episode_url": "https://open.spotify.com/episode/4AxAUxeIA6dOLRvHFCUk8u",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 1039255,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-459DxITgazbLpxjJ5FOKI4",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Tertulia Zona Cero | ¿Decide el cerebro antes de que seamos conscientes de la decisión?",
+      "description": "La tertulia repasa la detención del histórico narcotraficante gallego Sito Miñanco en una nueva operación contra el tráfico de cocaína y analiza los experimentos neurocientíficos, desde Benjamin Libet hasta estudios recientes con resonancia magnética, que sugieren que el cerebro inicia una decisión antes de que la conciencia se entere. También se aborda el hallazgo de cientos de cráneos bajo el anfiteatro romano de Cartagena, vinculados posiblemente a la conquista de Escipión, y la historia real de la terapia con fagos que salvó la vida del profesor Tom Patterson tras infectarse con una superbacteria. Completan la conversación las señales de radio rastreadas por el proyecto SETI, el nuevo mapa de la Vía Láctea elaborado por el telescopio Gaia, cómo sobrevivieron algunas especies al meteorito que acabó con los dinosaurios y la evidencia de que el ser humano ya migraba con animales de compañía hace 42.000 años. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/459DxITgazbLpxjJ5FOKI4",
+      "episode_url": "https://open.spotify.com/episode/459DxITgazbLpxjJ5FOKI4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fffd4f23f7df525135dfbd6",
+      "duration_ms": 5266560,
+      "explicit": false
+    },
     {
       "id": "la-rosa-de-los-vientos-2bJ3W6WsSzhTPLAVvR2JOA",
       "podcast_id": "la-rosa-de-los-vientos",
@@ -22,19 +58,7 @@
       "spotify_url": "https://open.spotify.com/episode/5xliNR97FBx87JvtVY29CQ",
       "episode_url": "https://open.spotify.com/episode/5xliNR97FBx87JvtVY29CQ",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a45df9eeee3e526525c273559",
-      "duration_ms": 13271758,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-459DxITgazbLpxjJ5FOKI4",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Tertulia Zona Cero | ¿Decide el cerebro antes de que seamos conscientes de la decisión?",
-      "description": "La tertulia repasa la detención del histórico narcotraficante gallego Sito Miñanco en una nueva operación contra el tráfico de cocaína y analiza los experimentos neurocientíficos, desde Benjamin Libet hasta estudios recientes con resonancia magnética, que sugieren que el cerebro inicia una decisión antes de que la conciencia se entere. También se aborda el hallazgo de cientos de cráneos bajo el anfiteatro romano de Cartagena, vinculados posiblemente a la conquista de Escipión, y la historia real de la terapia con fagos que salvó la vida del profesor Tom Patterson tras infectarse con una superbacteria. Completan la conversación las señales de radio rastreadas por el proyecto SETI, el nuevo mapa de la Vía Láctea elaborado por el telescopio Gaia, cómo sobrevivieron algunas especies al meteorito que acabó con los dinosaurios y la evidencia de que el ser humano ya migraba con animales de compañía hace 42.000 años. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/459DxITgazbLpxjJ5FOKI4",
-      "episode_url": "https://open.spotify.com/episode/459DxITgazbLpxjJ5FOKI4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fffd4f23f7df525135dfbd6",
-      "duration_ms": 5266560,
+      "duration_ms": 13200318,
       "explicit": false
     },
     {
@@ -58,7 +82,7 @@
       "spotify_url": "https://open.spotify.com/episode/5kYA8el3dbvymGp7uPFlzQ",
       "episode_url": "https://open.spotify.com/episode/5kYA8el3dbvymGp7uPFlzQ",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a2e98d2c49e2b09dce527584b",
-      "duration_ms": 3604464,
+      "duration_ms": 3604416,
       "explicit": false
     },
     {
@@ -83,6 +107,18 @@
       "episode_url": "https://open.spotify.com/episode/5LyQBmrmIpCWkvDKfumQkY",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a27aed673027719ba975aad55",
       "duration_ms": 5022720,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6AcEUntuV91kmK7qDJGMbq",
+      "podcast_id": "la-brujula",
+      "title": "El auge de los depósitos bancarios: por qué subirán más en 2027 y cómo afecta a los ahorradores",
+      "description": "El auge de los depósitos bancarios: por qué subirán más en 2027 y cómo afecta a los ahorradores",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6AcEUntuV91kmK7qDJGMbq",
+      "episode_url": "https://open.spotify.com/episode/6AcEUntuV91kmK7qDJGMbq",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af01b14f78efb3ff3203047d1",
+      "duration_ms": 111934,
       "explicit": false
     },
     {
@@ -1499,18 +1535,6 @@
       "episode_url": "https://open.spotify.com/episode/3UDOuJmwSNZEYID1hTqfM2",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a018649d9bf25efcb679886d3",
       "duration_ms": 609985,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-67GLP6RiQW2QpeNFshc2sR",
-      "podcast_id": "la-brujula",
-      "title": "Corresponsales: Parir en Portugal",
-      "description": "La corresponsal de Onda Cero en Portugal, Virginia López, tuvo a sus dos hijos hace 16 y 13 años en el hospital Garcia de Orta, en Almada. Entonces, cuando empezaba el parto, bastaba con ir a urgencias de obstetricia. Hoy muchas de esas urgencias están cerradas, y las embarazadas tienen que llamar primero a una línea telefónica, la SNS Grávida, para que les digan a qué hospital acudir. Virginia cuenta a Marta García Aller cómo ha cambiado dar a luz en el país vecino, por qué cada vez se habla más de partos fuera del hospital y qué solución plantea el Gobierno.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/67GLP6RiQW2QpeNFshc2sR",
-      "episode_url": "https://open.spotify.com/episode/67GLP6RiQW2QpeNFshc2sR",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8adf2183ba41d4d420d9b86df8",
-      "duration_ms": 332930,
       "explicit": false
     },
     {
@@ -5378,18 +5402,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-2ilmWKfoxo4Ua6xYj5fBQV",
-      "podcast_id": "el-ojo-critico",
-      "title": "El Ojo Crítico, desde el Museo Sorolla: su nueva ampliación y el legado del pintor de la luz",
-      "description": "El Ojo Crítico se traslada al Museo Sorolla de Madrid para descubrir su nueva ampliación, un espacio de más de 2.000 metros cuadrados que abre una nueva etapa para la institución dedicada a Joaquín Sorolla, el pintor de la luz.Conversamos con Enrique Varela Agüí, director del Museo Sorolla, sobre el proyecto de ampliación, que ha duplicado la superficie del museo tras dos años de obras, y sobre los retos de conservar el espíritu del artista en unas instalaciones de estética contemporánea. La histórica casa-estudio del pintor y sus jardines permanecen cerrados, pendientes de su rehabilitación.Nos acompaña también Enrique Sobejano, del estudio Nieto Sobejano Arquitectos, responsable de transformar un antiguo taller-concesionario de automóviles en un nuevo espacio museístico con auditorio, salas de exposiciones, talleres y almacenes. Una intervención arquitectónica que reinterpreta tres elementos fundamentales del universo de Sorolla: sus jardines, el patio andaluz y los estudios del pint",
-      "published_at": "2026-10-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2ilmWKfoxo4Ua6xYj5fBQV",
-      "episode_url": "https://open.spotify.com/episode/2ilmWKfoxo4Ua6xYj5fBQV",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab875713b80327ec9dfb69ff1",
-      "duration_ms": 2701062,
-      "explicit": false
-    },
-    {
       "id": "la-cultureta-53tiq0mL9GgcazetjwvDXO",
       "podcast_id": "la-cultureta",
       "title": "La Cultureta Gran Reserva: Cien años de Azcona,  desde Logroño",
@@ -7754,18 +7766,6 @@
       "explicit": false
     },
     {
-      "id": "todo-concostrina-4ghYUVXYlAPjiO9dTfy44e",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 16 de septiembre de 1920: Las injurias al rey de Unamuno",
-      "description": "El 16 de septiembre de 1920, Miguel de Unamuno fue condenado a 16 años de cárcel por injurias a la corona tras criticar en prensa al rey Alfonso XIII y a su madre. Pese al revuelo y al posterior indulto del monarca para evitar el escándalo, cuenta Nieves Concostrina, Unamuno rechazó la gracia real, recurrió al Supremo y nunca pisó la prisión.",
-      "published_at": "2026-09-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4ghYUVXYlAPjiO9dTfy44e",
-      "episode_url": "https://open.spotify.com/episode/4ghYUVXYlAPjiO9dTfy44e",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 887614,
-      "explicit": false
-    },
-    {
       "id": "kinotico-5dNwbUU6uzyvhizIGYgMZy",
       "podcast_id": "kinotico",
       "title": "Kinótico Especial Venecia 2026 [6]. La fuerza de Ellen Burstyn y el amor por el manga y los procesos de Hirokazu Koreeda",
@@ -8507,18 +8507,6 @@
       "episode_url": "https://open.spotify.com/episode/2atQOrumgj6v3wWrlK7MHl",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a68e9e0c6e8e9e80cfebe4032",
       "duration_ms": 7729008,
-      "explicit": false
-    },
-    {
-      "id": "de-pelicula-2ByqJNIyFhrG5UE5oMpgOp",
-      "podcast_id": "de-pelicula",
-      "title": "'El último mono' llega a 'De película'",
-      "description": "Primer fin de semana de agosto, ¡qué mejor plan que ir al cine! El mejor refugio contra estos calores. Os proponemos que viajéis con nosotros al mundo de la ficción. La gran apuesta española de la semana es El último mono, la nueva comedia dirigida por Joaquín Mazón. Una sátira feroz y muy divertida a las masculinidades modernas, también a las feministas más extremas, y en especial al mundo de las redes sociales. De todo esto y mucho más charlamos con su director, Joaquín Mazón; sus dos fantásticos protagonistas, Juan Dalmau y Susana Abaitua, y la guionista Yolanda García Serrano. El punto dramático e internacional lo pone La habitación de Marina, un cautivador e íntimo drama psicológico francés que explora el aislamiento, los secretos familiares y los límites de la cordura. Se estrenó el pasado 17 de abril y ahora la podéis disfrutar a través de la plataforma de streaming Movistar Plus+ Ficción Total. La habitación de Maríana, de Emmanuel Finkiel, es la adaptación del best seller Flor",
-      "published_at": "2026-08-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2ByqJNIyFhrG5UE5oMpgOp",
-      "episode_url": "https://open.spotify.com/episode/2ByqJNIyFhrG5UE5oMpgOp",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a6cf8526ac10273422395239c",
-      "duration_ms": 7724775,
       "explicit": false
     },
     {
@@ -14399,6 +14387,18 @@
       "episode_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac32dbb408c6648f63082be",
       "duration_ms": 4091903,
+      "explicit": false
+    },
+    {
+      "id": "histocast-5Ded9hVX80Y3j2zkqpt3I6",
+      "podcast_id": "histocast",
+      "title": "HistoCast 314 - Sitios y asedios legendarios XIV",
+      "description": "Esto es HistoCast. No es Esparta pero casi. Regresan sin remedio uno de nuestros clásicos, los asaltos, sitios, asedios míticos. Se parapetan @fran__olmos, @LordCirencester, @tamtamveramendi, @HugoACanete y @goyix_salduero.Este episodio cuenta con la colaboración de O2, la compañía de fibra y móvil. +info en o2online.esPresentación de HugoMapa de Tarragona 1811Mapa de Brest 1944Mapa de Geok TepeSecciones Historia: - Dura Europos - 9:20 - O2 - 15:06 - Operación Nimrod - 1:18:53 - Tarragona 1811 - 1:59:08 - Brest 1944 - 3:12:20 - Geok Tepe - 5:15:58 - Bibliografía - 6:10:39",
+      "published_at": "2025-03-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5Ded9hVX80Y3j2zkqpt3I6",
+      "episode_url": "https://open.spotify.com/episode/5Ded9hVX80Y3j2zkqpt3I6",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8acd91d3f6ea33f4f20acf1942",
+      "duration_ms": 23256298,
       "explicit": false
     }
   ],
