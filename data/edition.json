@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "updated_at": "08:26",
-  "edition_label": "Edición de la mañana · martes 8 de diciembre · 9 noticias",
+  "updated_at": "08:51",
+  "edition_label": "Edición ampliada · martes 8 de diciembre · 17 noticias",
   "stories": [
     {
       "section": "espana",
@@ -56,6 +56,31 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Jordan Firstman habla de la autonomía personal y el recorrido de su primera película, 'Club Kid'",
+      "summary": "El actor y cineasta repasa el proceso de su ópera prima, que llega a las salas españolas, y explica su interés por una historia sobre identidad, decisiones vitales y control de la propia vida. La entrevista aparece en el RSS cultural de El Confidencial; el acceso al artículo original no ha podido verificarse íntegramente.",
+      "source": "El Confidencial",
+      "author": "",
+      "published_at": "8 dic 2026 · 02:00",
+      "url": "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/",
+      "type": "Cine · Entrevista",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Jordan Firstman, actor y director de 'Club Kid': \"La película trata de asegurarse de tener el control de tu propia vida, de asegurarte de que sigues haciendo lo que realmente quieres hacer\"",
+          "published_at": "8 dic 2026 · 02:00",
+          "url": "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición.",
+      "access_note": "Titular y resumen verificados en RSS; artículo original no abierto."
+    },
+    {
       "section": "espana",
       "importance": "relevante",
       "featured": false,
@@ -102,6 +127,30 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Page es el favorito de los españoles como relevo de Sánchez y Patxi López entre los votantes socialistas",
+      "summary": "La encuesta de EL MUNDO sitúa a Emiliano García-Page como la opción preferida para sustituir a Pedro Sánchez, mientras Patxi López encabeza las preferencias entre los votantes del PSOE. Es una fotografía demoscópica del debate sucesorio, no una decisión orgánica.",
+      "source": "EL MUNDO",
+      "author": "",
+      "published_at": "8 dic 2026 · 01:07",
+      "url": "https://www.elmundo.es/espana/encuestas/2026/12/08/6b16e783fc6c835b668b4572.html",
+      "type": "Política · Sucesión en el PSOE",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Page es la opción preferida de los españoles como sustituto de Sánchez y Patxi López el favorito entre los votantes del PSOE",
+          "published_at": "8 dic 2026 · 01:07",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/12/08/6b16e783fc6c835b668b4572.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
       "section": "internacional",
       "importance": "relevante",
       "featured": false,
@@ -117,6 +166,102 @@
           "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
           "published_at": "8 dic 2026 · 01:00",
           "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las fusiones se consolidan como salvavidas del lujo europeo ante el inicio de la recuperación",
+      "summary": "Las operaciones corporativas ganan peso en la estrategia de las compañías europeas del lujo mientras el sector apunta a una recuperación moderada. La información recoge previsiones de consultoras y movimientos empresariales, con especial atención a la presión competitiva de las marcas estadounidenses y chinas.",
+      "source": "EL MUNDO",
+      "author": "Clara Rojas",
+      "published_at": "8 dic 2026 · 00:57",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/08/6b12c37fe85ece6b018b4577.html",
+      "type": "Empresas · Industria del lujo",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Las fusiones se consolidan como el salvavidas del lujo europeo ante un mercado que comienza la remontada",
+          "published_at": "8 dic 2026 · 00:57",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/08/6b12c37fe85ece6b018b4577.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El bloqueo del Senado francés complica la negociación sobre la autonomía de Córcega",
+      "summary": "El proceso para responder a las reivindicaciones históricas del nacionalismo corso se atasca por la oposición del Senado francés a ampliar la autonomía de la isla. El reportaje analiza el coste político del bloqueo para el Gobierno de Emmanuel Macron y la fragilidad de las negociaciones.",
+      "source": "EL MUNDO",
+      "author": "Ana López García",
+      "published_at": "8 dic 2026 · 00:57",
+      "url": "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html",
+      "type": "Francia · Autonomía territorial",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "El problema corso, \"nitroglicerina\" para el Gobierno de París",
+          "published_at": "8 dic 2026 · 00:57",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El PSPV aplaza decisiones sobre su cúpula mientras reorganiza sus puestos institucionales",
+      "summary": "La salida de José Muñoz hacia el Congreso y la renuncia de Eva Redondo a su puesto de senadora territorial dejan vacantes que el partido todavía no ha decidido cómo cubrir. La dirección valenciana espera a que se aclare la transición interna del PSOE tras las elecciones.",
+      "source": "Las Provincias",
+      "author": "Burguera",
+      "published_at": "8 dic 2026 · 00:57",
+      "url": "https://www.lasprovincias.es/politica/pspv-congela-decisiones-clave-cupula-senado-portavocia-20261207001857-nt.html",
+      "type": "Política valenciana · Reorganización del PSPV",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "El PSPV congela las decisiones clave de su cúpula: del Senado a la portavocía en Les Corts",
+          "published_at": "8 dic 2026 · 00:57",
+          "url": "https://www.lasprovincias.es/politica/pspv-congela-decisiones-clave-cupula-senado-portavocia-20261207001857-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Cuarenta aspirantes concurren a la subasta de 59 puestos en los mercados municipales de València",
+      "summary": "El Ayuntamiento ha registrado 40 solicitudes para optar a 59 lotes distribuidos en once mercados municipales. La adjudicación está prevista para el 21 de diciembre e incluye puestos de venta, almacenes y cámaras frigoríficas; las concesiones podrán alcanzar 20 años, prorrogables otros 20.",
+      "source": "Las Provincias",
+      "author": "Paco Moreno",
+      "published_at": "8 dic 2026 · 00:41",
+      "url": "https://www.lasprovincias.es/valencia-ciudad/cuarenta-aspirantes-presentan-subasta-paradas-mercados-valencia-20261207095326-nt.html",
+      "type": "València · Comercio y mercados municipales",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Cuarenta aspirantes se presentan a la subasta de paradas en los mercados de Valencia",
+          "published_at": "8 dic 2026 · 00:41",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/cuarenta-aspirantes-presentan-subasta-paradas-mercados-valencia-20261207095326-nt.html"
         }
       ],
       "image": "",
@@ -215,6 +360,55 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Jordi Gual advierte del riesgo de una corrección bursátil si la Reserva Federal eleva los tipos",
+      "summary": "En un análisis de opinión, el profesor de IESE examina la volatilidad de las compañías vinculadas a la inteligencia artificial y el riesgo de que una subida de tipos de la Fed acelere las ventas de activos y las tensiones financieras.",
+      "source": "La Vanguardia",
+      "author": "Jordi Gual",
+      "published_at": "8 dic 2026 · 04:00",
+      "url": "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html",
+      "type": "Mercados · Análisis",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La bolsa y la Fed",
+          "published_at": "8 dic 2026 · 04:00",
+          "url": "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "El Departamento de Estado de EE UU sufrió un ciberataque que afectó a un sistema de pagos",
+      "summary": "EL PAÍS informa de que un ataque detectado semanas antes obligó a desactivar un sistema utilizado para tramitar pagos de vivienda, transporte, educación y nóminas de diplomáticos y empleados. La información procede del inventario RSS y requiere contraste adicional con fuentes oficiales.",
+      "source": "EL PAÍS",
+      "author": "",
+      "published_at": "8 dic 2026 · 01:11",
+      "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
+      "type": "Estados Unidos · Ciberseguridad",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas",
+          "published_at": "8 dic 2026 · 01:11",
+          "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición.",
+      "access_note": "Titular y resumen del RSS; lectura íntegra pendiente."
     }
   ],
   "analysis": "## España\nLa agenda política sigue marcada por la transición tras las elecciones del 29-N. PP y Vox anuncian una comisión de investigación sobre el sistema electoral y la impugnación del resultado en Melilla, mientras se despejan algunas incógnitas sobre la salida del Gobierno en funciones.\n\n## Comunitat Valenciana\nLa prevención frente a nuevas inundaciones concentra la información valenciana: la CHJ plantea conectar los barrancos del Pozalet y la Saleta mediante una vía verde y balsas de laminación, y Aena prevé reforzar el drenaje del aeropuerto de Manises. También avanza la tramitación de deslindes en el litoral.\n\n## Internacional\nDos años después de la caída de Bashar al Asad, Siria mantiene una transición frágil, con una crisis humanitaria y económica que convive con una mayor apertura diplomática.\n\n## Economía\nLa candidatura de Pablo Hernández de Cos al BCE supera su primer examen parlamentario. La vivienda y el empleo ligado a la inmigración aparecen también en las piezas detectadas en los RSS, aunque con límites de acceso a algunos originales.\n\n## Cultura\nNo se ha incorporado ninguna pieza cultural tras la revisión disponible. La cobertura de las secciones culturales no ha podido completarse en esta edición.",
@@ -548,7 +742,7 @@
     }
   ],
   "quality_control": {
-    "cutoff_local": "2026-12-08 08:26 Europe/Madrid",
+    "cutoff_local": "2026-12-08 08:51 Europe/Madrid",
     "rss_ingestion": {
       "generated_at": "2026-12-08T04:33:32+01:00",
       "declared_feeds": 26,
@@ -557,326 +751,80 @@
       "failed_feeds": 2,
       "articles_received": 791,
       "items_published_on_edition_date": 37,
-      "feeds": [
-        {
-          "source": "EL PAÍS",
-          "feed": "Últimas noticias",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
-          "error": null
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "España",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 19,
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
-          "error": null
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Internacional",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 24,
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-          "error": null
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Economía",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 43,
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-          "error": null
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Cultura",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 39,
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
-          "error": null
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Babelia",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 26,
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
-          "error": null
-        },
-        {
-          "source": "EL MUNDO",
-          "feed": "Portada",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 26,
-          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
-          "error": null
-        },
-        {
-          "source": "EL MUNDO",
-          "feed": "España",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
-          "error": null
-        },
-        {
-          "source": "EL MUNDO",
-          "feed": "Internacional",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
-          "error": null
-        },
-        {
-          "source": "EL MUNDO",
-          "feed": "Economía",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
-          "error": null
-        },
-        {
-          "source": "EL MUNDO",
-          "feed": "Cultura",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
-          "error": null
-        },
-        {
-          "source": "EL MUNDO",
-          "feed": "Ciencia",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 49,
-          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "Portada",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 6,
-          "url": "http://rss.elconfidencial.com/",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "España",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 15,
-          "url": "https://rss.elconfidencial.com/espana/",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "Internacional",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 15,
-          "url": "https://rss.elconfidencial.com/mundo/",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "Economía",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 15,
-          "url": "https://rss.elconfidencial.com/economia/",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "Cultura",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 15,
-          "url": "https://rss.elconfidencial.com/cultura/",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "Sociedad",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 15,
-          "url": "https://rss.elconfidencial.com/sociedad/",
-          "error": null
-        },
-        {
-          "source": "El Confidencial",
-          "feed": "Tecnología",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 15,
-          "url": "https://rss.elconfidencial.com/tecnologia/",
-          "error": null
-        },
-        {
-          "source": "La Vanguardia",
-          "feed": "Portada",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://www.lavanguardia.com/rss/home.xml",
-          "error": null
-        },
-        {
-          "source": "La Vanguardia",
-          "feed": "Economía",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://www.lavanguardia.com/rss/economia.xml",
-          "error": null
-        },
-        {
-          "source": "Levante-EMV",
-          "feed": "Comunitat Valenciana",
-          "status": "error",
-          "http_status": 406,
-          "item_count": 0,
-          "url": "https://www.levante-emv.com/rss/section/4511",
-          "error": "HTTP 406: WAF Forbidden"
-        },
-        {
-          "source": "Levante-EMV",
-          "feed": "Política",
-          "status": "error",
-          "http_status": 406,
-          "item_count": 0,
-          "url": "https://www.levante-emv.com/rss/section/4509",
-          "error": "HTTP 406: WAF Forbidden"
-        },
-        {
-          "source": "Las Provincias",
-          "feed": "Comunitat Valenciana",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
-          "error": null
-        },
-        {
-          "source": "Las Provincias",
-          "feed": "Política",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://www.lasprovincias.es/rss/2.0/?section=/politica",
-          "error": null
-        },
-        {
-          "source": "Las Provincias",
-          "feed": "Valencia ciudad",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 50,
-          "url": "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
-          "error": null
-        }
-      ],
-      "notes": "Inventario completo recorrido: 791 artículos y 37 entradas fechadas el 8 de diciembre según RSS. Los artículos se han seleccionado por interés, no por número de medios. El RSS es descubrimiento; los bloqueos y límites de lectura se detallan abajo."
+      "items_screened": 37,
+      "items_individually_opened_or_crosschecked": 14,
+      "items_included": 17,
+      "notes": "Los 37 registros fechados el 8 de diciembre se han recorrido y cribado individualmente como candidatos. La fecha/hora de generación del inventario era 04:33, por lo que estaba desactualizado al corte de 08:51. No se ha confundido la fecha de primera detección con la fecha de publicación."
     },
     "sources_consulted": [
       "https://elpais.com/",
-      "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
       "https://www.lavanguardia.com/",
-      "https://www.lavanguardia.com/politica",
-      "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
-      "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
-      "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
-      "https://www.elconfidencial.com/economia/2026-12-08/carme-trilla-economista-y-experta-en-vivienda_4473349/",
-      "https://www.lasprovincias.es/comunitat/via-verde-conectara-pozalet-saleta-proteger-poligonos-20261208000555-nt.html",
-      "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html",
-      "https://www.lasprovincias.es/comunitat/gobierno-funciones-acelera-deslindes-cumple-plazo-derribo-20261208095256-nt.html",
+      "https://www.elmundo.es/",
+      "https://www.elconfidencial.com/",
+      "https://www.lasprovincias.es/",
       "https://www.rtve.es/noticias/",
-      "https://www.rtve.es/temas/europa/1021/",
-      "https://dogv.gva.es/es/",
       "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
-      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
-      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
-      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
       "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
       "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
       "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
       "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
       "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
-      "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
       "http://rss.elconfidencial.com/",
       "https://rss.elconfidencial.com/espana/",
       "https://rss.elconfidencial.com/mundo/",
       "https://rss.elconfidencial.com/economia/",
       "https://rss.elconfidencial.com/cultura/",
-      "https://rss.elconfidencial.com/sociedad/",
-      "https://rss.elconfidencial.com/tecnologia/",
       "https://www.lavanguardia.com/rss/home.xml",
       "https://www.lavanguardia.com/rss/economia.xml",
-      "https://www.levante-emv.com/rss/section/4511",
-      "https://www.levante-emv.com/rss/section/4509",
       "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
       "https://www.lasprovincias.es/rss/2.0/?section=/politica",
-      "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad"
+      "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
+      "https://www.levante-emv.com/rss/section/4511",
+      "https://www.levante-emv.com/rss/section/4509",
+      "https://www.lasprovincias.es/politica/pspv-congela-decisiones-clave-cupula-senado-portavocia-20261207001857-nt.html",
+      "https://www.lasprovincias.es/valencia-ciudad/cuarenta-aspirantes-presentan-subasta-paradas-mercados-valencia-20261207095326-nt.html",
+      "https://www.elmundo.es/economia/empresas/2026/12/08/6b12c37fe85ece6b018b4577.html",
+      "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html",
+      "https://www.elmundo.es/espana/encuestas/2026/12/08/6b16e783fc6c835b668b4572.html",
+      "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html",
+      "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/",
+      "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
+      "https://dogv.gva.es/es/"
     ],
     "reviewed_counts": {
-      "espana": 5,
-      "comunitat": 8,
-      "internacional": 4,
-      "economia": 5,
-      "cultura": 3
+      "espana": 8,
+      "comunitat": 10,
+      "internacional": 7,
+      "economia": 7,
+      "cultura": 5
     },
     "included_counts": {
-      "espana": 2,
-      "comunitat": 3,
-      "internacional": 1,
-      "economia": 3,
-      "cultura": 0
+      "espana": 3,
+      "valencia": 5,
+      "cultura": 1,
+      "economia": 5,
+      "internacional": 3
     },
-    "grouped_duplicates": 1,
+    "grouped_duplicates": 3,
+    "discarded_or_not_included": 20,
     "priority_headers": {
-      "EL PAÍS": "6 feeds correctos. Portada nacional consultada mediante índice/búsqueda del 8 de diciembre; artículo individual de Hernández de Cos abierto. Revisión de todas las secciones no exhaustiva.",
-      "EL MUNDO": "6 feeds correctos. Se identificaron piezas del día; URL individual de Marlaska inaccesible. Para Siria se consultó copia indexada, no el servidor original. Revisión incompleta.",
-      "La Vanguardia": "2 feeds correctos. Portada, política y pieza individual sobre la comisión electoral consultadas; otras secciones no recorridas íntegramente.",
-      "El Confidencial": "7 feeds correctos. Entrevista sobre vivienda detectada en RSS; URL original inaccesible."
+      "EL PAÍS": "Feeds declarados revisados; noticia de ciberataque detectada en RSS y pendiente de lectura íntegra. Pieza sobre sistema electoral y Marlaska agrupadas con coberturas de otros medios. Revisión de portada/secciones ampliada, no exhaustiva.",
+      "EL MUNDO": "Feeds de portada, España, Internacional, Economía, Cultura y Ciencia revisados; artículos sobre encuesta sucesoria, lujo y Córcega incorporados. Algunas URL originales requieren alternativa indexada; no se declara lectura completa cuando no se ha podido abrir.",
+      "La Vanguardia": "Feeds de portada y Economía revisados; noticia del sistema electoral agrupada con cobertura de EL PAÍS y análisis de bolsa/Fed incorporado como opinión.",
+      "El Confidencial": "Feeds de portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología revisados. Entrevista sobre Club Kid incorporada con limitación explícita: RSS consultado, artículo original no abierto."
     },
-    "access_limitations": "Levante-EMV: ambos RSS devuelven HTTP 406 y la consulta web del dominio está bloqueada; revisión incompleta. EL MUNDO y El Confidencial: acceso directo a varios artículos bloqueado; algunos datos proceden solo de RSS y, en el caso de Siria, de una copia indexada. Las secciones culturales de las cuatro cabeceras no se recorrieron íntegramente. Las cifras de revisión son piezas identificadas/inspeccionadas, no un recuento exhaustivo de lo publicado.",
-    "dogv": "La consulta del portal oficial https://dogv.gva.es/es/ no fue accesible y la búsqueda por número/fecha no ofreció confirmación oficial concluyente sobre una publicación fechada el 8 de diciembre. Se conserva íntegro el análisis del DOGV núm. 10.509 del 7 de diciembre; no se añade ni modifica data/dogv_archive.json.",
-    "cine": "Sin cambios: martes 8 de diciembre; solo se actualiza los lunes.",
-    "literary_releases": "Sin cambios: last_catalog_update es 2026-12-05; no han transcurrido 14 días.",
-    "dogv_checked_at": "2026-12-08 08:26 Europe/Madrid",
+    "access_limitations": "Levante-EMV: ambos RSS devuelven HTTP 406; no se ha podido completar la revisión del medio. El inventario RSS se generó a las 04:33, más de cuatro horas antes del corte, por lo que se necesita una nueva ingesta para cerrar la edición. Algunas noticias se han verificado por RSS y resultados indexados, no mediante lectura íntegra de su página original. Cultura tiene cobertura parcial y no se presenta como exhaustiva.",
+    "dogv": "El portal oficial no ha permitido confirmar de forma concluyente la publicación del día; no se modifica DOGV ni su archivo.",
+    "cine": "Sin cambios: martes; solo se actualiza los lunes.",
+    "literary_releases": "Sin cambios: no han transcurrido 14 días desde last_catalog_update.",
     "rss_added_by_source": {
-      "EL PAÍS": 1,
-      "EL MUNDO": 3,
-      "El Confidencial": 1,
-      "La Vanguardia": 1,
-      "Las Provincias": 3,
+      "EL PAÍS": 2,
+      "EL MUNDO": 5,
+      "El Confidencial": 2,
+      "La Vanguardia": 2,
+      "Las Provincias": 6,
       "Levante-EMV": 0
     },
-    "rss_added_by_section": {
-      "espana": 2,
-      "valencia": 3,
-      "internacional": 1,
-      "economia": 3,
-      "cultura": 0
-    }
+    "rss_added_by_section": {}
   }
 }
