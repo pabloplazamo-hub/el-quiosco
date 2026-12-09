@@ -1,0 +1,892 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "08:30",
+  "edition_label": "Edición de la mañana · miércoles 9 de diciembre · 20 noticias",
+  "stories": [
+    {
+      "section": "economia",
+      "importance": "principal",
+      "featured": true,
+      "title": "La recaudación del impuesto de sociedades supera ya el récord de los años de la burbuja",
+      "summary": "Hacienda ingresó 42.553 millones de euros entre enero y octubre de 2026, por encima de lo recaudado en todo 2025 y del dato acumulado en los diez primeros meses de 2007. El avance se concentra en los pagos fraccionados de grandes grupos empresariales y todavía faltan dos meses para cerrar el ejercicio.",
+      "source": "EL PAÍS",
+      "author": "Pablo Sempere",
+      "published_at": "9 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "type": "Hacienda · Impuesto de sociedades",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+          "published_at": "9 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "La AfD rompe el último tabú de la democracia alemana y llega al poder en Sajonia-Anhalt",
+      "summary": "Alternativa para Alemania alcanza por primera vez el Gobierno de un estado federado alemán desde el final de la Segunda Guerra Mundial. La votación rompe el cordón sanitario y abre una nueva etapa en la política alemana.",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:05",
+      "url": "https://www.elmundo.es/internacional/2026/12/09/6b1848fefc6c83f2258b457c.html",
+      "type": "Alemania · AfD",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "La AfD rompe el último tabú de la democracia alemana: «Que Dios proteja a Sajonia-Anhalt»",
+          "published_at": "9 dic 2026 · 00:05",
+          "url": "https://www.elmundo.es/internacional/2026/12/09/6b1848fefc6c83f2258b457c.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "principal",
+      "featured": true,
+      "title": "Las obras antedana de la CHJ pueden provocar cortes en Cercanías y desvíos en la Pista de Silla y la V-30",
+      "summary": "Las memorias técnicas de las actuaciones para proteger las pedanías del sur de València detallan afecciones a la movilidad durante las obras. La documentación permanece en exposición pública hasta el 11 de enero y puede afectar a miles de usuarios del tren y conductores.",
+      "source": "Las Provincias",
+      "author": "Pablo Alcaraz",
+      "published_at": "9 dic 2026 · 00:03",
+      "url": "https://www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html",
+      "type": "Dana · Infraestructuras y movilidad",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Las obras antidana contemplan cortes en las Cercanías y desvíos de tráfico en la Pista de Silla y la V-30",
+          "published_at": "9 dic 2026 · 00:03",
+          "url": "https://www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Guardia Costera china expulsa a un pesquero japonés de las disputadas islas Senkaku/Diaoyu",
+      "summary": "La operación se produce en un área de soberanía disputada entre China y Japón y vuelve a elevar la tensión marítima en el mar de China Oriental.",
+      "source": "Europa Press",
+      "author": "Europa Press Internacional",
+      "published_at": "9 dic 2026 · 06:59",
+      "url": "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
+      "type": "Asia · Disputa territorial",
+      "coverage": [
+        {
+          "source": "Europa Press",
+          "title": "La Guardia Costera china expulsa a un pesquero japonés de las disputadas islas Senkaku/Diaoyu",
+          "published_at": "9 dic 2026 · 06:59",
+          "url": "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las exportaciones españolas de bienes pierden peso mientras crecen los servicios y otros sectores industriales",
+      "summary": "Las exportaciones de bienes apenas superan en un 3,4% el nivel prepandemia, frente al 12,6% de crecimiento del PIB. La caída de la automoción contrasta con el avance de farmacia, química y alimentación; los servicios exportados aumentaron un 55,7%.",
+      "source": "EL PAÍS",
+      "author": "Belén Carreño",
+      "published_at": "9 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+      "type": "Industria · Comercio exterior",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
+          "published_at": "9 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Openchip afronta una crisis de liquidez tras frenarse la inversión pública y la entrada de socios privados",
+      "summary": "La empresa catalana de semiconductores no ha materializado la inversión de hasta 115,77 millones anunciada por la SETT. La Generalitat ha aportado un préstamo puente adicional de 15 millones, que cubriría unos tres meses de gastos, mientras la compañía busca nuevos socios.",
+      "source": "Cinco Días",
+      "author": "Ramón Muñoz",
+      "published_at": "9 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
+      "type": "Empresas · Semiconductores",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "Openchip cortocircuita por las reticencias del Gobierno y la falta de socios privados",
+          "published_at": "9 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un tribunal de apelaciones considera ilegal que Trump cancelara el TPS de 600.000 venezolanos",
+      "summary": "El Noveno Circuito de Apelaciones concluye que la Administración Trump excedió sus competencias al revocar la protección temporal. Si el Supremo no interviene, el fallo que anuló la cancelación podría entrar en vigor el 15 de diciembre.",
+      "source": "EL PAÍS",
+      "author": "Isaías Alvarado",
+      "published_at": "9 dic 2026 · 02:02",
+      "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html",
+      "type": "Estados Unidos · Migración",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Un tribunal de apelaciones considera ilegal que Trump haya cancelado el TPS de 600.000 venezolanos",
+          "published_at": "9 dic 2026 · 02:02",
+          "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La contaminación de los vertederos textiles del desierto chileno amenaza con llegar a Bolivia",
+      "summary": "Un estudio advierte de que los depósitos ilegales de ropa usada en el desierto de Atacama han crecido hasta ocupar una superficie equivalente a 90 campos de fútbol y que la contaminación puede extenderse más allá de la frontera.",
+      "source": "EL PAÍS",
+      "author": "Sebastián Dote",
+      "published_at": "9 dic 2026 · 01:00",
+      "url": "https://elpais.com/chile/2026-12-09/la-contaminacion-de-los-vertederos-de-ropa-en-el-desierto-chileno-amenaza-con-llegar-a-bolivia.html",
+      "type": "Chile · Medio ambiente",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La contaminación de los vertederos de ropa en el desierto chileno amenaza con llegar a Bolivia",
+          "published_at": "9 dic 2026 · 01:00",
+          "url": "https://elpais.com/chile/2026-12-09/la-contaminacion-de-los-vertederos-de-ropa-en-el-desierto-chileno-amenaza-con-llegar-a-bolivia.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Ballet de Karlsruhe lleva al Liceu una versión estadounidense de ‘El Cascanueces’",
+      "summary": "La coreógrafa Bridget Breiner traslada el cuento de Hoffmann a Estados Unidos a comienzos del siglo XX. La producción recibió siete minutos de aplausos y llega al Liceu con cinco funciones agotadas.",
+      "source": "La Vanguardia",
+      "author": "Maricel Chavarría",
+      "published_at": "9 dic 2026 · 00:22",
+      "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
+      "type": "Escénicas · Danza",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Un ‘Cascanueces’ que cruza el charco",
+          "published_at": "9 dic 2026 · 00:22",
+          "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Gobierno en funciones quiere avanzar en el plan hidrológico del Júcar hasta 2033",
+      "summary": "La planificación incluye propuestas sobre el control electrónico de los volúmenes de agua utilizados y vertidos y la revisión de los mapas de peligrosidad y riesgo de inundación. La Conselleria de Agua cuestiona que se impulsen decisiones estratégicas en funciones; el Ministerio defiende que el procedimiento está reglado y debe continuar.",
+      "source": "Las Provincias",
+      "published_at": "9 dic 2026 · 00:02",
+      "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-busca-condicionar-usos-agua-plan-20261209180234-nt.html",
+      "type": "Agua · Planificación hidrológica",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "El Gobierno en funciones busca condicionar los usos del agua y el plan hidrológico del Júcar hasta 2033",
+          "published_at": "9 dic 2026 · 00:02",
+          "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-busca-condicionar-usos-agua-plan-20261209180234-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Defensor del Pueblo pide explicaciones a dos ministerios y a la Fiscalía por el caso de la mujer descuartizada de Sant Sadurní",
+      "summary": "La institución solicita información sobre la situación de las hijas de Carmen Ortiz, asesinada por su expareja, después de que el Estado les negara una ayuda. El caso plantea interrogantes sobre la protección y la atención institucional a las víctimas indirectas de la violencia machista.",
+      "source": "EL PAÍS",
+      "author": "Julio Núñez",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html",
+      "type": "Instituciones · Violencia machista",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Defensor del Pueblo pide información a dos ministerios y a la Fiscalía por el caso de la mujer descuartizada de Sant Sadurní",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Fiscalía recurre el archivo de la causa contra Alvise por difundir un test falso de covid de Salvador Illa",
+      "summary": "La fiscal del Tribunal Supremo solicita una pericial de la UCO sobre el mensaje publicado por el eurodiputado y sostiene que no puede descartarse que difundiera la información a sabiendas de su falsedad.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html",
+      "type": "Tribunales · Alvise Pérez",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Fiscalía recurre el archivo de la causa contra Alvise por publicar un test falso de covid de Salvador Illa",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Tarantino amplía en su novela ‘Las aventuras de Cliff Booth’ el universo de su película",
+      "summary": "El cineasta transforma el guion en una narración con nuevas tramas, personajes y referencias cinéfilas, y explora posibilidades que el formato cinematográfico no permitía desarrollar.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
+      "type": "Libros · Cine",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Quentin Tarantino aprovecha su novela ‘Las aventuras de Cliff Booth’ para volar mejor y más lejos que la película",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Lawrence Weschler: «En Venezuela tendrán que contarse las verdades, pero no ocurrirá con Trump»",
+      "summary": "El periodista publica una versión actualizada de su investigación sobre la violencia de Estado y conversa sobre la necesidad de esclarecer los abusos y las responsabilidades políticas.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
+      "type": "Entrevista · Periodismo y memoria",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Lawrence Weschler, periodista: “En Venezuela tendrán que contarse las verdades, pero no ocurrirá con Trump”",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Renfe adjudica a Telefónica el wifi de sus trenes por 67,15 millones y cinco años",
+      "summary": "Telefónica, única licitadora, gestionará y modernizará la conectividad de los trenes de alta velocidad y larga distancia. La adjudicación pretende mejorar un servicio que acumula quejas por cortes y problemas de cobertura.",
+      "source": "Cinco Días",
+      "author": "Ramón Muñoz",
+      "published_at": "9 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
+      "type": "Transporte · Telecomunicaciones",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
+          "published_at": "9 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Estados Unidos decomisa precursores químicos destinados a los carteles mexicanos por valor de 500 millones de dólares",
+      "summary": "El cargamento, procedente de China y destinado a laboratorios clandestinos de los carteles de Sinaloa y Jalisco Nueva Generación, supone un nuevo golpe a las cadenas internacionales de suministro de drogas sintéticas.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026 · 01:48",
+      "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
+      "type": "México · Narcotráfico",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
+          "published_at": "9 dic 2026 · 01:48",
+          "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Mercadona abre al público la actividad de su centro de coinnovación en Albalat dels Sorells",
+      "summary": "El edificio Jarrods, integrado en el campus corporativo de la compañía en l'Horta Nord, funciona como espacio de trabajo para desarrollar y probar propuestas comerciales y de producto.",
+      "source": "Las Provincias",
+      "published_at": "9 dic 2026 · 00:32",
+      "url": "https://www.lasprovincias.es/comunitat/plaza-hacendado-supermercado-puesto-trabajo-secretos-centro-coinovacion-mercadona-20261209003200-nt.html",
+      "type": "Empresas · Mercadona",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "La plaza Hacendado y un supermercado en el puesto de trabajo: los secretos del Centro de Coinnovación de Mercadona",
+          "published_at": "9 dic 2026 · 00:32",
+          "url": "https://www.lasprovincias.es/comunitat/plaza-hacendado-supermercado-puesto-trabajo-secretos-centro-coinovacion-mercadona-20261209003200-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Miguel Ríos se despide en Madrid entre el rock, la memoria y un mensaje político",
+      "summary": "El Confidencial retrata el concierto del músico en el Movistar Arena y repasa los gestos y declaraciones que han acompañado sus despedidas y regresos a los escenarios.",
+      "source": "El Confidencial",
+      "published_at": "9 dic 2026 · 00:28",
+      "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
+      "type": "Música · Concierto",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Miguel Ríos se despide en Madrid: del \"bienvenidos\" al \"no pasarán\"",
+          "published_at": "9 dic 2026 · 00:28",
+          "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La demora en la reunión de traspaso entre Sánchez y Feijóo se acerca a un registro inédito",
+      "summary": "A diez días de las elecciones del 29-N, todavía no hay fecha fijada en Moncloa para el encuentro entre el presidente en funciones y el ganador de los comicios, según la información de EL ESPAÑOL.",
+      "source": "EL ESPAÑOL",
+      "published_at": "9 dic 2026",
+      "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
+      "type": "Política · Transición de Gobierno",
+      "coverage": [
+        {
+          "source": "EL ESPAÑOL",
+          "title": "Sánchez arrastra los pies en el traspaso con Feijóo: a punto de convertirse en el presidente que más tarda en recibir al ganador",
+          "published_at": "9 dic 2026",
+          "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La Policía crea un grupo especializado en vigilancias y seguimientos de nueva generación",
+      "summary": "La unidad reúne fisonomistas, especialistas tecnológicos y agentes operativos para apoyar investigaciones contra el narcotráfico, localizar fugitivos y participar en grandes dispositivos.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-09/los-camaleones-de-la-policia-vigilancias-y-seguimientos-30.html",
+      "type": "Seguridad · Policía Nacional",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Los camaleones de la policía: vigilancias y seguimientos 3.0",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-09/los-camaleones-de-la-policia-vigilancias-y-seguimientos-30.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    }
+  ],
+  "analysis": "## España\nLa actividad institucional y judicial deja dos novedades: la Fiscalía recurre el archivo de la causa contra Alvise por difundir un test falso de covid de Salvador Illa y el Defensor del Pueblo pide explicaciones por la atención a las hijas de una víctima de violencia machista. También destacan las informaciones sobre la transición política tras el 29-N y la modernización de los seguimientos policiales.\n\n## Comunitat Valenciana\nLa prevención frente a nuevas inundaciones vuelve a ocupar un lugar central. Las obras de la CHJ para proteger las pedanías del sur pueden afectar a Cercanías y a varios ejes viarios. En paralelo, se abre el debate sobre la planificación del agua del Júcar hasta 2033.\n\n## Internacional\nLa llegada de AfD al Gobierno de Sajonia-Anhalt marca un hito en la política alemana. En Estados Unidos, un tribunal considera ilegal la cancelación del TPS a unos 600.000 venezolanos; también hay novedades en las tensiones marítimas entre China y Japón y en la contaminación textil del desierto de Atacama.\n\n## Economía\nLa recaudación del impuesto de sociedades se aproxima a un récord histórico, mientras las exportaciones españolas muestran una transformación sectorial: retrocede la automoción y avanzan los servicios, la farmacia y la alimentación. Openchip afronta una crisis financiera tras frenarse una inversión pública clave.\n\n## Cultura\nLa jornada reúne una novedad literaria de Quentin Tarantino, una entrevista al periodista Lawrence Weschler, la despedida escénica de Miguel Ríos y la llegada al Liceu de una versión de *El Cascanueces* del Ballet de Karlsruhe.",
+  "archive": [
+    {
+      "date": "9 diciembre 2026",
+      "date_iso": "2026-12-09",
+      "title": "Edición de la mañana · miércoles 9 de diciembre · 20 noticias",
+      "url": "./data/archive/2026-12-09.json"
+    },
+    {
+      "date": "8 diciembre 2026",
+      "date_iso": "2026-12-08",
+      "title": "Edición de la mañana · martes 8 de diciembre · 9 noticias",
+      "url": "./data/archive/2026-12-08.json"
+    },
+    {
+      "date": "7 diciembre 2026",
+      "date_iso": "2026-12-07",
+      "title": "Edición ampliada · lunes 7 de diciembre · 46 noticias",
+      "url": "./data/archive/2026-12-07.json"
+    },
+    {
+      "date": "6 diciembre 2026",
+      "title": "Edición de la mañana · domingo 6 de diciembre · 8 noticias",
+      "url": "./data/archive/2026-12-06.json"
+    },
+    {
+      "date": "5 diciembre 2026",
+      "title": "Edición ampliada · 45 noticias",
+      "url": "./data/archive/2026-12-05.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición de noche · 94 noticias",
+      "url": "./data/archive/2026-12-04-8.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición de noche · 94 noticias",
+      "url": "./data/archive/2026-12-04-7.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición completa · DOGV incorporado · 90 noticias",
+      "url": "./data/archive/2026-12-04-6.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición completa · 84 noticias",
+      "url": "./data/archive/2026-12-04-5.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición actualizada · 69 noticias",
+      "url": "./data/archive/2026-12-04-4.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Nueva edición · 67 noticias",
+      "url": "./data/archive/2026-12-04-3.json"
+    },
+    {
+      "date": "4 diciembre 2026",
+      "title": "Edición anterior · 78 noticias",
+      "url": "./data/archive/2026-12-04.json"
+    }
+  ],
+  "film_releases": [
+    {
+      "title": "Cartas de Estado (Yellow Letters)",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "İlker Çatak",
+      "cast": "Özgü Namal, Tansu Biçer, Leyla Smyrna Cabas",
+      "synopsis": "Una pareja de artistas de Ankara pierde sus trabajos y debe rehacer su vida familiar en Estambul.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film487202.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film487202.html"
+    },
+    {
+      "title": "Censurada",
+      "release_date": "2026-12-11",
+      "genre": "Drama · Romance",
+      "director": "Mario Garza",
+      "cast": "Nerea Rodríguez, Sena Ortiz de Zárate, Marta Juániz",
+      "synopsis": "En la España de 1969, una joven organista inicia un romance prohibido que despierta su creatividad y deseo de rebelarse.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film440626.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film440626.html"
+    },
+    {
+      "title": "Charlie, el superperro",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Comedia · Familiar",
+      "director": "Shea Wageman",
+      "cast": "Owen Wilson, Dawson Littman, Ruairi MacDonald",
+      "synopsis": "Un perro con superpoderes une fuerzas con un niño para detener los planes de un gato que amenaza a la humanidad.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film459110.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film459110.html"
+    },
+    {
+      "title": "Dos + Dos",
+      "release_date": "2026-12-11",
+      "genre": "Comedia · Romance",
+      "director": "Gracia Querejeta",
+      "cast": "Diego Martín, Natalia Verbeke, Marta Hazas, Sebastián Martínez, Lina Castrillón, Adriana Ozores",
+      "synopsis": "Una pareja en crisis se replantea su relación tras conocer que sus amigos practican el intercambio de parejas.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film613750.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film613750.html"
+    },
+    {
+      "title": "El día que ella volvió",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Hong Sang-soo",
+      "cast": "Song Seon-mi, Cho Yun-hee, Park Mi-so",
+      "synopsis": "Una actriz que regresa al cine concede entrevistas que no consigue recordar con precisión, revelando las distorsiones de la memoria.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film752081.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film752081.html"
+    },
+    {
+      "title": "Gurú",
+      "release_date": "2026-12-11",
+      "genre": "Drama · Suspense",
+      "director": "Yann Gozlan",
+      "cast": "Pierre Niney, Marion Barbeau, Anthony Bajon",
+      "synopsis": "Un exitoso gurú del desarrollo personal ve cómo su influencia y su negocio quedan bajo sospecha.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film293691.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film293691.html"
+    },
+    {
+      "title": "Hansel y Gretel: Misión Bella Durmiente",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Comedia · Familiar",
+      "director": "Vladimir Nikolaev",
+      "cast": "Polina Avdeyenko, Irina Chumantyeva",
+      "synopsis": "Hansel y Gretel, agentes de una agencia mágica, deben proteger a una princesa de una antigua maldición.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film789066.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film789066.html"
+    },
+    {
+      "title": "Jasmine & Jambo",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Música · Familiar",
+      "director": "Sílvia Cortés",
+      "cast": "Anna Moliner, Alex Warner, Tomeu Penya",
+      "synopsis": "Una partitura misteriosa conduce a Jasmine a Soundland, donde tratará de recuperar la armonía musical y afrontar su pérdida.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film973660.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film973660.html"
+    },
+    {
+      "title": "Kiro",
+      "release_date": "2026-12-11",
+      "genre": "Documental · Música",
+      "director": "María Yáñez",
+      "cast": "Ana Kiro, Brigitte Vasallo",
+      "synopsis": "Retrato de Ana Kiro, figura de la cultura popular gallega, su trayectoria musical y su relación con el público.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film635674.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film635674.html"
+    },
+    {
+      "title": "Lejos de los árboles",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Meritxell Colell",
+      "cast": "Angélica Castelló, José Luis López Cama, Teresita Sánchez",
+      "synopsis": "Una artista sonora viaja desde la selva hasta los Andes peruanos en un recorrido marcado por el duelo y la memoria.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film385436.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film385436.html"
+    },
+    {
+      "title": "Salen las lobas",
+      "release_date": "2026-12-11",
+      "genre": "Drama",
+      "director": "Claudia Estrada Tarascó",
+      "cast": "Valeria Estrada, Houda Marrouch Laamarti, Nessa Badji",
+      "synopsis": "Una adolescente es enviada a un centro de internamiento juvenil tras ser acusada por su padre.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film837486.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film837486.html"
+    },
+    {
+      "title": "We Are Aliens",
+      "release_date": "2026-12-11",
+      "genre": "Animación · Drama",
+      "director": "Kohei Kadowaki",
+      "cast": "Ryôta Bandô, Harumi Edo",
+      "synopsis": "La amistad rota entre dos compañeros de escuela persigue a uno de ellos durante su juventud.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film357282.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film357282.html"
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "release_date": "2026-12-17",
+      "genre": "Acción · Ciencia ficción",
+      "director": "Anthony y Joe Russo",
+      "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal",
+      "synopsis": "Los héroes de distintos universos se enfrentan a la amenaza de Victor von Doom.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film302450.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film302450.html"
+    },
+    {
+      "title": "Desmadre en la granja",
+      "release_date": "2026-12-18",
+      "genre": "Animación · Comedia",
+      "director": "Andy Serkis",
+      "cast": "Seth Rogen, Woody Harrelson, Glenn Close",
+      "synopsis": "Los animales de una granja se rebelan y desencadenan una aventura animada.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film970668.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film970668.html"
+    },
+    {
+      "title": "Dune: Parte Tres",
+      "release_date": "2026-12-18",
+      "genre": "Ciencia ficción · Aventuras",
+      "director": "Denis Villeneuve",
+      "cast": "Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson",
+      "synopsis": "Paul Atreides afronta nuevas conspiraciones y amenazas tras consolidar su poder en Arrakis.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film766877.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film766877.html"
+    },
+    {
+      "title": "Talento para matar",
+      "release_date": "2026-12-18",
+      "genre": "Thriller · Drama",
+      "director": "Anton Corbijn",
+      "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke",
+      "synopsis": "Un joven agente literario viaja a Suiza para convencer a Patricia Highsmith de que escriba una nueva novela.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film685783.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film685783.html"
+    },
+    {
+      "title": "Año cero: El nacimiento de Cristo",
+      "release_date": "2026-12-25",
+      "genre": "Drama",
+      "director": "Alejandro Monteverde",
+      "cast": "Deva Cassel, Sam Worthington, Ben Mendelsohn",
+      "synopsis": "La amenaza de Herodes obliga a María a proteger al niño anunciado por las profecías.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film492442.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film492442.html"
+    },
+    {
+      "title": "Jumanji: Mundo abierto",
+      "release_date": "2026-12-25",
+      "genre": "Aventuras · Fantástico · Comedia",
+      "director": "Jake Kasdan",
+      "cast": "Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan",
+      "synopsis": "Jumanji abandona la consola y lleva el caos al mundo real.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film592449.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film592449.html"
+    },
+    {
+      "title": "Puedes verlo todo (You Can See Everything)",
+      "release_date": "2026-12-25",
+      "genre": "Documental",
+      "director": "Nathan Fielder y Lance Oppenheim",
+      "cast": "Elizabeth Holmes, Nathan Fielder, Amanda Seyfried",
+      "synopsis": "Un equipo de rodaje documenta la vida de Elizabeth Holmes antes de su ingreso en prisión.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film757838.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film757838.html"
+    },
+    {
+      "title": "Sucederá esta noche",
+      "release_date": "2026-12-25",
+      "genre": "Romance · Drama",
+      "director": "Nanni Moretti",
+      "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro",
+      "synopsis": "Varias historias sentimentales se cruzan en una película inspirada en relatos de Eshkol Nevo.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film822886.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film822886.html"
+    },
+    {
+      "title": "Angry Birds 3: La película",
+      "release_date": "2027-01-01",
+      "genre": "Animación · Comedia · Familiar",
+      "director": "John Rice",
+      "cast": "Jason Sudeikis, Josh Gad, Emma Myers",
+      "synopsis": "Un Angry Bird afronta la paternidad y una nueva amenaza para el mundo.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film105531.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film105531.html"
+    },
+    {
+      "title": "Perfectos conocidos",
+      "release_date": "2027-01-01",
+      "genre": "Comedia · Drama",
+      "director": "Javier Fesser",
+      "cast": "Ernesto Alterio, Juana Acosta, Elena Irureta, Miguel Rellán",
+      "synopsis": "Tres generaciones de una familia quedan aisladas en una isla tras la erupción de un volcán.",
+      "source": "FilmAffinity",
+      "source_url": "https://www.filmaffinity.com/es/film826748.html",
+      "filmaffinity_url": "https://www.filmaffinity.com/es/film826748.html"
+    }
+  ],
+  "dogv_analysis": [],
+  "quality_control": {
+    "cutoff_local": "2026-12-09 08:30 Europe/Madrid",
+    "rss_ingestion": {
+      "generated_at": "2026-12-09T02:53:12+01:00",
+      "declared_feeds": 26,
+      "ok_feeds": 24,
+      "empty_feeds": 0,
+      "failed_feeds": 2,
+      "articles_received": 796,
+      "items_published_on_edition_date": 50,
+      "unique_urls_on_edition_date": 50,
+      "items_screened_by_title_and_summary": 50,
+      "items_individually_opened_or_crosschecked": 12,
+      "items_included": 20,
+      "items_not_included_or_grouped": 30,
+      "notes": "Se filtraron por fecha local Europe/Madrid los registros del inventario y se cribaron individualmente por titular, resumen, fecha, fuente y enlace. Se abrieron o contrastaron en páginas originales o copias accesibles las piezas seleccionadas indicadas en sources_consulted; no se leyeron íntegramente todos los artículos del inventario. El inventario llevaba 5 h 37 min de antigüedad al corte y no fue posible forzar una nueva descarga desde este ciclo."
+    },
+    "sources_consulted": [
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+      "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
+      "http://rss.elconfidencial.com/",
+      "https://rss.elconfidencial.com/espana/",
+      "https://rss.elconfidencial.com/mundo/",
+      "https://rss.elconfidencial.com/economia/",
+      "https://rss.elconfidencial.com/cultura/",
+      "https://rss.elconfidencial.com/sociedad/",
+      "https://rss.elconfidencial.com/tecnologia/",
+      "https://www.lavanguardia.com/rss/home.xml",
+      "https://www.lavanguardia.com/rss/economia.xml",
+      "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
+      "https://www.lasprovincias.es/rss/2.0/?section=/politica",
+      "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
+      "https://www.levante-emv.com/rss/section/4511",
+      "https://www.levante-emv.com/rss/section/4509",
+      "https://elpais.com/ultimas-noticias/",
+      "https://elpais.com/espana/",
+      "https://elpais.com/economia/",
+      "https://elpais.com/cultura/",
+      "https://elpais.com/us/",
+      "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html",
+      "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html",
+      "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+      "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
+      "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
+      "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
+      "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
+      "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
+      "https://www.lavanguardia.com/",
+      "https://www.lasprovincias.es/",
+      "https://dev.undress.workers.dev/read-https-www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html",
+      "https://www.elmundo.es/",
+      "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
+      "https://www.medianews.tech/article.php?id=be4095526426&lang=es",
+      "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
+      "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
+      "https://dogv.gva.es/es/"
+    ],
+    "included_counts": {
+      "economia": 4,
+      "internacional": 5,
+      "valencia": 3,
+      "cultura": 4,
+      "espana": 4
+    },
+    "grouped_duplicates": 0,
+    "priority_headers": {
+      "EL PAÍS": "Revisados seis RSS: Últimas noticias, España, Internacional, Economía, Cultura y Babelia; consultadas portada de últimas noticias y secciones España, Economía, Cultura y US. Se abrieron varias piezas de España, Economía y Cultura. No se recorrió íntegramente toda la cabecera.",
+      "EL MUNDO": "Revisados RSS de Portada, España, Internacional, Economía, Cultura y Ciencia; 15 registros con fecha local 9-D. Se intentó abrir la pieza de AfD y la portada, pero el sitio devolvió error de acceso; no se verificó el texto completo ni se recuperó autor.",
+      "La Vanguardia": "Revisados RSS de Portada y Economía y portada web; se abrió el artículo cultural del Liceu y se consultó la edición impresa digital. No se accedió a todas las secciones ni se recorrió la cabecera íntegramente.",
+      "El Confidencial": "Revisados siete RSS: Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología; un registro del día en Cultura. El artículo individual fue bloqueado; una copia sindicada permitió comprobar parte del contenido, sin sustituir la verificación original."
+    },
+    "access_limitations": "El inventario RSS se generó a las 02:53:12, más de cinco horas antes del cierre, por lo que puede omitir actualizaciones posteriores. Levante-EMV devolvió HTTP 406 en sus dos feeds y no se pudo recuperar una alternativa fiable en esta revisión. Las Provincias y EL MUNDO bloquearon el acceso directo a algunos artículos; en el caso de la pieza antedana se consultó una copia de lectura de la URL original. El Confidencial bloqueó el artículo de Miguel Ríos y se contrastó parcialmente con una copia sindicada. No se afirma lectura íntegra de todas las cabeceras ni de todos los artículos.",
+    "dogv": "Se intentó consultar el portal oficial https://dogv.gva.es/es/ y búsquedas por la fecha 9-12-2026 y por número; el portal oficial no respondió a la consulta y no se pudo confirmar con certeza si había un DOGV fechado el 9 de diciembre. Por instrucción, no se modifica dogv_analysis ni data/dogv_archive.json.",
+    "cine": "Sin cambios: miércoles; el apartado solo se revisa los lunes.",
+    "literary_releases": "Sin cambios: última actualización 5-12-2026; no han transcurrido 14 días.",
+    "rss_added_by_source": {
+      "EL PAÍS": 7,
+      "EL MUNDO": 1,
+      "La Vanguardia": 1,
+      "Las Provincias": 2,
+      "El Confidencial": 1,
+      "Cinco Días": 2,
+      "Europa Press": 1,
+      "EL ESPAÑOL": 1
+    },
+    "rss_added_by_section": {
+      "economia": 4,
+      "internacional": 5,
+      "valencia": 3,
+      "cultura": 4,
+      "espana": 4
+    }
+  }
+}
