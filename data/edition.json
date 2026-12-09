@@ -800,7 +800,251 @@
       "items_individually_opened_or_crosschecked": 12,
       "items_included": 20,
       "items_not_included_or_grouped": 30,
-      "notes": "Se filtraron por fecha local Europe/Madrid los registros del inventario y se cribaron individualmente por titular, resumen, fecha, fuente y enlace. Se abrieron o contrastaron en páginas originales o copias accesibles las piezas seleccionadas indicadas en sources_consulted; no se leyeron íntegramente todos los artículos del inventario. El inventario llevaba 5 h 37 min de antigüedad al corte y no fue posible forzar una nueva descarga desde este ciclo."
+      "notes": "Se filtraron por fecha local Europe/Madrid los registros del inventario y se cribaron individualmente por titular, resumen, fecha, fuente y enlace. Se abrieron o contrastaron en páginas originales o copias accesibles las piezas seleccionadas indicadas en sources_consulted; no se leyeron íntegramente todos los artículos del inventario. El inventario llevaba 5 h 37 min de antigüedad al corte y no fue posible forzar una nueva descarga desde este ciclo.",
+      "screened_topic_candidates_by_section": {
+        "espana": 33,
+        "valencia": 22,
+        "internacional": 33,
+        "economia": 32,
+        "cultura": 32
+      },
+      "screened_topic_candidates_note": "Conteos por etiquetas de los registros; las categorías se solapan y no equivalen a artículos leídos.",
+      "feed_results": [
+        {
+          "source": "EL PAÍS",
+          "feed": "Últimas noticias",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "España",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 19,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Internacional",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 23,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Economía",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 40,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Cultura",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 40,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL PAÍS",
+          "feed": "Babelia",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 26,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Portada",
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 26,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "España",
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Internacional",
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Economía",
+          "url": "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Cultura",
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "EL MUNDO",
+          "feed": "Ciencia",
+          "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 49,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Portada",
+          "url": "http://rss.elconfidencial.com/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 8,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "España",
+          "url": "https://rss.elconfidencial.com/espana/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Internacional",
+          "url": "https://rss.elconfidencial.com/mundo/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Economía",
+          "url": "https://rss.elconfidencial.com/economia/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Cultura",
+          "url": "https://rss.elconfidencial.com/cultura/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Sociedad",
+          "url": "https://rss.elconfidencial.com/sociedad/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "El Confidencial",
+          "feed": "Tecnología",
+          "url": "https://rss.elconfidencial.com/tecnologia/",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 15,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "La Vanguardia",
+          "feed": "Portada",
+          "url": "https://www.lavanguardia.com/rss/home.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "La Vanguardia",
+          "feed": "Economía",
+          "url": "https://www.lavanguardia.com/rss/economia.xml",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "Levante-EMV",
+          "feed": "Comunitat Valenciana",
+          "url": "https://www.levante-emv.com/rss/section/4511",
+          "status": "error",
+          "http_status": 406,
+          "item_count": 0,
+          "alternative_used": "Búsqueda web dirigida y consulta de la portada; sin recuperación fiable de las piezas de ese feed."
+        },
+        {
+          "source": "Levante-EMV",
+          "feed": "Política",
+          "url": "https://www.levante-emv.com/rss/section/4509",
+          "status": "error",
+          "http_status": 406,
+          "item_count": 0,
+          "alternative_used": "Búsqueda web dirigida y consulta de la portada; sin recuperación fiable de las piezas de ese feed."
+        },
+        {
+          "source": "Las Provincias",
+          "feed": "Comunitat Valenciana",
+          "url": "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "Las Provincias",
+          "feed": "Política",
+          "url": "https://www.lasprovincias.es/rss/2.0/?section=/politica",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        },
+        {
+          "source": "Las Provincias",
+          "feed": "Valencia ciudad",
+          "url": "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 50,
+          "alternative_used": "No necesaria"
+        }
+      ]
     },
     "sources_consulted": [
       "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
@@ -872,13 +1116,13 @@
     "cine": "Sin cambios: miércoles; el apartado solo se revisa los lunes.",
     "literary_releases": "Sin cambios: última actualización 5-12-2026; no han transcurrido 14 días.",
     "rss_added_by_source": {
-      "EL PAÍS": 7,
+      "EL PAÍS": 10,
       "EL MUNDO": 1,
-      "La Vanguardia": 1,
-      "Las Provincias": 2,
-      "El Confidencial": 1,
-      "Cinco Días": 2,
+      "Las Provincias": 3,
       "Europa Press": 1,
+      "Cinco Días": 2,
+      "La Vanguardia": 1,
+      "El Confidencial": 1,
       "EL ESPAÑOL": 1
     },
     "rss_added_by_section": {
