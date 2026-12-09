@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "updated_at": "08:30",
-  "edition_label": "Edición de la mañana · miércoles 9 de diciembre · 20 noticias",
+  "updated_at": "10:10",
+  "edition_label": "Edición ampliada · miércoles 9 de diciembre · 34 noticias",
   "stories": [
     {
       "section": "economia",
@@ -150,6 +150,29 @@
       "section": "internacional",
       "importance": "relevante",
       "featured": false,
+      "title": "Clamor por la liberación de los 6 sindicalistas secuestrados por encapuchados mientras permanecían en huelga laboral",
+      "summary": "\"Están secuestrados, exigimos una fe de vida. ¡Delcy Rodríguez, pronúnciate, danos razones\", gritaban los familiares de los afectados Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 02:26",
+      "url": "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html",
+      "type": "Venezuela · Derechos laborales",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Clamor por la liberación de los 6 sindicalistas secuestrados por encapuchados mientras permanecían en huelga laboral",
+          "published_at": "9 dic 2026 · 02:26",
+          "url": "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
       "title": "Un tribunal de apelaciones considera ilegal que Trump cancelara el TPS de 600.000 venezolanos",
       "summary": "El Noveno Circuito de Apelaciones concluye que la Administración Trump excedió sus competencias al revocar la protección temporal. Si el Supremo no interviene, el fallo que anuló la cancelación podría entrar en vigor el 15 de diciembre.",
       "source": "EL PAÍS",
@@ -163,6 +186,29 @@
           "title": "Un tribunal de apelaciones considera ilegal que Trump haya cancelado el TPS de 600.000 venezolanos",
           "published_at": "9 dic 2026 · 02:02",
           "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
+      "summary": "Accedieron a \"determinados cargos de relevancia\" como la Fiscalía General del Estado y la directora general de la Guardia Civil para consumar sus propósitos Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 01:02",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html",
+      "type": "Tribunales · Investigación política",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
+          "published_at": "9 dic 2026 · 01:02",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html"
         }
       ],
       "image": "",
@@ -195,6 +241,99 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
+      "summary": "Las leyes autonómicas de 'desdigitalización' escolar discrepan al fijar la edad, el tiempo de uso y otros límites. Murcia no deja usar la IA hasta los 14 años, pero el resto de regiones no marca un tope Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:57",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html",
+      "type": "Educación · Regulación del uso de pantallas",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
+          "published_at": "9 dic 2026 · 00:57",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
+      "summary": "El salario más elevado, entre fijo, variables y bonus, llegó a los 42 millones de euros el año pasado. Los ejecutivos no están preparando, además, para afrontar la ola de la IA. Casi la mitad del consejos del Ibex ni tiene preparación ni la está recibiendo Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:53",
+      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html",
+      "type": "Empresas · Gobierno corporativo",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
+          "published_at": "9 dic 2026 · 00:53",
+          "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
+      "summary": "El presidente retoma los ataques a la Reserva Federal exigiendo relajación monetaria, pero por el momento respeta a su elegido: \"es un gran tipo\" Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:53",
+      "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
+      "type": "Estados Unidos · Reserva Federal",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
+          "published_at": "9 dic 2026 · 00:53",
+          "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un análisis genómico podría evitar la quimioterapia en mujeres con cáncer de mama",
+      "summary": "Se espera que más de 3.000 mujeres al año en España se beneficien del avance",
+      "source": "La Vanguardia",
+      "published_at": "9 dic 2026 · 00:30",
+      "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html",
+      "type": "Sanidad · Investigación oncológica",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Un análisis genómico podría evitar la quimioterapia en mujeres con cáncer de mama",
+          "published_at": "9 dic 2026 · 00:30",
+          "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición.",
+      "author": "Josep Corbella"
+    },
+    {
       "section": "cultura",
       "importance": "relevante",
       "featured": false,
@@ -211,6 +350,75 @@
           "title": "Un ‘Cascanueces’ que cruza el charco",
           "published_at": "9 dic 2026 · 00:22",
           "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Genta Koja, gobernador de Okinawa: \"No queremos volver a convertirnos en un campo de batalla\"",
+      "summary": "Denuncia los crímenes cometidos por militares estadounidenses, reclama reducir la presencia de sus tropas y advierte de que no aceptará nuevos despliegues sin el respaldo de la población, en pleno rearme japonés frente a China Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:05",
+      "url": "https://www.elmundo.es/internacional/2026/12/09/6ae3e41afdddffa2648b4587.html",
+      "type": "Japón · Seguridad y defensa",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Genta Koja, gobernador de Okinawa: \"No queremos volver a convertirnos en un campo de batalla\"",
+          "published_at": "9 dic 2026 · 00:05",
+          "url": "https://www.elmundo.es/internacional/2026/12/09/6ae3e41afdddffa2648b4587.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los garífunas olvidados de Honduras",
+      "summary": "El Estado sigue sin proteger a este pueblo originario, pese a que una sentencia de la Corte Interamericana así lo establece. El último capítulo ha sido la persecución a Mabel Robledo, líder del comité de resistencia de Cayos Cochinos Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:05",
+      "url": "https://www.elmundo.es/internacional/2026/12/09/6b116be0fdddff92538b4594.html",
+      "type": "Honduras · Derechos humanos",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Los garífunas olvidados de Honduras",
+          "published_at": "9 dic 2026 · 00:05",
+          "url": "https://www.elmundo.es/internacional/2026/12/09/6b116be0fdddff92538b4594.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Kanal-Centre Pompidou, la apuesta millonaria de Bruselas",
+      "summary": "Uno de los proyectos museísticos más ambiciosos de Europa abrió sus puertas al público el pasado 28 de noviembre. Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:05",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/09/6b12f15be4d4d8a36d8b4572.html",
+      "type": "Cultura · Museos",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Kanal-Centre Pompidou, la apuesta millonaria de Bruselas",
+          "published_at": "9 dic 2026 · 00:05",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/09/6b12f15be4d4d8a36d8b4572.html"
         }
       ],
       "image": "",
@@ -362,6 +570,29 @@
       "section": "internacional",
       "importance": "seguimiento",
       "featured": false,
+      "title": "El olvido duele más que la muerte",
+      "summary": "Criticado por su poca voluntad de tender puentes con el mundo exterior, en realidad el EZLN no ha dejado de abrirse a alianzas más allá de la causa indígena",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026 · 02:27",
+      "url": "https://elpais.com/mexico/2026-12-09/el-olvido-duele-mas-que-la-muerte.html",
+      "type": "México · EZLN",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El olvido duele más que la muerte",
+          "published_at": "9 dic 2026 · 02:27",
+          "url": "https://elpais.com/mexico/2026-12-09/el-olvido-duele-mas-que-la-muerte.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
       "title": "Estados Unidos decomisa precursores químicos destinados a los carteles mexicanos por valor de 500 millones de dólares",
       "summary": "El cargamento, procedente de China y destinado a laboratorios clandestinos de los carteles de Sinaloa y Jalisco Nueva Generación, supone un nuevo golpe a las cadenas internacionales de suministro de drogas sintéticas.",
       "source": "EL PAÍS",
@@ -374,6 +605,29 @@
           "title": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
           "published_at": "9 dic 2026 · 01:48",
           "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Europa espera que \"sea más fácil trabajar\" con Feijóo y despide a Sánchez tras dilapidar su crédito: \"La cuestión del catalán generó malestar en muchas capitales\"",
+      "summary": "Y también \"cuando dijo que Putin no cruzarían los Pirineos\", añaden las fuentes diplomáticas de diferentes países consultadas por EL MUNDO Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 01:02",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html",
+      "type": "Política exterior · Transición de Gobierno",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Europa espera que \"sea más fácil trabajar\" con Feijóo y despide a Sánchez tras dilapidar su crédito: \"La cuestión del catalán generó malestar en muchas capitales\"",
+          "published_at": "9 dic 2026 · 01:02",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html"
         }
       ],
       "image": "",
@@ -420,6 +674,75 @@
           "title": "Miguel Ríos se despide en Madrid: del \"bienvenidos\" al \"no pasarán\"",
           "published_at": "9 dic 2026 · 00:28",
           "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Califato 3/4 y la otra cara de Andalucía: \"El capitalismo puede vampirizar la identidad, pero la lucha de clases nunca nos la podrá quitar\"",
+      "summary": "El grupo sevillano revisa su historia y su idiosincrasia en el documental Bale el êffuerço que emo exo y reaviva su collage de influencias en su quinto álbum de estudio, Compañera del alma Leer",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:05",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/09/6b0825efe85ece243c8b4578.html",
+      "type": "Música · Entrevista",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Califato 3/4 y la otra cara de Andalucía: \"El capitalismo puede vampirizar la identidad, pero la lucha de clases nunca nos la podrá quitar\"",
+          "published_at": "9 dic 2026 · 00:05",
+          "url": "https://www.elmundo.es/la-lectura/2026/12/09/6b0825efe85ece243c8b4578.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Illa redefine su estrategia entre la salida de Sánchez y el retorno de Puigdemont",
+      "summary": "El auge de Esquerra presiona al president socialista hacia posiciones de confrontación con el nuevo Gobierno",
+      "source": "Las Provincias",
+      "published_at": "9 dic 2026 · 00:04",
+      "url": "https://www.lasprovincias.es/politica/illa-redefine-estrategia-salida-sanchez-retorno-puigdemont-20261209000404-ntrc.html",
+      "type": "Catalunya · Política",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Illa redefine su estrategia entre la salida de Sánchez y el retorno de Puigdemont",
+          "published_at": "9 dic 2026 · 00:04",
+          "url": "https://www.lasprovincias.es/politica/illa-redefine-estrategia-salida-sanchez-retorno-puigdemont-20261209000404-ntrc.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Vox juega la baza del pulso con la CEOE por la inmigración para seguir calando en el voto obrero",
+      "summary": "Los de Santiago Abascal experimentan un crecimiento significativo entre las capas populares en el 29-N que aspiran a consolidar",
+      "source": "Las Provincias",
+      "published_at": "9 dic 2026 · 00:03",
+      "url": "https://www.lasprovincias.es/politica/vox-juega-baza-pulso-ceoe-inmigracion-seguir-20261209000309-ntrc.html",
+      "type": "Política · Inmigración",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Vox juega la baza del pulso con la CEOE por la inmigración para seguir calando en el voto obrero",
+          "published_at": "9 dic 2026 · 00:03",
+          "url": "https://www.lasprovincias.es/politica/vox-juega-baza-pulso-ceoe-inmigracion-seguir-20261209000309-ntrc.html"
         }
       ],
       "image": "",
@@ -786,7 +1109,7 @@
   ],
   "dogv_analysis": [],
   "quality_control": {
-    "cutoff_local": "2026-12-09 08:30 Europe/Madrid",
+    "cutoff_local": "2026-12-09 10:10 Europe/Madrid",
     "rss_ingestion": {
       "generated_at": "2026-12-09T02:53:12+01:00",
       "declared_feeds": 26,
@@ -797,10 +1120,10 @@
       "items_published_on_edition_date": 50,
       "unique_urls_on_edition_date": 50,
       "items_screened_by_title_and_summary": 50,
-      "items_individually_opened_or_crosschecked": 12,
-      "items_included": 20,
-      "items_not_included_or_grouped": 30,
-      "notes": "Se filtraron por fecha local Europe/Madrid los registros del inventario y se cribaron individualmente por titular, resumen, fecha, fuente y enlace. Se abrieron o contrastaron en páginas originales o copias accesibles las piezas seleccionadas indicadas en sources_consulted; no se leyeron íntegramente todos los artículos del inventario. El inventario llevaba 5 h 37 min de antigüedad al corte y no fue posible forzar una nueva descarga desde este ciclo.",
+      "items_individually_opened_or_crosschecked": 13,
+      "items_included": 34,
+      "items_not_included_or_grouped": 16,
+      "notes": "Se examinaron los 50 registros cuyo published_at cae en el 9-12-2026 al convertir a Europe/Madrid. La comprobación de las URL permitió detectar al menos 10 piezas cuyo identificador/URL apunta a publicación anterior (7, 8, 3, 4, 1, 3, 26, 1, 26 y 8 de diciembre, respectivamente); no se trataron como novedades del día. De los 40 candidatos restantes, se incorporan 34 con interés editorial y enlace individual; los restantes 6 no se incorporan por ser opinión de escaso interés para la portada, deportes/entretenimiento ligero o extracto insuficiente. Se abrieron/contrastaron 13 piezas en total según el control anterior y la nueva lectura de La Vanguardia; las nuevas incorporaciones de EL MUNDO y varias de otras cabeceras se basan en titular y extracto RSS porque el acceso directo devolvió error o no se pudo completar. No se afirma lectura íntegra.",
       "screened_topic_candidates_by_section": {
         "espana": 33,
         "valencia": 22,
@@ -1044,7 +1367,16 @@
           "item_count": 50,
           "alternative_used": "No necesaria"
         }
-      ]
+      ],
+      "items_with_prior_original_date_detected": 10,
+      "items_current_day_candidates_after_date_check": 40,
+      "items_added_from_rss_excerpt_only": 13,
+      "items_with_direct_article_access_attempted": 10,
+      "items_with_full_original_text_verified": 0,
+      "items_not_included_breakdown": {
+        "previous_original_publication_date": 10,
+        "other_not_selected_after_screening": 6
+      }
     },
     "sources_consulted": [
       "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
@@ -1095,42 +1427,50 @@
       "https://www.medianews.tech/article.php?id=be4095526426&lang=es",
       "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
       "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
-      "https://dogv.gva.es/es/"
+      "https://dogv.gva.es/es/",
+      "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html",
+      "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html",
+      "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html",
+      "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html",
+      "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html",
+      "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
+      "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html",
+      "https://elpais.com/mexico/2026-12-09/el-olvido-duele-mas-que-la-muerte.html"
     ],
     "included_counts": {
-      "economia": 4,
-      "internacional": 5,
+      "espana": 10,
       "valencia": 3,
-      "cultura": 4,
-      "espana": 4
+      "internacional": 9,
+      "economia": 6,
+      "cultura": 6
     },
     "grouped_duplicates": 0,
     "priority_headers": {
-      "EL PAÍS": "Revisados seis RSS: Últimas noticias, España, Internacional, Economía, Cultura y Babelia; consultadas portada de últimas noticias y secciones España, Economía, Cultura y US. Se abrieron varias piezas de España, Economía y Cultura. No se recorrió íntegramente toda la cabecera.",
-      "EL MUNDO": "Revisados RSS de Portada, España, Internacional, Economía, Cultura y Ciencia; 15 registros con fecha local 9-D. Se intentó abrir la pieza de AfD y la portada, pero el sitio devolvió error de acceso; no se verificó el texto completo ni se recuperó autor.",
-      "La Vanguardia": "Revisados RSS de Portada y Economía y portada web; se abrió el artículo cultural del Liceu y se consultó la edición impresa digital. No se accedió a todas las secciones ni se recorrió la cabecera íntegramente.",
+      "EL PAÍS": "Revisados seis RSS: Últimas noticias, España, Internacional, Economía, Cultura y Babelia; consultadas portada de últimas noticias y secciones España, Economía, Cultura y US. Se intentó abrir el artículo sobre el EZLN, pero el acceso directo devolvió error. No se recorrió íntegramente toda la cabecera.",
+      "EL MUNDO": "Revisados RSS de Portada, España, Internacional, Economía, Cultura y Ciencia. Se incorporan diez piezas fechadas en URL el 9-D a partir de titulares y extractos del RSS. Se intentó abrir individualmente varias piezas políticas, económicas e internacionales, pero las páginas devolvieron error de acceso; por tanto, no se afirma lectura completa del texto.",
+      "La Vanguardia": "Revisados RSS de Portada y Economía y portada web. Además del artículo del Liceu, se abrió el artículo de Josep Corbella sobre el análisis genómico; se verificaron titular, autor, hora y contenido visible, aunque el cuerpo completo está tras suscripción.",
       "El Confidencial": "Revisados siete RSS: Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología; un registro del día en Cultura. El artículo individual fue bloqueado; una copia sindicada permitió comprobar parte del contenido, sin sustituir la verificación original."
     },
-    "access_limitations": "El inventario RSS se generó a las 02:53:12, más de cinco horas antes del cierre, por lo que puede omitir actualizaciones posteriores. Levante-EMV devolvió HTTP 406 en sus dos feeds y no se pudo recuperar una alternativa fiable en esta revisión. Las Provincias y EL MUNDO bloquearon el acceso directo a algunos artículos; en el caso de la pieza antedana se consultó una copia de lectura de la URL original. El Confidencial bloqueó el artículo de Miguel Ríos y se contrastó parcialmente con una copia sindicada. No se afirma lectura íntegra de todas las cabeceras ni de todos los artículos.",
+    "access_limitations": "El inventario RSS se generó a las 02:53:12, más de cinco horas antes del cierre, por lo que puede omitir actualizaciones posteriores. Levante-EMV devolvió HTTP 406 en sus dos feeds y no se pudo recuperar una alternativa fiable en esta revisión. Las Provincias y EL MUNDO bloquearon el acceso directo a algunos artículos; en el caso de la pieza antedana se consultó una copia de lectura de la URL original. El Confidencial bloqueó el artículo de Miguel Ríos y se contrastó parcialmente con una copia sindicada. No se afirma lectura íntegra de todas las cabeceras ni de todos los artículos. En la ampliación, las URL individuales de EL MUNDO y EL PAÍS sobre el EZLN devolvieron error de acceso; las nuevas incorporaciones de esas piezas conservan el titular, extracto RSS, hora del feed y enlace canónico, sin atribuir lectura íntegra. La pieza de La Vanguardia sobre el análisis genómico muestra contenido solo para suscriptores; se verificaron los datos visibles y el extracto, no el artículo completo.",
     "dogv": "Se intentó consultar el portal oficial https://dogv.gva.es/es/ y búsquedas por la fecha 9-12-2026 y por número; el portal oficial no respondió a la consulta y no se pudo confirmar con certeza si había un DOGV fechado el 9 de diciembre. Por instrucción, no se modifica dogv_analysis ni data/dogv_archive.json.",
     "cine": "Sin cambios: miércoles; el apartado solo se revisa los lunes.",
     "literary_releases": "Sin cambios: última actualización 5-12-2026; no han transcurrido 14 días.",
     "rss_added_by_source": {
-      "EL PAÍS": 10,
-      "EL MUNDO": 1,
-      "Las Provincias": 3,
+      "EL PAÍS": 11,
+      "EL MUNDO": 11,
+      "Las Provincias": 5,
       "Europa Press": 1,
       "Cinco Días": 2,
-      "La Vanguardia": 1,
+      "La Vanguardia": 2,
       "El Confidencial": 1,
       "EL ESPAÑOL": 1
     },
     "rss_added_by_section": {
-      "economia": 4,
-      "internacional": 5,
+      "espana": 10,
       "valencia": 3,
-      "cultura": 4,
-      "espana": 4
+      "internacional": 9,
+      "economia": 6,
+      "cultura": 6
     }
   }
 }
