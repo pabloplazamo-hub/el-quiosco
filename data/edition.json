@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "12:23",
-  "edition_label": "Edición ampliada · martes 8 de diciembre · DOGV sin edición",
+  "date": "2026-12-09",
+  "updated_at": "08:30",
+  "edition_label": "Edición de la mañana · miércoles 9 de diciembre · 20 noticias",
   "stories": [
     {
-      "section": "internacional",
+      "section": "economia",
       "importance": "principal",
       "featured": true,
-      "title": "La ultraderecha alemana aspira a gobernar por primera vez un estado federado",
-      "summary": "El Parlamento de Sajonia-Anhalt vota la investidura de Ulrich Siegmund, candidato de Alternativa para Alemania, tres meses después de la victoria electoral del partido. Si obtiene el cargo, sería la primera vez desde el final de la Segunda Guerra Mundial que la extrema derecha gobierna un land alemán.",
-      "source": "La Vanguardia",
-      "author": "María-Paz López",
-      "published_at": "8 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/internacional/20261208/11702927/ultraderecha-alemania-siegmund-sajonia-anhalt-investidura-land-cortafuegos-afd.html",
-      "type": "Alemania · Extrema derecha",
+      "title": "La recaudación del impuesto de sociedades supera ya el récord de los años de la burbuja",
+      "summary": "Hacienda ingresó 42.553 millones de euros entre enero y octubre de 2026, por encima de lo recaudado en todo 2025 y del dato acumulado en los diez primeros meses de 2007. El avance se concentra en los pagos fraccionados de grandes grupos empresariales y todavía faltan dos meses para cerrar el ejercicio.",
+      "source": "EL PAÍS",
+      "author": "Pablo Sempere",
+      "published_at": "9 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "type": "Hacienda · Impuesto de sociedades",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "La ultraderecha cuenta con gobernar por primera vez un land en Alemania",
-          "published_at": "8 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/internacional/20261208/11702927/ultraderecha-alemania-siegmund-sajonia-anhalt-investidura-land-cortafuegos-afd.html"
+          "source": "EL PAÍS",
+          "title": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+          "published_at": "9 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html"
         }
       ],
       "image": "",
@@ -28,27 +28,21 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "espana",
+      "section": "internacional",
       "importance": "principal",
       "featured": true,
-      "title": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
-      "summary": "Las dos formaciones anuncian que impulsarán una comisión parlamentaria sobre las garantías del sistema electoral y que impugnarán ante la Junta Electoral Central el resultado de las generales en Melilla. La iniciativa se extiende al voto exterior, la inscripción censal y la trazabilidad del sufragio. El PSOE considera que cuestiona sin fundamento la legitimidad del proceso.",
-      "source": "La Vanguardia",
-      "published_at": "8 dic 2026 · 00:05",
-      "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
-      "type": "Política · Sistema electoral",
+      "title": "La AfD rompe el último tabú de la democracia alemana y llega al poder en Sajonia-Anhalt",
+      "summary": "Alternativa para Alemania alcanza por primera vez el Gobierno de un estado federado alemán desde el final de la Segunda Guerra Mundial. La votación rompe el cordón sanitario y abre una nueva etapa en la política alemana.",
+      "source": "EL MUNDO",
+      "published_at": "9 dic 2026 · 00:05",
+      "url": "https://www.elmundo.es/internacional/2026/12/09/6b1848fefc6c83f2258b457c.html",
+      "type": "Alemania · AfD",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
-          "published_at": "8 dic 2026 · 00:05",
-          "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html"
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "El PP y Vox cuestionan el sistema electoral y pactan una comisión de investigación en el Congreso",
-          "published_at": "8 dic 2026",
-          "url": "https://elpais.com/espana/2026-12-08/ultima-hora-de-la-actualidad-politica-en-directo.html"
+          "source": "EL MUNDO",
+          "title": "La AfD rompe el último tabú de la democracia alemana: «Que Dios proteja a Sajonia-Anhalt»",
+          "published_at": "9 dic 2026 · 00:05",
+          "url": "https://www.elmundo.es/internacional/2026/12/09/6b1848fefc6c83f2258b457c.html"
         }
       ],
       "image": "",
@@ -60,216 +54,19 @@
       "section": "valencia",
       "importance": "principal",
       "featured": true,
-      "title": "La CHJ plantea una vía verde y balsas para conectar el Pozalet y la Saleta y reducir el riesgo de inundaciones",
-      "summary": "La Confederación Hidrográfica del Júcar ha diseñado actuaciones para desviar parte del caudal del Pozalet hacia el nuevo cauce del Turia y laminar las avenidas antes de que alcancen l'Horta Sud y sus polígonos industriales. El plan busca reducir hasta dos tercios el caudal que llegó a Aldaia durante la dana. Las actuaciones están en exposición pública hasta el 11 de enero y los trabajos se prevén para 2027.",
+      "title": "Las obras antedana de la CHJ pueden provocar cortes en Cercanías y desvíos en la Pista de Silla y la V-30",
+      "summary": "Las memorias técnicas de las actuaciones para proteger las pedanías del sur de València detallan afecciones a la movilidad durante las obras. La documentación permanece en exposición pública hasta el 11 de enero y puede afectar a miles de usuarios del tren y conductores.",
       "source": "Las Provincias",
-      "published_at": "8 dic 2026 · 00:05",
-      "url": "https://www.lasprovincias.es/comunitat/via-verde-conectara-pozalet-saleta-proteger-poligonos-20261208000555-nt.html",
-      "type": "Dana · Obras hidráulicas y prevención",
+      "author": "Pablo Alcaraz",
+      "published_at": "9 dic 2026 · 00:03",
+      "url": "https://www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html",
+      "type": "Dana · Infraestructuras y movilidad",
       "coverage": [
         {
           "source": "Las Provincias",
-          "title": "La CHJ plantea una vía verde y balsas para conectar el Pozalet y la Saleta y reducir el riesgo de inundaciones",
-          "published_at": "8 dic 2026 · 00:05",
-          "url": "https://www.lasprovincias.es/comunitat/via-verde-conectara-pozalet-saleta-proteger-poligonos-20261208000555-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Salvador Illa reivindica ante la ONU el legado pacifista de Pau Casals",
-      "summary": "En un acto por el 150 aniversario del nacimiento del violonchelista, el president catalán defendió el diálogo, el derecho internacional y los derechos humanos ante los conflictos actuales. La intervención abrió su segunda gira institucional por Estados Unidos.",
-      "source": "EL PAÍS",
-      "author": "Àngels Piñol",
-      "published_at": "8 dic 2026 · 07:39",
-      "url": "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html",
-      "type": "Catalunya · Acción exterior y cultura",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Illa elogia en Nueva York el coraje de Pau Casals: “Hace falta reivindicar nuestro derecho a expresarnos, educarnos y dirigirnos al resto del planeta en catalán”",
-          "published_at": "8 dic 2026 · 07:39",
-          "url": "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html"
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Illa reivindica en la ONU el legado pacifista de Pau Casals: “Ante cualquier guerra, derecho internacional”",
-          "published_at": "8 dic 2026 · 04:09",
-          "url": "https://www.lavanguardia.com/politica/20261208/11703120/illa-reivindica-onu-legado-pacifista-pau-casals-guerra-derecho-internacional.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Irán intensifica la represión contra músicos, cineastas y artistas",
-      "summary": "La Vanguardia documenta castigos físicos, condenas y restricciones profesionales contra creadores iraníes. Entre los casos recogidos figuran la cantante Parastoo Ahmadi, castigada por actuar sin velo, y el rapero Mahnam Navab Safavi, cuya condena a muerte ha sido ratificada, según organizaciones de derechos humanos citadas por el diario.",
-      "source": "La Vanguardia",
-      "author": "Deepa Parent",
-      "published_at": "8 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html",
-      "type": "Cultura · Libertad de expresión",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "Irán: azotadas por cantar a cara descubierta, encarcelados por alzar la voz",
-          "published_at": "8 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Una investigación policial vincula cinco redes de narcotráfico con el puerto de Barcelona",
-      "summary": "La investigación del asesinato de un antiguo estibador ha permitido reconstruir cinco estructuras criminales relacionadas con la entrada y recuperación de cocaína en el puerto. La operación conjunta de Mossos, Guardia Civil y Vigilancia Aduanera se saldó con 45 detenidos, 27 de ellos en prisión, según el sumario consultado por La Vanguardia.",
-      "source": "La Vanguardia",
-      "author": "Mayka Navarro y Toni Muñoz",
-      "published_at": "8 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
-      "type": "Seguridad · Narcotráfico",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "El crimen de Bubito destapa cinco tramas de narcotráfico que operan en el puerto de Barcelona",
-          "published_at": "8 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Rosebud, la histórica tienda de cine de València, cerrará en enero por la presión inmobiliaria",
-      "summary": "El comercio de la calle Pelayo, referente durante más de tres décadas para aficionados al cine, no puede asumir el coste del alquiler. Continuará con la venta por internet y mantendrá su cineclub, en un cierre que refleja la transformación comercial del centro de la ciudad.",
-      "source": "EL PAÍS",
-      "author": "Eugenio Viñas",
-      "published_at": "8 dic 2026 · 05:30",
-      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html",
-      "type": "València · Cultura y comercio",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Rosebud, la icónica tienda del cine de Valencia, echa el cierre por la presión inmobiliaria, 35 años después de su estreno",
-          "published_at": "8 dic 2026 · 05:30",
-          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La correspondencia entre Ernst Jünger y Carl Schmitt recorre medio siglo de historia europea",
-      "summary": "Babelia aborda el volumen que reúne las cartas intercambiadas desde 1930 hasta 1983 por el escritor alemán y el jurista que colaboró con el Tercer Reich. El epistolario muestra afinidades antiliberales, divergencias ante el nazismo y un vínculo intelectual que sobrevivió a profundas diferencias morales y políticas.",
-      "source": "Babelia / EL PAÍS",
-      "author": "Daniel Gascón",
-      "published_at": "8 dic 2026 · 05:30",
-      "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html",
-      "type": "Libros · Historia intelectual",
-      "coverage": [
-        {
-          "source": "Babelia / EL PAÍS",
-          "title": "Reaccionarios, amigos, rivales: la correspondencia entre Ernst Jünger y Carl Schmitt",
-          "published_at": "8 dic 2026 · 05:30",
-          "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Benidorm impulsa la transformación de su plaza de toros en un recinto de espectáculos de 13,8 millones",
-      "summary": "El pleno municipal prevé aprobar el proyecto básico del Open Arena, una reforma de la plaza de toros cofinanciada por la Unión Europea a través del Plan EDIL. La obra tiene un presupuesto adjudicado de 13,87 millones de euros y un plazo estimado de ejecución de 18 meses.",
-      "source": "La Vanguardia",
-      "author": "Enrique Bolland",
-      "published_at": "8 dic 2026 · 05:00",
-      "url": "https://www.lavanguardia.com/local/valencia/20261208/11702816/adelante-plan-convertir-plaza-toros-benidorm-gran-centro-espectaculos.html",
-      "type": "Benidorm · Infraestructuras y cultura",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "Adelante el plan para convertir la plaza de toros de Benidorm en un gran centro de espectáculos",
-          "published_at": "8 dic 2026 · 05:00",
-          "url": "https://www.lavanguardia.com/local/valencia/20261208/11702816/adelante-plan-convertir-plaza-toros-benidorm-gran-centro-espectaculos.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La Audiencia Nacional rechazó encarcelar a Sito Miñanco tras su condena a 17 años",
-      "summary": "La Fiscalía Antidroga había solicitado prisión provisional para el narcotraficante, pero la Sala de lo Penal no apreció riesgo de fuga ni de reiteración delictiva. La decisión vuelve al foco tras su detención en la operación de Cambados contra una red que preparaba el desembarco de varias toneladas de cocaína.",
-      "source": "EL PAÍS",
-      "author": "",
-      "published_at": "8 dic 2026 · 04:30",
-      "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
-      "type": "Tribunales · Narcotráfico",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
-          "published_at": "8 dic 2026 · 04:30",
-          "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La Reserva Federal se dispone a subir los tipos pese a las presiones de Trump para que los rebaje",
-      "summary": "Los mercados dan por probable un nuevo aumento de un cuarto de punto, hasta el 4%-4,25%, ante una inflación persistente. La decisión pondrá a prueba la independencia de la Fed frente a las exigencias del presidente estadounidense y las señales mixtas del mercado laboral.",
-      "source": "EL PAÍS / Cinco Días",
-      "author": "Jesús Sérvulo González",
-      "published_at": "8 dic 2026 · 04:30",
-      "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
-      "type": "Banca central · Política monetaria",
-      "coverage": [
-        {
-          "source": "EL PAÍS / Cinco Días",
-          "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
-          "published_at": "8 dic 2026 · 04:30",
-          "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html"
+          "title": "Las obras antidana contemplan cortes en las Cercanías y desvíos de tráfico en la Pista de Silla y la V-30",
+          "published_at": "9 dic 2026 · 00:03",
+          "url": "https://www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html"
         }
       ],
       "image": "",
@@ -281,19 +78,115 @@
       "section": "internacional",
       "importance": "relevante",
       "featured": false,
-      "title": "La Cámara de los Comunes respalda una ley para acercar de nuevo al Reino Unido a la Unión Europea",
-      "summary": "La Cámara baja británica ha dado el primer respaldo al proyecto que permite al Gobierno adoptar partes de la legislación comunitaria para aplicar los acuerdos con Bruselas. La iniciativa reabre el debate sobre soberanía y relación económica tras el Brexit.",
+      "title": "La Guardia Costera china expulsa a un pesquero japonés de las disputadas islas Senkaku/Diaoyu",
+      "summary": "La operación se produce en un área de soberanía disputada entre China y Japón y vuelve a elevar la tensión marítima en el mar de China Oriental.",
       "source": "Europa Press",
-      "author": "",
-      "published_at": "8 dic 2026 · 02:03",
-      "url": "https://www.europapress.es/internacional/noticia-camara-comunes-britanica-respalda-inicialmente-ley-acercaria-reino-unido-ue-brexit-20261208020352.html",
-      "type": "Reino Unido · Relaciones con la UE",
+      "author": "Europa Press Internacional",
+      "published_at": "9 dic 2026 · 06:59",
+      "url": "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
+      "type": "Asia · Disputa territorial",
       "coverage": [
         {
           "source": "Europa Press",
-          "title": "La Cámara de los Comunes británica respalda inicialmente una ley que acercaría Reino Unido a la UE tras el Brexit",
-          "published_at": "8 dic 2026 · 02:03",
-          "url": "https://www.europapress.es/internacional/noticia-camara-comunes-britanica-respalda-inicialmente-ley-acercaria-reino-unido-ue-brexit-20261208020352.html"
+          "title": "La Guardia Costera china expulsa a un pesquero japonés de las disputadas islas Senkaku/Diaoyu",
+          "published_at": "9 dic 2026 · 06:59",
+          "url": "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las exportaciones españolas de bienes pierden peso mientras crecen los servicios y otros sectores industriales",
+      "summary": "Las exportaciones de bienes apenas superan en un 3,4% el nivel prepandemia, frente al 12,6% de crecimiento del PIB. La caída de la automoción contrasta con el avance de farmacia, química y alimentación; los servicios exportados aumentaron un 55,7%.",
+      "source": "EL PAÍS",
+      "author": "Belén Carreño",
+      "published_at": "9 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+      "type": "Industria · Comercio exterior",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
+          "published_at": "9 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Openchip afronta una crisis de liquidez tras frenarse la inversión pública y la entrada de socios privados",
+      "summary": "La empresa catalana de semiconductores no ha materializado la inversión de hasta 115,77 millones anunciada por la SETT. La Generalitat ha aportado un préstamo puente adicional de 15 millones, que cubriría unos tres meses de gastos, mientras la compañía busca nuevos socios.",
+      "source": "Cinco Días",
+      "author": "Ramón Muñoz",
+      "published_at": "9 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
+      "type": "Empresas · Semiconductores",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "Openchip cortocircuita por las reticencias del Gobierno y la falta de socios privados",
+          "published_at": "9 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un tribunal de apelaciones considera ilegal que Trump cancelara el TPS de 600.000 venezolanos",
+      "summary": "El Noveno Circuito de Apelaciones concluye que la Administración Trump excedió sus competencias al revocar la protección temporal. Si el Supremo no interviene, el fallo que anuló la cancelación podría entrar en vigor el 15 de diciembre.",
+      "source": "EL PAÍS",
+      "author": "Isaías Alvarado",
+      "published_at": "9 dic 2026 · 02:02",
+      "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html",
+      "type": "Estados Unidos · Migración",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Un tribunal de apelaciones considera ilegal que Trump haya cancelado el TPS de 600.000 venezolanos",
+          "published_at": "9 dic 2026 · 02:02",
+          "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La contaminación de los vertederos textiles del desierto chileno amenaza con llegar a Bolivia",
+      "summary": "Un estudio advierte de que los depósitos ilegales de ropa usada en el desierto de Atacama han crecido hasta ocupar una superficie equivalente a 90 campos de fútbol y que la contaminación puede extenderse más allá de la frontera.",
+      "source": "EL PAÍS",
+      "author": "Sebastián Dote",
+      "published_at": "9 dic 2026 · 01:00",
+      "url": "https://elpais.com/chile/2026-12-09/la-contaminacion-de-los-vertederos-de-ropa-en-el-desierto-chileno-amenaza-con-llegar-a-bolivia.html",
+      "type": "Chile · Medio ambiente",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La contaminación de los vertederos de ropa en el desierto chileno amenaza con llegar a Bolivia",
+          "published_at": "9 dic 2026 · 01:00",
+          "url": "https://elpais.com/chile/2026-12-09/la-contaminacion-de-los-vertederos-de-ropa-en-el-desierto-chileno-amenaza-con-llegar-a-bolivia.html"
         }
       ],
       "image": "",
@@ -305,43 +198,19 @@
       "section": "cultura",
       "importance": "relevante",
       "featured": false,
-      "title": "Jordan Firstman habla de la autonomía personal y el recorrido de su primera película, 'Club Kid'",
-      "summary": "El actor y cineasta repasa el proceso de su ópera prima, que llega a las salas españolas, y explica su interés por una historia sobre identidad, decisiones vitales y control de la propia vida. La entrevista aparece en el RSS cultural de El Confidencial; el acceso al artículo original no ha podido verificarse íntegramente.",
-      "source": "El Confidencial",
-      "author": "",
-      "published_at": "8 dic 2026 · 02:00",
-      "url": "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/",
-      "type": "Cine · Entrevista",
+      "title": "El Ballet de Karlsruhe lleva al Liceu una versión estadounidense de ‘El Cascanueces’",
+      "summary": "La coreógrafa Bridget Breiner traslada el cuento de Hoffmann a Estados Unidos a comienzos del siglo XX. La producción recibió siete minutos de aplausos y llega al Liceu con cinco funciones agotadas.",
+      "source": "La Vanguardia",
+      "author": "Maricel Chavarría",
+      "published_at": "9 dic 2026 · 00:22",
+      "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
+      "type": "Escénicas · Danza",
       "coverage": [
         {
-          "source": "El Confidencial",
-          "title": "Jordan Firstman, actor y director de 'Club Kid': \"La película trata de asegurarse de tener el control de tu propia vida, de asegurarte de que sigues haciendo lo que realmente quieres hacer\"",
-          "published_at": "8 dic 2026 · 02:00",
-          "url": "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición.",
-      "access_note": "Titular y resumen verificados en RSS; artículo original no abierto."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Marlaska no recogerá su acta de diputado y se reincorporará a la carrera judicial",
-      "summary": "El ministro del Interior en funciones abandona la política tras más de ocho años al frente del departamento y prevé regresar a la carrera judicial. La decisión despeja una de las incógnitas sobre el futuro de los miembros del Ejecutivo saliente.",
-      "source": "EL MUNDO",
-      "published_at": "8 dic 2026 · 01:07",
-      "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
-      "type": "Gobierno · Relevo institucional",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Marlaska no recogerá su acta de diputado y se reincorporará a la carrera judicial",
-          "published_at": "8 dic 2026 · 01:07",
-          "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html"
+          "source": "La Vanguardia",
+          "title": "Un ‘Cascanueces’ que cruza el charco",
+          "published_at": "9 dic 2026 · 00:22",
+          "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html"
         }
       ],
       "image": "",
@@ -350,21 +219,21 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "economia",
+      "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Las dos vías de entrada laboral de inmigrantes que Vox quiere suprimir aportan casi 900.000 cotizantes",
-      "summary": "La información analiza el peso en la afiliación a la Seguridad Social de dos mecanismos de acceso al empleo que Vox plantea eliminar: el arraigo y las regularizaciones extraordinarias. El dato sitúa el debate migratorio también en el terreno del mercado laboral y de la financiación del sistema.",
-      "source": "EL MUNDO",
-      "published_at": "8 dic 2026 · 01:07",
-      "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html",
-      "type": "Economía · Inmigración y empleo",
+      "title": "El Gobierno en funciones quiere avanzar en el plan hidrológico del Júcar hasta 2033",
+      "summary": "La planificación incluye propuestas sobre el control electrónico de los volúmenes de agua utilizados y vertidos y la revisión de los mapas de peligrosidad y riesgo de inundación. La Conselleria de Agua cuestiona que se impulsen decisiones estratégicas en funciones; el Ministerio defiende que el procedimiento está reglado y debe continuar.",
+      "source": "Las Provincias",
+      "published_at": "9 dic 2026 · 00:02",
+      "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-busca-condicionar-usos-agua-plan-20261209180234-nt.html",
+      "type": "Agua · Planificación hidrológica",
       "coverage": [
         {
-          "source": "EL MUNDO",
-          "title": "Las dos vías de entrada laboral de inmigrantes que Vox quiere suprimir aportan casi 900.000 cotizantes",
-          "published_at": "8 dic 2026 · 01:07",
-          "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html"
+          "source": "Las Provincias",
+          "title": "El Gobierno en funciones busca condicionar los usos del agua y el plan hidrológico del Júcar hasta 2033",
+          "published_at": "9 dic 2026 · 00:02",
+          "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-busca-condicionar-usos-agua-plan-20261209180234-nt.html"
         }
       ],
       "image": "",
@@ -376,207 +245,158 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "Page es el favorito de los españoles como relevo de Sánchez y Patxi López entre los votantes socialistas",
-      "summary": "La encuesta de EL MUNDO sitúa a Emiliano García-Page como la opción preferida para sustituir a Pedro Sánchez, mientras Patxi López encabeza las preferencias entre los votantes del PSOE. Es una fotografía demoscópica del debate sucesorio, no una decisión orgánica.",
-      "source": "EL MUNDO",
-      "author": "",
-      "published_at": "8 dic 2026 · 01:07",
-      "url": "https://www.elmundo.es/espana/encuestas/2026/12/08/6b16e783fc6c835b668b4572.html",
-      "type": "Política · Sucesión en el PSOE",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Page es la opción preferida de los españoles como sustituto de Sánchez y Patxi López el favorito entre los votantes del PSOE",
-          "published_at": "8 dic 2026 · 01:07",
-          "url": "https://www.elmundo.es/espana/encuestas/2026/12/08/6b16e783fc6c835b668b4572.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
-      "summary": "La transición encabezada por Ahmed al Sharaa ha logrado avances diplomáticos y el retorno de millones de desplazados, pero la crisis económica, la inseguridad alimentaria, la concentración del poder y las incursiones israelíes siguen condicionando el futuro del país. La ONU reclama una transición inclusiva y advierte de que el regreso de refugiados no significa que hayan desaparecido las necesidades humanitarias.",
-      "source": "EL MUNDO",
-      "published_at": "8 dic 2026 · 01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
-      "type": "Oriente Próximo · Transición siria",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Dos años después de la caída de Asad, la recuperación de Siria sigue muy lejos",
-          "published_at": "8 dic 2026 · 01:00",
-          "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Las fusiones se consolidan como salvavidas del lujo europeo ante el inicio de la recuperación",
-      "summary": "Las operaciones corporativas ganan peso en la estrategia de las compañías europeas del lujo mientras el sector apunta a una recuperación moderada. La información recoge previsiones de consultoras y movimientos empresariales, con especial atención a la presión competitiva de las marcas estadounidenses y chinas.",
-      "source": "EL MUNDO",
-      "author": "Clara Rojas",
-      "published_at": "8 dic 2026 · 00:57",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/08/6b12c37fe85ece6b018b4577.html",
-      "type": "Empresas · Industria del lujo",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Las fusiones se consolidan como el salvavidas del lujo europeo ante un mercado que comienza la remontada",
-          "published_at": "8 dic 2026 · 00:57",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/08/6b12c37fe85ece6b018b4577.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El bloqueo del Senado francés complica la negociación sobre la autonomía de Córcega",
-      "summary": "El proceso para responder a las reivindicaciones históricas del nacionalismo corso se atasca por la oposición del Senado francés a ampliar la autonomía de la isla. El reportaje analiza el coste político del bloqueo para el Gobierno de Emmanuel Macron y la fragilidad de las negociaciones.",
-      "source": "EL MUNDO",
-      "author": "Ana López García",
-      "published_at": "8 dic 2026 · 00:57",
-      "url": "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html",
-      "type": "Francia · Autonomía territorial",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "El problema corso, \"nitroglicerina\" para el Gobierno de París",
-          "published_at": "8 dic 2026 · 00:57",
-          "url": "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El PSPV aplaza decisiones sobre su cúpula mientras reorganiza sus puestos institucionales",
-      "summary": "La salida de José Muñoz hacia el Congreso y la renuncia de Eva Redondo a su puesto de senadora territorial dejan vacantes que el partido todavía no ha decidido cómo cubrir. La dirección valenciana espera a que se aclare la transición interna del PSOE tras las elecciones.",
-      "source": "Las Provincias",
-      "author": "Burguera",
-      "published_at": "8 dic 2026 · 00:57",
-      "url": "https://www.lasprovincias.es/politica/pspv-congela-decisiones-clave-cupula-senado-portavocia-20261207001857-nt.html",
-      "type": "Política valenciana · Reorganización del PSPV",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "El PSPV congela las decisiones clave de su cúpula: del Senado a la portavocía en Les Corts",
-          "published_at": "8 dic 2026 · 00:57",
-          "url": "https://www.lasprovincias.es/politica/pspv-congela-decisiones-clave-cupula-senado-portavocia-20261207001857-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Cuarenta aspirantes concurren a la subasta de 59 puestos en los mercados municipales de València",
-      "summary": "El Ayuntamiento ha registrado 40 solicitudes para optar a 59 lotes distribuidos en once mercados municipales. La adjudicación está prevista para el 21 de diciembre e incluye puestos de venta, almacenes y cámaras frigoríficas; las concesiones podrán alcanzar 20 años, prorrogables otros 20.",
-      "source": "Las Provincias",
-      "author": "Paco Moreno",
-      "published_at": "8 dic 2026 · 00:41",
-      "url": "https://www.lasprovincias.es/valencia-ciudad/cuarenta-aspirantes-presentan-subasta-paradas-mercados-valencia-20261207095326-nt.html",
-      "type": "València · Comercio y mercados municipales",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Cuarenta aspirantes se presentan a la subasta de paradas en los mercados de Valencia",
-          "published_at": "8 dic 2026 · 00:41",
-          "url": "https://www.lasprovincias.es/valencia-ciudad/cuarenta-aspirantes-presentan-subasta-paradas-mercados-valencia-20261207095326-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El Gobierno acelera los deslindes en la costa valenciana pese a estar en funciones",
-      "summary": "El BOE ha publicado la exposición pública de una actuación de deslinde en Dénia y Els Poblets, mientras se aproxima el plazo relacionado con los derribos en la playa de Guardamar. La información sitúa el procedimiento en el centro del debate sobre la política de costas y las garantías de los propietarios afectados.",
-      "source": "Las Provincias",
-      "published_at": "8 dic 2026 · 00:32",
-      "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-acelera-deslindes-cumple-plazo-derribo-20261208095256-nt.html",
-      "type": "Territorio · Costas",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "El Gobierno acelera los deslindes en la costa valenciana pese a estar en funciones",
-          "published_at": "8 dic 2026 · 00:32",
-          "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-acelera-deslindes-cumple-plazo-derribo-20261208095256-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El aeropuerto de València ampliará su red de drenaje para protegerse de inundaciones",
-      "summary": "Aena proyecta reforzar el drenaje del aeropuerto de Manises frente a posibles desbordamientos del barranco del Pozalet. La memoria técnica de la CHJ contempla un muro defensivo, recuperación de agua para riego y mayor capacidad de evacuación hacia el Salt de l'Aigua. El proyecto figura entre los sometidos a exposición pública hasta el 11 de enero.",
-      "source": "Las Provincias",
-      "published_at": "8 dic 2026 · 00:04",
-      "url": "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html",
-      "type": "Infraestructuras · Prevención de inundaciones",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "El aeropuerto de València ampliará su red de drenaje para protegerse de inundaciones",
-          "published_at": "8 dic 2026 · 00:04",
-          "url": "https://www.lasprovincias.es/comunitat/aeropuerto-valencia-ampliara-red-drenaje-antiinundaciones-20261208135900-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Hernández de Cos supera su primer examen en la Eurocámara como candidato a presidir el BCE",
-      "summary": "El exgobernador del Banco de España comparece ante la Comisión de Economía del Parlamento Europeo y obtiene un respaldo amplio a su candidatura. Defiende la independencia del BCE y sitúa la estabilidad de precios en el centro de su futura gestión, en un contexto de incertidumbre geopolítica, tensiones comerciales y riesgos para la inflación.",
+      "title": "El Defensor del Pueblo pide explicaciones a dos ministerios y a la Fiscalía por el caso de la mujer descuartizada de Sant Sadurní",
+      "summary": "La institución solicita información sobre la situación de las hijas de Carmen Ortiz, asesinada por su expareja, después de que el Estado les negara una ayuda. El caso plantea interrogantes sobre la protección y la atención institucional a las víctimas indirectas de la violencia machista.",
       "source": "EL PAÍS",
-      "published_at": "8 dic 2026",
-      "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-      "type": "Banca central · BCE",
+      "author": "Julio Núñez",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html",
+      "type": "Instituciones · Violencia machista",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Hernández de Cos supera su primer examen en la Eurocámara como candidato a presidir el BCE",
-          "published_at": "8 dic 2026",
-          "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html"
+          "title": "El Defensor del Pueblo pide información a dos ministerios y a la Fiscalía por el caso de la mujer descuartizada de Sant Sadurní",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Fiscalía recurre el archivo de la causa contra Alvise por difundir un test falso de covid de Salvador Illa",
+      "summary": "La fiscal del Tribunal Supremo solicita una pericial de la UCO sobre el mensaje publicado por el eurodiputado y sostiene que no puede descartarse que difundiera la información a sabiendas de su falsedad.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html",
+      "type": "Tribunales · Alvise Pérez",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La Fiscalía recurre el archivo de la causa contra Alvise por publicar un test falso de covid de Salvador Illa",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Tarantino amplía en su novela ‘Las aventuras de Cliff Booth’ el universo de su película",
+      "summary": "El cineasta transforma el guion en una narración con nuevas tramas, personajes y referencias cinéfilas, y explora posibilidades que el formato cinematográfico no permitía desarrollar.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
+      "type": "Libros · Cine",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Quentin Tarantino aprovecha su novela ‘Las aventuras de Cliff Booth’ para volar mejor y más lejos que la película",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Lawrence Weschler: «En Venezuela tendrán que contarse las verdades, pero no ocurrirá con Trump»",
+      "summary": "El periodista publica una versión actualizada de su investigación sobre la violencia de Estado y conversa sobre la necesidad de esclarecer los abusos y las responsabilidades políticas.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
+      "type": "Entrevista · Periodismo y memoria",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Lawrence Weschler, periodista: “En Venezuela tendrán que contarse las verdades, pero no ocurrirá con Trump”",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Renfe adjudica a Telefónica el wifi de sus trenes por 67,15 millones y cinco años",
+      "summary": "Telefónica, única licitadora, gestionará y modernizará la conectividad de los trenes de alta velocidad y larga distancia. La adjudicación pretende mejorar un servicio que acumula quejas por cortes y problemas de cobertura.",
+      "source": "Cinco Días",
+      "author": "Ramón Muñoz",
+      "published_at": "9 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
+      "type": "Transporte · Telecomunicaciones",
+      "coverage": [
+        {
+          "source": "Cinco Días",
+          "title": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
+          "published_at": "9 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Estados Unidos decomisa precursores químicos destinados a los carteles mexicanos por valor de 500 millones de dólares",
+      "summary": "El cargamento, procedente de China y destinado a laboratorios clandestinos de los carteles de Sinaloa y Jalisco Nueva Generación, supone un nuevo golpe a las cadenas internacionales de suministro de drogas sintéticas.",
+      "source": "EL PAÍS",
+      "published_at": "9 dic 2026 · 01:48",
+      "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
+      "type": "México · Narcotráfico",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
+          "published_at": "9 dic 2026 · 01:48",
+          "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Mercadona abre al público la actividad de su centro de coinnovación en Albalat dels Sorells",
+      "summary": "El edificio Jarrods, integrado en el campus corporativo de la compañía en l'Horta Nord, funciona como espacio de trabajo para desarrollar y probar propuestas comerciales y de producto.",
+      "source": "Las Provincias",
+      "published_at": "9 dic 2026 · 00:32",
+      "url": "https://www.lasprovincias.es/comunitat/plaza-hacendado-supermercado-puesto-trabajo-secretos-centro-coinovacion-mercadona-20261209003200-nt.html",
+      "type": "Empresas · Mercadona",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "La plaza Hacendado y un supermercado en el puesto de trabajo: los secretos del Centro de Coinnovación de Mercadona",
+          "published_at": "9 dic 2026 · 00:32",
+          "url": "https://www.lasprovincias.es/comunitat/plaza-hacendado-supermercado-puesto-trabajo-secretos-centro-coinovacion-mercadona-20261209003200-nt.html"
         }
       ],
       "image": "",
@@ -588,42 +408,18 @@
       "section": "cultura",
       "importance": "seguimiento",
       "featured": false,
-      "title": "Los creadores japoneses de Musculman celebran la acogida del manga entre los jóvenes catalanes",
-      "summary": "Yoshinori Nakai y Takashi Shimada, el dúo Yudetamago, visitan Manga Barcelona y destacan la vigencia de Kinnikuman, popularizado en Catalunya como Musculman. La serie supera los 85 millones de ejemplares vendidos en Japón y llegó a España a través de TV3, Canal 33 y Canal 9.",
-      "source": "La Vanguardia",
-      "author": "Lara Gómez Ruiz",
-      "published_at": "8 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/cultura/20261208/11702773/musculman-habla-catalan-yudetamago-salon-manga-barcelona-kinnikuman.html",
-      "type": "Cultura · Manga",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "‘Musculman’ habla catalán: “Ver que en Barcelona los jóvenes lo quieren es revitalizante”",
-          "published_at": "8 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/cultura/20261208/11702773/musculman-habla-catalan-yudetamago-salon-manga-barcelona-kinnikuman.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Carme Trilla atribuye el encarecimiento del alquiler a la falta de oferta de vivienda",
-      "summary": "En una entrevista publicada por El Confidencial, la economista y especialista en vivienda sostiene que el principal factor de presión sobre los alquileres es la insuficiencia de pisos disponibles, más que la presencia de viviendas turísticas. La ficha y el resumen constan en el RSS; el artículo original no ha podido abrirse durante esta revisión.",
+      "title": "Miguel Ríos se despide en Madrid entre el rock, la memoria y un mensaje político",
+      "summary": "El Confidencial retrata el concierto del músico en el Movistar Arena y repasa los gestos y declaraciones que han acompañado sus despedidas y regresos a los escenarios.",
       "source": "El Confidencial",
-      "published_at": "8 dic 2026 · 04:00",
-      "url": "https://www.elconfidencial.com/economia/2026-12-08/carme-trilla-economista-y-experta-en-vivienda_4473349/",
-      "type": "Vivienda · Entrevista",
+      "published_at": "9 dic 2026 · 00:28",
+      "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
+      "type": "Música · Concierto",
       "coverage": [
         {
           "source": "El Confidencial",
-          "title": "Carme Trilla atribuye el encarecimiento del alquiler a la falta de oferta de vivienda",
-          "published_at": "8 dic 2026 · 04:00",
-          "url": "https://www.elconfidencial.com/economia/2026-12-08/carme-trilla-economista-y-experta-en-vivienda_4473349/"
+          "title": "Miguel Ríos se despide en Madrid: del \"bienvenidos\" al \"no pasarán\"",
+          "published_at": "9 dic 2026 · 00:28",
+          "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/"
         }
       ],
       "image": "",
@@ -632,22 +428,21 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "economia",
+      "section": "espana",
       "importance": "seguimiento",
       "featured": false,
-      "title": "Jordi Gual advierte del riesgo de una corrección bursátil si la Reserva Federal eleva los tipos",
-      "summary": "En un análisis de opinión, el profesor de IESE examina la volatilidad de las compañías vinculadas a la inteligencia artificial y el riesgo de que una subida de tipos de la Fed acelere las ventas de activos y las tensiones financieras.",
-      "source": "La Vanguardia",
-      "author": "Jordi Gual",
-      "published_at": "8 dic 2026 · 04:00",
-      "url": "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html",
-      "type": "Mercados · Análisis",
+      "title": "La demora en la reunión de traspaso entre Sánchez y Feijóo se acerca a un registro inédito",
+      "summary": "A diez días de las elecciones del 29-N, todavía no hay fecha fijada en Moncloa para el encuentro entre el presidente en funciones y el ganador de los comicios, según la información de EL ESPAÑOL.",
+      "source": "EL ESPAÑOL",
+      "published_at": "9 dic 2026",
+      "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
+      "type": "Política · Transición de Gobierno",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "La bolsa y la Fed",
-          "published_at": "8 dic 2026 · 04:00",
-          "url": "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html"
+          "source": "EL ESPAÑOL",
+          "title": "Sánchez arrastra los pies en el traspaso con Feijóo: a punto de convertirse en el presidente que más tarda en recibir al ganador",
+          "published_at": "9 dic 2026",
+          "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html"
         }
       ],
       "image": "",
@@ -656,33 +451,37 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "internacional",
+      "section": "espana",
       "importance": "seguimiento",
       "featured": false,
-      "title": "El Departamento de Estado de EE UU sufrió un ciberataque que afectó a un sistema de pagos",
-      "summary": "EL PAÍS informa de que un ataque detectado semanas antes obligó a desactivar un sistema utilizado para tramitar pagos de vivienda, transporte, educación y nóminas de diplomáticos y empleados. La información procede del inventario RSS y requiere contraste adicional con fuentes oficiales.",
+      "title": "La Policía crea un grupo especializado en vigilancias y seguimientos de nueva generación",
+      "summary": "La unidad reúne fisonomistas, especialistas tecnológicos y agentes operativos para apoyar investigaciones contra el narcotráfico, localizar fugitivos y participar en grandes dispositivos.",
       "source": "EL PAÍS",
-      "author": "",
-      "published_at": "8 dic 2026 · 01:11",
-      "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
-      "type": "Estados Unidos · Ciberseguridad",
+      "published_at": "9 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-09/los-camaleones-de-la-policia-vigilancias-y-seguimientos-30.html",
+      "type": "Seguridad · Policía Nacional",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas",
-          "published_at": "8 dic 2026 · 01:11",
-          "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html"
+          "title": "Los camaleones de la policía: vigilancias y seguimientos 3.0",
+          "published_at": "9 dic 2026",
+          "url": "https://elpais.com/espana/2026-12-09/los-camaleones-de-la-policia-vigilancias-y-seguimientos-30.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición.",
-      "access_note": "Titular y resumen del RSS; lectura íntegra pendiente."
+      "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
-  "analysis": "## España\nLa agenda política sigue marcada por la transición tras las elecciones del 29-N. PP y Vox anuncian una comisión de investigación sobre el sistema electoral y la impugnación del resultado en Melilla, mientras se despejan algunas incógnitas sobre la salida del Gobierno en funciones.\n\n## Comunitat Valenciana\nLa prevención frente a nuevas inundaciones concentra la información valenciana: la CHJ plantea conectar los barrancos del Pozalet y la Saleta mediante una vía verde y balsas de laminación, y Aena prevé reforzar el drenaje del aeropuerto de Manises. También avanza la tramitación de deslindes en el litoral.\n\n## Internacional\nDos años después de la caída de Bashar al Asad, Siria mantiene una transición frágil, con una crisis humanitaria y económica que convive con una mayor apertura diplomática.\n\n## Economía\nLa candidatura de Pablo Hernández de Cos al BCE supera su primer examen parlamentario. La vivienda y el empleo ligado a la inmigración aparecen también en las piezas detectadas en los RSS, aunque con límites de acceso a algunos originales.\n\n## Cultura\nNo se ha incorporado ninguna pieza cultural tras la revisión disponible. La cobertura de las secciones culturales no ha podido completarse en esta edición.",
+  "analysis": "## España\nLa actividad institucional y judicial deja dos novedades: la Fiscalía recurre el archivo de la causa contra Alvise por difundir un test falso de covid de Salvador Illa y el Defensor del Pueblo pide explicaciones por la atención a las hijas de una víctima de violencia machista. También destacan las informaciones sobre la transición política tras el 29-N y la modernización de los seguimientos policiales.\n\n## Comunitat Valenciana\nLa prevención frente a nuevas inundaciones vuelve a ocupar un lugar central. Las obras de la CHJ para proteger las pedanías del sur pueden afectar a Cercanías y a varios ejes viarios. En paralelo, se abre el debate sobre la planificación del agua del Júcar hasta 2033.\n\n## Internacional\nLa llegada de AfD al Gobierno de Sajonia-Anhalt marca un hito en la política alemana. En Estados Unidos, un tribunal considera ilegal la cancelación del TPS a unos 600.000 venezolanos; también hay novedades en las tensiones marítimas entre China y Japón y en la contaminación textil del desierto de Atacama.\n\n## Economía\nLa recaudación del impuesto de sociedades se aproxima a un récord histórico, mientras las exportaciones españolas muestran una transformación sectorial: retrocede la automoción y avanzan los servicios, la farmacia y la alimentación. Openchip afronta una crisis financiera tras frenarse una inversión pública clave.\n\n## Cultura\nLa jornada reúne una novedad literaria de Quentin Tarantino, una entrevista al periodista Lawrence Weschler, la despedida escénica de Miguel Ríos y la llegada al Liceu de una versión de *El Cascanueces* del Ballet de Karlsruhe.",
   "archive": [
+    {
+      "date": "9 diciembre 2026",
+      "date_iso": "2026-12-09",
+      "title": "Edición de la mañana · miércoles 9 de diciembre · 20 noticias",
+      "url": "./data/archive/2026-12-09.json"
+    },
     {
       "date": "8 diciembre 2026",
       "date_iso": "2026-12-08",
@@ -987,39 +786,42 @@
   ],
   "dogv_analysis": [],
   "quality_control": {
-    "cutoff_local": "2026-12-08 08:56 Europe/Madrid",
+    "cutoff_local": "2026-12-09 08:30 Europe/Madrid",
     "rss_ingestion": {
-      "generated_at": "2026-12-08T08:54:08+01:00",
+      "generated_at": "2026-12-09T02:53:12+01:00",
       "declared_feeds": 26,
       "ok_feeds": 24,
       "empty_feeds": 0,
       "failed_feeds": 2,
-      "articles_received": 785,
-      "items_published_on_edition_date": 150,
-      "items_screened_by_title_and_summary": 150,
-      "items_individually_opened_or_crosschecked": 24,
-      "items_included": 28,
-      "notes": "La ingesta se renovó a las 08:54. Se cribaron los 150 registros de la fecha local del 8 de diciembre por titular, resumen, fuente y fecha; se abrieron o contrastaron individualmente 24 artículos seleccionados. Los registros repetidos por feeds se deduplicaron por URL canónica.",
-      "items_not_included_or_grouped": 122
+      "articles_received": 796,
+      "items_published_on_edition_date": 50,
+      "unique_urls_on_edition_date": 50,
+      "items_screened_by_title_and_summary": 50,
+      "items_individually_opened_or_crosschecked": 12,
+      "items_included": 20,
+      "items_not_included_or_grouped": 30,
+      "notes": "Se filtraron por fecha local Europe/Madrid los registros del inventario y se cribaron individualmente por titular, resumen, fecha, fuente y enlace. Se abrieron o contrastaron en páginas originales o copias accesibles las piezas seleccionadas indicadas en sources_consulted; no se leyeron íntegramente todos los artículos del inventario. El inventario llevaba 5 h 37 min de antigüedad al corte y no fue posible forzar una nueva descarga desde este ciclo."
     },
     "sources_consulted": [
-      "https://elpais.com/",
-      "https://www.lavanguardia.com/",
-      "https://www.elmundo.es/",
-      "https://www.elconfidencial.com/",
-      "https://www.lasprovincias.es/",
-      "https://www.rtve.es/noticias/",
       "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
       "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
       "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
       "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
       "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
       "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
+      "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
       "http://rss.elconfidencial.com/",
       "https://rss.elconfidencial.com/espana/",
       "https://rss.elconfidencial.com/mundo/",
       "https://rss.elconfidencial.com/economia/",
       "https://rss.elconfidencial.com/cultura/",
+      "https://rss.elconfidencial.com/sociedad/",
+      "https://rss.elconfidencial.com/tecnologia/",
       "https://www.lavanguardia.com/rss/home.xml",
       "https://www.lavanguardia.com/rss/economia.xml",
       "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
@@ -1027,64 +829,64 @@
       "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
       "https://www.levante-emv.com/rss/section/4511",
       "https://www.levante-emv.com/rss/section/4509",
-      "https://www.lasprovincias.es/politica/pspv-congela-decisiones-clave-cupula-senado-portavocia-20261207001857-nt.html",
-      "https://www.lasprovincias.es/valencia-ciudad/cuarenta-aspirantes-presentan-subasta-paradas-mercados-valencia-20261207095326-nt.html",
-      "https://www.elmundo.es/economia/empresas/2026/12/08/6b12c37fe85ece6b018b4577.html",
-      "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html",
-      "https://www.elmundo.es/espana/encuestas/2026/12/08/6b16e783fc6c835b668b4572.html",
-      "https://www.lavanguardia.com/economia/20261208/11701205/bolsa-reserva-federal-tipos-subida-trump.html",
-      "https://www.elconfidencial.com/cultura/cine/2026-12-08/jordan-firstman-club-kid-pelicula-control-vida-1qrt_4478795/",
-      "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
-      "https://dogv.gva.es/es/",
       "https://elpais.com/ultimas-noticias/",
-      "https://elpais.com/babelia/",
-      "https://cincodias.elpais.com/",
-      "https://www.lavanguardia.com/internacional/20261208/11702927/ultraderecha-alemania-siegmund-sajonia-anhalt-investidura-land-cortafuegos-afd.html",
-      "https://www.europapress.es/internacional/noticia-camara-comunes-britanica-respalda-inicialmente-ley-acercaria-reino-unido-ue-brexit-20261208020352.html",
-      "https://www.lavanguardia.com/local/valencia/20261208/11702816/adelante-plan-convertir-plaza-toros-benidorm-gran-centro-espectaculos.html",
-      "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html",
-      "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
-      "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
-      "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html",
-      "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html",
-      "https://www.lavanguardia.com/cultura/20261208/11702773/musculman-habla-catalan-yudetamago-salon-manga-barcelona-kinnikuman.html",
-      "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
-      "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html"
+      "https://elpais.com/espana/",
+      "https://elpais.com/economia/",
+      "https://elpais.com/cultura/",
+      "https://elpais.com/us/",
+      "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html",
+      "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html",
+      "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+      "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
+      "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
+      "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
+      "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
+      "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
+      "https://www.lavanguardia.com/",
+      "https://www.lasprovincias.es/",
+      "https://dev.undress.workers.dev/read-https-www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html",
+      "https://www.elmundo.es/",
+      "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
+      "https://www.medianews.tech/article.php?id=be4095526426&lang=es",
+      "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
+      "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
+      "https://dogv.gva.es/es/"
     ],
     "included_counts": {
+      "economia": 4,
       "internacional": 5,
-      "espana": 6,
-      "valencia": 7,
+      "valencia": 3,
       "cultura": 4,
-      "economia": 6
+      "espana": 4
     },
-    "grouped_duplicates": 8,
+    "grouped_duplicates": 0,
     "priority_headers": {
-      "EL PAÍS": "Feeds Últimas noticias, España, Internacional, Economía, Cultura y Babelia revisados en inventario; portada/últimas y páginas individuales de Cinco Días, Babelia y piezas de Comunitat consultadas. Revisión de toda la cabecera no exhaustiva.",
-      "EL MUNDO": "Feeds de portada, España, Internacional, Economía, Cultura y Ciencia revisados; piezas sobre Marlaska, encuesta sucesoria, lujo y Córcega cribadas. Algunas URL originales tienen acceso limitado.",
-      "La Vanguardia": "Feeds Portada y Economía revisados; artículos individuales de política, economía, internacional, cultura, sucesos y Comunitat abiertos.",
-      "El Confidencial": "Feeds de Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología revisados. Entrevista de Jordan Firstman y otros registros cribados; algunas páginas originales no abiertas."
+      "EL PAÍS": "Revisados seis RSS: Últimas noticias, España, Internacional, Economía, Cultura y Babelia; consultadas portada de últimas noticias y secciones España, Economía, Cultura y US. Se abrieron varias piezas de España, Economía y Cultura. No se recorrió íntegramente toda la cabecera.",
+      "EL MUNDO": "Revisados RSS de Portada, España, Internacional, Economía, Cultura y Ciencia; 15 registros con fecha local 9-D. Se intentó abrir la pieza de AfD y la portada, pero el sitio devolvió error de acceso; no se verificó el texto completo ni se recuperó autor.",
+      "La Vanguardia": "Revisados RSS de Portada y Economía y portada web; se abrió el artículo cultural del Liceu y se consultó la edición impresa digital. No se accedió a todas las secciones ni se recorrió la cabecera íntegramente.",
+      "El Confidencial": "Revisados siete RSS: Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología; un registro del día en Cultura. El artículo individual fue bloqueado; una copia sindicada permitió comprobar parte del contenido, sin sustituir la verificación original."
     },
-    "access_limitations": "Levante-EMV: ambos RSS devuelven HTTP 406; la cobertura de esa cabecera sigue incompleta. Se cribaron 150 registros RSS del día por titular y resumen, pero no se leyeron íntegramente los 150 artículos: 24 piezas seleccionadas se abrieron o contrastaron individualmente. Algunos artículos de El Confidencial y EL MUNDO siguen con acceso limitado. Las cifras de revisión por sección son candidatos cribados, no lectura íntegra de todas las publicaciones. No se afirma exhaustividad de ninguna cabecera.",
-    "dogv": "El portal oficial no ha permitido confirmar de forma concluyente la publicación del día; no se modifica DOGV ni su archivo.",
-    "cine": "Sin cambios: martes; solo se actualiza los lunes.",
-    "literary_releases": "Sin cambios: no han transcurrido 14 días desde last_catalog_update.",
+    "access_limitations": "El inventario RSS se generó a las 02:53:12, más de cinco horas antes del cierre, por lo que puede omitir actualizaciones posteriores. Levante-EMV devolvió HTTP 406 en sus dos feeds y no se pudo recuperar una alternativa fiable en esta revisión. Las Provincias y EL MUNDO bloquearon el acceso directo a algunos artículos; en el caso de la pieza antedana se consultó una copia de lectura de la URL original. El Confidencial bloqueó el artículo de Miguel Ríos y se contrastó parcialmente con una copia sindicada. No se afirma lectura íntegra de todas las cabeceras ni de todos los artículos.",
+    "dogv": "Se intentó consultar el portal oficial https://dogv.gva.es/es/ y búsquedas por la fecha 9-12-2026 y por número; el portal oficial no respondió a la consulta y no se pudo confirmar con certeza si había un DOGV fechado el 9 de diciembre. Por instrucción, no se modifica dogv_analysis ni data/dogv_archive.json.",
+    "cine": "Sin cambios: miércoles; el apartado solo se revisa los lunes.",
+    "literary_releases": "Sin cambios: última actualización 5-12-2026; no han transcurrido 14 días.",
     "rss_added_by_source": {
-      "La Vanguardia": 7,
-      "Las Provincias": 5,
-      "EL PAÍS": 5,
-      "Babelia / EL PAÍS": 1,
-      "EL PAÍS / Cinco Días": 1,
+      "EL PAÍS": 7,
+      "EL MUNDO": 1,
+      "La Vanguardia": 1,
+      "Las Provincias": 2,
+      "El Confidencial": 1,
+      "Cinco Días": 2,
       "Europa Press": 1,
-      "El Confidencial": 2,
-      "EL MUNDO": 6
+      "EL ESPAÑOL": 1
     },
     "rss_added_by_section": {
+      "economia": 4,
       "internacional": 5,
-      "espana": 6,
-      "valencia": 7,
+      "valencia": 3,
       "cultura": 4,
-      "economia": 6
+      "espana": 4
     }
   }
 }
