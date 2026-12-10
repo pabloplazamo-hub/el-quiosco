@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "08:37",
-  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 37 noticias",
+  "updated_at": "11:09",
+  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 51 noticias",
   "stories": [
     {
       "section": "espana",
@@ -534,6 +534,29 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Olvídate de la espía china: el verdadero problema de Nvidia es la trama de contrabando de chips que nadie vio a tiempo",
+      "summary": "Una acusación federal en Nueva York describe una red de empresas pantalla y servidores señuelo en Singapur que habría desviado tecnología estadounidense avanzada hacia China, y vuelve a situar bajo escrutinio los controles de exportación de chips.",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/tecnologia/2026-12-10/espia-nvidia-china-singapur_4480937/",
+      "type": "Tecnología · Semiconductores",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Olvídate de la espía china: el verdadero problema de Nvidia es la trama de contrabando de chips que nadie vio a tiempo",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/tecnologia/2026-12-10/espia-nvidia-china-singapur_4480937/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
       "section": "cultura",
       "importance": "relevante",
       "featured": false,
@@ -557,6 +580,29 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
+      "summary": "Los últimos datos de Eurostat sitúan a España más lejos de la media europea de renta real per cápita que en 2016, pese a ser la cuarta economía de la eurozona.",
+      "source": "EL MUNDO",
+      "published_at": "10 dic 2026 · 01:19",
+      "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
+      "type": "Macroeconomía · Convergencia europea",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
+          "published_at": "10 dic 2026 · 01:19",
+          "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
@@ -572,6 +618,147 @@
           "title": "Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus",
           "published_at": "10 dic 2026 · 01:08",
           "url": "https://www.lasprovincias.es/comunitat/indemnizan-820000-euros-paciente-quedo-graves-secuelas-20261209104541-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Muere Ginette Kolinka, la superviviente de Auschwitz que calló medio siglo",
+      "summary": "La superviviente de Auschwitz, que dedicó las últimas décadas de su vida a transmitir su experiencia y combatir el antisemitismo, ha fallecido a los 101 años.",
+      "source": "La Vanguardia",
+      "author": "Ivan Comas i Parra",
+      "published_at": "10 dic 2026 · 01:05",
+      "url": "https://www.lavanguardia.com/internacional/20261210/11704466/muere-101-anos-ginette-kolinka-superviviente-auschwitz-callo-medio-siglo.html",
+      "type": "Memoria · Holocausto",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Muere Ginette Kolinka, la superviviente de Auschwitz que calló medio siglo",
+          "published_at": "10 dic 2026 · 01:05",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11704466/muere-101-anos-ginette-kolinka-superviviente-auschwitz-callo-medio-siglo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Tráfico limita la velocidad a 80 por hora en zonas de la Autovía Mudéjar a su paso por la Comunitat ante el deterioro del firme",
+      "summary": "La DGT limita a 80 kilómetros por hora la circulación en zonas de la Autovía Mudéjar entre Segorbe y Soneja por el deterioro del firme, a la espera de una reparación integral.",
+      "source": "Las Provincias",
+      "author": "Jorge Alacid",
+      "published_at": "10 dic 2026 · 00:48",
+      "url": "https://www.lasprovincias.es/comunitat/trafico-limita-velocidad-hora-zonas-autovia-mudejar-20261210094313-nt.html",
+      "type": "Carreteras · Seguridad vial",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Tráfico limita la velocidad a 80 por hora en zonas de la Autovía Mudéjar a su paso por la Comunitat ante el deterioro del firme",
+          "published_at": "10 dic 2026 · 00:48",
+          "url": "https://www.lasprovincias.es/comunitat/trafico-limita-velocidad-hora-zonas-autovia-mudejar-20261210094313-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Paraguay, en estado de emergencia tras un feroz temporal que ha dejado 12 muertos: \"El panorama es desolador\"",
+      "summary": "El Gobierno paraguayo declara la emergencia en varias regiones y Asunción tras un temporal que ha provocado víctimas mortales, daños materiales y cortes de electricidad y agua.",
+      "source": "EL MUNDO",
+      "published_at": "10 dic 2026 · 00:32",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
+      "type": "Paraguay · Emergencia por temporal",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Paraguay, en estado de emergencia tras un feroz temporal que ha dejado 12 muertos: \"El panorama es desolador\"",
+          "published_at": "10 dic 2026 · 00:32",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Rubio mantiene la hoja de ruta con las elecciones en 2027, pero advierte a Machado sobre los contratos petroleros: \"Tendrían un problema con nosotros\"",
+      "summary": "El secretario de Estado de EE UU mantiene el horizonte de elecciones venezolanas en 2027, pero advierte a María Corina Machado sobre los contratos petroleros y las condiciones de la transición.",
+      "source": "EL MUNDO",
+      "published_at": "10 dic 2026 · 00:10",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
+      "type": "Venezuela · Transición política",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Rubio mantiene la hoja de ruta con las elecciones en 2027, pero advierte a Machado sobre los contratos petroleros: \"Tendrían un problema con nosotros\"",
+          "published_at": "10 dic 2026 · 00:10",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Acelerón de dos semanas en los quirófanos de la Comunitat Valenciana para reducir las listas de espera antes de Navidad",
+      "summary": "Los hospitales valencianos intensifican las operaciones en horario extraordinario durante dos semanas para reducir las listas de espera antes de las vacaciones navideñas.",
+      "source": "Las Provincias",
+      "author": "José Molins",
+      "published_at": "10 dic 2026 · 00:03",
+      "url": "https://www.lasprovincias.es/comunitat/aceleron-dos-semanas-quirofanos-reducir-listas-espera-20261210000334-nt.html",
+      "type": "Sanidad · Listas de espera",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Acelerón de dos semanas en los quirófanos de la Comunitat Valenciana para reducir las listas de espera antes de Navidad",
+          "published_at": "10 dic 2026 · 00:03",
+          "url": "https://www.lasprovincias.es/comunitat/aceleron-dos-semanas-quirofanos-reducir-listas-espera-20261210000334-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Compromís debilita más al Frente Amplio y duda entre Adelante Andalucía, BNG y el Grupo Mixto",
+      "summary": "La formación valenciana estudia fórmulas para constituir grupo parlamentario propio al margen del Frente Amplio impulsado por Ada Colau, con alternativas que incluyen al BNG y al Grupo Mixto.",
+      "source": "EL MUNDO",
+      "published_at": "10 dic 2026 · 00:01",
+      "url": "https://www.elmundo.es/espana/2026/12/10/6b19a17a21efa0760c8b457f.html",
+      "type": "Política · Congreso y grupos parlamentarios",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Compromís debilita más al Frente Amplio y duda entre Adelante Andalucía, BNG y el Grupo Mixto",
+          "published_at": "10 dic 2026 · 00:01",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b19a17a21efa0760c8b457f.html"
         }
       ],
       "image": "",
@@ -833,6 +1020,75 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Lo que Rusia está haciendo bien en Ucrania (y España y la OTAN deberían estudiar)",
+      "summary": "El análisis examina las lecciones militares que Rusia ha extraído de la guerra de Ucrania y las implicaciones que, a juicio del autor, debería estudiar la OTAN.",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/mundo/2026-12-10/lo-que-rusia-hace-bien-en-ucrania-y-espana-y-otan-deben-estudiar_4481022/",
+      "type": "Ucrania · Análisis militar",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Lo que Rusia está haciendo bien en Ucrania (y España y la OTAN deberían estudiar)",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-10/lo-que-rusia-hace-bien-en-ucrania-y-espana-y-otan-deben-estudiar_4481022/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La realidad paralela que dibujan los generales de Putin: conquistas que no existen y un avance ficticio sobre Zaporiyia",
+      "summary": "El artículo contrasta los partes triunfalistas de los mandos rusos con los mapas independientes sobre la situación del frente en Zaporiyia.",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/mundo/2026-12-10/realidad-paralela-dibujan-generales-putin-conquistas-ficticias_4480974/",
+      "type": "Ucrania · Situación del frente",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "La realidad paralela que dibujan los generales de Putin: conquistas que no existen y un avance ficticio sobre Zaporiyia",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-10/realidad-paralela-dibujan-generales-putin-conquistas-ficticias_4480974/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La izquierda lleva a Extremadura la batalla por convertir el aborto en un arma de desgaste tras el 29N",
+      "summary": "La izquierda traslada al debate político nacional el rechazo de PP y Vox a una iniciativa para llevar la prestación del aborto a los hospitales públicos, con la controversia centrada en Extremadura.",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/espana/2026-12-10/extremadura-batalla-izquierda-aborto-desgaste_4480806/",
+      "type": "Política · Aborto y sanidad pública",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "La izquierda lleva a Extremadura la batalla por convertir el aborto en un arma de desgaste tras el 29N",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/espana/2026-12-10/extremadura-batalla-izquierda-aborto-desgaste_4480806/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
       "section": "valencia",
       "importance": "seguimiento",
       "featured": false,
@@ -848,6 +1104,75 @@
           "title": "Carla Maronda supera su último reto: volver a conducir con cuádruple amputación",
           "published_at": "10 dic 2026 · 01:25",
           "url": "https://www.lasprovincias.es/comunitat/carla-maronda-supera-ultimo-reto-volver-conducir-20261209133239-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Kai-Fu Lee, CEO de 01.AI y expresidente de Google China: \"La IA abierta es para China lo que el coche eléctrico fue para su industria\"",
+      "summary": "El empresario e investigador Kai-Fu Lee analiza la apuesta china por la inteligencia artificial de código abierto y su paralelismo con el desarrollo de la industria del vehículo eléctrico.",
+      "source": "EL MUNDO",
+      "published_at": "10 dic 2026 · 01:19",
+      "url": "https://www.elmundo.es/economia/2026/12/10/6b1962ffe4d4d8741f8b4594.html",
+      "type": "Tecnología · Inteligencia artificial",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Kai-Fu Lee, CEO de 01.AI y expresidente de Google China: \"La IA abierta es para China lo que el coche eléctrico fue para su industria\"",
+          "published_at": "10 dic 2026 · 01:19",
+          "url": "https://www.elmundo.es/economia/2026/12/10/6b1962ffe4d4d8741f8b4594.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Serbia tras Vucic: un despertar democrático, pero aún no una transformación europea",
+      "summary": "El análisis examina las oportunidades de apertura democrática en Serbia tras el fin del ciclo político de Aleksandar Vučić y las dificultades para una transformación europeísta.",
+      "source": "EL MUNDO",
+      "published_at": "10 dic 2026 · 01:19",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b19a6c5e4d4d87b018b457d.html",
+      "type": "Serbia · Transición política",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Serbia tras Vucic: un despertar democrático, pero aún no una transformación europea",
+          "published_at": "10 dic 2026 · 01:19",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19a6c5e4d4d87b018b457d.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Valencia estrena este jueves tres nuevas líneas de autobuses de la EMT: novedades de cada una",
+      "summary": "Las líneas 50, 51 y 58 sustituyen a las actuales 10, 11 y 8, con nuevos recorridos, paradas y conexiones entre barrios y hospitales.",
+      "source": "Las Provincias",
+      "published_at": "10 dic 2026",
+      "url": "https://www.lasprovincias.es/valencia-ciudad/valencia-estrena-jueves-tres-nuevas-lineas-autobuses-20261209003549-nt.html",
+      "type": "Movilidad · EMT València",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Valencia estrena este jueves tres nuevas líneas de autobuses de la EMT: novedades de cada una",
+          "published_at": "10 dic 2026",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/valencia-estrena-jueves-tres-nuevas-lineas-autobuses-20261209003549-nt.html"
         }
       ],
       "image": "",
@@ -1219,9 +1544,9 @@
       "unique_urls_on_edition_date": 110,
       "items_screened_by_title_and_summary": 110,
       "items_individually_opened_or_crosschecked": 0,
-      "items_included": 33,
-      "items_not_included_or_grouped": 77,
-      "notes": "Se han filtrado y cribado los 110 registros cuya fecha, convertida a Europe/Madrid, corresponde al 10-12-2026. La selección se ha realizado a partir de titular, resumen, sección, fecha y URL individual del inventario; no se ha podido completar la apertura de los artículos originales debido a errores de acceso en las URL probadas. Por tanto, las piezas de RSS se conservan como pistas verificables de titular y enlace, no como artículos leídos íntegramente. El inventario se generó a las 06:43:47, 1 h 48 min antes del corte, y no se dispone de una acción de descarga manual en esta conexión. Se añadieron dos informaciones de actualidad contrastadas mediante resultados de búsqueda con contenido editorial visible: el seguimiento político de EL PAÍS y la investigación preliminar del CGPJ. La consulta de las URL individuales sigue limitada por errores de apertura. Se han incorporado además cuatro artículos con URL individual encontrados y contrastados mediante resultados web con contenido visible (Cadena SER sobre centros concertados y Paco Cerdà; EL PAÍS sobre el CGPJ y seguimiento de la negociación PP-Vox). No se contabilizan como lecturas directas de las páginas originales.",
+      "items_included": 47,
+      "items_not_included_or_grouped": 63,
+      "notes": "Auditoría individual de los 110 registros con fecha local del 10-12-2026: 110 URL distintas, 33 ya representadas en la edición inicial y 77 candidatos inicialmente ausentes. Se incorporan ahora 14 piezas adicionales tras cribado editorial; el resto queda clasificado individualmente como agrupado, descartado con motivo o pendiente de verificación. La apertura directa de numerosas URL originales devolvió error; por ello, no se afirma lectura íntegra. Siete piezas se contrastaron mediante resultados de búsqueda o fuentes alternativas con contenido visible. El inventario RSS se generó a las 06:43:47 Europe/Madrid; 24/26 feeds correctos y dos feeds de Levante-EMV bloqueados por HTTP 406.",
       "screened_topic_candidates_by_section": {
         "espana": 23,
         "valencia": 12,
@@ -1465,7 +1790,629 @@
           "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         }
       ],
-      "web_items_added": 4
+      "web_items_added": 4,
+      "items_crosschecked_via_search_or_alternative": 7,
+      "candidate_audit": [
+        {
+          "source": "EL PAÍS",
+          "title": "¿Sin ideas para regalar a niños de 4 años por Navidad? 30 juguetes y juegos que les encantarán",
+          "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-ninos-de-4-anos.html",
+          "published_at": "Thu, 10 Dec 2026 05:30:00 GMT",
+          "disposition": "descartada",
+          "reason": "Contenido comercial de regalos; no aporta información general de interés público."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Regalar tiempo en Navidad no tiene precio: los robots aspiradores Ecovacs más avanzados están en oferta",
+          "url": "https://elpais.com/escaparate/ofertas-y-descuentos/ofertas-ecovacs-deebot-robots-aspiradores-navidad-2026.html",
+          "published_at": "Thu, 10 Dec 2026 05:15:00 GMT",
+          "disposition": "descartada",
+          "reason": "Contenido promocional de ofertas de producto."
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Siete IA’s distintas te dan el mismo consejo",
+          "url": "https://www.lavanguardia.com/economia/20261210/11703750/consejos-empresas-ia-pablo-foncillas-pf-video-seo-lv.html",
+          "published_at": "10 Dec 2026 06:00:00 +0100",
+          "disposition": "descartada",
+          "reason": "Vídeo/opinión empresarial de alcance limitado; no añade información sustantiva a la sección económica."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "¿Votaron los barrios de izquierda por PP y Vox? Lo explicamos calle a calle",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-10/fugados-abstencionistas-y-jovenes-quien-voto-a-la-derecha.html",
+          "published_at": "Thu, 10 Dec 2026 04:45:01 GMT",
+          "disposition": "agrupada",
+          "reason": "Podcast de análisis electoral; agrupado temáticamente con las piezas de análisis de la nueva correlación política ya incluidas."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Peridis: no te fíes un pelo",
+          "url": "https://elpais.com/opinion/2026-12-10/peridis-no-te-fies-un-pelo.html",
+          "published_at": "Thu, 10 Dec 2026 04:45:01 GMT",
+          "disposition": "descartada",
+          "reason": "Viñeta diaria; formato de opinión gráfica no integrado en la selección de noticias."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "El Roto: vivienda",
+          "url": "https://elpais.com/opinion/2026-12-10/el-roto-vivienda.html",
+          "published_at": "Thu, 10 Dec 2026 04:45:01 GMT",
+          "disposition": "descartada",
+          "reason": "Viñeta diaria; formato de opinión gráfica no integrado en la selección de noticias."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Flavita Banana: la mejor parte",
+          "url": "https://elpais.com/opinion/2026-12-10/flavita-banana-la-mejor-parte.html",
+          "published_at": "Thu, 10 Dec 2026 04:45:01 GMT",
+          "disposition": "descartada",
+          "reason": "Viñeta diaria; formato de opinión gráfica no integrado en la selección de noticias."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "¿En qué se parecen las ultraderechas de España y Alemania?",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-10/que-une-y-que-separa-a-las-ultraderechas-espanola-y-alemana.html",
+          "published_at": "Thu, 10 Dec 2026 04:45:01 GMT",
+          "disposition": "agrupada",
+          "reason": "Podcast de análisis sobre Vox y AfD; tema ya cubierto por las piezas informativas sobre el avance de AfD y la alianza ultra."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "¿Cómo ‘no’ activar a un desempleado?",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/como-no-activar-a-un-desempleado.html",
+          "published_at": "Thu, 10 Dec 2026 04:45:00 GMT",
+          "disposition": "descartada",
+          "reason": "Artículo de opinión; no se incorpora como noticia."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "La T4 cumple 20 años: la terminal que llevó a Barajas a los 50 millones de pasajeros",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-10/la-t4-cumple-20-anos-la-terminal-que-llevo-a-barajas-a-los-50-millones-de-pasajeros.html",
+          "published_at": "Thu, 10 Dec 2026 04:40:00 GMT",
+          "disposition": "descartada",
+          "reason": "Pieza conmemorativa sobre infraestructura aeroportuaria sin novedad operativa de hoy."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Viaje al centro del sonido: así se produce en el sur de Inglaterra el mejor altavoz del mundo",
+          "url": "https://elpais.com/eps/2026-12-10/viaje-al-centro-del-sonido-asi-se-produce-en-el-sur-de-inglaterra-el-mejor-altavoz-del-mundo.html",
+          "published_at": "Thu, 10 Dec 2026 04:40:00 GMT",
+          "disposition": "descartada",
+          "reason": "Reportaje de producto/fabricación de consumo sin suficiente conexión con la agenda informativa general."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Cuando la tecnología amenaza al dinero y la estabilidad financiera",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/cuando-la-tecnologia-amenaza-al-dinero-y-la-estabilidad-financiera.html",
+          "published_at": "Thu, 10 Dec 2026 04:40:00 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión especializada; no se incorpora como noticia."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "La presión sobre la Fed, un camino a ninguna parte",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/la-presion-sobre-la-fed-un-camino-a-ninguna-parte.html",
+          "published_at": "Thu, 10 Dec 2026 04:40:00 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión sobre la Reserva Federal; sin hecho nuevo independiente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Las claves: un oscuro noviembre contribuye a subir aún más el precio de la luz",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/las-claves-un-oscuro-noviembre-contribuye-a-subir-aun-mas-el-precio-de-la-luz.html",
+          "published_at": "Thu, 10 Dec 2026 04:40:00 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión sobre el precio de la electricidad; no se incorpora como noticia."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "La gran brecha de la defensa europea",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/la-gran-brecha-de-la-defensa-europea.html",
+          "published_at": "Thu, 10 Dec 2026 04:40:00 GMT",
+          "disposition": "descartada",
+          "reason": "Comentario de mercado/opinión sobre compañías de defensa, sin hecho empresarial nuevo."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Me casé con el CEO",
+          "url": "https://elpais.com/opinion/2026-12-10/me-case-con-el-ceo.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión de entretenimiento."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "La astuta estrategia de la perfumería árabe para arrasar el mercado: de TikTok a escaparates y grandes cadenas",
+          "url": "https://elpais.com/smoda/belleza/2026-12-10/la-astuta-estrategia-de-la-perfumeria-arabe-para-arrasar-el-mercado-de-tiktok-a-escaparates-y-grandes-cadenas.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Tendencia de consumo y belleza sin relevancia informativa suficiente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "La transformación de Sienna Miller: los cambios de la actriz que también se notaron en su manera de vestir",
+          "url": "https://elpais.com/smoda/moda/2026-12-10/la-transformacion-de-sienna-miller-los-cambios-de-la-actriz-que-tambien-se-notaron-en-su-manera-de-vestir.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Contenido de moda/celebridad sin relevancia informativa suficiente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Sajonia-Anhalt: ¿un punto de inflexión?",
+          "url": "https://elpais.com/opinion/2026-12-10/sajonia-anhalt-un-punto-de-inflexion.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "agrupada",
+          "reason": "Artículo de opinión sobre el resultado de AfD; agrupado en la cobertura de Sajonia-Anhalt ya presente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Qué regalar a un viajero en Navidad: 25 ideas prácticas que sí usará",
+          "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-para-viajeros-navidad.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Listado comercial de regalos para viajeros."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Por qué Flick nunca llamó a Bastoni: claves del triunfo del Barça ante el City",
+          "url": "https://elpais.com/deportes/futbol/2026-12-10/por-que-flick-nunca-llamo-a-bastoni-claves-del-triunfo-del-barca-ante-el-city.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Información deportiva; sección no contemplada en la estructura editorial actual."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Los premiados y castigados de las luces navideñas en Madrid: el árbol de Sol vale siete veces más que todos los adornos de Villa de Vallecas",
+          "url": "https://elpais.com/espana/madrid/2026-12-10/los-premiados-y-castigados-de-las-luces-navidenas-en-madrid-el-arbol-de-sol-vale-siete-veces-mas-que-todos-los-adornos-de-villa-de-vallecas.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Información municipal de Madrid de alcance local, sin repercusión estatal suficiente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Le sale competencia a Abel Caballero en Galicia por la Navidad: Soutelo, la aldea que hace sombra a las leds de Vigo",
+          "url": "https://elpais.com/espana/galicia/2026-12-10/le-sale-competencia-a-abel-caballero-en-galicia-por-la-navidad-soutelo-la-aldea-que-hace-sombra-a-las-leds-de-vigo.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Información local de Galicia centrada en atractivo navideño y turismo."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Un gigante que empequeñece",
+          "url": "https://elpais.com/opinion/2026-12-10/un-gigante-que-empequenece.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión sobre inmigración y Trump."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Persistir en el control de las redes",
+          "url": "https://elpais.com/opinion/2026-12-10/persistir-en-el-control-de-las-redes.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Editorial de opinión sobre regulación de redes; no se incorpora como noticia."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Una veintena de suscriptores vive el 29-N desde la redacción de EL PAÍS",
+          "url": "https://elpais.com/comunicacion/el-pais-que-hacemos/2026-12-10/una-veintena-de-suscriptores-vive-el-29-n-desde-la-redaccion-de-el-pais.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Contenido corporativo/promocional del propio medio."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "SOS en La Moraleja por las nuevas vallas de la A-1: “Esto parece el Bronx”",
+          "url": "https://elpais.com/espana/madrid/2026-12-10/sos-en-la-moraleja-por-las-nuevas-vallas-de-la-a-1-esto-parece-el-bronx.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Conflicto vecinal localizado en Madrid sin alcance general suficiente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Vergüenza",
+          "url": "https://elpais.com/opinion/2026-12-10/verguenza.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión sin hecho informativo nuevo."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Elecciones, metáforas y paradojas",
+          "url": "https://elpais.com/opinion/2026-12-10/elecciones-metaforas-y-paradojas.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "agrupada",
+          "reason": "Opinión sobre pactos PP-Vox; tema cubierto por la noticia principal de negociación y formación de Gobierno."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Blanca Romero de Torres",
+          "url": "https://elpais.com/opinion/2026-12-10/blanca-romero-de-torres.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Columna cultural/interpretativa de alcance limitado."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Feijóo, no defraudes y viaja en BlaBlaCar al G-20",
+          "url": "https://elpais.com/opinion/2026-12-10/feijoo-no-defraudes-y-viaja-en-blablacar-al-g-20.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Columna de opinión sobre una polémica viral menor."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Sin “pueblos más bonitos de España” en 2027: el reto de gestionar el éxito y evitar la masificación",
+          "url": "https://elpais.com/elviajero/2026-12-10/sin-pueblos-mas-bonitos-de-espana-en-2027-el-reto-de-gestionar-el-exito-y-evitar-la-masificacion.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Información de turismo y promoción territorial sin relevancia suficiente."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Una lectora: “Alguien me dijo una vez que yo era una inmigrante ‘de las otras’”",
+          "url": "https://elpais.com/opinion/2026-12-10/una-lectora-alguien-me-dijo-una-vez-que-yo-era-una-inmigrante-de-las-otras.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "descartada",
+          "reason": "Carta de lectores; no constituye información periodística autónoma."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot",
+          "url": "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "incluida",
+          "reason": "Nuevo Gobierno israelí y orientación de seguridad con repercusión internacional; se incorpora como seguimiento."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:01 GMT",
+          "disposition": "agrupada",
+          "reason": "La controversia sobre el supuesto fraude electoral ya queda recogida en la pieza de seguimiento político incluida."
+        },
+        {
+          "source": "EL PAÍS",
+          "title": "Mi hija ha vuelto de EE UU y necesito el piso que tengo arrendado para ella. ¿Puedo recuperarlo?",
+          "url": "https://elpais.com/economia/vivienda/consultorio/2026-12-10/mi-hija-ha-vuelto-de-ee-uu-y-necesito-el-piso-que-tengo-arrendado-para-ella-puedo-recuperarlo.html",
+          "published_at": "Thu, 10 Dec 2026 04:30:00 GMT",
+          "disposition": "descartada",
+          "reason": "Consultorio jurídico de servicio; no es una noticia de actualidad general."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "\"No me relaciono con nadie desde que mi mujer murió\": el síndrome del ermitaño, en primera persona",
+          "url": "https://www.elconfidencial.com/salud/2026-12-10/no-me-relaciono-con-nadie-sindrome-ermitano-primera-persona_4480838/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "descartada",
+          "reason": "Reportaje humano de interés social, pero sin conexión suficiente con la agenda principal de esta edición."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "Lo que Rusia está haciendo bien en Ucrania (y España y la OTAN deberían estudiar)",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-10/lo-que-rusia-hace-bien-en-ucrania-y-espana-y-otan-deben-estudiar_4481022/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "incluida",
+          "reason": "Análisis estratégico sobre la guerra de Ucrania con implicaciones para la seguridad europea y la OTAN."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "La izquierda lleva a Extremadura la batalla por convertir el aborto en un arma de desgaste tras el 29N",
+          "url": "https://www.elconfidencial.com/espana/2026-12-10/extremadura-batalla-izquierda-aborto-desgaste_4480806/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "incluida",
+          "reason": "Conflicto político sobre aborto y servicios sanitarios públicos; desarrollo relevante del debate PP-Vox."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "La realidad paralela que dibujan los generales de Putin: conquistas que no existen y un avance ficticio sobre Zaporiyia",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-10/realidad-paralela-dibujan-generales-putin-conquistas-ficticias_4480974/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "incluida",
+          "reason": "Información sobre la distancia entre los partes militares rusos y la situación real del frente ucraniano."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "La irrupción de AfD ya ha tenido su primer eco en Europa: acuerdo entre socialistas y conservadores. No durará mucho",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-10/efectos-en-el-parlamento-europeo-y-vox-de-afd_4481035/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "agrupada",
+          "reason": "Reacción política europea al avance de AfD; agrupada con las piezas sobre Sajonia-Anhalt y el cordón sanitario."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "La muerte de Robe Iniesta: un año de elegías para el rey de la baraja",
+          "url": "https://www.elconfidencial.com/cultura/2026-12-10/robe-iniesta-biografia-extremoduro_4480461/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "agrupada",
+          "reason": "Segunda pieza sobre el primer aniversario de la muerte de Robe Iniesta; agrupada con el reportaje de EL PAÍS ya incluido."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "Olvídate de la espía china: el verdadero problema de Nvidia es la trama de contrabando de chips que nadie vio a tiempo",
+          "url": "https://www.elconfidencial.com/tecnologia/2026-12-10/espia-nvidia-china-singapur_4480937/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "incluida",
+          "reason": "Investigación sobre presunto desvío de chips avanzados de Nvidia hacia China; relevancia tecnológica, empresarial y geopolítica."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "Móviles con hasta un 80% de descuento esta Navidad: estas son las ofertas de Vodafone",
+          "url": "https://www.elconfidencial.com/tecnologia/2026-12-10/moviles-descuento-navidad-vodafone-bra_4476501/",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "disposition": "descartada",
+          "reason": "Contenido comercial de ofertas de telefonía y electrónica."
+        },
+        {
+          "source": "El Confidencial",
+          "title": "Parece una pequeña ciudad del siglo XVIII, pero es un belén que puedes visitar gratis en el Palacio Real de Madrid",
+          "url": "https://www.elconfidencial.com/espana/madrid/2026-12-10/belen-gratis-palacio-real-madrid-ciudad-siglo-xviii_4480486/",
+          "published_at": "2026-12-10T03:00:00+01:00",
+          "disposition": "descartada",
+          "reason": "Agenda de ocio navideño local en Madrid."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Estas son las cinco noticias más importantes de hoy en la Comunitat Valenciana",
+          "url": "https://www.lasprovincias.es/comunitat/cinco-noticias-importantes-hoy-comunitat-valenciana-20261209212449-nt.html",
+          "published_at": "Thu, 10 Dec 2026 01:58:14 +0100",
+          "disposition": "descartada",
+          "reason": "Recopilación de noticias del miércoles 9; no es una pieza nueva del día."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "El ocaso comercial de la entrañable calle de las cestas de Valencia",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/ocaso-comercial-entranable-calle-cestas-20261207011627-nt.html",
+          "published_at": "Thu, 10 Dec 2026 01:53:30 +0100",
+          "disposition": "descartada",
+          "reason": "La URL y el slug sitúan la publicación original el 7 de diciembre; la republicación en el feed no la convierte en noticia nueva."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Acelerón de dos semanas en los quirófanos de la Comunitat Valenciana para reducir las listas de espera antes de Navidad",
+          "url": "https://www.lasprovincias.es/comunitat/aceleron-dos-semanas-quirofanos-reducir-listas-espera-20261210000334-nt.html",
+          "published_at": "Thu, 10 Dec 2026 01:29:26 +0100",
+          "disposition": "incluida",
+          "reason": "Aumento extraordinario de actividad quirúrgica para reducir listas de espera en la sanidad valenciana."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Tráfico limita la velocidad a 80 por hora en zonas de la Autovía Mudéjar a su paso por la Comunitat ante el deterioro del firme",
+          "url": "https://www.lasprovincias.es/comunitat/trafico-limita-velocidad-hora-zonas-autovia-mudejar-20261210094313-nt.html",
+          "published_at": "Thu, 10 Dec 2026 01:23:36 +0100",
+          "disposition": "incluida",
+          "reason": "Restricción de velocidad por deterioro del firme en un tramo de la Autovía Mudéjar; impacto directo en seguridad vial regional."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "48 horas para el regreso de Puigdemont a España: plante de Orriols y el PSC, foto con Junqueras y escolta de los Mossos",
+          "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html",
+          "published_at": "Thu, 10 Dec 2026 01:19:27 +0100",
+          "disposition": "descartada",
+          "reason": "Seguimiento de agenda y movimientos de Puigdemont, sin novedad institucional de suficiente entidad en el resumen RSS."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
+          "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
+          "published_at": "Thu, 10 Dec 2026 01:19:26 +0100",
+          "disposition": "incluida",
+          "reason": "Dato macroeconómico estructural sobre la divergencia de renta real per cápita de España respecto de la UE."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Kai-Fu Lee, CEO de 01.AI y expresidente de Google China: \"La IA abierta es para China lo que el coche eléctrico fue para su industria\"",
+          "url": "https://www.elmundo.es/economia/2026/12/10/6b1962ffe4d4d8741f8b4594.html",
+          "published_at": "Thu, 10 Dec 2026 01:19:25 +0100",
+          "disposition": "incluida",
+          "reason": "Entrevista a un referente del sector de IA sobre la estrategia industrial y tecnológica china."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Serbia tras Vucic: un despertar democrático, pero aún no una transformación europea",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19a6c5e4d4d87b018b457d.html",
+          "published_at": "Thu, 10 Dec 2026 01:19:24 +0100",
+          "disposition": "incluida",
+          "reason": "Análisis sobre la transición política serbia y sus límites respecto de la integración europea."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "El PSPV se topa con un problema en redes: Borja Sanjuan tritura en repercusión a Bernabé y Morant",
+          "url": "https://www.lasprovincias.es/politica/pspv-topa-problema-redes-borja-sanjuan-tritura-20261209000456-nt.html",
+          "published_at": "Thu, 10 Dec 2026 01:07:54 +0100",
+          "disposition": "descartada",
+          "reason": "Análisis de repercusión en redes de dirigentes del PSPV; enfoque táctico interno y alcance limitado."
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Muere Ginette Kolinka, la superviviente de Auschwitz que calló medio siglo",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11704466/muere-101-anos-ginette-kolinka-superviviente-auschwitz-callo-medio-siglo.html",
+          "published_at": "10 Dec 2026 01:05:36 +0100",
+          "disposition": "incluida",
+          "reason": "Fallecimiento de Ginette Kolinka, superviviente de Auschwitz y figura de la transmisión de la memoria del Holocausto."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Aemet prevé heladas y rachas muy fuertes de viento antes del fin de semana en la Comunitat",
+          "url": "https://www.lasprovincias.es/comunitat/el-tiempo/aemet-preve-heladas-rachas-fuertes-viento-fin-20261209193121-nt.html",
+          "published_at": "Thu, 10 Dec 2026 00:36:26 +0100",
+          "disposition": "descartada",
+          "reason": "Previsión meteorológica ordinaria; no se aprecia episodio extraordinario."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Valencia estrena este jueves tres nuevas líneas de autobuses de la EMT: novedades de cada una",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/valencia-estrena-jueves-tres-nuevas-lineas-autobuses-20261209003549-nt.html",
+          "published_at": "Thu, 10 Dec 2026 00:35:50 +0100",
+          "disposition": "incluida",
+          "reason": "Entrada en vigor de tres nuevas líneas de EMT València con cambios de recorridos y conexiones urbanas."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Paraguay, en estado de emergencia tras un feroz temporal que ha dejado 12 muertos: \"El panorama es desolador\"",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
+          "published_at": "Thu, 10 Dec 2026 00:32:39 +0100",
+          "disposition": "incluida",
+          "reason": "Declaración de emergencia en Paraguay tras un temporal con víctimas y daños extensos."
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "El Barça da marcha atrás y no cederá el Camp Nou a Dani Alves para su reaparición pública",
+          "url": "https://www.lavanguardia.com/vida/20261210/11704656/barca-da-marcha-cedera-camp-nou-dani-alves-reaparicion-publica.html",
+          "published_at": "10 Dec 2026 00:30:03 +0100",
+          "disposition": "descartada",
+          "reason": "Polémica sobre una comparecencia pública de Dani Alves; interés principalmente deportivo/celebridad."
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "El Xokas y el negocio del insulto",
+          "url": "https://www.lavanguardia.com/opinion/20261210/11704283/xokas-negocio-insulto.html",
+          "published_at": "10 Dec 2026 00:30:00 +0100",
+          "disposition": "descartada",
+          "reason": "Columna de opinión sobre una figura de internet."
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "Los nazis eran socialistas y los osos hormigueros son osos",
+          "url": "https://www.lavanguardia.com/opinion/20261210/11704186/nazis-socialistas-osos-hormigueros-son-osos.html",
+          "published_at": "10 Dec 2026 00:30:00 +0100",
+          "disposition": "descartada",
+          "reason": "Columna de opinión polémica; no aporta un hecho noticioso autónomo."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Reponen la mano mutilada en una escultura de Ripollés diez meses después",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/reponen-mano-mutilada-escultura-ripolles-diez-meses-20261210145529-nt.html",
+          "published_at": "Thu, 10 Dec 2026 00:27:42 +0100",
+          "disposition": "descartada",
+          "reason": "Incidencia menor de conservación de una escultura municipal, sin relevancia suficiente."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Rubio mantiene la hoja de ruta con las elecciones en 2027, pero advierte a Machado sobre los contratos petroleros: \"Tendrían un problema con nosotros\"",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
+          "published_at": "Thu, 10 Dec 2026 00:10:51 +0100",
+          "disposition": "incluida",
+          "reason": "Declaraciones de Marco Rubio sobre el calendario electoral venezolano y las condiciones a la oposición; repercusión geopolítica."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Gonzalo Prous y su huerta ecológica a la medida de los chefs a 15 km de Madrid: \"Una flor de calabacín puede tener el mismo valor que una gamba de Denia\"",
+          "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/10/6b195174e4d4d8b24c8b45a6.html",
+          "published_at": "Thu, 10 Dec 2026 00:06:01 +0100",
+          "disposition": "descartada",
+          "reason": "Reportaje gastronómico y de estilo de vida, sin interés general suficiente."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "La quiniela madrileña de Feijóo: del 'dos' de Ayuso para la Delegación al reñido casting entre el equipo de Almeida",
+          "url": "https://www.elmundo.es/madrid/2026/12/10/6b198dbbe4d4d8d43f8b45a7.html",
+          "published_at": "Thu, 10 Dec 2026 00:05:02 +0100",
+          "disposition": "descartada",
+          "reason": "Especulación sobre nombramientos en la Administración de Madrid, de alcance local y sin decisiones confirmadas."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "La Policía detiene a tres pandilleros de la peligrosa Mara 18 por matar a un joven de más de 30 puñaladas en Madrid Río el pasado mes de enero",
+          "url": "https://www.elmundo.es/madrid/2026/12/10/6b19c16be85ece337e8b4573.html",
+          "published_at": "Thu, 10 Dec 2026 00:05:01 +0100",
+          "disposition": "descartada",
+          "reason": "Información policial de ámbito local sobre un crimen ocurrido meses antes; novedad limitada al arresto."
+        },
+        {
+          "source": "La Vanguardia",
+          "title": "“Querían hormigón, pero usé su adobe fresco africano: les encantó”",
+          "url": "https://www.lavanguardia.com/lacontra/20261210/11704266/albert-faus-querian-hormigon-use-adobe-fresco-africano-les-encanto.html",
+          "published_at": "10 Dec 2026 00:05:00 +0100",
+          "disposition": "descartada",
+          "reason": "Entrevista cultural de interés especializado, sin suficiente prioridad para esta edición."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Pedraz avala la investigación de la UCO que señala a Sánchez en el caso cloacas",
+          "url": "https://www.lasprovincias.es/politica/pedraz-avala-investigacion-uco-senala-sanchez-cloacas-20261209000357-ntrc.html",
+          "published_at": "Thu, 10 Dec 2026 00:03:58 +0100",
+          "disposition": "agrupada",
+          "reason": "Información sobre la investigación de la UCO y el entorno de Sánchez; se agrupa con la cobertura judicial/política ya incorporada."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Ojeras, falsas ojeras, bolsas y patas de gallo: los expertos desvelan cómo elegir el contorno de ojos en función de cada preocupación",
+          "url": "https://www.elmundo.es/yodona/belleza/2026/12/10/6b1170dffc6c83eb3f8b45a6.html",
+          "published_at": "Thu, 10 Dec 2026 00:03:37 +0100",
+          "disposition": "descartada",
+          "reason": "Contenido de belleza y consumo."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Trump prefiere una ONU incapaz",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19815dfc6c8328398b456d.html",
+          "published_at": "Thu, 10 Dec 2026 00:02:52 +0100",
+          "disposition": "descartada",
+          "reason": "Artículo de opinión sobre Naciones Unidas, no una noticia factual nueva."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Diego Martín: \"La tendencia es ir hacia el gueto y relacionarte sólo con gente de tu cuerda. Es algo de una pobreza terrible\"",
+          "url": "https://www.elmundo.es/cultura/cine/2026/12/10/6b0eeec1fc6c8394348b4593.html",
+          "published_at": "Thu, 10 Dec 2026 00:02:48 +0100",
+          "disposition": "descartada",
+          "reason": "Entrevista de entretenimiento sin conexión suficiente con la agenda cultural prioritaria."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Valencia gana más de 60.000 vecinos desde el final de la pandemia",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/valencia-gana-60000-vecinos-final-pandemia-20261210212249-nt.html",
+          "published_at": "Thu, 10 Dec 2026 00:01:58 +0100",
+          "disposition": "pendiente",
+          "reason": "Dato demográfico municipal potencialmente relevante para vivienda; requiere comprobar cifras, periodo de comparación y fuente estadística."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "La gestión del talento le lanza un hechizo al estrés tecnológico",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/10/6b12f923e4d4d8f1038b45e2.html",
+          "published_at": "Thu, 10 Dec 2026 00:01:56 +0100",
+          "disposition": "descartada",
+          "reason": "Pieza de tendencias empresariales con enfoque promocional y sin novedad verificable."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "El mayor rival espacial de Elon Musk junto a Amazon acelera en España con una fábrica de piezas en Cataluña y planes para crecer en Madrid",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/10/6b195f76e4d4d8443d8b4575.html",
+          "published_at": "Thu, 10 Dec 2026 00:01:55 +0100",
+          "disposition": "pendiente",
+          "reason": "Información empresarial sobre AST SpaceMobile y sus planes en España; requiere contraste adicional de inversión, empleo y calendario."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Por si se me ocurriera algo",
+          "url": "https://www.elmundo.es/economia/2026/12/10/6b194eae21efa08c278b458e.html",
+          "published_at": "Thu, 10 Dec 2026 00:01:54 +0100",
+          "disposition": "pendiente",
+          "reason": "Titular sin extracto informativo suficiente; no se puede evaluar el contenido sin abrir la pieza original."
+        },
+        {
+          "source": "EL MUNDO",
+          "title": "Compromís debilita más al Frente Amplio y duda entre Adelante Andalucía, BNG y el Grupo Mixto",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b19a17a21efa0760c8b457f.html",
+          "published_at": "Thu, 10 Dec 2026 00:01:27 +0100",
+          "disposition": "incluida",
+          "reason": "Información sobre la estrategia parlamentaria de Compromís y su encaje en el grupo parlamentario tras las elecciones."
+        },
+        {
+          "source": "Las Provincias",
+          "title": "Valencia encarga los proyectos para colocar los primeros toldos en cuatro jardines",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/valencia-encarga-proyectos-colocar-primeros-toldos-cuatro-20261210000007-nt.html",
+          "published_at": "Thu, 10 Dec 2026 00:00:07 +0100",
+          "disposition": "pendiente",
+          "reason": "Proyecto municipal de toldos en jardines con interés de servicio local; requiere confirmar adjudicación, calendario e inversión antes de publicarse."
+        }
+      ],
+      "items_pending_verification": 4,
+      "items_grouped": 8,
+      "items_discarded": 50
     },
     "sources_consulted": [
       "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
@@ -1505,11 +2452,11 @@
       "https://cadenaser.com/comunitat-valenciana/2026/12/10/de-el-genoves-a-bruselas-paco-cerda-pide-a-europa-que-no-deje-de-sonar-radio-xativa/"
     ],
     "included_counts": {
-      "espana": 9,
-      "valencia": 4,
-      "internacional": 7,
-      "economia": 9,
-      "cultura": 8
+      "espana": 11,
+      "valencia": 7,
+      "economia": 12,
+      "cultura": 8,
+      "internacional": 13
     },
     "grouped_duplicates": 0,
     "priority_headers": {
@@ -1548,11 +2495,40 @@
       "Cadena SER / Europa Press": 1
     },
     "rss_added_by_section": {
-      "espana": 7,
-      "valencia": 5,
-      "internacional": 7,
-      "economia": 9,
+      "espana": 9,
+      "valencia": 8,
+      "internacional": 12,
+      "economia": 12,
       "cultura": 7
+    },
+    "revision_2026_12_10": {
+      "revised_at": "2026-12-10 11:09 Europe/Madrid",
+      "previous_story_count": 37,
+      "added_stories": 14,
+      "new_story_count": 51,
+      "added_urls": [
+        "https://www.lasprovincias.es/comunitat/aceleron-dos-semanas-quirofanos-reducir-listas-espera-20261210000334-nt.html",
+        "https://www.lasprovincias.es/comunitat/trafico-limita-velocidad-hora-zonas-autovia-mudejar-20261210094313-nt.html",
+        "https://www.lasprovincias.es/valencia-ciudad/valencia-estrena-jueves-tres-nuevas-lineas-autobuses-20261209003549-nt.html",
+        "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
+        "https://www.elmundo.es/economia/2026/12/10/6b1962ffe4d4d8741f8b4594.html",
+        "https://www.elconfidencial.com/tecnologia/2026-12-10/espia-nvidia-china-singapur_4480937/",
+        "https://www.elmundo.es/internacional/2026/12/10/6b19a6c5e4d4d87b018b457d.html",
+        "https://www.lavanguardia.com/internacional/20261210/11704466/muere-101-anos-ginette-kolinka-superviviente-auschwitz-callo-medio-siglo.html",
+        "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
+        "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
+        "https://www.elconfidencial.com/mundo/2026-12-10/lo-que-rusia-hace-bien-en-ucrania-y-espana-y-otan-deben-estudiar_4481022/",
+        "https://www.elconfidencial.com/mundo/2026-12-10/realidad-paralela-dibujan-generales-putin-conquistas-ficticias_4480974/",
+        "https://www.elconfidencial.com/espana/2026-12-10/extremadura-batalla-izquierda-aborto-desgaste_4480806/",
+        "https://www.elmundo.es/espana/2026/12/10/6b19a17a21efa0760c8b457f.html"
+      ],
+      "pending_verification_urls": [
+        "https://www.lasprovincias.es/valencia-ciudad/valencia-gana-60000-vecinos-final-pandemia-20261210212249-nt.html",
+        "https://www.elmundo.es/economia/empresas/2026/12/10/6b195f76e4d4d8443d8b4575.html",
+        "https://www.elmundo.es/economia/2026/12/10/6b194eae21efa08c278b458e.html",
+        "https://www.lasprovincias.es/valencia-ciudad/valencia-encarga-proyectos-colocar-primeros-toldos-cuatro-20261210000007-nt.html"
+      ],
+      "note": "La actualización no equivale a lectura íntegra de todas las páginas originales. Los titulares y URL proceden del RSS; las verificaciones alternativas se registran en las notas de control."
     }
   }
 }
