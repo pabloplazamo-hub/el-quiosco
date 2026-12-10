@@ -1,25 +1,24 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "10:10",
-  "edition_label": "Edición ampliada · miércoles 9 de diciembre · 34 noticias",
+  "date": "2026-12-10",
+  "updated_at": "08:32",
+  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 35 noticias",
   "stories": [
     {
-      "section": "economia",
+      "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "La recaudación del impuesto de sociedades supera ya el récord de los años de la burbuja",
-      "summary": "Hacienda ingresó 42.553 millones de euros entre enero y octubre de 2026, por encima de lo recaudado en todo 2025 y del dato acumulado en los diez primeros meses de 2007. El avance se concentra en los pagos fraccionados de grandes grupos empresariales y todavía faltan dos meses para cerrar el ejercicio.",
+      "title": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+      "summary": "Renfe, Iryo y Ouigo reciben permiso para rodar en pruebas por Urda, mientras abren las reservas para viajar a partir del jueves 17 sin tener aún la confirmación de que podrán circular",
       "source": "EL PAÍS",
-      "author": "Pablo Sempere",
-      "published_at": "9 dic 2026 · 05:45",
-      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
-      "type": "Hacienda · Impuesto de sociedades",
+      "published_at": "10 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
+      "type": "Transportes · Alta velocidad",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
-          "published_at": "9 dic 2026 · 05:45",
-          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html"
+          "title": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+          "published_at": "10 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html"
         }
       ],
       "image": "",
@@ -28,21 +27,21 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "internacional",
+      "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "La AfD rompe el último tabú de la democracia alemana y llega al poder en Sajonia-Anhalt",
-      "summary": "Alternativa para Alemania alcanza por primera vez el Gobierno de un estado federado alemán desde el final de la Segunda Guerra Mundial. La votación rompe el cordón sanitario y abre una nueva etapa en la política alemana.",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:05",
-      "url": "https://www.elmundo.es/internacional/2026/12/09/6b1848fefc6c83f2258b457c.html",
-      "type": "Alemania · AfD",
+      "title": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
+      "summary": "El líder de Vox se alía con Le Pen y Meloni para deconstruir el proyecto europeo y resucitar la “Europa de los Estados soberanos”",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html",
+      "type": "Política · Alianzas europeas",
       "coverage": [
         {
-          "source": "EL MUNDO",
-          "title": "La AfD rompe el último tabú de la democracia alemana: «Que Dios proteja a Sajonia-Anhalt»",
-          "published_at": "9 dic 2026 · 00:05",
-          "url": "https://www.elmundo.es/internacional/2026/12/09/6b1848fefc6c83f2258b457c.html"
+          "source": "EL PAÍS",
+          "title": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html"
         }
       ],
       "image": "",
@@ -54,626 +53,616 @@
       "section": "valencia",
       "importance": "principal",
       "featured": true,
-      "title": "Las obras antedana de la CHJ pueden provocar cortes en Cercanías y desvíos en la Pista de Silla y la V-30",
-      "summary": "Las memorias técnicas de las actuaciones para proteger las pedanías del sur de València detallan afecciones a la movilidad durante las obras. La documentación permanece en exposición pública hasta el 11 de enero y puede afectar a miles de usuarios del tren y conductores.",
-      "source": "Las Provincias",
-      "author": "Pablo Alcaraz",
-      "published_at": "9 dic 2026 · 00:03",
-      "url": "https://www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html",
-      "type": "Dana · Infraestructuras y movilidad",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Las obras antidana contemplan cortes en las Cercanías y desvíos de tráfico en la Pista de Silla y la V-30",
-          "published_at": "9 dic 2026 · 00:03",
-          "url": "https://www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La Guardia Costera china expulsa a un pesquero japonés de las disputadas islas Senkaku/Diaoyu",
-      "summary": "La operación se produce en un área de soberanía disputada entre China y Japón y vuelve a elevar la tensión marítima en el mar de China Oriental.",
-      "source": "Europa Press",
-      "author": "Europa Press Internacional",
-      "published_at": "9 dic 2026 · 06:59",
-      "url": "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
-      "type": "Asia · Disputa territorial",
-      "coverage": [
-        {
-          "source": "Europa Press",
-          "title": "La Guardia Costera china expulsa a un pesquero japonés de las disputadas islas Senkaku/Diaoyu",
-          "published_at": "9 dic 2026 · 06:59",
-          "url": "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Las exportaciones españolas de bienes pierden peso mientras crecen los servicios y otros sectores industriales",
-      "summary": "Las exportaciones de bienes apenas superan en un 3,4% el nivel prepandemia, frente al 12,6% de crecimiento del PIB. La caída de la automoción contrasta con el avance de farmacia, química y alimentación; los servicios exportados aumentaron un 55,7%.",
-      "source": "EL PAÍS",
-      "author": "Belén Carreño",
-      "published_at": "9 dic 2026 · 05:45",
-      "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
-      "type": "Industria · Comercio exterior",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
-          "published_at": "9 dic 2026 · 05:45",
-          "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Openchip afronta una crisis de liquidez tras frenarse la inversión pública y la entrada de socios privados",
-      "summary": "La empresa catalana de semiconductores no ha materializado la inversión de hasta 115,77 millones anunciada por la SETT. La Generalitat ha aportado un préstamo puente adicional de 15 millones, que cubriría unos tres meses de gastos, mientras la compañía busca nuevos socios.",
-      "source": "Cinco Días",
-      "author": "Ramón Muñoz",
-      "published_at": "9 dic 2026 · 05:15",
-      "url": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
-      "type": "Empresas · Semiconductores",
-      "coverage": [
-        {
-          "source": "Cinco Días",
-          "title": "Openchip cortocircuita por las reticencias del Gobierno y la falta de socios privados",
-          "published_at": "9 dic 2026 · 05:15",
-          "url": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Clamor por la liberación de los 6 sindicalistas secuestrados por encapuchados mientras permanecían en huelga laboral",
-      "summary": "\"Están secuestrados, exigimos una fe de vida. ¡Delcy Rodríguez, pronúnciate, danos razones\", gritaban los familiares de los afectados Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 02:26",
-      "url": "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html",
-      "type": "Venezuela · Derechos laborales",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Clamor por la liberación de los 6 sindicalistas secuestrados por encapuchados mientras permanecían en huelga laboral",
-          "published_at": "9 dic 2026 · 02:26",
-          "url": "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Un tribunal de apelaciones considera ilegal que Trump cancelara el TPS de 600.000 venezolanos",
-      "summary": "El Noveno Circuito de Apelaciones concluye que la Administración Trump excedió sus competencias al revocar la protección temporal. Si el Supremo no interviene, el fallo que anuló la cancelación podría entrar en vigor el 15 de diciembre.",
-      "source": "EL PAÍS",
-      "author": "Isaías Alvarado",
-      "published_at": "9 dic 2026 · 02:02",
-      "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html",
-      "type": "Estados Unidos · Migración",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Un tribunal de apelaciones considera ilegal que Trump haya cancelado el TPS de 600.000 venezolanos",
-          "published_at": "9 dic 2026 · 02:02",
-          "url": "https://elpais.com/us/migracion/2026-12-09/un-tribunal-de-apelaciones-considera-ilegal-que-trump-haya-cancelado-el-tps-de-600000-venezolanos.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
-      "summary": "Accedieron a \"determinados cargos de relevancia\" como la Fiscalía General del Estado y la directora general de la Guardia Civil para consumar sus propósitos Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 01:02",
-      "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html",
-      "type": "Tribunales · Investigación política",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
-          "published_at": "9 dic 2026 · 01:02",
-          "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La contaminación de los vertederos textiles del desierto chileno amenaza con llegar a Bolivia",
-      "summary": "Un estudio advierte de que los depósitos ilegales de ropa usada en el desierto de Atacama han crecido hasta ocupar una superficie equivalente a 90 campos de fútbol y que la contaminación puede extenderse más allá de la frontera.",
-      "source": "EL PAÍS",
-      "author": "Sebastián Dote",
-      "published_at": "9 dic 2026 · 01:00",
-      "url": "https://elpais.com/chile/2026-12-09/la-contaminacion-de-los-vertederos-de-ropa-en-el-desierto-chileno-amenaza-con-llegar-a-bolivia.html",
-      "type": "Chile · Medio ambiente",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "La contaminación de los vertederos de ropa en el desierto chileno amenaza con llegar a Bolivia",
-          "published_at": "9 dic 2026 · 01:00",
-          "url": "https://elpais.com/chile/2026-12-09/la-contaminacion-de-los-vertederos-de-ropa-en-el-desierto-chileno-amenaza-con-llegar-a-bolivia.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
-      "summary": "Las leyes autonómicas de 'desdigitalización' escolar discrepan al fijar la edad, el tiempo de uso y otros límites. Murcia no deja usar la IA hasta los 14 años, pero el resto de regiones no marca un tope Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:57",
-      "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html",
-      "type": "Educación · Regulación del uso de pantallas",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
-          "published_at": "9 dic 2026 · 00:57",
-          "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
-      "summary": "El salario más elevado, entre fijo, variables y bonus, llegó a los 42 millones de euros el año pasado. Los ejecutivos no están preparando, además, para afrontar la ola de la IA. Casi la mitad del consejos del Ibex ni tiene preparación ni la está recibiendo Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:53",
-      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html",
-      "type": "Empresas · Gobierno corporativo",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
-          "published_at": "9 dic 2026 · 00:53",
-          "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
-      "summary": "El presidente retoma los ataques a la Reserva Federal exigiendo relajación monetaria, pero por el momento respeta a su elegido: \"es un gran tipo\" Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:53",
-      "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
-      "type": "Estados Unidos · Reserva Federal",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
-          "published_at": "9 dic 2026 · 00:53",
-          "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Un análisis genómico podría evitar la quimioterapia en mujeres con cáncer de mama",
-      "summary": "Se espera que más de 3.000 mujeres al año en España se beneficien del avance",
-      "source": "La Vanguardia",
-      "published_at": "9 dic 2026 · 00:30",
-      "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html",
-      "type": "Sanidad · Investigación oncológica",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "Un análisis genómico podría evitar la quimioterapia en mujeres con cáncer de mama",
-          "published_at": "9 dic 2026 · 00:30",
-          "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición.",
-      "author": "Josep Corbella"
-    },
-    {
-      "section": "cultura",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El Ballet de Karlsruhe lleva al Liceu una versión estadounidense de ‘El Cascanueces’",
-      "summary": "La coreógrafa Bridget Breiner traslada el cuento de Hoffmann a Estados Unidos a comienzos del siglo XX. La producción recibió siete minutos de aplausos y llega al Liceu con cinco funciones agotadas.",
-      "source": "La Vanguardia",
-      "author": "Maricel Chavarría",
-      "published_at": "9 dic 2026 · 00:22",
-      "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
-      "type": "Escénicas · Danza",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "Un ‘Cascanueces’ que cruza el charco",
-          "published_at": "9 dic 2026 · 00:22",
-          "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Genta Koja, gobernador de Okinawa: \"No queremos volver a convertirnos en un campo de batalla\"",
-      "summary": "Denuncia los crímenes cometidos por militares estadounidenses, reclama reducir la presencia de sus tropas y advierte de que no aceptará nuevos despliegues sin el respaldo de la población, en pleno rearme japonés frente a China Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:05",
-      "url": "https://www.elmundo.es/internacional/2026/12/09/6ae3e41afdddffa2648b4587.html",
-      "type": "Japón · Seguridad y defensa",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Genta Koja, gobernador de Okinawa: \"No queremos volver a convertirnos en un campo de batalla\"",
-          "published_at": "9 dic 2026 · 00:05",
-          "url": "https://www.elmundo.es/internacional/2026/12/09/6ae3e41afdddffa2648b4587.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Los garífunas olvidados de Honduras",
-      "summary": "El Estado sigue sin proteger a este pueblo originario, pese a que una sentencia de la Corte Interamericana así lo establece. El último capítulo ha sido la persecución a Mabel Robledo, líder del comité de resistencia de Cayos Cochinos Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:05",
-      "url": "https://www.elmundo.es/internacional/2026/12/09/6b116be0fdddff92538b4594.html",
-      "type": "Honduras · Derechos humanos",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Los garífunas olvidados de Honduras",
-          "published_at": "9 dic 2026 · 00:05",
-          "url": "https://www.elmundo.es/internacional/2026/12/09/6b116be0fdddff92538b4594.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Kanal-Centre Pompidou, la apuesta millonaria de Bruselas",
-      "summary": "Uno de los proyectos museísticos más ambiciosos de Europa abrió sus puertas al público el pasado 28 de noviembre. Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:05",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/09/6b12f15be4d4d8a36d8b4572.html",
-      "type": "Cultura · Museos",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Kanal-Centre Pompidou, la apuesta millonaria de Bruselas",
-          "published_at": "9 dic 2026 · 00:05",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/09/6b12f15be4d4d8a36d8b4572.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El Gobierno en funciones quiere avanzar en el plan hidrológico del Júcar hasta 2033",
-      "summary": "La planificación incluye propuestas sobre el control electrónico de los volúmenes de agua utilizados y vertidos y la revisión de los mapas de peligrosidad y riesgo de inundación. La Conselleria de Agua cuestiona que se impulsen decisiones estratégicas en funciones; el Ministerio defiende que el procedimiento está reglado y debe continuar.",
-      "source": "Las Provincias",
-      "published_at": "9 dic 2026 · 00:02",
-      "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-busca-condicionar-usos-agua-plan-20261209180234-nt.html",
-      "type": "Agua · Planificación hidrológica",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "El Gobierno en funciones busca condicionar los usos del agua y el plan hidrológico del Júcar hasta 2033",
-          "published_at": "9 dic 2026 · 00:02",
-          "url": "https://www.lasprovincias.es/comunitat/gobierno-funciones-busca-condicionar-usos-agua-plan-20261209180234-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El Defensor del Pueblo pide explicaciones a dos ministerios y a la Fiscalía por el caso de la mujer descuartizada de Sant Sadurní",
-      "summary": "La institución solicita información sobre la situación de las hijas de Carmen Ortiz, asesinada por su expareja, después de que el Estado les negara una ayuda. El caso plantea interrogantes sobre la protección y la atención institucional a las víctimas indirectas de la violencia machista.",
-      "source": "EL PAÍS",
-      "author": "Julio Núñez",
-      "published_at": "9 dic 2026",
-      "url": "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html",
-      "type": "Instituciones · Violencia machista",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "El Defensor del Pueblo pide información a dos ministerios y a la Fiscalía por el caso de la mujer descuartizada de Sant Sadurní",
-          "published_at": "9 dic 2026",
-          "url": "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La Fiscalía recurre el archivo de la causa contra Alvise por difundir un test falso de covid de Salvador Illa",
-      "summary": "La fiscal del Tribunal Supremo solicita una pericial de la UCO sobre el mensaje publicado por el eurodiputado y sostiene que no puede descartarse que difundiera la información a sabiendas de su falsedad.",
-      "source": "EL PAÍS",
-      "published_at": "9 dic 2026",
-      "url": "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html",
-      "type": "Tribunales · Alvise Pérez",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "La Fiscalía recurre el archivo de la causa contra Alvise por publicar un test falso de covid de Salvador Illa",
-          "published_at": "9 dic 2026",
-          "url": "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Tarantino amplía en su novela ‘Las aventuras de Cliff Booth’ el universo de su película",
-      "summary": "El cineasta transforma el guion en una narración con nuevas tramas, personajes y referencias cinéfilas, y explora posibilidades que el formato cinematográfico no permitía desarrollar.",
-      "source": "EL PAÍS",
-      "published_at": "9 dic 2026",
-      "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
-      "type": "Libros · Cine",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Quentin Tarantino aprovecha su novela ‘Las aventuras de Cliff Booth’ para volar mejor y más lejos que la película",
-          "published_at": "9 dic 2026",
-          "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Lawrence Weschler: «En Venezuela tendrán que contarse las verdades, pero no ocurrirá con Trump»",
-      "summary": "El periodista publica una versión actualizada de su investigación sobre la violencia de Estado y conversa sobre la necesidad de esclarecer los abusos y las responsabilidades políticas.",
-      "source": "EL PAÍS",
-      "published_at": "9 dic 2026",
-      "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
-      "type": "Entrevista · Periodismo y memoria",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "Lawrence Weschler, periodista: “En Venezuela tendrán que contarse las verdades, pero no ocurrirá con Trump”",
-          "published_at": "9 dic 2026",
-          "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Renfe adjudica a Telefónica el wifi de sus trenes por 67,15 millones y cinco años",
-      "summary": "Telefónica, única licitadora, gestionará y modernizará la conectividad de los trenes de alta velocidad y larga distancia. La adjudicación pretende mejorar un servicio que acumula quejas por cortes y problemas de cobertura.",
-      "source": "Cinco Días",
-      "author": "Ramón Muñoz",
-      "published_at": "9 dic 2026 · 05:15",
-      "url": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
-      "type": "Transporte · Telecomunicaciones",
-      "coverage": [
-        {
-          "source": "Cinco Días",
-          "title": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
-          "published_at": "9 dic 2026 · 05:15",
-          "url": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "El olvido duele más que la muerte",
-      "summary": "Criticado por su poca voluntad de tender puentes con el mundo exterior, en realidad el EZLN no ha dejado de abrirse a alianzas más allá de la causa indígena",
-      "source": "EL PAÍS",
-      "published_at": "9 dic 2026 · 02:27",
-      "url": "https://elpais.com/mexico/2026-12-09/el-olvido-duele-mas-que-la-muerte.html",
-      "type": "México · EZLN",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "El olvido duele más que la muerte",
-          "published_at": "9 dic 2026 · 02:27",
-          "url": "https://elpais.com/mexico/2026-12-09/el-olvido-duele-mas-que-la-muerte.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Estados Unidos decomisa precursores químicos destinados a los carteles mexicanos por valor de 500 millones de dólares",
-      "summary": "El cargamento, procedente de China y destinado a laboratorios clandestinos de los carteles de Sinaloa y Jalisco Nueva Generación, supone un nuevo golpe a las cadenas internacionales de suministro de drogas sintéticas.",
-      "source": "EL PAÍS",
-      "published_at": "9 dic 2026 · 01:48",
-      "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
-      "type": "México · Narcotráfico",
-      "coverage": [
-        {
-          "source": "EL PAÍS",
-          "title": "EE UU da un golpe de 500 millones de dólares al narco mexicano al decomisar un enorme cargamento de precursores químicos",
-          "published_at": "9 dic 2026 · 01:48",
-          "url": "https://elpais.com/us/2026-12-09/ee-uu-da-un-golpe-de-500-millones-de-dolares-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Europa espera que \"sea más fácil trabajar\" con Feijóo y despide a Sánchez tras dilapidar su crédito: \"La cuestión del catalán generó malestar en muchas capitales\"",
-      "summary": "Y también \"cuando dijo que Putin no cruzarían los Pirineos\", añaden las fuentes diplomáticas de diferentes países consultadas por EL MUNDO Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 01:02",
-      "url": "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html",
-      "type": "Política exterior · Transición de Gobierno",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Europa espera que \"sea más fácil trabajar\" con Feijóo y despide a Sánchez tras dilapidar su crédito: \"La cuestión del catalán generó malestar en muchas capitales\"",
-          "published_at": "9 dic 2026 · 01:02",
-          "url": "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Mercadona abre al público la actividad de su centro de coinnovación en Albalat dels Sorells",
-      "summary": "El edificio Jarrods, integrado en el campus corporativo de la compañía en l'Horta Nord, funciona como espacio de trabajo para desarrollar y probar propuestas comerciales y de producto.",
-      "source": "Las Provincias",
-      "published_at": "9 dic 2026 · 00:32",
-      "url": "https://www.lasprovincias.es/comunitat/plaza-hacendado-supermercado-puesto-trabajo-secretos-centro-coinovacion-mercadona-20261209003200-nt.html",
-      "type": "Empresas · Mercadona",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "La plaza Hacendado y un supermercado en el puesto de trabajo: los secretos del Centro de Coinnovación de Mercadona",
-          "published_at": "9 dic 2026 · 00:32",
-          "url": "https://www.lasprovincias.es/comunitat/plaza-hacendado-supermercado-puesto-trabajo-secretos-centro-coinovacion-mercadona-20261209003200-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Miguel Ríos se despide en Madrid entre el rock, la memoria y un mensaje político",
-      "summary": "El Confidencial retrata el concierto del músico en el Movistar Arena y repasa los gestos y declaraciones que han acompañado sus despedidas y regresos a los escenarios.",
+      "title": "La Generalitat reclama 49 millones a Ribera y 18 a Sanitas por liquidaciones 'infladas' en concesiones de hospitales",
+      "summary": "La Conselleria de Sanidad comunica a los operadores un ajuste económico tras aplicar el nuevo criterio del Consell Juridic y corregir el efecto arrastre que provocó el sobrecoste del covid",
       "source": "El Confidencial",
-      "published_at": "9 dic 2026 · 00:28",
-      "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
-      "type": "Música · Concierto",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-10/generalitat-ribera-sanitas-liquidaciones-covid_4480727/",
+      "type": "Sanidad · Concesiones hospitalarias",
       "coverage": [
         {
           "source": "El Confidencial",
-          "title": "Miguel Ríos se despide en Madrid: del \"bienvenidos\" al \"no pasarán\"",
-          "published_at": "9 dic 2026 · 00:28",
-          "url": "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/"
+          "title": "La Generalitat reclama 49 millones a Ribera y 18 a Sanitas por liquidaciones 'infladas' en concesiones de hospitales",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-10/generalitat-ribera-sanitas-liquidaciones-covid_4480727/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El gran desfile",
+      "summary": "La dimisión de José Félix Tezanos al frente del CIS y el anuncio de que hará lo propio Beatriz Corredor, presidenta de Redeia, han iniciado el gran desfile de altos cargos. La formación de un nuevo gobierno conservador provocará una renovación profunda tanto en las administraciones como en las empresas públicas o participadas por el Estado. Según ha afirmado el presidente del Gobierno electo, Alberto Núñez Feijóo, el objetivo es elegir gestores que destaquen por su capacidad profesional más que por sus afinidades políticas. Seguir leyendo...",
+      "source": "La Vanguardia",
+      "published_at": "10 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/economia/20261210/11704405/gran-desfile.html",
+      "type": "Gobierno · Renovación de altos cargos",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "El gran desfile",
+          "published_at": "10 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/economia/20261210/11704405/gran-desfile.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Banca March impulsa su expansión internacional desde Luxemburgo y abre su primera oficina en Portugal",
+      "summary": "Como colofón al año de su centenario, Banca March impulsa su expansión internacional con una filial en Luxemburgo, de la que dependerá su primera oficina en Portugal. La entidad refuerza así su capacidad para ofrecer asesoramiento integral y soluciones de coinversión a sus clientes",
+      "source": "La Vanguardia",
+      "published_at": "10 dic 2026 · 05:55",
+      "url": "https://www.lavanguardia.com/economia/20261210/11700129/banca-celebra-centenario-expansion-internacional-portugal-luxemburgo-brl.html",
+      "type": "Banca · Expansión internacional",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Banca March impulsa su expansión internacional desde Luxemburgo y abre su primera oficina en Portugal",
+          "published_at": "10 dic 2026 · 05:55",
+          "url": "https://www.lavanguardia.com/economia/20261210/11700129/banca-celebra-centenario-expansion-internacional-portugal-luxemburgo-brl.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+      "summary": "Latinoamérica se acerca al millón y medio de cotizantes y aumenta la distancia respecto a los europeos, mientras que los africanos sobrepasan por primera vez los 700.000",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:45",
+      "url": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
+      "type": "Empleo · Migraciones laborales",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+          "published_at": "10 dic 2026 · 05:45",
+          "url": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Cuando el miedo a las etiquetas hace más daño que el diagnóstico: el riesgo de no identificar las altas capacidades de los niños",
+      "summary": "Los reparos a poner una etiqueta clínica o educativa limita a comprender las verdaderas necesidades de los niños. Identificar no debe servir para encerrar a una persona dentro de una categoría, sino para comprender cómo funciona",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:40",
+      "url": "https://elpais.com/eps/2026-12-10/cuando-el-miedo-a-las-etiquetas-hace-mas-dano-que-el-diagnostico-el-riesgo-de-no-identificar-las-altas-capacidades-de-los-ninos.html",
+      "type": "Educación · Altas capacidades",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Cuando el miedo a las etiquetas hace más daño que el diagnóstico: el riesgo de no identificar las altas capacidades de los niños",
+          "published_at": "10 dic 2026 · 05:40",
+          "url": "https://elpais.com/eps/2026-12-10/cuando-el-miedo-a-las-etiquetas-hace-mas-dano-que-el-diagnostico-el-riesgo-de-no-identificar-las-altas-capacidades-de-los-ninos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El director Maxi González, sobre el asesinato de la viuda del expresidente de la CAM: “La sombra del poder está por encima de todo, aunque nunca se verbalice”",
+      "summary": "Netflix estrena el documental ‘¿Quién mató a la viuda del banquero?’, sobre un caso que cumple 10 años sin resolverse",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/television/2026-12-10/maxi-gonzalez-director-es-increible-que-nadie-haya-visto-nada-del-asesinato-de-mari-carmen-el-lugar-se-ve-desde-la-calle.html",
+      "type": "Tribunales · Caso CAM",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El director Maxi González, sobre el asesinato de la viuda del expresidente de la CAM: “La sombra del poder está por encima de todo, aunque nunca se verbalice”",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/television/2026-12-10/maxi-gonzalez-director-es-increible-que-nadie-haya-visto-nada-del-asesinato-de-mari-carmen-el-lugar-se-ve-desde-la-calle.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Un balón suspendido entre el gol, la vida y la muerte",
+      "summary": "Manuel Marsol desarrolla su primera novela gráfica, ‘El cielo en casa’, a partir de una vieja foto de su fallecido padre tirando un penalti para abordar la memoria, la pérdida, el fin de la infancia y los claroscuros de la existencia",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/2026-12-10/un-balon-suspendido-entre-el-gol-la-vida-y-la-muerte.html",
+      "type": "Cultura · Novela gráfica",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Un balón suspendido entre el gol, la vida y la muerte",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/cultura/2026-12-10/un-balon-suspendido-entre-el-gol-la-vida-y-la-muerte.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Año uno después de Robe: “Lo que más echo de menos es su amistad, su cercanía, su abrazo”",
+      "summary": "Las personas que acompañaron al músico extremeño hasta el final reconstruyen doce meses de ausencia y recuerdan al hombre detrás del músico",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/2026-12-10/ano-uno-despues-de-robe-lo-que-mas-echo-de-menos-es-su-amistad-su-cercania-su-abrazo.html",
+      "type": "Música · Memoria de Robe Iniesta",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Año uno después de Robe: “Lo que más echo de menos es su amistad, su cercanía, su abrazo”",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/cultura/2026-12-10/ano-uno-despues-de-robe-lo-que-mas-echo-de-menos-es-su-amistad-su-cercania-su-abrazo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
+      "summary": "La pequeña formación ha sido crucial para abrir las puertas del poder a AfD en Sajonia-Anhalt, el primer Gobierno de extrema derecha en el país desde 1945",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
+      "type": "Alemania · AfD y alianzas",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "¿Por qué sigue existiendo trabajo esclavo en Brasil?: “Comencé a trabajar a los ocho años limpiando y criando niños. Nunca he cobrado nada”",
+      "summary": "Entre 25.000 y 40.000 personas al año son esclavizadas en el país, sobre todo en producciones destinadas a la exportación como la soja transgénica, el arrabio, la carne, el café y la uva. Cada vez hay más mujeres, personas con estudios y personas que podrían huir, pero no encuentran alternativas",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/planeta-futuro/2026-12-10/por-que-sigue-existiendo-trabajo-esclavo-en-brasil-comence-a-trabajar-a-los-ocho-anos-limpiando-y-criando-ninos-nunca-he-cobrado-nada.html",
+      "type": "Brasil · Derechos laborales",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "¿Por qué sigue existiendo trabajo esclavo en Brasil?: “Comencé a trabajar a los ocho años limpiando y criando niños. Nunca he cobrado nada”",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/planeta-futuro/2026-12-10/por-que-sigue-existiendo-trabajo-esclavo-en-brasil-comence-a-trabajar-a-los-ocho-anos-limpiando-y-criando-ninos-nunca-he-cobrado-nada.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Kaliningrado, la fortaleza rusa en el centro de la trama de Putin contra Europa",
+      "summary": "Las autoridades rusas insisten en el bulo de la conversación de los líderes de Francia y Reino Unido sobre el exclave para apartar al Viejo Continente de las negociaciones con EE UU",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-10/kaliningrado-la-fortaleza-rusa-en-el-centro-de-la-trama-de-putin-contra-europa.html",
+      "type": "Rusia · Seguridad europea",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Kaliningrado, la fortaleza rusa en el centro de la trama de Putin contra Europa",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/internacional/2026-12-10/kaliningrado-la-fortaleza-rusa-en-el-centro-de-la-trama-de-putin-contra-europa.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los argumentos de PP y Vox contra el resultado de Melilla: supuesta “inscripción” de electores ausentes y un “triple” tránsito en frontera",
+      "summary": "La delegada del Gobierno en la ciudad autónoma, Sabrina Moh, califica de “totalmente falsas” las acusaciones de los dos partidos de la derecha",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/los-argumentos-de-pp-y-vox-contra-el-resultado-de-melilla-supuesta-inscripcion-de-electores-ausentes-y-un-triple-transito-en-frontera.html",
+      "type": "Elecciones · Melilla",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Los argumentos de PP y Vox contra el resultado de Melilla: supuesta “inscripción” de electores ausentes y un “triple” tránsito en frontera",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/los-argumentos-de-pp-y-vox-contra-el-resultado-de-melilla-supuesta-inscripcion-de-electores-ausentes-y-un-triple-transito-en-frontera.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "China aplica técnicas de la industria automovilística para fabricar drones militares en 15 minutos",
+      "summary": "La firma estatal que los desarrolla pone el acento en su capacidad para actuar como señuelos para agotar los misiles antiaéreos del enemigo",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-10/china-aplica-tecnicas-de-la-industria-automovilistica-para-fabricar-drones-militares-en-15-minutos.html",
+      "type": "China · Industria militar",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "China aplica técnicas de la industria automovilística para fabricar drones militares en 15 minutos",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/internacional/2026-12-10/china-aplica-tecnicas-de-la-industria-automovilistica-para-fabricar-drones-militares-en-15-minutos.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026",
+      "summary": "Los ahorradores vuelven a refugiarse en la deuda a corto plazo pese a que las rentabilidades están lejos de los máximos de 2023 y no baten a la inflación",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/los-espanoles-recuperan-el-apetito-por-las-letras-y-piden-30000-millones-en-2026.html",
+      "type": "Mercados · Deuda pública",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/los-espanoles-recuperan-el-apetito-por-las-letras-y-piden-30000-millones-en-2026.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La RAE elige hoy nueva dirección: las claves de la votación y los retos del próximo mandato",
+      "summary": "Tras no lograr mayoría ningún candidato la semana pasada, los académicos se reúnen de nuevo para decidir quién toma el relevo de Santiago Muñoz Machado, tras ocho años al frente de la institución: Juan Luis Cebrián o Inés Fernández-Ordóñez",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/2026-12-10/la-rae-eligira-hoy-nueva-direccion-claves-de-la-eleccion-del-proximo-mandato-de-la-academia-de-la-lengua.html",
+      "type": "Cultura · Real Academia Española",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La RAE elige hoy nueva dirección: las claves de la votación y los retos del próximo mandato",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/cultura/2026-12-10/la-rae-eligira-hoy-nueva-direccion-claves-de-la-eleccion-del-proximo-mandato-de-la-academia-de-la-lengua.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Las reformas del nuevo Gobierno con las ‘telecos’: desde evitar los apagones hasta el futuro de Telefónica y el veto a Huawei",
+      "summary": "La adaptación a las normas europeas sobre servicios digitales y medios de comunicación figuran también entre los principales compromisos",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-10/las-reformas-del-nuevo-gobierno-con-las-telecos-desde-evitar-los-apagones-hasta-el-futuro-de-telefonica-y-el-veto-a-huawei.html",
+      "type": "Telecomunicaciones · Política industrial",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Las reformas del nuevo Gobierno con las ‘telecos’: desde evitar los apagones hasta el futuro de Telefónica y el veto a Huawei",
+          "published_at": "10 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-10/las-reformas-del-nuevo-gobierno-con-las-telecos-desde-evitar-los-apagones-hasta-el-futuro-de-telefonica-y-el-veto-a-huawei.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Sidenor teme que el incremento de la factura energética le obligue a parar la producción",
+      "summary": "La acería vasca formaliza ante los inversores el riesgo de “suspensión de la producción” tras el apagón de 2025 y la subida del gas por la guerra en Oriente Próximo, en plena caída de márgenes y desaceleración del automóvil",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-10/sidenor-teme-que-el-incremento-de-la-factura-energetica-le-obligue-a-parar-la-produccion.html",
+      "type": "Industria · Costes energéticos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Sidenor teme que el incremento de la factura energética le obligue a parar la producción",
+          "published_at": "10 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-10/sidenor-teme-que-el-incremento-de-la-factura-energetica-le-obligue-a-parar-la-produccion.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "JP Morgan y BlackRock forzarán el vencimiento de 160 millones de deuda de Deoleo por su venta",
+      "summary": "Acesur y Dcoop se financian por separado, cuentan ya con el visto bueno de sus bancos y sustituirán un contrato que cuesta a la compañía cerca del 12% anual",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-10/jp-morgan-y-blackrock-forzaran-el-vencimiento-de-160-millones-de-deuda-de-deoleo-por-su-venta.html",
+      "type": "Empresas · Deoleo",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "JP Morgan y BlackRock forzarán el vencimiento de 160 millones de deuda de Deoleo por su venta",
+          "published_at": "10 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-10/jp-morgan-y-blackrock-forzaran-el-vencimiento-de-160-millones-de-deuda-de-deoleo-por-su-venta.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Alexandria Ocasio-Cortez, punto ¿y seguido? a su carrera a la Casa Blanca (y la decepción del ala socialista)",
+      "summary": "La decisión de Alexandria Ocasio-Cortez de concurrir al Senado en 2028 ha alterado los planes de la izquierda estadounidense, que veía en la congresista su candidata con más opciones para disputar la Casa Blanca",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/mundo/2026-12-10/alexandria-ocasio-cortez-punto-y-seguido-a-su-carrera-a-la-casa-blanca_4481009/",
+      "type": "Estados Unidos · Elecciones",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Alexandria Ocasio-Cortez, punto ¿y seguido? a su carrera a la Casa Blanca (y la decepción del ala socialista)",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-10/alexandria-ocasio-cortez-punto-y-seguido-a-su-carrera-a-la-casa-blanca_4481009/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El misterioso grabado de Galicia que representa una cabaña prehistórica y no tiene precedentes conocidos en Europa",
+      "summary": "La investigación no se limita a analizar cada grabado por separado: pretende averiguar qué relación mantenían estos elementos con las estructuras funerarias y otros espacios del entorno",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 02:00",
+      "url": "https://www.elconfidencial.com/espana/galicia/2026-12-10/el-misterioso-grabado-de-galicia-que-representa-una-cabana-prehistorica-y-no-tiene-precedentes-conocidos-en-europa_4480472/",
+      "type": "Arqueología · Hallazgo prehistórico",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "El misterioso grabado de Galicia que representa una cabaña prehistórica y no tiene precedentes conocidos en Europa",
+          "published_at": "10 dic 2026 · 02:00",
+          "url": "https://www.elconfidencial.com/espana/galicia/2026-12-10/el-misterioso-grabado-de-galicia-que-representa-una-cabana-prehistorica-y-no-tiene-precedentes-conocidos-en-europa_4480472/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus",
+      "summary": "Los sanitarios que atendieron al hombre de 74 años en su domicilio no activaron el código y llegó al hospital más de siete horas y media después del inicio de los síntomas | La defensa considera que podría tratarse de una víctima indirecta de la dana dado que los hechos tuvieron lugar el 30 de octubre de 2024",
+      "source": "Las Provincias",
+      "published_at": "10 dic 2026 · 01:08",
+      "url": "https://www.lasprovincias.es/comunitat/indemnizan-820000-euros-paciente-quedo-graves-secuelas-20261209104541-nt.html",
+      "type": "Sanidad · Responsabilidad patrimonial",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Indemnizan con 820.000 euros a un paciente que quedó con graves secuelas al no detectarle un ictus",
+          "published_at": "10 dic 2026 · 01:08",
+          "url": "https://www.lasprovincias.es/comunitat/indemnizan-820000-euros-paciente-quedo-graves-secuelas-20261209104541-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "title": "Diez colegios de la Comunitat Valenciana siguen separando por sexo a parte o a todo su alumnado durante el curso 2026-2027",
+      "summary": "La información de Cadena SER cifra en diez los centros concertados que mantienen esta organización, con unos 4.500 estudiantes matriculados. La Conselleria sostiene que el sistema de admisión es mixto y señala que el Tribunal de Cuentas archivó una denuncia por falta de indicios de responsabilidad contable.",
+      "source": "Cadena SER",
+      "published_at": "10 dic 2026",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/10/diez-colegios-de-la-comunitat-valenciana-siguen-separando-chicos-y-chicas-en-las-aulas-radio-valencia/",
+      "type": "Educación · Conciertos educativos",
+      "featured": false,
+      "coverage": [
+        {
+          "source": "Cadena SER",
+          "title": "Diez colegios de la Comunitat Valenciana siguen separando por sexo a parte o a todo su alumnado durante el curso 2026-2027",
+          "published_at": "10 dic 2026",
+          "url": "https://cadenaser.com/comunitat-valenciana/2026/12/10/diez-colegios-de-la-comunitat-valenciana-siguen-separando-chicos-y-chicas-en-las-aulas-radio-valencia/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "title": "El TSJCV anula parte del decreto de viviendas turísticas del Consell",
+      "summary": "La Cadena SER informa de la anulación judicial parcial del decreto autonómico sobre viviendas turísticas. El alcance concreto de los preceptos afectados queda pendiente de contraste con la resolución judicial.",
+      "source": "Cadena SER / Europa Press",
+      "published_at": "10 dic 2026",
+      "url": "https://cadenaser.com/tag/comunidad_valenciana/a/",
+      "type": "Vivienda · Justicia",
+      "featured": false,
+      "coverage": [
+        {
+          "source": "Cadena SER / Europa Press",
+          "title": "El TSJCV anula parte del decreto de viviendas turísticas del Consell",
+          "published_at": "10 dic 2026",
+          "url": "https://cadenaser.com/tag/comunidad_valenciana/a/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La generación Z prioriza el salario al elegir su empleo",
+      "summary": "El 73% de los jóvenes lo consideran el principal factor, por encima del buen ambiente o el teletrabajo, según Eurofirms",
+      "source": "La Vanguardia",
+      "published_at": "10 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/economia/20261210/11704378/generacion-z-prioriza-salario-elegir-empleo.html",
+      "type": "Empleo · Preferencias laborales",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La generación Z prioriza el salario al elegir su empleo",
+          "published_at": "10 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/economia/20261210/11704378/generacion-z-prioriza-salario-elegir-empleo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "El difícil arte de regresar",
+      "summary": "Puigdemont vuelve para devolvernos a 2017. Es justo lo contrario que hizo Tarradellas, que quiso ser parte de un país y un tiempo nuevos",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/catalunya/2026-12-10/el-dificil-arte-de-regresar.html",
+      "type": "Catalunya · Regreso de Puigdemont",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El difícil arte de regresar",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/catalunya/2026-12-10/el-dificil-arte-de-regresar.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo",
+      "summary": "La llegada de Hitler al poder se ha convertido en una obsesión de los historiadores por sus paralelismos con el presente",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html",
+      "type": "Alemania · Análisis político",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
+      "summary": "Los precedentes indican que los votos que permitieron el primer Gobierno de AfD procedieron de las filas de la CDU",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
+      "type": "Alemania · Investidura de AfD",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html"
         }
       ],
       "image": "",
@@ -685,110 +674,133 @@
       "section": "cultura",
       "importance": "seguimiento",
       "featured": false,
-      "title": "Califato 3/4 y la otra cara de Andalucía: \"El capitalismo puede vampirizar la identidad, pero la lucha de clases nunca nos la podrá quitar\"",
-      "summary": "El grupo sevillano revisa su historia y su idiosincrasia en el documental Bale el êffuerço que emo exo y reaviva su collage de influencias en su quinto álbum de estudio, Compañera del alma Leer",
-      "source": "EL MUNDO",
-      "published_at": "9 dic 2026 · 00:05",
-      "url": "https://www.elmundo.es/la-lectura/2026/12/09/6b0825efe85ece243c8b4578.html",
-      "type": "Música · Entrevista",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Califato 3/4 y la otra cara de Andalucía: \"El capitalismo puede vampirizar la identidad, pero la lucha de clases nunca nos la podrá quitar\"",
-          "published_at": "9 dic 2026 · 00:05",
-          "url": "https://www.elmundo.es/la-lectura/2026/12/09/6b0825efe85ece243c8b4578.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Illa redefine su estrategia entre la salida de Sánchez y el retorno de Puigdemont",
-      "summary": "El auge de Esquerra presiona al president socialista hacia posiciones de confrontación con el nuevo Gobierno",
-      "source": "Las Provincias",
-      "published_at": "9 dic 2026 · 00:04",
-      "url": "https://www.lasprovincias.es/politica/illa-redefine-estrategia-salida-sanchez-retorno-puigdemont-20261209000404-ntrc.html",
-      "type": "Catalunya · Política",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Illa redefine su estrategia entre la salida de Sánchez y el retorno de Puigdemont",
-          "published_at": "9 dic 2026 · 00:04",
-          "url": "https://www.lasprovincias.es/politica/illa-redefine-estrategia-salida-sanchez-retorno-puigdemont-20261209000404-ntrc.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Vox juega la baza del pulso con la CEOE por la inmigración para seguir calando en el voto obrero",
-      "summary": "Los de Santiago Abascal experimentan un crecimiento significativo entre las capas populares en el 29-N que aspiran a consolidar",
-      "source": "Las Provincias",
-      "published_at": "9 dic 2026 · 00:03",
-      "url": "https://www.lasprovincias.es/politica/vox-juega-baza-pulso-ceoe-inmigracion-seguir-20261209000309-ntrc.html",
-      "type": "Política · Inmigración",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Vox juega la baza del pulso con la CEOE por la inmigración para seguir calando en el voto obrero",
-          "published_at": "9 dic 2026 · 00:03",
-          "url": "https://www.lasprovincias.es/politica/vox-juega-baza-pulso-ceoe-inmigracion-seguir-20261209000309-ntrc.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "La demora en la reunión de traspaso entre Sánchez y Feijóo se acerca a un registro inédito",
-      "summary": "A diez días de las elecciones del 29-N, todavía no hay fecha fijada en Moncloa para el encuentro entre el presidente en funciones y el ganador de los comicios, según la información de EL ESPAÑOL.",
-      "source": "EL ESPAÑOL",
-      "published_at": "9 dic 2026",
-      "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
-      "type": "Política · Transición de Gobierno",
-      "coverage": [
-        {
-          "source": "EL ESPAÑOL",
-          "title": "Sánchez arrastra los pies en el traspaso con Feijóo: a punto de convertirse en el presidente que más tarda en recibir al ganador",
-          "published_at": "9 dic 2026",
-          "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "espana",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "La Policía crea un grupo especializado en vigilancias y seguimientos de nueva generación",
-      "summary": "La unidad reúne fisonomistas, especialistas tecnológicos y agentes operativos para apoyar investigaciones contra el narcotráfico, localizar fugitivos y participar en grandes dispositivos.",
+      "title": "Voy a ver ‘La bola negra’ y conozco a mi tía abuela",
+      "summary": "El preso Rafael le confiesa a su carcelero, Sebastián, que hubo una chica en su vida, Conchita, compañera de La Barraca y... hermana del abuelo del autor de este artículo",
       "source": "EL PAÍS",
-      "published_at": "9 dic 2026",
-      "url": "https://elpais.com/espana/2026-12-09/los-camaleones-de-la-policia-vigilancias-y-seguimientos-30.html",
-      "type": "Seguridad · Policía Nacional",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/cine/2026-12-10/voy-a-ver-la-bola-negra-y-conozco-a-mi-tia-abuela.html",
+      "type": "Cine · Crónica cultural",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Los camaleones de la policía: vigilancias y seguimientos 3.0",
-          "published_at": "9 dic 2026",
-          "url": "https://elpais.com/espana/2026-12-09/los-camaleones-de-la-policia-vigilancias-y-seguimientos-30.html"
+          "title": "Voy a ver ‘La bola negra’ y conozco a mi tía abuela",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/cultura/cine/2026-12-10/voy-a-ver-la-bola-negra-y-conozco-a-mi-tia-abuela.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "El mapa de afectos y complicidades artísticas de Bruce Weber",
+      "summary": "En la exposición ‘The Years Between Us’, el fotógrafo estadounidense construye su autobiografía en imágenes a partir de su archivo personal y una colección reunida durante cinco décadas",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/babelia/2026-12-10/el-mapa-de-afectos-y-complicidades-artisticas-de-bruce-weber.html",
+      "type": "Fotografía · Bruce Weber",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El mapa de afectos y complicidades artísticas de Bruce Weber",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/babelia/2026-12-10/el-mapa-de-afectos-y-complicidades-artisticas-de-bruce-weber.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "La liquidación del holding de los antiguos dueños de Abengoa deja 1,2 millones para los accionistas",
+      "summary": "Inversión Corporativa, vinculado a los Benjumea y otras familias, encara el final del concurso de acreedores tras ocho años",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:15",
+      "url": "https://cincodias.elpais.com/companias/2026-12-10/la-liquidacion-del-holding-de-los-antiguos-duenos-de-abengoa-deja-12-millones-para-los-accionistas.html",
+      "type": "Empresas · Abengoa",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La liquidación del holding de los antiguos dueños de Abengoa deja 1,2 millones para los accionistas",
+          "published_at": "10 dic 2026 · 05:15",
+          "url": "https://cincodias.elpais.com/companias/2026-12-10/la-liquidacion-del-holding-de-los-antiguos-duenos-de-abengoa-deja-12-millones-para-los-accionistas.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Castilla y León pisa el acelerador para cambiar el modelo de construcción de viviendas",
+      "summary": "Un nuevo hub busca impulsar la modalidad industrializada, que ya se impulsa en las normas autonomicas del Gobierno de coalición del PP y Vox en la comunidad",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-10/castilla-y-leon-pisa-el-acelerador-para-cambiar-el-modelo-de-construccion-de-viviendas_4480817/",
+      "type": "Vivienda · Construcción industrializada",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Castilla y León pisa el acelerador para cambiar el modelo de construcción de viviendas",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-10/castilla-y-leon-pisa-el-acelerador-para-cambiar-el-modelo-de-construccion-de-viviendas_4480817/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Acabamos de encontrar el agujero negro más cercano a la Tierra, pero puede haber otro muchísimo más cerca",
+      "summary": "Un astrónomo de Caltech ha encontrado en datos de Gaia el agujero negro conocido más cercano, a unos 420 años luz, pero podría haber otro diez veces más cerca",
+      "source": "El Confidencial",
+      "published_at": "10 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-10/agujero-negro-mas-cercano-tierra-gaia-bh27-enana-blanca-avi-loeb_4480841/",
+      "type": "Ciencia · Astronomía",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Acabamos de encontrar el agujero negro más cercano a la Tierra, pero puede haber otro muchísimo más cerca",
+          "published_at": "10 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-10/agujero-negro-mas-cercano-tierra-gaia-bh27-enana-blanca-avi-loeb_4480841/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "valencia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Carla Maronda supera su último reto: volver a conducir con cuádruple amputación",
+      "summary": "La DGT certifica la plena aptitud de la joven de Xàtiva al volante sin más límite que 100 km/h para garantizar mayor tiempo de reacción",
+      "source": "Las Provincias",
+      "published_at": "10 dic 2026 · 01:25",
+      "url": "https://www.lasprovincias.es/comunitat/carla-maronda-supera-ultimo-reto-volver-conducir-20261209133239-nt.html",
+      "type": "Xàtiva · Movilidad y discapacidad",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Carla Maronda supera su último reto: volver a conducir con cuádruple amputación",
+          "published_at": "10 dic 2026 · 01:25",
+          "url": "https://www.lasprovincias.es/comunitat/carla-maronda-supera-ultimo-reto-volver-conducir-20261209133239-nt.html"
         }
       ],
       "image": "",
@@ -797,8 +809,14 @@
       "image_note": "Sin fotografía verificada para esta edición."
     }
   ],
-  "analysis": "## España\nLa actividad institucional y judicial deja dos novedades: la Fiscalía recurre el archivo de la causa contra Alvise por difundir un test falso de covid de Salvador Illa y el Defensor del Pueblo pide explicaciones por la atención a las hijas de una víctima de violencia machista. También destacan las informaciones sobre la transición política tras el 29-N y la modernización de los seguimientos policiales.\n\n## Comunitat Valenciana\nLa prevención frente a nuevas inundaciones vuelve a ocupar un lugar central. Las obras de la CHJ para proteger las pedanías del sur pueden afectar a Cercanías y a varios ejes viarios. En paralelo, se abre el debate sobre la planificación del agua del Júcar hasta 2033.\n\n## Internacional\nLa llegada de AfD al Gobierno de Sajonia-Anhalt marca un hito en la política alemana. En Estados Unidos, un tribunal considera ilegal la cancelación del TPS a unos 600.000 venezolanos; también hay novedades en las tensiones marítimas entre China y Japón y en la contaminación textil del desierto de Atacama.\n\n## Economía\nLa recaudación del impuesto de sociedades se aproxima a un récord histórico, mientras las exportaciones españolas muestran una transformación sectorial: retrocede la automoción y avanzan los servicios, la farmacia y la alimentación. Openchip afronta una crisis financiera tras frenarse una inversión pública clave.\n\n## Cultura\nLa jornada reúne una novedad literaria de Quentin Tarantino, una entrevista al periodista Lawrence Weschler, la despedida escénica de Miguel Ríos y la llegada al Liceu de una versión de *El Cascanueces* del Ballet de Karlsruhe.",
+  "analysis": "## España\nLa jornada está marcada por las consecuencias políticas del 29-N y la formación del nuevo Gobierno, con la estrategia de Vox para integrarse en un eje europeo de ultraderecha, las negociaciones parlamentarias y las derivadas judiciales del caso de las cloacas. También destacan la auditoría del corredor ferroviario Madrid-Andalucía y la investigación sobre el asesinato de la viuda del expresidente de la CAM.\n \n## Comunitat Valenciana\nLa Generalitat reclama 67 millones a Ribera y Sanitas por liquidaciones de concesiones hospitalarias. La presión sobre los quirófanos, las restricciones de velocidad en la Autovía Mudéjar, las listas de espera y el crecimiento demográfico de València completan una jornada con novedades sobre educación concertada y viviendas turísticas.\n \n## Internacional\nLa emergencia por el temporal en Paraguay, la situación de la guerra en Ucrania, la política estadounidense hacia Venezuela y el debate sobre la sucesión de Vucic en Serbia centran la actualidad. La muerte de Ginette Kolinka vuelve a poner en primer plano la memoria de Auschwitz.\n \n## Economía\nLa distancia de España respecto a la renta real per cápita media de la UE vuelve a ampliarse. La jornada incluye información empresarial sobre Sidenor, Deoleo, Banca March y la expansión de la industria satelital, además de cambios en el mercado laboral y la estructura de las exportaciones.\n \n## Cultura\nLa elección de la nueva dirección de la RAE, la novela gráfica de Manuel Marsol, el recuerdo de Robe Iniesta y los reportajes sobre Bruce Weber y el hallazgo arqueológico gallego destacan entre las piezas culturales.",
   "archive": [
+    {
+      "date": "10 diciembre 2026",
+      "date_iso": "2026-12-10",
+      "title": "Edición de la mañana · jueves 10 de diciembre · 35 noticias",
+      "url": "./data/archive/2026-12-10.json"
+    },
     {
       "date": "9 diciembre 2026",
       "date_iso": "2026-12-09",
@@ -1142,29 +1160,28 @@
     }
   ],
   "quality_control": {
-    "cutoff_local": "2026-12-09 10:10 Europe/Madrid",
+    "cutoff_local": "2026-12-10 08:32 Europe/Madrid",
     "rss_ingestion": {
-      "generated_at": "2026-12-09T02:53:12+01:00",
+      "generated_at": "2026-12-10T06:43:47+01:00",
       "declared_feeds": 26,
       "ok_feeds": 24,
       "empty_feeds": 0,
       "failed_feeds": 2,
-      "articles_received": 796,
-      "items_published_on_edition_date": 50,
-      "unique_urls_on_edition_date": 50,
-      "items_screened_by_title_and_summary": 50,
-      "items_individually_opened_or_crosschecked": 13,
-      "items_included": 34,
-      "items_not_included_or_grouped": 16,
-      "notes": "Se examinaron los 50 registros cuyo published_at cae en el 9-12-2026 al convertir a Europe/Madrid. La comprobación de las URL permitió detectar al menos 10 piezas cuyo identificador/URL apunta a publicación anterior (7, 8, 3, 4, 1, 3, 26, 1, 26 y 8 de diciembre, respectivamente); no se trataron como novedades del día. De los 40 candidatos restantes, se incorporan 34 con interés editorial y enlace individual; los restantes 6 no se incorporan por ser opinión de escaso interés para la portada, deportes/entretenimiento ligero o extracto insuficiente. Se abrieron/contrastaron 13 piezas en total según el control anterior y la nueva lectura de La Vanguardia; las nuevas incorporaciones de EL MUNDO y varias de otras cabeceras se basan en titular y extracto RSS porque el acceso directo devolvió error o no se pudo completar. No se afirma lectura íntegra.",
+      "articles_received": 767,
+      "items_published_on_edition_date": 110,
+      "unique_urls_on_edition_date": 110,
+      "items_screened_by_title_and_summary": 110,
+      "items_individually_opened_or_crosschecked": 0,
+      "items_included": 35,
+      "items_not_included_or_grouped": 76,
+      "notes": "Se han filtrado y cribado los 110 registros cuya fecha, convertida a Europe/Madrid, corresponde al 10-12-2026. La selección se ha realizado a partir de titular, resumen, sección, fecha y URL individual del inventario; no se ha podido completar la apertura de los artículos originales debido a errores de acceso en las URL probadas. Por tanto, las piezas de RSS se conservan como pistas verificables de titular y enlace, no como artículos leídos íntegramente. El inventario se generó a las 06:43:47, 1 h 48 min antes del corte, y no se dispone de una acción de descarga manual en esta conexión.",
       "screened_topic_candidates_by_section": {
-        "espana": 33,
-        "valencia": 22,
-        "internacional": 33,
-        "economia": 32,
-        "cultura": 32
+        "espana": 23,
+        "valencia": 12,
+        "internacional": 32,
+        "economia": 17,
+        "cultura": 12
       },
-      "screened_topic_candidates_note": "Conteos por etiquetas de los registros; las categorías se solapan y no equivalen a artículos leídos.",
       "feed_results": [
         {
           "source": "EL PAÍS",
@@ -1173,7 +1190,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL PAÍS",
@@ -1182,7 +1199,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 19,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL PAÍS",
@@ -1191,7 +1208,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 23,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL PAÍS",
@@ -1199,8 +1216,8 @@
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
           "status": "ok",
           "http_status": 200,
-          "item_count": 40,
-          "alternative_used": "No necesaria"
+          "item_count": 41,
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL PAÍS",
@@ -1209,7 +1226,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 40,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL PAÍS",
@@ -1217,8 +1234,8 @@
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
           "status": "ok",
           "http_status": 200,
-          "item_count": 26,
-          "alternative_used": "No necesaria"
+          "item_count": 25,
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL MUNDO",
@@ -1226,8 +1243,8 @@
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
           "status": "ok",
           "http_status": 200,
-          "item_count": 26,
-          "alternative_used": "No necesaria"
+          "item_count": 24,
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL MUNDO",
@@ -1236,7 +1253,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL MUNDO",
@@ -1245,7 +1262,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL MUNDO",
@@ -1254,7 +1271,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL MUNDO",
@@ -1263,7 +1280,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "EL MUNDO",
@@ -1272,7 +1289,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 49,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1280,8 +1297,8 @@
           "url": "http://rss.elconfidencial.com/",
           "status": "ok",
           "http_status": 200,
-          "item_count": 8,
-          "alternative_used": "No necesaria"
+          "item_count": 2,
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1289,8 +1306,8 @@
           "url": "https://rss.elconfidencial.com/espana/",
           "status": "ok",
           "http_status": 200,
-          "item_count": 15,
-          "alternative_used": "No necesaria"
+          "item_count": 12,
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1299,7 +1316,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1308,7 +1325,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1317,7 +1334,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1325,8 +1342,8 @@
           "url": "https://rss.elconfidencial.com/sociedad/",
           "status": "ok",
           "http_status": 200,
-          "item_count": 15,
-          "alternative_used": "No necesaria"
+          "item_count": 2,
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "El Confidencial",
@@ -1335,7 +1352,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "La Vanguardia",
@@ -1344,7 +1361,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "La Vanguardia",
@@ -1353,7 +1370,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "Levante-EMV",
@@ -1362,7 +1379,7 @@
           "status": "error",
           "http_status": 406,
           "item_count": 0,
-          "alternative_used": "Búsqueda web dirigida y consulta de la portada; sin recuperación fiable de las piezas de ese feed."
+          "alternative_used": "Consulta web dirigida a la cabecera; sin recuperación del feed."
         },
         {
           "source": "Levante-EMV",
@@ -1371,7 +1388,7 @@
           "status": "error",
           "http_status": 406,
           "item_count": 0,
-          "alternative_used": "Búsqueda web dirigida y consulta de la portada; sin recuperación fiable de las piezas de ese feed."
+          "alternative_used": "Consulta web dirigida a la cabecera; sin recuperación del feed."
         },
         {
           "source": "Las Provincias",
@@ -1380,7 +1397,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "Las Provincias",
@@ -1389,7 +1406,7 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         },
         {
           "source": "Las Provincias",
@@ -1398,18 +1415,9 @@
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "alternative_used": "No necesaria"
+          "alternative_used": "RSS consultado; los artículos seleccionados requieren apertura individual."
         }
-      ],
-      "items_with_prior_original_date_detected": 10,
-      "items_current_day_candidates_after_date_check": 40,
-      "items_added_from_rss_excerpt_only": 13,
-      "items_with_direct_article_access_attempted": 10,
-      "items_with_full_original_text_verified": 0,
-      "items_not_included_breakdown": {
-        "previous_original_publication_date": 10,
-        "other_not_selected_after_screening": 6
-      }
+      ]
     },
     "sources_consulted": [
       "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
@@ -1433,77 +1441,67 @@
       "https://rss.elconfidencial.com/tecnologia/",
       "https://www.lavanguardia.com/rss/home.xml",
       "https://www.lavanguardia.com/rss/economia.xml",
+      "https://www.levante-emv.com/rss/section/4511",
+      "https://www.levante-emv.com/rss/section/4509",
       "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
       "https://www.lasprovincias.es/rss/2.0/?section=/politica",
       "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
-      "https://www.levante-emv.com/rss/section/4511",
-      "https://www.levante-emv.com/rss/section/4509",
-      "https://elpais.com/ultimas-noticias/",
-      "https://elpais.com/espana/",
-      "https://elpais.com/economia/",
-      "https://elpais.com/cultura/",
-      "https://elpais.com/us/",
-      "https://elpais.com/espana/2026-12-09/el-defensor-del-pueblo-pide-informacion-a-dos-ministerios-y-a-la-fiscalia-por-el-caso-de-la-mujer-descuartizada-de-sant-sadurni.html",
-      "https://elpais.com/espana/2026-12-09/la-fiscalia-recurre-el-archivo-de-la-causa-contra-alvise-por-publicar-un-test-falso-de-covid-de-salvador-illa.html",
-      "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
-      "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
-      "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
-      "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
-      "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
-      "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
-      "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
-      "https://www.lavanguardia.com/",
-      "https://www.lasprovincias.es/",
-      "https://dev.undress.workers.dev/read-https-www.lasprovincias.es/comunitat/obras-antidana-contemplan-cortes-cercanias-desvios-trafico-20261209153332-nt.html",
-      "https://www.elmundo.es/",
-      "https://www.elconfidencial.com/cultura/2026-12-09/miguel-rios-en-madrid_4480338/",
-      "https://www.medianews.tech/article.php?id=be4095526426&lang=es",
-      "https://www.europapress.es/internacional/noticia-guardia-costera-china-expulsa-pesquero-japones-disputadas-islas-senkaku-diaoyu-20261209065915.html",
-      "https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html",
+      "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx?d=20261210",
+      "https://e.lavanguardia.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-10",
+      "https://cadenaser.com/tag/comunidad_valenciana/a/",
       "https://dogv.gva.es/es/",
-      "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html",
-      "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html",
-      "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html",
-      "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html",
-      "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html",
-      "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
-      "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html",
-      "https://elpais.com/mexico/2026-12-09/el-olvido-duele-mas-que-la-muerte.html"
+      "https://dogv.gva.es/datos/2026/12/10/",
+      "https://dogv.gva.es/es/eli/es-vc/"
     ],
     "included_counts": {
-      "espana": 10,
-      "valencia": 3,
-      "internacional": 9,
-      "economia": 6,
-      "cultura": 6
+      "espana": 7,
+      "valencia": 5,
+      "internacional": 7,
+      "economia": 9,
+      "cultura": 7
     },
     "grouped_duplicates": 0,
     "priority_headers": {
-      "EL PAÍS": "Revisados seis RSS: Últimas noticias, España, Internacional, Economía, Cultura y Babelia; consultadas portada de últimas noticias y secciones España, Economía, Cultura y US. Se intentó abrir el artículo sobre el EZLN, pero el acceso directo devolvió error. No se recorrió íntegramente toda la cabecera.",
-      "EL MUNDO": "Revisados RSS de Portada, España, Internacional, Economía, Cultura y Ciencia. Se incorporan diez piezas fechadas en URL el 9-D a partir de titulares y extractos del RSS. Se intentó abrir individualmente varias piezas políticas, económicas e internacionales, pero las páginas devolvieron error de acceso; por tanto, no se afirma lectura completa del texto.",
-      "La Vanguardia": "Revisados RSS de Portada y Economía y portada web. Además del artículo del Liceu, se abrió el artículo de Josep Corbella sobre el análisis genómico; se verificaron titular, autor, hora y contenido visible, aunque el cuerpo completo está tras suscripción.",
-      "El Confidencial": "Revisados siete RSS: Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología; un registro del día en Cultura. El artículo individual fue bloqueado; una copia sindicada permitió comprobar parte del contenido, sin sustituir la verificación original."
+      "EL PAÍS": "Consultados RSS de Últimas noticias, España, Internacional, Economía, Cultura y Babelia; 58 registros fechados el 10-D. Las URL individuales de las piezas seleccionadas se intentaron abrir, pero el navegador devolvió errores; se conservan titulares y extractos RSS, sin lectura íntegra.",
+      "EL MUNDO": "Consultados RSS de Portada, España, Internacional, Economía, Cultura y Ciencia; 16 registros fechados el 10-D. Las páginas individuales probadas devolvieron error de acceso; no se afirma lectura íntegra.",
+      "La Vanguardia": "Consultados RSS de Portada y Economía; nueve registros fechados el 10-D. Consultada además la edición digital impresa del 10-D. Las URL individuales seleccionadas no pudieron abrirse en el navegador.",
+      "El Confidencial": "Consultados RSS de Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología; 14 registros fechados el 10-D. Los artículos individuales probados devolvieron error de acceso."
     },
-    "access_limitations": "El inventario RSS se generó a las 02:53:12, más de cinco horas antes del cierre, por lo que puede omitir actualizaciones posteriores. Levante-EMV devolvió HTTP 406 en sus dos feeds y no se pudo recuperar una alternativa fiable en esta revisión. Las Provincias y EL MUNDO bloquearon el acceso directo a algunos artículos; en el caso de la pieza antedana se consultó una copia de lectura de la URL original. El Confidencial bloqueó el artículo de Miguel Ríos y se contrastó parcialmente con una copia sindicada. No se afirma lectura íntegra de todas las cabeceras ni de todos los artículos. En la ampliación, las URL individuales de EL MUNDO y EL PAÍS sobre el EZLN devolvieron error de acceso; las nuevas incorporaciones de esas piezas conservan el titular, extracto RSS, hora del feed y enlace canónico, sin atribuir lectura íntegra. La pieza de La Vanguardia sobre el análisis genómico muestra contenido solo para suscriptores; se verificaron los datos visibles y el extracto, no el artículo completo.",
-    "dogv": "Se intentó consultar el portal oficial https://dogv.gva.es/es/ y búsquedas por la fecha 9-12-2026 y por número; el portal oficial no respondió a la consulta y no se pudo confirmar con certeza si había un DOGV fechado el 9 de diciembre. Por instrucción, no se modifica dogv_analysis ni data/dogv_archive.json.",
-    "cine": "Sin cambios: miércoles; el apartado solo se revisa los lunes.",
-    "literary_releases": "Sin cambios: última actualización 5-12-2026; no han transcurrido 14 días.",
+    "access_limitations": "Levante-EMV: ambos feeds declarados fallaron con HTTP 406 (WAF). No se obtuvo alternativa fiable en el tiempo disponible. El inventario no contiene feeds específicos de Valencia Plaza ni de las publicaciones culturales no RSS. Las páginas originales de EL PAÍS, EL MUNDO, La Vanguardia, El Confidencial y Las Provincias devolvieron errores en los intentos de apertura. La edición se basa en los datos RSS más fuentes externas expresamente citadas; no se presenta como lectura íntegra de las cabeceras.",
+    "dogv": {
+      "official_url": "https://dogv.gva.es/es/",
+      "additional_official_urls": [
+        "https://dogv.gva.es/datos/2026/12/10/",
+        "https://dogv.gva.es/es/eli/es-vc/"
+      ],
+      "date_checked": "2026-12-10",
+      "checked_at_local": "2026-12-10 08:32 Europe/Madrid",
+      "result": "No verificable: las tres URL oficiales devolvieron error interno/no accesible en la consulta. Las búsquedas web restringidas al dominio oficial no devolvieron un número correspondiente al 10-12-2026. No se afirma ausencia de publicación.",
+      "number_or_version": null,
+      "documents_read": [],
+      "files_updated": [],
+      "files_unchanged": [
+        "data/edition.json dogv_analysis (conservado sin modificación)",
+        "data/dogv_archive.json (sin modificación)"
+      ],
+      "limitation": "No se pudo consultar el índice/calendario oficial; se requiere comprobación directa posterior."
+    },
+    "cine": "Sin cambios: jueves; el apartado solo se actualiza los lunes.",
+    "literary_releases": "Sin cambios: última actualización 2026-12-05; no han transcurrido 14 días.",
     "rss_added_by_source": {
-      "EL PAÍS": 11,
-      "EL MUNDO": 11,
-      "Las Provincias": 5,
-      "Europa Press": 1,
-      "Cinco Días": 2,
-      "La Vanguardia": 2,
-      "El Confidencial": 1,
-      "EL ESPAÑOL": 1
+      "EL PAÍS": 23,
+      "El Confidencial": 5,
+      "La Vanguardia": 3,
+      "Las Provincias": 2,
+      "Cadena SER": 1,
+      "Cadena SER / Europa Press": 1
     },
     "rss_added_by_section": {
-      "espana": 10,
-      "valencia": 3,
-      "internacional": 9,
-      "economia": 6,
-      "cultura": 6
+      "espana": 7,
+      "valencia": 5,
+      "internacional": 7,
+      "economia": 9,
+      "cultura": 7
     }
   }
 }
