@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "11:09",
-  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 51 noticias",
+  "updated_at": "11:12",
+  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 52 noticias",
   "stories": [
     {
       "section": "espana",
@@ -434,6 +434,29 @@
           "title": "La RAE elige hoy nueva dirección: las claves de la votación y los retos del próximo mandato",
           "published_at": "10 dic 2026 · 05:30",
           "url": "https://elpais.com/cultura/2026-12-10/la-rae-eligira-hoy-nueva-direccion-claves-de-la-eleccion-del-proximo-mandato-de-la-academia-de-la-lengua.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot",
+      "summary": "El acuerdo de coalición del nuevo Gobierno israelí fija una línea dura en defensa y prevé un mayor control sobre los colonos violentos, sin incluir una referencia a un futuro diálogo de paz con los palestinos.",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026 · 05:30",
+      "url": "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html",
+      "type": "Israel · Nuevo Gobierno y política de seguridad",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot",
+          "published_at": "10 dic 2026 · 05:30",
+          "url": "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html"
         }
       ],
       "image": "",
@@ -1544,8 +1567,8 @@
       "unique_urls_on_edition_date": 110,
       "items_screened_by_title_and_summary": 110,
       "items_individually_opened_or_crosschecked": 0,
-      "items_included": 47,
-      "items_not_included_or_grouped": 63,
+      "items_included": 48,
+      "items_not_included_or_grouped": 62,
       "notes": "Auditoría individual de los 110 registros con fecha local del 10-12-2026: 110 URL distintas, 33 ya representadas en la edición inicial y 77 candidatos inicialmente ausentes. Se incorporan ahora 14 piezas adicionales tras cribado editorial; el resto queda clasificado individualmente como agrupado, descartado con motivo o pendiente de verificación. La apertura directa de numerosas URL originales devolvió error; por ello, no se afirma lectura íntegra. Siete piezas se contrastaron mediante resultados de búsqueda o fuentes alternativas con contenido visible. El inventario RSS se generó a las 06:43:47 Europe/Madrid; 24/26 feeds correctos y dos feeds de Levante-EMV bloqueados por HTTP 406.",
       "screened_topic_candidates_by_section": {
         "espana": 23,
@@ -1791,7 +1814,7 @@
         }
       ],
       "web_items_added": 4,
-      "items_crosschecked_via_search_or_alternative": 7,
+      "items_crosschecked_via_search_or_alternative": 8,
       "candidate_audit": [
         {
           "source": "EL PAÍS",
@@ -2456,7 +2479,7 @@
       "valencia": 7,
       "economia": 12,
       "cultura": 8,
-      "internacional": 13
+      "internacional": 14
     },
     "grouped_duplicates": 0,
     "priority_headers": {
@@ -2495,17 +2518,17 @@
       "Cadena SER / Europa Press": 1
     },
     "rss_added_by_section": {
-      "espana": 9,
-      "valencia": 8,
-      "internacional": 12,
-      "economia": 12,
+      "espana": 11,
+      "valencia": 11,
+      "internacional": 18,
+      "economia": 15,
       "cultura": 7
     },
     "revision_2026_12_10": {
       "revised_at": "2026-12-10 11:09 Europe/Madrid",
       "previous_story_count": 37,
-      "added_stories": 14,
-      "new_story_count": 51,
+      "added_stories": 15,
+      "new_story_count": 52,
       "added_urls": [
         "https://www.lasprovincias.es/comunitat/aceleron-dos-semanas-quirofanos-reducir-listas-espera-20261210000334-nt.html",
         "https://www.lasprovincias.es/comunitat/trafico-limita-velocidad-hora-zonas-autovia-mudejar-20261210094313-nt.html",
@@ -2520,7 +2543,8 @@
         "https://www.elconfidencial.com/mundo/2026-12-10/lo-que-rusia-hace-bien-en-ucrania-y-espana-y-otan-deben-estudiar_4481022/",
         "https://www.elconfidencial.com/mundo/2026-12-10/realidad-paralela-dibujan-generales-putin-conquistas-ficticias_4480974/",
         "https://www.elconfidencial.com/espana/2026-12-10/extremadura-batalla-izquierda-aborto-desgaste_4480806/",
-        "https://www.elmundo.es/espana/2026/12/10/6b19a17a21efa0760c8b457f.html"
+        "https://www.elmundo.es/espana/2026/12/10/6b19a17a21efa0760c8b457f.html",
+        "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html"
       ],
       "pending_verification_urls": [
         "https://www.lasprovincias.es/valencia-ciudad/valencia-gana-60000-vecinos-final-pandemia-20261210212249-nt.html",
@@ -2528,7 +2552,7 @@
         "https://www.elmundo.es/economia/2026/12/10/6b194eae21efa08c278b458e.html",
         "https://www.lasprovincias.es/valencia-ciudad/valencia-encarga-proyectos-colocar-primeros-toldos-cuatro-20261210000007-nt.html"
       ],
-      "note": "La actualización no equivale a lectura íntegra de todas las páginas originales. Los titulares y URL proceden del RSS; las verificaciones alternativas se registran en las notas de control."
+      "note": "Se incorporan 15 piezas adicionales desde los 77 candidatos ausentes. Las páginas originales no pudieron abrirse directamente en esta sesión; cuando se obtuvo contraste mediante resultados de búsqueda o fuentes alternativas, se señala en el control de calidad. No se afirma lectura íntegra."
     }
   }
 }
