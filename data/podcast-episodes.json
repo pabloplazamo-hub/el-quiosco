@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-09T11:18:43.093666+00:00",
+  "updated_at": "2026-12-10T02:59:33.939378+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-5TUkQ24EeIbvTvBLj5Q4RW",
+      "podcast_id": "el-ojo-critico",
+      "title": "Luis Parés y \"Bailar la muerte\": la historia de España a través del flamenco y el cine",
+      "description": "Carmen Machi presentará la 41.ª edición de los Premios Goya, que se celebrará el próximo 6 de febrero de 2027. La actriz regresa como conductora de la gran gala del cine español, que ya presentó en 2009.Conversamos con el cineasta, crítico y director artístico de Cineteca Luis Parés, que estrena “Bailar la muerte”, un ensayo cinematográfico que explora la historia reciente de España, desde la Guerra Civil hasta nuestros días, a través del flamenco y el cine. Una película de películas que reflexiona sobre la memoria colectiva, la identidad de un país y la capacidad del cine para representar y construir la historia. Desde la figura de Carmen Amaya y el baile como expresión de libertad hasta las diferentes formas de entender el flamenco dentro de España y en el exilio.Con nuestro colaborador Javi Alonso, director de “Territorio 9” de Radio 3, rendimos homenaje a Frank Miller, fallecido a los 69 años. El guionista, dibujante y cineasta revolucionó el lenguaje narrativo y visual del cómic c",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5TUkQ24EeIbvTvBLj5Q4RW",
+      "episode_url": "https://open.spotify.com/episode/5TUkQ24EeIbvTvBLj5Q4RW",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a30cca821f82853507cc22da0",
+      "duration_ms": 2779638,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-0OrEpAXM5FPSWryq7lHiOw",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | “Teddy escapa; la rubia se ahoga”",
+      "description": "Nieves Concostrina repasa el accidente de Chappaquiddick de 1969, en el que Ted Kennedy dejó morir asfixiada a Mary Jo Kopechne y tardó horas en avisar a la policía por miedo al escándalo y a su reputación.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0OrEpAXM5FPSWryq7lHiOw",
+      "episode_url": "https://open.spotify.com/episode/0OrEpAXM5FPSWryq7lHiOw",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 905508,
+      "explicit": false
+    },
     {
       "id": "la-rosa-de-los-vientos-6MOso1dsX7IGY5VSkt8hQ6",
       "podcast_id": "la-rosa-de-los-vientos",
@@ -26,6 +50,18 @@
       "explicit": false
     },
     {
+      "id": "el-abrazo-del-oso-172KcdfEUe0dzIPkmHmGzK",
+      "podcast_id": "el-abrazo-del-oso",
+      "title": "Los pueblos del Ártico - La Contraportada",
+      "description": "En esta nueva parada de nuestro viaje a los polos hoy nos detenemos de nuevo en el Ártico, con sus hielos cambiantes, sus largos inviernos y sus paisajes impresionantes. Eso sí, hoy tenemos como objetivo visitar a sus habitantes, a quienes han hecho de estas regiones su hogar. Hablaremos de los inuit, los yupik y los aleutianos, pueblos con historias y tradiciones propias que nos invitan a mirar más allá de los tópicos y los mitos plagados de iglús, trineos y agujeros en el hielo. Vamos junto a Francisco García a descubrir de dónde vienen, cómo han aprendido a vivir en su entorno y qué lugar ocupan en todo esto sus creencias y sus leyendas. Un viaje que nos acerca también a su vida actual, entre la conservación de sus costumbres y los cambios que afronta el Ártico bajo la losa del cambio climático. Muchas gracias por escuchar este podcast para mecenas de El Abrazo del Oso tanto en iVoox como en Patreon y por hacer posible que sigamos delante de los micros haciendo divulgación cultural.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/172KcdfEUe0dzIPkmHmGzK",
+      "episode_url": "https://open.spotify.com/episode/172KcdfEUe0dzIPkmHmGzK",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a59f89eed7b9f7026fef9b02a",
+      "duration_ms": 3628056,
+      "explicit": false
+    },
+    {
       "id": "amiga-date-cuenta-5Vbcw1FIHcwdq3eBcNV0F8",
       "podcast_id": "amiga-date-cuenta",
       "title": "Terapia de grupo: ¡Izquierda caliente!",
@@ -47,6 +83,126 @@
       "episode_url": "https://open.spotify.com/episode/4j0sT4ZnqpkVhLg1PZSQmK",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab36bcf942f9afbfda4e29ce5",
       "duration_ms": 994266,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-0AJJrBZwRpiwt3nKuclj6N",
+      "podcast_id": "carne-cruda",
+      "title": "Terapia de grupo: cómo estamos y cómo nos organizamos (CARNE CRUDA  #1747)",
+      "description": "Hacemos terapia contra el odio. Queremos mimarnos, escucharnos, acompañarnos y sobre todo pensar juntas cómo organizarnos y protegernos colectivamente. Lo hacemos con un programa coral conectando con oyentes, amigas, peña de la cultura y de los movimientos sociales para pensar juntas hacia dónde mirar a partir de ahora. Lo hacemos con Oriol Erausquin, Merche Negro, y Tatiana Romero. Y escuchamos a portavoces y miembros de colectivos que llevan años en esta batalla contra el odio y organizados en calles y barrios, de Territorio Doméstico a sindicatos de inquilinas, Cacharreras, Jornaleras de Huelva o profesoras por la Educación Pública. Más información aquí: https://eldiario.es/132_d14d5e Haz posible Carne Cruda: ⁠carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0AJJrBZwRpiwt3nKuclj6N",
+      "episode_url": "https://open.spotify.com/episode/0AJJrBZwRpiwt3nKuclj6N",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a380dd771f5f749616bf2b472",
+      "duration_ms": 5327765,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-77yeT44W29XuxFrTOC1qNA",
+      "podcast_id": "la-brujula",
+      "title": "Tertulia: Vox se inclina a entrar en el Gobierno",
+      "description": "Joaquín Manso, Gemma Martínez y María Llapart debaten sobre la actualidad política e informativa.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/77yeT44W29XuxFrTOC1qNA",
+      "episode_url": "https://open.spotify.com/episode/77yeT44W29XuxFrTOC1qNA",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aeb1898d512b132b1b40fb334",
+      "duration_ms": 5339008,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4jrNCV3WS8l0Q3R98WJTwL",
+      "podcast_id": "la-brujula",
+      "title": "Loren Argueset, presidenta de Derecho a Morir Dignamente: \"La ley española de Eutanasia es la más garantista de Europa\"",
+      "description": "Ocho asociaciones, entre ellas Derecho a Morir Dignamente y Europa Laica, han presentado un manifiesto en el que piden al futuro Gobierno de coalición del PP y Vox que respete derechos ya reconocidos, como la eutanasia, el aborto o los de las personas trans. Su temor se debe, entre otras cosas, a que Alberto Núñez Feijóo abrió la puerta antes de las elecciones a derogar total o parcialmente la ley de eutanasia. Lorena Arseguet, presidenta de Derecho a Morir Dignamente, explica a Marta García Aller qué garantías tiene hoy la ley, si cuenta con el apoyo de la mayoría de la sociedad y por qué, a su juicio, la eutanasia y los cuidados paliativos no son incompatibles.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4jrNCV3WS8l0Q3R98WJTwL",
+      "episode_url": "https://open.spotify.com/episode/4jrNCV3WS8l0Q3R98WJTwL",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a74bf1ae1842789db323b5bc3",
+      "duration_ms": 773041,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2BZDguaYnoYqrhZMX9PN29",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Economía: La Fed se enfrenta a Trump",
+      "description": "Laura Blanco, Paco Pascual, Amparo Polo e Ignacio R. Burgos analizan la actualidad económica del día.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2BZDguaYnoYqrhZMX9PN29",
+      "episode_url": "https://open.spotify.com/episode/2BZDguaYnoYqrhZMX9PN29",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7cece06b5d8e2650c42157dc",
+      "duration_ms": 3491008,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1WSl7Z63SBNPBOD3wC8N7s",
+      "podcast_id": "la-brujula",
+      "title": "La firma de Olga Viza: García Márquez y su propuesta de \"jubilar la ortografía\"",
+      "description": "Mientras la RAE elige entre Inés Fernández-Ordóñez y Juan Luis Cebrián a su nuevo director o directora, nuestro colaborador recuerda la relación \"ambivalente\" de Gabriel García Márquez con la Academia. El Nobel la llamaba \"cuartel de policía del idioma\" y en 1997, en el Congreso Internacional de la Lengua celebrado en México, propuso jubilar la ortografía: enterrar las haches, acabar con la b y la v y simplificar los acentos. Repasa también sus críticas a los diccionarios académicos, su admiración por el de María Moliner y las casi 6.000 palabras nuevas del diccionario digital de la RAE, de \"influencer\" a \"gordofobia\".",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1WSl7Z63SBNPBOD3wC8N7s",
+      "episode_url": "https://open.spotify.com/episode/1WSl7Z63SBNPBOD3wC8N7s",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a844de27fee76ec46fcd7e225",
+      "duration_ms": 401031,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2AHh5xFIPjy0cDsHqSZxj1",
+      "podcast_id": "la-brujula",
+      "title": "Comité de expertos sobre migraciones, con María Miyar y Lucas Andrés Pérez",
+      "description": "En España viven más de 10,4 millones de personas nacidas en el extranjero, cerca del 21% de la población, y los extranjeros ya suman casi 3,7 millones de cotizantes a la Seguridad Social. Con Vox planteando para el próximo Gobierno medidas como la \"prioridad nacional\" o la \"remigración\", Marta García Aller abre el debate con María Miyar, directora de estudios sociales de Funcas, y Lucas Andrés Pérez, profesor de Derecho Internacional Privado de la Universidad de Las Palmas de Gran Canaria y especialista en asilo y extranjería. ¿Cómo es la inmigración en España? ¿Qué significa estar integrado? ¿Es posible ordenar la llegada para que sea legal? ¿Y qué implicaría una deportación masiva de los inmigrantes en situación irregular?",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2AHh5xFIPjy0cDsHqSZxj1",
+      "episode_url": "https://open.spotify.com/episode/2AHh5xFIPjy0cDsHqSZxj1",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0bb0e7d4554257c45ca0fbff",
+      "duration_ms": 1716035,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1TDmbCAjr8J5dnGX1cxXqs",
+      "podcast_id": "la-brujula",
+      "title": "Monólogo Marta García Aller: \"Mientras hablamos del traspaso de poderes, no ponemos el foco en las líneas rojas de PP y Vox\"",
+      "description": "La directora de La Brújula ha explicado cómo PP y Vox se esconden detrás de las polémicas que se han levantado en la gestión del cambio de gobierno con el PSOE para evitar hablar de las negociaciones para su propio ejecutivo.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1TDmbCAjr8J5dnGX1cxXqs",
+      "episode_url": "https://open.spotify.com/episode/1TDmbCAjr8J5dnGX1cxXqs",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
+      "duration_ms": 399046,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2Db3KWaDtpmsvuzMXFZIpZ",
+      "podcast_id": "la-brujula",
+      "title": "Corresponsales: Los \"cultos\", así operan las mafias nigerianas",
+      "description": "Nacieron en Nigeria, donde llevan décadas actuando con impunidad, y hoy tienen ramificaciones en todo el mundo, también en España. Son los llamados \"cultos\", unas organizaciones criminales tristemente conocidas por la trata de mujeres con fines de explotación sexual. Nuestro corresponsal en el África subsahariana, Alfonso Masoliver, cuenta a Marta García Aller cómo surgieron, a qué se dedican, cómo los ve la población nigeriana, qué métodos usan para captar a sus víctimas y cómo operan en nuestro país.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2Db3KWaDtpmsvuzMXFZIpZ",
+      "episode_url": "https://open.spotify.com/episode/2Db3KWaDtpmsvuzMXFZIpZ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3b45fe0b7dbc2f987e7db626",
+      "duration_ms": 209580,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-7xi5KAxWklzG7Or5Ccap6s",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la tecnología: Qué hay detrás del revuelo por la criptografía y la computación cuántica",
+      "description": "Estos días, los titulares sobre algoritmos capaces de romper la seguridad de internet han hecho saltar las alarmas. Lucía Gómez Aguilera explica a Marta García Aller qué es el cifrado que protege nuestros whatsapps, nuestros pagos con tarjeta o nuestro certificado digital, por qué un futuro ordenador cuántico podría ponerlo en riesgo y qué parte de lo que se ha contado son rumores. Repasa también la paradoja de que empresas como Anthropic y OpenAI, cuya tecnología puede acelerar estos avances, no cumplan los estándares de ciberseguridad más exigentes. Su conclusión: según los expertos, no hay riesgo inmediato, así que de momento no hace falta correr al banco.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7xi5KAxWklzG7Or5Ccap6s",
+      "episode_url": "https://open.spotify.com/episode/7xi5KAxWklzG7Or5Ccap6s",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1eb87fa2b9911110773cfeed",
+      "duration_ms": 630465,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1k1xHeDf4bQx3F5oZiIqhg",
+      "podcast_id": "la-brujula",
+      "title": "La portada de Marta García Aller: ¿Entrará Vox en el gobierno del PP?",
+      "description": "La directora de La Brújula realiza un repaso de la actualidad de este miércoles 9 de diciembre en el que se desconoce el punto en el que se encuentran las negociaciones entre PP y Vox para la conformación de gobierno.",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1k1xHeDf4bQx3F5oZiIqhg",
+      "episode_url": "https://open.spotify.com/episode/1k1xHeDf4bQx3F5oZiIqhg",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
+      "duration_ms": 572081,
       "explicit": false
     },
     {
@@ -1418,30 +1574,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-39DPBcGlF8IffNNQOxvG9w",
-      "podcast_id": "la-brujula",
-      "title": "La portada de Marta García Aller: ¿Cómo será el próximo Gobierno de España?",
-      "description": "La directora de La Brújula realiza un repaso de la actualidad de este martes 1 de diciembre, en el que el ganador de las elecciones generales con el PP, Alberto Núñez Feijóo ha prometido liderar un gobierno estable para el que necesita a Vox.",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/39DPBcGlF8IffNNQOxvG9w",
-      "episode_url": "https://open.spotify.com/episode/39DPBcGlF8IffNNQOxvG9w",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
-      "duration_ms": 557930,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-4KFIHtnhJWvN6wMRpBFrIo",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula 01/12/2026",
-      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4KFIHtnhJWvN6wMRpBFrIo",
-      "episode_url": "https://open.spotify.com/episode/4KFIHtnhJWvN6wMRpBFrIo",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
-      "duration_ms": 13747242,
-      "explicit": false
-    },
-    {
       "id": "las-hijas-de-felipe-7gPhqYOquFuAL1b7EUzLDC",
       "podcast_id": "las-hijas-de-felipe",
       "title": "Desasosegadas: Saco de Roma",
@@ -1583,90 +1715,6 @@
       "episode_url": "https://open.spotify.com/episode/4WNiG8fl5PQ07EIuBdW04B",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8af0ecd8321e81a186f1cfc45a",
       "duration_ms": 14976043,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6a1UyNXmnZ1TdevnnuWjLQ",
-      "podcast_id": "la-brujula",
-      "title": "Canciones económicas: 'El cheque' de Kiko Veneno",
-      "description": "El profesor Rodríguez Braun esta vez nos presenta en su sección musical de La Brújula de la Economía, 'El cheque' de Kiko Veneno.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6a1UyNXmnZ1TdevnnuWjLQ",
-      "episode_url": "https://open.spotify.com/episode/6a1UyNXmnZ1TdevnnuWjLQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aff98eedebdbfb180f3528093",
-      "duration_ms": 350589,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-3SuKajIvAjltxo5Ag2rQ3D",
-      "podcast_id": "la-brujula",
-      "title": "La tertulia de la Brújula con Marta García Aller: La derecha gana las elecciones y Pedro Sánchez dimite",
-      "description": "David Jiménez Torres, Pilar Gómez y Ángel Villarino debaten sobre la actualidad política.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3SuKajIvAjltxo5Ag2rQ3D",
-      "episode_url": "https://open.spotify.com/episode/3SuKajIvAjltxo5Ag2rQ3D",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a26e39a71676c706d1c4a5f55",
-      "duration_ms": 4723712,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-4Ss1VmHHSHcllUScowmm8g",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la Economía: La reacción de la bolsa ante el triunfo de la derecha",
-      "description": "Macarena Muñoz, Carlos Rodríguez Braun y Pablo Rodríguez Suanzes analizan la actualidad económica del día.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4Ss1VmHHSHcllUScowmm8g",
-      "episode_url": "https://open.spotify.com/episode/4Ss1VmHHSHcllUScowmm8g",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1bc418f3786958086e33a89f",
-      "duration_ms": 3154965,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0w2GmsSHGG1OqLgg9vTJhN",
-      "podcast_id": "la-brujula",
-      "title": "Miriam Andrés, alcaldesa de Palencia sobre el futuro del PSOE: \"No puede ser continuista con lo que hemos tenido hasta ahora\"",
-      "description": "La política socialista ha afirmado en La Brújula que la nueva etapa que se abre en el Partido Socialista \"no puede ser continuista con lo que hemos tenido hasta ahora\" y que estos \"pueden ser buenos tiempos para una mujer al frente del partido\".",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0w2GmsSHGG1OqLgg9vTJhN",
-      "episode_url": "https://open.spotify.com/episode/0w2GmsSHGG1OqLgg9vTJhN",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a57647bed5a2c8db40a7cd5c8",
-      "duration_ms": 849946,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6NFSRslCfacAoG83qfOSdB",
-      "podcast_id": "la-brujula",
-      "title": "España lidera la confianza en la IA bancaria, aunque sigue acudiendo a la oficina: el 87% ha ido al banco este año",
-      "description": "a encuesta de Oliver Wyman revela una banca futura que deberá combinar rapidez digital y trato humano.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6NFSRslCfacAoG83qfOSdB",
-      "episode_url": "https://open.spotify.com/episode/6NFSRslCfacAoG83qfOSdB",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aff32eb0044de133e0ec10102",
-      "duration_ms": 103000,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-2073H39uWcU3uGw61fV27C",
-      "podcast_id": "la-brujula",
-      "title": "Una investigadora del CSIC explica los fallos del CIS para las elecciones del 29N: \"Tenía una sobrerrepresentación de votantes socialistas y cálculos cuestionados sobre intención de voto\"",
-      "description": "Marta García Aller ha conversado con Sandra León, investigadora del Instituto de Políticas y Bienes Públicos del CSIC, con la que ha hecho balance de los diferentes fenómenos políticos que explican la victoria de la derecha en las elecciones del 29N.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2073H39uWcU3uGw61fV27C",
-      "episode_url": "https://open.spotify.com/episode/2073H39uWcU3uGw61fV27C",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a23cd5ac0e2dd3856f7502555",
-      "duration_ms": 697536,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-3UDOuJmwSNZEYID1hTqfM2",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la ciencia: No todas las células son iguales, cómo se llega desde una bacteria a una célula humana",
-      "description": "¿Por qué una bacteria es diminuta y una célula humana puede llegar a medir 30 centímetros? Partiendo de \"Érase una vez la vida\", Alberto Aparici explica a Marta García Aller la diferencia entre las células procariotas y las eucariotas: un andamiaje interior de fibras que permite mover sustancias, crecer y cambiar de forma. La clave para entender cómo se dio ese salto, hace unos 2.000 millones de años, podría estar en las arqueas de Asgard, unos microorganismos del fondo del mar que son parientes lejanos nuestros. Son del tamaño de una bacteria, pero tienen brazos, y en un estudio reciente se las ha visto arrastrarse con ellos por primera vez.",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3UDOuJmwSNZEYID1hTqfM2",
-      "episode_url": "https://open.spotify.com/episode/3UDOuJmwSNZEYID1hTqfM2",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a018649d9bf25efcb679886d3",
-      "duration_ms": 609985,
       "explicit": false
     },
     {
@@ -5330,18 +5378,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-5a6UCMtw5oRwKNn20Xa0dH",
-      "podcast_id": "el-ojo-critico",
-      "title": "'Servicio interior' de Katixa Agirre, la historia de cuatro mujeres contra el franquismo",
-      "description": "Hablamos con Katixa Agirre de su novela, “Servicio Interior”, donde narra la historia de cuatro mujeres que organizaron una red de información clandestina para burlar a Franco y a los nazis. En la segunda parte del programa, conversamos con Fabricio D’Alessandro, codirector del Festival de Cine Argentino, que esta semana comienza su tercera edición bajo el lema “En estado salvaje”. Después, nuestra compañera Alai Vives nos traslada al Museo Thyssen-Bornemisza, donde se pueden ver 25 obras procedentes de la Mauritshuis de la Haya. Terminamos en la Ventana del Nautilus con Guillermo Busutil para conmemorar los 150 años de la Institución Libre de Enseñanza.",
-      "published_at": "2026-10-18T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5a6UCMtw5oRwKNn20Xa0dH",
-      "episode_url": "https://open.spotify.com/episode/5a6UCMtw5oRwKNn20Xa0dH",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae871d6eaad7877bfb12120f3",
-      "duration_ms": 3187044,
-      "explicit": false
-    },
-    {
       "id": "sucedio-una-noche-5VEPTKYm31P42Wq2EcZcgQ",
       "podcast_id": "sucedio-una-noche",
       "title": "‘En bandeja de plata’, Howard Shore y ‘El abrazo de la muerte’",
@@ -7166,18 +7202,6 @@
       "explicit": false
     },
     {
-      "id": "carne-cruda-2KY3A0S36WQ9STjGKkv5PK",
-      "podcast_id": "carne-cruda",
-      "title": "Paul B Preciado, la revolución de los cuerpos disidentes (EUTOPÍAS - CARNE CRUDA #1705) ",
-      "description": "Paul B Preciado no es un hombre ni una mujer ni heterosexual ni homosexual ni bisexual. Es un disidente del sistema sexo-género que cuestiona el régimen epistemológico y político binario a través de su vida y de su obra. Es escritor, filósofo, comisario de arte, director de cine y uno de los grandes pensadores contemporáneos sobre las políticas de género y la transformación contemporánea del cuerpo y las identidades. Viene a Carne Cruda para hablar sobre los cuerpos extraños y disidentes como motor de la revolución posible y analizar toda su obra híbrida y amplísima. Más información aquí: https://www.eldiario.es/132_ce6596 Haz posible Carne Cruda: carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-09-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2KY3A0S36WQ9STjGKkv5PK",
-      "episode_url": "https://open.spotify.com/episode/2KY3A0S36WQ9STjGKkv5PK",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8d9d6bfa070ac8262ce1f9c6",
-      "duration_ms": 4412295,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-2JlnO50j0EglBi3q6uMS1b",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | 30 de junio de 1854: La Vicalvarada que llevó a la expulsión de Cristina de Borbón… otra vez",
@@ -7763,18 +7787,6 @@
       "episode_url": "https://open.spotify.com/episode/7Ect1M2FrgkyXUgDrxa3Pk",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a1460722a8e4b369f724c6405",
       "duration_ms": 5189784,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-6SjJZNIZTrYREvg85hvuFc",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 10 de septiembre de 1586: El papa que le robó el obelisco al Dios Ra",
-      "description": "Nieves Concostrina relata cómo el papa Sixto V mandó trasladar en 1586 un obelisco egipcio de 350 toneladas al centro de la plaza de San Pedro para consagrarlo al cristianismo, reflejando la histórica fijación europea por expoliar estas joyas del dios Ra.",
-      "published_at": "2026-09-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6SjJZNIZTrYREvg85hvuFc",
-      "episode_url": "https://open.spotify.com/episode/6SjJZNIZTrYREvg85hvuFc",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 943960,
       "explicit": false
     },
     {
@@ -11642,18 +11654,6 @@
       "explicit": false
     },
     {
-      "id": "el-abrazo-del-oso-5OiSewtbrrYeSHlxNUAHwH",
-      "podcast_id": "el-abrazo-del-oso",
-      "title": "El monacato femenino en la Edad Media - La Contraportada",
-      "description": "A pesar de que el destino escrito para las mujeres de la edad media en Europa era la maternidad, muchas mujeres formaron parte de la iglesia atando su existencia a los espacios religiosos. Mujeres que quizá huían de este modo de una vida aún menos autónoma que la que daban las cuatro paredes y la vida reglada de los monasterios. Aun así no lo tuvieron fácil y con el tiempo incluso para ellas el control masculino fue cerrándose aún más sobre sus vidas. En nuestra Contraportada para mecenas de esta semana, junto a Yolanda Barreno, vamos a analizar la evolución de la vida religiosa femenina medieval, sus formas de organización, sus funciones sociales y las limitaciones a las que se enfrentaron a lo largo de los siglos. Gracias por hacer posible El Abrazo del Oso con vuestro apoyo. Si tú también quieres escuchar este episodio y muchos más que nunca retiramos puedes hacerlo aquí en iVoox en el botón azul Apoyar en nuestro perfil: https://www.ivoox.com/podcast-abrazo-del-oso-podcast_sq_f1373",
-      "published_at": "2026-03-11T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5OiSewtbrrYeSHlxNUAHwH",
-      "episode_url": "https://open.spotify.com/episode/5OiSewtbrrYeSHlxNUAHwH",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab74d80e1de712264943f3357",
-      "duration_ms": 1896864,
-      "explicit": false
-    },
-    {
       "id": "la-ventana-del-cine-4VojHn6XP3so8b3LVrstzp",
       "podcast_id": "la-ventana-del-cine",
       "title": "La Ventana del Cine | El estreno de 'La Novia' y la porra de los Óscar",
@@ -14234,18 +14234,6 @@
       "explicit": false
     },
     {
-      "id": "punzadas-sonoras-1u8Fm7RkWvU3SdSsFXQTvP",
-      "podcast_id": "punzadas-sonoras",
-      "title": "Los cuatro elementos: tierra",
-      "description": "Inés y Paula lanzan el tercero de los episodios especiales en colaboración con Anagrama y se centran en la tierra. ¿De qué manera entendemos la tierra a nivel metafórico? ¿Qué conexiones tiene con la vida, la muerte y la cultura? Partiendo de la mitología precristiana rusa, las chicas exploran la doble vertiente de «tierra»: como generadora de vida y como elemento tanatológico. Continúan con «arché» a través de Jenófanes y su controvertida concepción de la tierra como principio elemental. Finalmente, hacen un recorrido de la mano de distintos libros y pensadores para preguntarse por la relación entre tierra y filosofía: ¿hemos olvidado la tierra? ¿De qué manera alberga violencias? Todo esto a través del texto de Yayo Herrero en Contexto, «A pesar de Platón» de Adriana Cavarero, «Soo» de Juli Mesa, «Arrancad las semillas, fusilad a los niños» de Kenzaburo Oé y «Mujer y naturaleza» de Susan Griffin. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2025-04-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1u8Fm7RkWvU3SdSsFXQTvP",
-      "episode_url": "https://open.spotify.com/episode/1u8Fm7RkWvU3SdSsFXQTvP",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9d15d387f3e2b247b3d03ee8",
-      "duration_ms": 2390228,
-      "explicit": false
-    },
-    {
       "id": "las-hijas-de-felipe-63LJIBYPxEVv8oR3TvofjD",
       "podcast_id": "las-hijas-de-felipe",
       "title": "Carmelitas 360",
@@ -14399,6 +14387,18 @@
       "episode_url": "https://open.spotify.com/episode/12K6EHotx5V4O6qJPmT0Ux",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8adf62020ad148689ff2bde1e5",
       "duration_ms": 4468062,
+      "explicit": true
+    },
+    {
+      "id": "biblioteca-publica-6FBbJqyWZ43v8i1NDGXB8f",
+      "podcast_id": "biblioteca-publica",
+      "title": "HISTORIAS PARA ANORMALES 04",
+      "description": "El libro de Jason Offutt está repleto de historias que van desde lo espeluznante hasta lo escalofriante, y desde lo extraño hasta lo sorprendente. Los cuentos de hombres lobo arrasadores se combinan cómodamente con relatos salvajes de monstruos de lago de cuello largo. Historias de mamuts vivos y poderosos; de feroces humanoides alados; de gnomos malvados y espeluznantes; y de los hombres salvajes de los bosques, te hará reflexionar sobre cuánto sabemos (o no sabemos) sobre los Estados Unidos y lo que realmente se esconde en sus bosques, ríos, lagos, bosques y cuevas.Nos encantan los libros y compartimos nuestro gusto por la lectura. Hablamos de cómics y libros, también publicamos noticias del mundo literario y lo que se nos ocurra sobre lo que amamos, los libros.Tienda: https://www.redbubble.com/people/bpmundial/shop?asc=uApóyenos con una donación en:https://www.patreon.com/bpmundialhttps://ko-fi.com/bpmundialhttps://www.paypal.me/bpmundialhttps://streamlabs.com/bpmundialhttps://strea",
+      "published_at": "2025-03-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6FBbJqyWZ43v8i1NDGXB8f",
+      "episode_url": "https://open.spotify.com/episode/6FBbJqyWZ43v8i1NDGXB8f",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a973570d59552cbaa1da9855a",
+      "duration_ms": 5217697,
       "explicit": true
     }
   ],
