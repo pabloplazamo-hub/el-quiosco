@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "08:32",
-  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 35 noticias",
+  "updated_at": "08:35",
+  "edition_label": "Edición de la mañana · jueves 10 de diciembre · 37 noticias",
   "stories": [
     {
       "section": "espana",
@@ -71,6 +71,29 @@
       "image_alt": "",
       "image_credit": "",
       "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
+      "section": "espana",
+      "importance": "principal",
+      "featured": true,
+      "title": "PP y Vox negocian la formación del nuevo Gobierno mientras se retrasa la entrega de credenciales de los diputados",
+      "summary": "La Junta Electoral Central debe resolver los recursos de Vox sobre el voto exterior después de que se suspendiera la recepción de credenciales en el Congreso. Las conversaciones entre PP y Vox continúan con discreción, mientras crecen las críticas por el traspaso de poderes.",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "type": "Política · Formación de Gobierno",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Última hora de la actualidad política, en directo",
+          "url": "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html",
+          "published_at": "10 dic 2026"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Página de seguimiento en directo; no se ha recuperado una hora individual de la actualización citada."
     },
     {
       "section": "economia",
@@ -579,6 +602,29 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El CGPJ abre una investigación preliminar al juez que pidió firmas contra Marlaska",
+      "summary": "El Consejo General del Poder Judicial ha abierto de oficio diligencias preliminares sobre el juez Jesús Manuel Villegas por pedir en redes sociales firmas para que Fernando Grande-Marlaska no regrese a la judicatura. La información también señala que el órgano investiga al magistrado Manuel Ruiz de Lara por mensajes políticos.",
+      "source": "EL PAÍS",
+      "published_at": "10 dic 2026",
+      "url": "https://elpais.com/espana/2026-12-10/el-poder-judicial-abre-una-investigacion-al-juez-en-activo-que-pedia-firmas-contra-marlaska.html",
+      "type": "Justicia · CGPJ",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Consejo del Poder Judicial abre una investigación al juez que pedía 'firmas' contra el ministro Marlaska",
+          "url": "https://elpais.com/espana/2026-12-10/el-poder-judicial-abre-una-investigacion-al-juez-en-activo-que-pedia-firmas-contra-marlaska.html",
+          "published_at": "10 dic 2026"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin fotografía verificada para esta edición."
+    },
+    {
       "section": "economia",
       "importance": "seguimiento",
       "featured": false,
@@ -814,7 +860,7 @@
     {
       "date": "10 diciembre 2026",
       "date_iso": "2026-12-10",
-      "title": "Edición de la mañana · jueves 10 de diciembre · 35 noticias",
+      "title": "Edición de la mañana · jueves 10 de diciembre · 37 noticias",
       "url": "./data/archive/2026-12-10.json"
     },
     {
@@ -1171,10 +1217,10 @@
       "items_published_on_edition_date": 110,
       "unique_urls_on_edition_date": 110,
       "items_screened_by_title_and_summary": 110,
-      "items_individually_opened_or_crosschecked": 0,
-      "items_included": 35,
-      "items_not_included_or_grouped": 76,
-      "notes": "Se han filtrado y cribado los 110 registros cuya fecha, convertida a Europe/Madrid, corresponde al 10-12-2026. La selección se ha realizado a partir de titular, resumen, sección, fecha y URL individual del inventario; no se ha podido completar la apertura de los artículos originales debido a errores de acceso en las URL probadas. Por tanto, las piezas de RSS se conservan como pistas verificables de titular y enlace, no como artículos leídos íntegramente. El inventario se generó a las 06:43:47, 1 h 48 min antes del corte, y no se dispone de una acción de descarga manual en esta conexión.",
+      "items_individually_opened_or_crosschecked": 3,
+      "items_included": 37,
+      "items_not_included_or_grouped": 75,
+      "notes": "Se han filtrado y cribado los 110 registros cuya fecha, convertida a Europe/Madrid, corresponde al 10-12-2026. La selección se ha realizado a partir de titular, resumen, sección, fecha y URL individual del inventario; no se ha podido completar la apertura de los artículos originales debido a errores de acceso en las URL probadas. Por tanto, las piezas de RSS se conservan como pistas verificables de titular y enlace, no como artículos leídos íntegramente. El inventario se generó a las 06:43:47, 1 h 48 min antes del corte, y no se dispone de una acción de descarga manual en esta conexión. Se añadieron dos informaciones de actualidad contrastadas mediante resultados de búsqueda con contenido editorial visible: el seguimiento político de EL PAÍS y la investigación preliminar del CGPJ. La consulta de las URL individuales sigue limitada por errores de apertura.",
       "screened_topic_candidates_by_section": {
         "espana": 23,
         "valencia": 12,
@@ -1451,10 +1497,12 @@
       "https://cadenaser.com/tag/comunidad_valenciana/a/",
       "https://dogv.gva.es/es/",
       "https://dogv.gva.es/datos/2026/12/10/",
-      "https://dogv.gva.es/es/eli/es-vc/"
+      "https://dogv.gva.es/es/eli/es-vc/",
+      "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "https://elpais.com/espana/2026-12-10/el-poder-judicial-abre-una-investigacion-al-juez-en-activo-que-pedia-firmas-contra-marlaska.html"
     ],
     "included_counts": {
-      "espana": 7,
+      "espana": 9,
       "valencia": 5,
       "internacional": 7,
       "economia": 9,
