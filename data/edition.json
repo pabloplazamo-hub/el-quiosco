@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at": "08:31",
+  "updated_at": "08:34",
   "edition_label": "Edición de la mañana · viernes 11 de diciembre · 19 noticias (parcial)",
   "stories": [
     {
@@ -34,15 +34,15 @@
       "summary": "El organismo iraní que regula la navegación por el estrecho anunció una prohibición de 24 meses para los buques que hagan escala en puertos israelíes, una decisión con potencial impacto sobre una de las rutas energéticas y comerciales más estratégicas del mundo.",
       "source": "EFE",
       "author": "Redacción Internacional",
-      "published_at": "11 dic 2026 · 08:00",
-      "url": "https://efe.com/mundo/",
+      "published_at": "11 dic 2026",
+      "url": "https://efe.com/mundo/2026-12-11/prohibicion-iran-navegacion-ormuz-escala-israel/",
       "type": "Oriente Próximo · Navegación y comercio",
       "coverage": [
         {
           "source": "EFE",
           "title": "Irán prohíbe durante dos años la navegación por Ormuz de buques que hagan escala en Israel",
           "published_at": "11 dic 2026 · 08:00",
-          "url": "https://efe.com/mundo/"
+          "url": "https://efe.com/mundo/2026-12-11/prohibicion-iran-navegacion-ormuz-escala-israel/"
         }
       ],
       "image": "",
@@ -150,7 +150,7 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "El juez interrogará en enero a los principales implicados en el ‘caso Leire’ y, de momento, se olvida de Pedro Sánchez",
+      "title": "El juez interrogará en enero a los principales implicados en el ‘caso Leire’ (y, de momento, se olvida de Pedro Sánchez)",
       "summary": "Santiago Pedraz cita como investigados a Javier Pérez Dolset, Leire Díez y Santos Cerdán en enero, antes de decidir sobre la petición de la UCO de investigar al presidente en funciones. La información fue publicada el día 11, aunque el asunto judicial ya había sido adelantado el día anterior.",
       "source": "EL PAÍS",
       "author": "Redacción",
@@ -160,7 +160,7 @@
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "El juez interrogará en enero a los principales implicados en el ‘caso Leire’ y, de momento, se olvida de Pedro Sánchez",
+          "title": "El juez interrogará en enero a los principales implicados en el ‘caso Leire’ (y, de momento, se olvida de Pedro Sánchez)",
           "published_at": "11 dic 2026 · 06:55",
           "url": "https://elpais.com/expres/2026-12-11/el-juez-interrogara-en-enero-a-los-principales-implicados-en-el-caso-leire-y-de-momento-se-olvida-de-pedro-sanchez.html"
         }
@@ -347,14 +347,14 @@
       "source": "Cinco Días",
       "author": "Juan Cruz Peña",
       "published_at": "11 dic 2026 · 05:15",
-      "url": "https://cincodias.elpais.com/",
+      "url": "https://cincodias.elpais.com/companias/2026-12-11/endesa-disparara-la-inversion-en-redes-a-mas-de-7000-millones-en-espana-en-los-proximos-tres-anos.html",
       "type": "Energía · Redes eléctricas",
       "coverage": [
         {
           "source": "Cinco Días",
           "title": "Endesa disparará la inversión en redes a más de 7.000 millones en España en los próximos tres años",
           "published_at": "11 dic 2026 · 05:15",
-          "url": "https://cincodias.elpais.com/"
+          "url": "https://cincodias.elpais.com/companias/2026-12-11/endesa-disparara-la-inversion-en-redes-a-mas-de-7000-millones-en-espana-en-los-proximos-tres-anos.html"
         }
       ],
       "image": "",
@@ -1057,7 +1057,10 @@
       "https://efe.com/mundo/",
       "https://dogv.gva.es/es/",
       "https://dogv.gva.es/datos/2026/12/11/",
-      "https://dogv.gva.es/es/eli/es-vc/"
+      "https://dogv.gva.es/es/eli/es-vc/",
+      "https://efe.com/mundo/2026-12-11/prohibicion-iran-navegacion-ormuz-escala-israel/",
+      "https://cincodias.elpais.com/companias/2026-12-11/endesa-disparara-la-inversion-en-redes-a-mas-de-7000-millones-en-espana-en-los-proximos-tres-anos.html",
+      "https://elpais.com/america-colombia/2026-12-10/la-policia-captura-a-cuatro-hombres-por-el-atentado-contra-abelardo-de-la-espriella-en-pasto.html"
     ],
     "included_counts": {
       "espana": 4,
