@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-13T04:24:31.285444+00:00",
+  "updated_at": "2026-12-13T21:31:32.316898+00:00",
   "episodes": [
+    {
+      "id": "un-libro-una-hora-4ugm22fb4PN4pyIofi44d5",
+      "podcast_id": "un-libro-una-hora",
+      "title": "'Al otro lado del río y entre los árboles', una novela sobre el amor y sobre la muerte",
+      "description": "Ernest Hemingway (1899, Oak Park, Illinois-1961). Es el autor de 'Adiós a las armas', 'Por quién doblan las campanas', 'El viejo y el mar', 'Fiesta' o 'Muerte en la tarde'. En 1954 obtuvo el Premio Nobel de Literatura. 'Al otro lado del río y entre los árboles' se publicó en 1950.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4ugm22fb4PN4pyIofi44d5",
+      "episode_url": "https://open.spotify.com/episode/4ugm22fb4PN4pyIofi44d5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
+      "duration_ms": 3274128,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-78fc9IThMQUjY3nbo4TN4M",
+      "podcast_id": "el-ojo-critico",
+      "title": "La nueva propuesta musical de Fernando Trueba",
+      "description": "Nos visita Fernando Trueba para presentarnos Bajañí, su último documental, protagonizado por el guitarrista Niño Josele. En la segunda parte del programa hablamos con Gianni Ferraro, director del Palacio Quintanar, con motivo del cierre del centro de arte contemporáneo, tras quince años de actividad, para convertirse en una sede del Instituto de Cultura Tradicional y en oficinas del Área de Cultura y Turismo de la Diputación de Segovia. Después, Antonio Delgado, corresponsal de RNE en Francia, nos explica la performance de Rodrigo Cuevas en el Museo del Louvre. Terminamos en la Ventana del Nautilus, de nuestro colaborador Guillermo Busutil, para conversar sobre Agatha Christie.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/78fc9IThMQUjY3nbo4TN4M",
+      "episode_url": "https://open.spotify.com/episode/78fc9IThMQUjY3nbo4TN4M",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a91969cfb316c64b0bfb5e8f4",
+      "duration_ms": 3211912,
+      "explicit": false
+    },
     {
       "id": "ser-historia-5oyeUjc5eIdNBWZlDF32Fj",
       "podcast_id": "ser-historia",
@@ -26,15 +50,15 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-7DGenlL5ntsgAO56WFSnD5",
+      "id": "la-rosa-de-los-vientos-2G3LJvodrk2xuyz0hU32Aw",
       "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Black Future | ¿Y si dejar de trabajar significara no poder dejar de jugar? El 2050 de Daniel",
-      "description": "Mado Martínez imagina un Madrid de 2050 en el que la inteligencia artificial ha acabado con el empleo y los ciudadanos consiguen créditos para comer jugando a videojuegos. Daniel, un antiguo trabajador de comunicación, pasa jornadas de 16 horas conectado mientras su hija Emma sufre las consecuencias de cada derrota. El relato se apoya en datos reales, como las advertencias del Fondo Monetario Internacional o el estudio de la Organización Internacional del Trabajo, y en la previsión de Keynes de 1930 sobre la jornada de 15 horas. También plantea una alternativa: las comunidades de \"desconectados\", que viven al margen del sistema. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "title": "De tú a tú | Natalia Gómez del Pozuelo: \"El miedo se queda atrás cuando te pones a caminar\"",
+      "description": "Natalia Gómez del Pozuelo, que dejó atrás su carrera en grandes empresas, cuenta el viaje a pie de unos 450 kilómetros que hizo durante tres semanas por la España despoblada y que recoge en 'La mirada del corzo' (La Oveja Negra), un diario novelado. Habla de lo poco que hace falta llevar en la mochila y de cómo los afectos la acompañaron a través de su newsletter. Explica también que los miedos previos al camino dieron paso a encuentros generosos con la gente y con la naturaleza, entre ellos el del corzo que da título al libro. Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7DGenlL5ntsgAO56WFSnD5",
-      "episode_url": "https://open.spotify.com/episode/7DGenlL5ntsgAO56WFSnD5",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a136e76d636db2390b9da3df7",
-      "duration_ms": 906944,
+      "spotify_url": "https://open.spotify.com/episode/2G3LJvodrk2xuyz0hU32Aw",
+      "episode_url": "https://open.spotify.com/episode/2G3LJvodrk2xuyz0hU32Aw",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a18c8bb8ed545d8eeb9d53bf2",
+      "duration_ms": 780522,
       "explicit": false
     },
     {
@@ -50,15 +74,15 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-55stGArY9Y1L7lKOdbl3SQ",
+      "id": "la-rosa-de-los-vientos-7DGenlL5ntsgAO56WFSnD5",
       "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La nueva era | Los estorninos negros eligen pareja mucho antes de la primavera",
-      "description": "Roger Fusté, investigador del Museo Nacional de Ciencias Naturales, explica un estudio con estorninos negros de la sierra norte de Madrid. Los investigadores marcan a las aves con microchips y los detectan en comederos, lo que les permite saber qué individuos se relacionan entre sí. Han comprobado que las parejas que crían en primavera ya se asociaban durante el otoño y el invierno anteriores, y no al comienzo de la primavera, como se solía suponer. Los científicos todavía investigan por qué se forman tan pronto y qué ventaja les aporta. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "title": "Black Future | ¿Y si dejar de trabajar significara no poder dejar de jugar? El 2050 de Daniel",
+      "description": "Mado Martínez imagina un Madrid de 2050 en el que la inteligencia artificial ha acabado con el empleo y los ciudadanos consiguen créditos para comer jugando a videojuegos. Daniel, un antiguo trabajador de comunicación, pasa jornadas de 16 horas conectado mientras su hija Emma sufre las consecuencias de cada derrota. El relato se apoya en datos reales, como las advertencias del Fondo Monetario Internacional o el estudio de la Organización Internacional del Trabajo, y en la previsión de Keynes de 1930 sobre la jornada de 15 horas. También plantea una alternativa: las comunidades de \"desconectados\", que viven al margen del sistema. Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
-      "episode_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acad245ab5c29e6d57b7cd683",
-      "duration_ms": 901994,
+      "spotify_url": "https://open.spotify.com/episode/7DGenlL5ntsgAO56WFSnD5",
+      "episode_url": "https://open.spotify.com/episode/7DGenlL5ntsgAO56WFSnD5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a136e76d636db2390b9da3df7",
+      "duration_ms": 906944,
       "explicit": false
     },
     {
@@ -71,6 +95,18 @@
       "episode_url": "https://open.spotify.com/episode/1ZfQIfPvYIYLXIwR6Rc1Ov",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fd6f37618a1d3c741f00755",
       "duration_ms": 387669,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-55stGArY9Y1L7lKOdbl3SQ",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La nueva era | Los estorninos negros eligen pareja mucho antes de la primavera",
+      "description": "Roger Fusté, investigador del Museo Nacional de Ciencias Naturales, explica un estudio con estorninos negros de la sierra norte de Madrid. Los investigadores marcan a las aves con microchips y los detectan en comederos, lo que les permite saber qué individuos se relacionan entre sí. Han comprobado que las parejas que crían en primavera ya se asociaban durante el otoño y el invierno anteriores, y no al comienzo de la primavera, como se solía suponer. Los científicos todavía investigan por qué se forman tan pronto y qué ventaja les aporta. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
+      "episode_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8acad245ab5c29e6d57b7cd683",
+      "duration_ms": 901994,
       "explicit": false
     },
     {
@@ -98,18 +134,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-2lQr5XStGViACddX84t1eu",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Materia reservada | Los nuevos papeles de Kennedy: la CIA ocultó que vigilaba a Oswald",
-      "description": "Un informe de 73 páginas de un comité del Congreso de Estados Unidos acusa a la CIA de alimentar las teorías de la conspiración sobre el asesinato de Kennedy al ocultar información durante más de seis décadas. Según los documentos, la agencia investigó a Lee Harvey Oswald durante años e interceptó su correspondencia, aunque su jefe de contrainteligencia, James Angleton, negó ante el Congreso en 1978 que hubiera operaciones contra él. El informe también cuestiona cómo se determinó la tesis del tirador único, con testimonios de médicos y agentes que discrepan, y recoge la preocupación de Robert Kennedy por una posible conspiración política interna. Fernando Rueda repasa los datos y recuerda que, lejos de resolver el misterio, los papeles abren nuevas preguntas. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
-      "episode_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a538d6bcdd00f47bd04b86892",
-      "duration_ms": 1159296,
-      "explicit": false
-    },
-    {
       "id": "la-rosa-de-los-vientos-1enV9yfYAT5wyV3kLfuWOt",
       "podcast_id": "la-rosa-de-los-vientos",
       "title": "El argonauta del misterio | El caso de la oleada OVNI gallega que Carballal sigue sin poder explicar",
@@ -122,6 +146,18 @@
       "explicit": false
     },
     {
+      "id": "la-rosa-de-los-vientos-2lQr5XStGViACddX84t1eu",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Materia reservada | Los nuevos papeles de Kennedy: la CIA ocultó que vigilaba a Oswald",
+      "description": "Un informe de 73 páginas de un comité del Congreso de Estados Unidos acusa a la CIA de alimentar las teorías de la conspiración sobre el asesinato de Kennedy al ocultar información durante más de seis décadas. Según los documentos, la agencia investigó a Lee Harvey Oswald durante años e interceptó su correspondencia, aunque su jefe de contrainteligencia, James Angleton, negó ante el Congreso en 1978 que hubiera operaciones contra él. El informe también cuestiona cómo se determinó la tesis del tirador único, con testimonios de médicos y agentes que discrepan, y recoge la preocupación de Robert Kennedy por una posible conspiración política interna. Fernando Rueda repasa los datos y recuerda que, lejos de resolver el misterio, los papeles abren nuevas preguntas. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
+      "episode_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a538d6bcdd00f47bd04b86892",
+      "duration_ms": 1159296,
+      "explicit": false
+    },
+    {
       "id": "la-rosa-de-los-vientos-3MlH2nKlx8lQrhj3egM4oo",
       "podcast_id": "la-rosa-de-los-vientos",
       "title": "Mireya Ortega: \"Las bacterias nos matan más que los virus\"",
@@ -131,6 +167,54 @@
       "episode_url": "https://open.spotify.com/episode/3MlH2nKlx8lQrhj3egM4oo",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a80a4d039328d6246954f1b9e",
       "duration_ms": 1223082,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-5mU3ykCVWYJy8Ybq2By1rj",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La Rosa de los Vientos 13/12/2026 | Virus cazabacterias y un fantasma",
+      "description": "En este programa: - 'Entrevista a Mireia Ortega': La bioquímica y divulgadora Mireia Ortega, autora de 'La ciencia y el azar', explica qué son los fagos: virus que infectan solo a las bacterias, no a nuestras células. Cuenta cómo clavan sus \"patas\" en la bacteria, le inyectan su ADN y la hacen reventar desde dentro. Ante el aumento de las bacterias resistentes a los antibióticos, la terapia con fagos, con cócteles de varios tipos o con fagos modificados genéticamente, se investiga como alternativa. Advierte de que aún está en fases iniciales y de que no hay ningún tratamiento aprobado de uso rutinario. Uno de los posibles problemas es que el sistema inmune los rechace. También habla del papel de la inteligencia artificial para encontrar nuevas moléculas contra las bacterias. - 'Materia reservada': Un informe de 73 páginas de un comité del Congreso de Estados Unidos acusa a la CIA de alimentar las teorías de la conspiración sobre el asesinato de Kennedy al ocultar información durante má",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5mU3ykCVWYJy8Ybq2By1rj",
+      "episode_url": "https://open.spotify.com/episode/5mU3ykCVWYJy8Ybq2By1rj",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a05d989feeccede3f9adfaa7c",
+      "duration_ms": 13263402,
+      "explicit": false
+    },
+    {
+      "id": "sucedio-una-noche-6HRw0603IQIpDYRYBQxmR3",
+      "podcast_id": "sucedio-una-noche",
+      "title": "Walt Disney, El fantasma de la ópera y ‘Manos peligrosas’",
+      "description": "Se cumplen 60 años del fallecimiento de uno de los mayores genios que ha conocido el cine. El hombre que más estatuillas ha ganado en la historia de los Oscar, nada menos que 30. Nos referimos a Walt Disney y en este episodio recordamos su historia. También nos ocupamos de uno de los monstruos sagrados del Olimpo del Cine de Terror que vuelve a nuestras carteleras, el Fantasma de la ópera. Hemos hablado con los autores de un curioso cortometraje sobre los Goya y en nuestra sección “Un paseo por mundo criminal” traemos “Manos peligrosas”, un film de Samuel Fuller que mezcla carteristas, bajos fondos y Guerra fría.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6HRw0603IQIpDYRYBQxmR3",
+      "episode_url": "https://open.spotify.com/episode/6HRw0603IQIpDYRYBQxmR3",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afab090bdfe7220b5d3af7278",
+      "duration_ms": 3367549,
+      "explicit": false
+    },
+    {
+      "id": "deforme-semanal-2881quK7ks9RM9BEwJ8Xbr",
+      "podcast_id": "deforme-semanal",
+      "title": "10x07 - LA APATÍA",
+      "description": "El episodio de hoy es especial porque lo grabamos en Madrid en un momento mejor que este, previo a este, en el que no sabíamos que la mitad del país era fascista (a ver, lo intuíamos, pero de alguna forma teníamos la esperanza de que no fuera así, sobre todo Isa, estaba muy esperanzada como podréis observar). En el deforme de hoy venimos en la jornada de reflexión a pensar (sin influir en el voto porque es ilegal y nosotras jamás haríamos eso) en una idea que nos parece interesantísima en los tiempos que corren: LA APATÍA. Lucía escribe desde la cama, en horizontal, comiendo mejillones para sentir la apatía en sus cotas máximas, y nos cuenta que lo que más le interesa es analizar a los comentaristas que tanto hablan de la apatía en los votantes, de quiénes son, por qué tienen esa potestad para comentar sobre política, qué formación tienen... Si te paras a pensarlo te quedas tiesa ¿no hay más opinólogos que nunca? Es una plaga, es impresionante. De tanto opinador, estamos sumidas en la ",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2881quK7ks9RM9BEwJ8Xbr",
+      "episode_url": "https://open.spotify.com/episode/2881quK7ks9RM9BEwJ8Xbr",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
+      "duration_ms": 4849173,
+      "explicit": false
+    },
+    {
+      "id": "el-orden-mundial-76GE6ojfICBOiY4fAKvAJ7",
+      "podcast_id": "el-orden-mundial",
+      "title": "El Orden Mundial | Las consecuencias de romper el cordón sanitario en Alemania",
+      "description": "Ulrich Siegmund, de Alternativa para Alemania (AfD), ha sido elegido jefe del gobierno de Sajonia-Anhalt. Es la primera vez que la extrema derecha lidera un ejecutivo regional en Alemania desde la Segunda Guerra Mundial, y con ello se rompe el cordón sanitario. Al ser una votación secreta, no se sabe quién le ha dado los votos que le faltaban. Se sospecha de algunos diputados de la CDU, mientras que el BSW sostiene que se abstuvo. El canciller Friedrich Merz ha reprochado públicamente esos apoyos y mantiene el veto a la AfD. Edu Saldaña explica que los estados federados tienen competencias en deportaciones, educación, medios públicos y servicios de inteligencia regionales, y plantea que el caso, junto al español, puede servir de precedente en el ciclo electoral europeo, con Francia como gran cita. En Israel, la Knesset ha aprobado el gobierno de Gadi Eisenkot por 58 votos a 50 y Netanyahu pasa a la oposición. Se trata de un ejecutivo frágil de cinco partidos, y los analistas descartan ",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/76GE6ojfICBOiY4fAKvAJ7",
+      "episode_url": "https://open.spotify.com/episode/76GE6ojfICBOiY4fAKvAJ7",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1329cc7dfd23ae58842d5c7c",
+      "duration_ms": 1335849,
       "explicit": false
     },
     {
@@ -1300,8 +1384,8 @@
     {
       "id": "el-orden-mundial-3w5b4L0w6LbXbqc4g7Du5h",
       "podcast_id": "el-orden-mundial",
-      "title": "El Orden Mundial: \"Habrá momentos en que las políticas de Trump choquen contra los intereses de España y Vox es el que más contradicciones tendrá\"",
-      "description": "Eduardo Saldaña analiza en El Orden Mundial de Julia en la onda cómo será la política exterior del nuevo gobierno PP-Vox y cómo responderá en caso de que políticas llevadas a cabo por otros gobiernos, como el de Donald Trump, choquen contra los intereses nacionales de España. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "title": "El Orden Mundial | Después de las elecciones en España: Trump, Le Pen y el futuro de la socialdemocracia europea",
+      "description": "Tras las elecciones en España, Eduardo Saldaña analiza en la Onda qué puede suponer para la política exterior un posible gobierno de PP y Vox. Señala que Vox tendría más tensiones que el PP si los intereses de Trump chocan con los de España, y que el caso de Meloni es una pista de por dónde podría moverse. También plantea cómo encajarían las alianzas internacionales de Vox con la línea europeísta del PP, y las diferencias en Marruecos y la migración. Además, se pregunta qué futuro le queda a la socialdemocracia europea tras la dimisión de Pedro Sánchez y si el resultado marca el inicio de un superciclo electoral que empezaría con las presidenciales francesas. Cierra con el aviso de ocho grandes tecnológicas sobre la necesidad de pasar a una encriptación poscuántica, y con la respuesta a la pregunta de la semana: 85 países mantienen la pena de muerte en su legislación y en 53 se aplica. Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "published_at": "2026-12-06T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/3w5b4L0w6LbXbqc4g7Du5h",
       "episode_url": "https://open.spotify.com/episode/3w5b4L0w6LbXbqc4g7Du5h",
@@ -2666,18 +2750,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-0oakrjjAYtw3LuNg6wL23q",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La noche oscura | Belén Fernández del Pino: \"La discapacidad cambia la vida, pero no decide hasta dónde podemos llegar\"",
-      "description": "Periodista, escritora y conferenciante, Belén Fernández del Pino perdió la pierna izquierda y la movilidad de un brazo en un accidente de tráfico a los 15 años. En esta entrevista repasa cómo afrontó aquel suceso y las operaciones posteriores, y explica la diferencia entre resignarse y aceptar lo ocurrido para seguir adelante. También habla de su libro \"El camino de la superación: Plan B\", nominado a los Premios Vida de Círculo Rojo, y de cómo ha desarrollado nuevas habilidades para practicar deportes como el kayak o el senderismo. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0oakrjjAYtw3LuNg6wL23q",
-      "episode_url": "https://open.spotify.com/episode/0oakrjjAYtw3LuNg6wL23q",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a848147350d8484cef96bfe7a",
-      "duration_ms": 1451968,
-      "explicit": false
-    },
-    {
       "id": "la-ventana-del-cine-1si5oTsHOTDCRVngSnLQRS",
       "podcast_id": "la-ventana-del-cine",
       "title": "La Ventana del Cine con Carlos Boyero | 'Las nuevas desventuras de Cliff Booth'",
@@ -2771,18 +2843,6 @@
       "episode_url": "https://open.spotify.com/episode/2QPTy1s0tK41rYQNoZYqBD",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
       "duration_ms": 1240633,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-6pdk8NeQ1p70czQWJm4cYw",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Lo que la verdad esconde | Enric F. Gel: \"Esto no está para nada claro\"",
-      "description": "El filósofo Enric F. Gel, creador del canal de YouTube \"Adictos a la Filosofía\", presenta su libro \"¿Hay conciencia en tu cerebro?\", un recorrido por las distintas corrientes filosóficas que intentan explicar la naturaleza de la conciencia humana. Explica por qué la neurociencia puede establecer correlaciones entre cerebro y mente, pero no resolver por sí sola la pregunta filosófica de por qué existen. Defiende una \"filosofía del sentido común\" como antídoto frente al escepticismo radical y desmonta frases hechas como \"todo es relativo\". Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6pdk8NeQ1p70czQWJm4cYw",
-      "episode_url": "https://open.spotify.com/episode/6pdk8NeQ1p70czQWJm4cYw",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a05eb0ba1b27c3fa92f697fe9",
-      "duration_ms": 1296469,
       "explicit": false
     },
     {
@@ -3490,7 +3550,7 @@
       "spotify_url": "https://open.spotify.com/episode/0tkpIRyIx7aimKFxyVHDU9",
       "episode_url": "https://open.spotify.com/episode/0tkpIRyIx7aimKFxyVHDU9",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7d2a99cc504418fa64f41bb",
-      "duration_ms": 1196978,
+      "duration_ms": 1202469,
       "explicit": false
     },
     {
@@ -5258,18 +5318,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-0GKYwd4s8sF9ZtFONhJrLh",
-      "podcast_id": "el-ojo-critico",
-      "title": "Javier Marías: “Aquí me paro”, su libro póstumo, con Pilar Reyes",
-      "description": "Pilar Reyes, editora de Javier Marías, visita El Ojo Crítico para presentar “Aquí me paro” (Alfaguara), un libro póstumo concebido por el propio escritor antes de su muerte. La obra reúne 66 textos escritos entre 2001 y 2020, entre artículos, discursos, prólogos, ensayos y piezas breves que permanecían dispersos.Conversamos con Pilar Reyes sobre el origen de este proyecto, ideado por Marías en 2020, y sobre las distintas facetas del autor de “Corazón tan blanco”, “Berta Isla” y “Tu rostro mañana”. Recuerdos autobiográficos, reflexiones sobre su proceso creativo, literatura, cine, series de televisión e incluso fútbol componen este recorrido por su universo intelectual. El título, “Aquí me paro”, fue elegido por su viuda, Carme López Mercader, a partir de uno de los textos incluidos en el volumen.En nuestra sección de novedades musicales, Carlos García Fernández repasa algunos de los lanzamientos discográficos más destacados: “Fudge”, de Michael Kiwanuka; “Mientras el Guadalquivir fluye",
-      "published_at": "2026-10-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0GKYwd4s8sF9ZtFONhJrLh",
-      "episode_url": "https://open.spotify.com/episode/0GKYwd4s8sF9ZtFONhJrLh",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8afd89d22c05e45e78fdb73571",
-      "duration_ms": 2731782,
-      "explicit": false
-    },
-    {
       "id": "la-cultureta-5riAcwToVliWlaL0VaC1sO",
       "podcast_id": "la-cultureta",
       "title": "La Cultureta Gran Reserva: Premios Princesa de Asturias 2026",
@@ -6022,7 +6070,7 @@
       "spotify_url": "https://open.spotify.com/episode/2aRd9uZp9abk0cmvMn0TKg",
       "episode_url": "https://open.spotify.com/episode/2aRd9uZp9abk0cmvMn0TKg",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 830720,
+      "duration_ms": 830746,
       "explicit": false
     },
     {
@@ -7742,18 +7790,6 @@
       "explicit": false
     },
     {
-      "id": "todo-concostrina-4P833PXimqtzt0hYewV9Bh",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 13 de septiembre de 1598: Muere el manirroto, imprudente y fanático Felipe II",
-      "description": "Nieves Concostrina recuerda la figura de Felipe II.",
-      "published_at": "2026-09-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4P833PXimqtzt0hYewV9Bh",
-      "episode_url": "https://open.spotify.com/episode/4P833PXimqtzt0hYewV9Bh",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 860995,
-      "explicit": false
-    },
-    {
       "id": "documentos-rne-7tDitJUHPFJ2JxysOG2k2c",
       "podcast_id": "documentos-rne",
       "title": "La larga sombra del general De Gaulle",
@@ -9058,7 +9094,7 @@
       "spotify_url": "https://open.spotify.com/episode/6qxB3fjze78PYt0VR3Pme0",
       "episode_url": "https://open.spotify.com/episode/6qxB3fjze78PYt0VR3Pme0",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a2043138fa10423af1002145a",
-      "duration_ms": 3072936,
+      "duration_ms": 3072960,
       "explicit": false
     },
     {
@@ -9407,6 +9443,18 @@
       "episode_url": "https://open.spotify.com/episode/2NZtvf4OwSPI4r4JFxKjAL",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
       "duration_ms": 3473952,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-6a6XtahgM38xw561BbJ8gH",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Peripecias funerarias reales",
+      "description": "El nuevo 'Cualquier tiempo pasado fue anterior' va hoy de las peripecias funerarias de nuestros reyes españoles y mucho españoles. De sus caprichos y excentricidades para intentar diferenciarse del pueblo. Por eso a la hora de morirse quieren grandes fastos y grandes gastos, grandes muestras de dolor y mucha parafernalia. Aunque en el féretro, la mayoría de ellos pidieran un sudario o un hábito franciscano para intentar trascender con ‘humildad’. Con Nieves Concostrina acompañada por Emma Vallespinós, Ana Valtierra, Pepe Rubio y Jesús Pozo. Y en la técnica María Jesús Rodríguez.",
+      "published_at": "2026-06-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6a6XtahgM38xw561BbJ8gH",
+      "episode_url": "https://open.spotify.com/episode/6a6XtahgM38xw561BbJ8gH",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3361045,
       "explicit": false
     },
     {
@@ -11654,18 +11702,6 @@
       "explicit": false
     },
     {
-      "id": "un-libro-una-hora-6dMfIJTSCArCduG3l3g0Gp",
-      "podcast_id": "un-libro-una-hora",
-      "title": "'Araceli', una novela sobre la memoria, el dolor y la infancia",
-      "description": "Elsa Morante (Roma, 1912-1985). Es una de las más grandes novelistas italianas del siglo XX. Es la autora de 'Mentira y sortilegio', que obtuvo el Premio Viareggio, 'La isla de Arturo', 'La Historia', 'El chal andaluz', y 'Las extraordinarias aventuras de Caterina'. En 1982 publicó 'Araceli', su última novela.",
-      "published_at": "2026-03-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6dMfIJTSCArCduG3l3g0Gp",
-      "episode_url": "https://open.spotify.com/episode/6dMfIJTSCArCduG3l3g0Gp",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
-      "duration_ms": 3264696,
-      "explicit": false
-    },
-    {
       "id": "sucedio-una-noche-1hjssmhbxhmzT7wqQruZmT",
       "podcast_id": "sucedio-una-noche",
       "title": "Visconti, ‘La vida de Pi’ y Oscars",
@@ -12179,18 +12215,6 @@
       "episode_url": "https://open.spotify.com/episode/5Bgm6niUwf2s9hZt9AsJhr",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8af3e1d6bc414f24daf475be5b",
       "duration_ms": 3317438,
-      "explicit": false
-    },
-    {
-      "id": "sucedio-una-noche-3jpG1M9ABgzRfre5d7ESCT",
-      "podcast_id": "sucedio-una-noche",
-      "title": "‘Taxi driver’, Daniel Day Lewis y ‘Los tres mosqueteros’",
-      "description": "En este episodio repasamos uno de los títulos más importantes del cine norteamericano moderno como es “Taxi driver”, la película de Martin Scorsese protagonizada por Robert De Niro y Jodie Foster entre otros. Para celebrar el regreso al cine de Daniel Day Lewis después de ocho años retirado del mismo, le hemos echado un vistazo al capítulo de nuestra “Enciclopedia curiosa del cine” dedicado a este actor tan particular. Charlamos con la compositora nominada al Goya este año Carla F. Benedicto y en la sección “En pos de la aventura” tenemos nuestra versión favorita de las muchas que se han rodado sobre la famosa novela de Alejandro Dumas: “Los tres mosqueteros, los diamantes de la reina”, dirigida por Richard Lester en 1973 con un reparto multiestelar.",
-      "published_at": "2026-02-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3jpG1M9ABgzRfre5d7ESCT",
-      "episode_url": "https://open.spotify.com/episode/3jpG1M9ABgzRfre5d7ESCT",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1e04d8ec54ab4bdbb0da3d5c",
-      "duration_ms": 3430848,
       "explicit": false
     },
     {
@@ -12803,18 +12827,6 @@
       "episode_url": "https://open.spotify.com/episode/2micEMIVtZtLB5UtRO5JSb",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a3f0f96bbd40c4889f74edd26",
       "duration_ms": 4036756,
-      "explicit": false
-    },
-    {
-      "id": "el-orden-mundial-4N1Vp7MDL75enRAT73tabv",
-      "podcast_id": "el-orden-mundial",
-      "title": "El Orden Mundial: Trump contra las 'personas horribles' en Venezuela",
-      "description": "En este episodio: - La situación de la líder opositora venezolana María Corina Machado, quien viajó a Oslo para recibir el Premio Nobel de la Paz. Este premio ha revitalizado la causa de la oposición venezolana a nivel internacional y la ha vuelto a colocar en el foco de la agenda. La presión de Estados Unidos ha contribuido también a reforzar la causa opositora venezolana. Washington además ha incautado un petrolero venezolano en el Caribe, una prueba de que Trump se atreve a ir aún más allá y atacar la principal fuente de ingresos de Caracas. - Las elecciones presidenciales en Chile, donde el candidato de ultraderecha José Antonio Kast, heredero del pinochetismo, se enfrenta al candidato de izquierda Gabriel Boric. El fracaso de Boric en reformar la Constitución y su falta de respuesta a la inseguridad han contribuido al auge de Kast. - La visita del presidente de la Autoridad Nacional Palestina, Mahmud Abbas, a España, y la importancia de este apoyo diplomático para la causa palesti",
-      "published_at": "2025-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4N1Vp7MDL75enRAT73tabv",
-      "episode_url": "https://open.spotify.com/episode/4N1Vp7MDL75enRAT73tabv",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a69b08cf428c472adb67725f1",
-      "duration_ms": 1138729,
       "explicit": false
     },
     {
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae10eb7adf567c75a09c54699",
       "duration_ms": 4056111,
-      "explicit": false
-    },
-    {
-      "id": "las-hijas-de-felipe-2fgOi4BL5jkEPB6gGoT1Vb",
-      "podcast_id": "las-hijas-de-felipe",
-      "title": "La Caridad Carnal",
-      "description": "Turbadísimas y apesadumbradas al darnos cuenta de que en esta temporada escasean los estrellatos conventuales, y resignadas a transitar una vez más el calvario del sonrojo, en esta ordinariez de episodio os regalamos la incorporación más socialité, estratega y casquivana de vuestros cuadernitos de monjas. ¿Su nombre? Giulia di Marco. ¿Su pecado? Haber jugado, como haría cualquiera, a fingir un poquito de santidad y haber fundado, en secreto, la secta poliamorosa más exclusiva de Nápoles. Bienvenidas, amigas, a este recorrido por los cuartos oscuros del virreinato napolitano, la trieja más maquinadora de Italia, un club de swingers frecuentado por monjas, curas, obispos, virreyes, tarifas planas con dios, insólitas terapias de fertilidad, el inquietante espacio Santo Amor y guerras encarnizadas entre dominicos y jesuitas. Acompañadnos en nuestra incursión en las truculencias de la Caridad Carnal: la comunidad pansexual, el cenáculo orgiástico, los Illuminati de Eros. Os garantizamos, es",
-      "published_at": "2025-03-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
-      "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
-      "duration_ms": 4143725,
       "explicit": false
     }
   ],
