@@ -1,6 +1,138 @@
 {
-  "updated_at": "2026-12-12T09:33:02.426910+00:00",
+  "updated_at": "2026-12-13T04:24:31.285444+00:00",
   "episodes": [
+    {
+      "id": "ser-historia-5oyeUjc5eIdNBWZlDF32Fj",
+      "podcast_id": "ser-historia",
+      "title": "Cronovisor |",
+      "description": "Claude Monet fue criticado como impresionista por un crítico que como hacen todos los de su calaña, se atrevió a hablar de algo de lo que él estaba totalmente incapacitado para hacer. Monet es el mago de la luz y el color. En una época en la que la fotografía venía pisando fuerte se atrevió a proponer un nuevo lenguaje al arte que lo culminaría en un movimiento artístico sin parangón.",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5oyeUjc5eIdNBWZlDF32Fj",
+      "episode_url": "https://open.spotify.com/episode/5oyeUjc5eIdNBWZlDF32Fj",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a537b8bb7c07bfd5dbffc2739",
+      "duration_ms": 2102805,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-38WJUuxnRKwqkKMH6Wqlt4",
+      "podcast_id": "ser-historia",
+      "title": "SER Historia | Monet",
+      "description": "Comenzamos este nuevo programa de SER historia viajando a la historia de la pintura en una de las épocas más apasionantes, los inicios del impresionismo. Claude Monet será el protagonista del cronovisor de esta semana junto a Jesús Callejo. Seguidamente Eduardo Caamaño, autor de La época victoriana (Almuzara, 2026) nos habla de la historia menos conocida de esta etapa de la Inglaterra del siglo XIX. Pablo Arias en su sección de Historia de la Ciencia 2.0 nos trae la figura de un gran desconocido, el padre de la física en España, Blas Cabrera y Felipe. Y acabamos el programa con el músico Luis Antonio Muñoz que acaba de publicar La música de los Illuminati (La Esfera de los Libros, 2026).",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/38WJUuxnRKwqkKMH6Wqlt4",
+      "episode_url": "https://open.spotify.com/episode/38WJUuxnRKwqkKMH6Wqlt4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a2a6d21b3188e41996a1fde4e",
+      "duration_ms": 5878748,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-7DGenlL5ntsgAO56WFSnD5",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Black Future | ¿Y si dejar de trabajar significara no poder dejar de jugar? El 2050 de Daniel",
+      "description": "Mado Martínez imagina un Madrid de 2050 en el que la inteligencia artificial ha acabado con el empleo y los ciudadanos consiguen créditos para comer jugando a videojuegos. Daniel, un antiguo trabajador de comunicación, pasa jornadas de 16 horas conectado mientras su hija Emma sufre las consecuencias de cada derrota. El relato se apoya en datos reales, como las advertencias del Fondo Monetario Internacional o el estudio de la Organización Internacional del Trabajo, y en la previsión de Keynes de 1930 sobre la jornada de 15 horas. También plantea una alternativa: las comunidades de \"desconectados\", que viven al margen del sistema. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7DGenlL5ntsgAO56WFSnD5",
+      "episode_url": "https://open.spotify.com/episode/7DGenlL5ntsgAO56WFSnD5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a136e76d636db2390b9da3df7",
+      "duration_ms": 906944,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-2u81jR55CZe6k0lXCTlrFc",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Chispa nocturna | Cómo los caballos usan el azufre como combustible extra cuando les falta oxígeno",
+      "description": "Un equipo de la Universidad Vanderbilt, liderado por Gianni Castiglione, ha publicado en 'Nature Communications' cómo los caballos producen sulfuro de hidrógeno y lo aprovechan como fuente adicional de energía sin intoxicarse. Según el estudio, los équidos cuentan con un gen duplicado, Cars1, y con niveles elevados de una enzima que ayuda a procesar este compuesto. Los investigadores quieren explorar si este mecanismo podría servir en enfermedades neurodegenerativas o en el síndrome de Down. Los experimentos se han hecho con células, no con animales vivos corriendo, así que esas posibles aplicaciones siguen siendo una hipótesis. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2u81jR55CZe6k0lXCTlrFc",
+      "episode_url": "https://open.spotify.com/episode/2u81jR55CZe6k0lXCTlrFc",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a71973c46232c56f359cc5eab",
+      "duration_ms": 303125,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-55stGArY9Y1L7lKOdbl3SQ",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La nueva era | Los estorninos negros eligen pareja mucho antes de la primavera",
+      "description": "Roger Fusté, investigador del Museo Nacional de Ciencias Naturales, explica un estudio con estorninos negros de la sierra norte de Madrid. Los investigadores marcan a las aves con microchips y los detectan en comederos, lo que les permite saber qué individuos se relacionan entre sí. Han comprobado que las parejas que crían en primavera ya se asociaban durante el otoño y el invierno anteriores, y no al comienzo de la primavera, como se solía suponer. Los científicos todavía investigan por qué se forman tan pronto y qué ventaja les aporta. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
+      "episode_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8acad245ab5c29e6d57b7cd683",
+      "duration_ms": 901994,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-1ZfQIfPvYIYLXIwR6Rc1Ov",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Si no me crees, compruébalo | Los héroes de todo el mundo siguen un mismo patrón, y empezó en el Mediterráneo oriental",
+      "description": "El físico Aaron Adair ha comparado las historias de 36 héroes de Grecia, Irlanda, India, China, el Congo y Polinesia, entre ellos Aquiles, Heracles, Gilgamesh, el rey Arturo y Krishna. A partir del patrón de 22 rasgos que fijó Lord Raglan en 1936, propone uno propio de 17 rasgos en el que lo decisivo es vencer a un enemigo sobrenatural que amenaza al pueblo. Según su estudio, publicado en 'PLoS One', solo Gilgamesh podría corresponder a un personaje real. Además, cuanto más lejos del Mediterráneo oriental, más tarde aparece por escrito un relato que cumpla el patrón. El propio autor admite limitaciones: la muestra es pequeña, la eligió él y todos los héroes analizados son varones. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1ZfQIfPvYIYLXIwR6Rc1Ov",
+      "episode_url": "https://open.spotify.com/episode/1ZfQIfPvYIYLXIwR6Rc1Ov",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fd6f37618a1d3c741f00755",
+      "duration_ms": 387669,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-1PgbDKvKdFicI4c38Kpene",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Mujeres con alma | Las seis hermanas Mitford: fascistas, comunistas y una duquesa en la Inglaterra del siglo XX",
+      "description": "Carmen Posadas repasa 'Las Mitford' (Espasa), su decimotercera novela, que retrata a seis hermanas de una familia aristocrática arruinada y criadas sin escolarizar. De ellas salieron una gran escritora, dos fascistas, una comunista y una duquesa, y la sexta, Pamela, es la voz que narra la historia. La autora cuenta cómo sus destinos se cruzaron con Hitler, la Guerra Civil española, los Churchill y los Kennedy, en un siglo XX que vio declinar el mundo de la gran aristocracia. Todo lo inverosímil del libro, asegura, es cierto. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1PgbDKvKdFicI4c38Kpene",
+      "episode_url": "https://open.spotify.com/episode/1PgbDKvKdFicI4c38Kpene",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8acf79f03b0a37b9184183b91c",
+      "duration_ms": 1563882,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-0TsPLUaAYYfaVkV8haWcOw",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "De tú a tú | Nativel Preciado, medio siglo en la fila cero de la historia: 'Secretos y mentiras'",
+      "description": "La periodista Nativel Preciado presenta 'Secretos y mentiras. Crónica sentimental de la Transición' (Espasa), un libro de microhistorias y confidencias con los protagonistas de aquellos años. Recuerda anécdotas como su célebre entrevista a Manuel Fraga, la ley del divorcio de Fernández Ordóñez, la llegada de Gregorio Peces-Barba al Congreso y su experiencia en el golpe del 23-F. Compara el periodismo y la política de entonces con los de ahora, y reflexiona sobre la esperanza de aquella época frente a la incertidumbre actual y sobre las lecciones que dejó la pandemia. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0TsPLUaAYYfaVkV8haWcOw",
+      "episode_url": "https://open.spotify.com/episode/0TsPLUaAYYfaVkV8haWcOw",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac29aaac563017315f29b0e05",
+      "duration_ms": 1618901,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-2lQr5XStGViACddX84t1eu",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Materia reservada | Los nuevos papeles de Kennedy: la CIA ocultó que vigilaba a Oswald",
+      "description": "Un informe de 73 páginas de un comité del Congreso de Estados Unidos acusa a la CIA de alimentar las teorías de la conspiración sobre el asesinato de Kennedy al ocultar información durante más de seis décadas. Según los documentos, la agencia investigó a Lee Harvey Oswald durante años e interceptó su correspondencia, aunque su jefe de contrainteligencia, James Angleton, negó ante el Congreso en 1978 que hubiera operaciones contra él. El informe también cuestiona cómo se determinó la tesis del tirador único, con testimonios de médicos y agentes que discrepan, y recoge la preocupación de Robert Kennedy por una posible conspiración política interna. Fernando Rueda repasa los datos y recuerda que, lejos de resolver el misterio, los papeles abren nuevas preguntas. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
+      "episode_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a538d6bcdd00f47bd04b86892",
+      "duration_ms": 1159296,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-1enV9yfYAT5wyV3kLfuWOt",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "El argonauta del misterio | El caso de la oleada OVNI gallega que Carballal sigue sin poder explicar",
+      "description": "Emmanuel Carballal repasa la gran oleada OVNI de Galicia de 1995 y 1996, con más de 200 casos recogidos en pocos meses y una concentración geográfica llamativa en la provincia de Lugo. Esa oleada tenía una posible explicación en pruebas militares de un avión no tripulado secreto, hasta que el 7 de marzo de 1996 un ganadero de una aldea lucense aseguró haber visto descender seres de una esfera transparente. Carballal explica qué encontraron él y sus compañeros al llegar al lugar: huellas de unos 40 centímetros y testimonios de vecinos que no creían la historia. Dice que es el único caso de la oleada que se les quedó sin resolver. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1enV9yfYAT5wyV3kLfuWOt",
+      "episode_url": "https://open.spotify.com/episode/1enV9yfYAT5wyV3kLfuWOt",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a81b0a2deff9d7a5113811d92",
+      "duration_ms": 1377984,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-3MlH2nKlx8lQrhj3egM4oo",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Mireya Ortega: \"Las bacterias nos matan más que los virus\"",
+      "description": "La licenciada en Bioquímica y divulgadora científica Mireya Ortega, autora de 'La ciencia y el azar', explica qué son los fagos: virus que infectan solo a las bacterias, introducen en ellas su ADN y acaban haciéndolas estallar. Ante el aumento de las bacterias resistentes a los antibióticos, crece el interés por usarlos como terapia, con cócteles de fagos o modificaciones genéticas para evitar resistencias y el rechazo del sistema inmune. Ortega subraya que la investigación sigue en fases iniciales, que se han probado en pacientes sin alternativas y que la inteligencia artificial puede acelerar la búsqueda de nuevas moléculas. También recuerda que los fagos no son seres vivos ni piensan: actúan por pura química. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3MlH2nKlx8lQrhj3egM4oo",
+      "episode_url": "https://open.spotify.com/episode/3MlH2nKlx8lQrhj3egM4oo",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a80a4d039328d6246954f1b9e",
+      "duration_ms": 1223082,
+      "explicit": false
+    },
     {
       "id": "la-estacion-azul-5KdP1r8YoWREiwMYjcLuDe",
       "podcast_id": "la-estacion-azul",
@@ -14,15 +146,63 @@
       "explicit": false
     },
     {
+      "id": "el-ojo-critico-4IYFBONmPkVns2sXFCNkzl",
+      "podcast_id": "el-ojo-critico",
+      "title": "Rafael Moneo, el constructor de las ideas",
+      "description": "Recibimos a Carmen Díez, catedrática de Composición Arquitectónica en la Universidad de Zaragoza y autora de \"Rafael Moneo. Construir las ideas (1954-2024)\", publicado por Acantilado. Después, repasamos con Laura Martínez los Premios Ojo Crítico 2026. Terminamos con nuestra maestra del arte, Carla Serrano, para hablar del arte callejero y Banksy.",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4IYFBONmPkVns2sXFCNkzl",
+      "episode_url": "https://open.spotify.com/episode/4IYFBONmPkVns2sXFCNkzl",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a168bd52f1638a8331f9661e6",
+      "duration_ms": 3276957,
+      "explicit": false
+    },
+    {
+      "id": "la-cultureta-3gpQDaYdlycVtDaJ6ZU2Hi",
+      "podcast_id": "la-cultureta",
+      "title": "Molan los jueves",
+      "description": "Molan los jueves",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3gpQDaYdlycVtDaJ6ZU2Hi",
+      "episode_url": "https://open.spotify.com/episode/3gpQDaYdlycVtDaJ6ZU2Hi",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c696828b653f41ac447b0f1",
+      "duration_ms": 234866,
+      "explicit": false
+    },
+    {
       "id": "la-cultureta-4RI8BSODuOXf0oMrQCHkRL",
       "podcast_id": "la-cultureta",
-      "title": "La cultureta 12/12/2026",
-      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
+      "title": "La Cultureta Gran Reserva: Rilke y el arte de mirar, desde el Museo del Prado",
+      "description": "En el centenario de la muerte de Rainer Maria Rilke, visitamos la exposición que el Museo del Prado dedica a la relación del poeta con España y su arte. Además, hablamos de Mirar el Prado, el nuevo libro de Alejandro Vergara sobre nuestra manera de contemplar y entender las obras de arte. Con Rubén Amón, Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-12-12T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/4RI8BSODuOXf0oMrQCHkRL",
       "episode_url": "https://open.spotify.com/episode/4RI8BSODuOXf0oMrQCHkRL",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af527e3ac65b64783c00144dc",
       "duration_ms": 5395242,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-1X729UloHzbSRrUJLei9Ob",
+      "podcast_id": "ser-historia",
+      "title": "Entrevistas | Viajamos a Papúa Nueva Guinea",
+      "description": "Nos vamos hoy con las maletas hasta Oceanía con Luis Tobajas, del canal de YouTube Desafío Viajero para conocer la historia de Papúa Nueva Guinea.",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1X729UloHzbSRrUJLei9Ob",
+      "episode_url": "https://open.spotify.com/episode/1X729UloHzbSRrUJLei9Ob",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1141394,
+      "explicit": false
+    },
+    {
+      "id": "el-abrazo-del-oso-5RaslsRgUX6fpyaCU4dGJi",
+      "podcast_id": "el-abrazo-del-oso",
+      "title": "Mujeres obreras en la Inglaterra victoriana",
+      "description": "En los orígenes de la lucha feminista encontramos momentos históricos clave y escenarios, sostenidos a lo largo de muchas décadas, en los que la situación de la mujer acumuló una enorme cantidad de injusticias hasta estallar en movilizaciones y cambios profundos. Hoy nos vamos al Siglo XIX para conocer a las mujeres obreras de la Inglaterra victoriana. Como en otros tiempos y lugares, a la profunda desigualdad sufrida por la pobreza, se une la de ser mujeres en un mundo en el que, incluso desde los propios compañeros de lucha proletaria, son tratadas como una amenaza ante la consecución de mejoras para los hombres. En tiempos en que los avances en igualdad se ven cuestionados por ciertos sectores, se hace incluso más necesario hablar de historia, y recordar los orígenes y las causas de una lucha imprescindible de la que nadie debería descolgarse nunca. Programa remasterizado el 13 de diciembre de 2026, emitido originalmente el 7 de marzo de 2020. Accede a más contenidos extra y haz pos",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5RaslsRgUX6fpyaCU4dGJi",
+      "episode_url": "https://open.spotify.com/episode/5RaslsRgUX6fpyaCU4dGJi",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5a01394aa56286a0463aa819",
+      "duration_ms": 7476456,
       "explicit": false
     },
     {
@@ -95,6 +275,30 @@
       "episode_url": "https://open.spotify.com/episode/5IvvMl0tjlhtLd4Wvrki7p",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a5b761cda2f9193b6a81b4dc2",
       "duration_ms": 1759168,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-7hiPsT8fgSnPPZUHqLgaYH",
+      "podcast_id": "ser-historia",
+      "title": "Los libros de Candela |",
+      "description": "Candela Asenjo nos trae hoy la historia del telescopio Nancy Grace Roman, que permitirá generar imágenes de altísima calidad del universo nunca antes vistas.",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7hiPsT8fgSnPPZUHqLgaYH",
+      "episode_url": "https://open.spotify.com/episode/7hiPsT8fgSnPPZUHqLgaYH",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7d679b31d879c820bddf3456",
+      "duration_ms": 621035,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-6Cv35nkdDTAV2D1cihE9Ht",
+      "podcast_id": "ser-historia",
+      "title": "Entrevistas | La religión egipcia",
+      "description": "Elisa Castel, egiptóloga, nos abre las puertas del complejo mundo de la religión egipcia. Acaba de publicar 'Dioses, genios, demonios y epítetos en el antiguo Egipto'.",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6Cv35nkdDTAV2D1cihE9Ht",
+      "episode_url": "https://open.spotify.com/episode/6Cv35nkdDTAV2D1cihE9Ht",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1215869,
       "explicit": false
     },
     {
@@ -1617,19 +1821,19 @@
       "published_at": "2026-12-02T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/4BOx2mrXnFPMKq0TVMaunA",
       "episode_url": "https://open.spotify.com/episode/4BOx2mrXnFPMKq0TVMaunA",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3a7ad8d481642c14dc67e4a2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
       "duration_ms": 851748,
       "explicit": false
     },
     {
       "id": "ser-historia-3Lx9AjEtbnstkjxceJyFMR",
       "podcast_id": "ser-historia",
-      "title": "HIstoria de las palabras | Urraca | SER Historia | Audio | Cadena SER",
+      "title": "Historia de las palabras | Urraca",
       "description": "José Luis Díaz Prieto, nuestro palabrista, nos habla del origen e historia de la palabra «urraca».",
       "published_at": "2026-12-02T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/3Lx9AjEtbnstkjxceJyFMR",
       "episode_url": "https://open.spotify.com/episode/3Lx9AjEtbnstkjxceJyFMR",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3a7ad8d481642c14dc67e4a2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
       "duration_ms": 540029,
       "explicit": false
     },
@@ -1641,7 +1845,7 @@
       "published_at": "2026-12-02T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/3hGeeLxbZRtQ6ViggkFJC3",
       "episode_url": "https://open.spotify.com/episode/3hGeeLxbZRtQ6ViggkFJC3",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3a7ad8d481642c14dc67e4a2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
       "duration_ms": 1145626,
       "explicit": false
     },
@@ -1739,18 +1943,6 @@
       "episode_url": "https://open.spotify.com/episode/5OdopSI7GwbFMWSonY7s79",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
       "duration_ms": 783856,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-6zlh0bRXCXwmOAsasQrf0C",
-      "podcast_id": "ser-historia",
-      "title": "La tragedia que persiguió a Rudyard Kipling: forzó a su hijo a ir a la guerra siendo miope y su cuerpo tardó 77 años en aparecer",
-      "description": "Las ansias imperialistas del escritor le persiguieron para siempre",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6zlh0bRXCXwmOAsasQrf0C",
-      "episode_url": "https://open.spotify.com/episode/6zlh0bRXCXwmOAsasQrf0C",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a61680a88931664c7ab6c346f",
-      "duration_ms": 103131,
       "explicit": false
     },
     {
@@ -1990,7 +2182,7 @@
       "spotify_url": "https://open.spotify.com/episode/7zQaIjE6l3e7KPgTMoOCVD",
       "episode_url": "https://open.spotify.com/episode/7zQaIjE6l3e7KPgTMoOCVD",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fd980f86a5aca7476acb6ab",
-      "duration_ms": 2033974,
+      "duration_ms": 2034024,
       "explicit": false
     },
     {
@@ -2561,7 +2753,7 @@
       "id": "ser-historia-04AcWrZARt46KJkEUmeuKq",
       "podcast_id": "ser-historia",
       "title": "Historia de la ciencia 2.0 | El metro",
-      "description": "Nuestro colaborador Pablo Arias nos trae hoy en su sección la historia de uno de los transportes más usados en el mundo: el metro",
+      "description": "Nuestro colaborador Pablo Arias nos trae hoy en su sección la historia de uno de los transportes más usados en el mundo: el metro.",
       "published_at": "2026-11-24T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/04AcWrZARt46KJkEUmeuKq",
       "episode_url": "https://open.spotify.com/episode/04AcWrZARt46KJkEUmeuKq",
@@ -2578,7 +2770,7 @@
       "spotify_url": "https://open.spotify.com/episode/2QPTy1s0tK41rYQNoZYqBD",
       "episode_url": "https://open.spotify.com/episode/2QPTy1s0tK41rYQNoZYqBD",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1240607,
+      "duration_ms": 1240633,
       "explicit": false
     },
     {
@@ -2591,18 +2783,6 @@
       "episode_url": "https://open.spotify.com/episode/6pdk8NeQ1p70czQWJm4cYw",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a05eb0ba1b27c3fa92f697fe9",
       "duration_ms": 1296469,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-74yLT4rnaSEjCWknZEKAln",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Cuéntame cómo pasó | Los pueblos del mar: el colapso climático que hundió el Mediterráneo hace más de 3.000 años",
-      "description": "El escritor canario Carlos Jesús Pérez Simancas presenta \"Los pueblos del mar\", el ensayo que amplía su anterior \"Troya y la ira de Aquiles\", ganador del Premio Internacional de Divulgación Histórica Juan Antonio Cebrián - Villa de Crevillent. En la entrevista explica que, frente al mito de un único enemigo invasor, aquellas migraciones de alrededor del 1200 a.C. reunieron a grupos muy distintos empujados por una crisis climática y alimentaria que golpeó a potencias como Egipto, los hititas o el mundo micénico. También repasa cómo el faraón Ramsés III intentó negociar y frenar aquellas oleadas, y traza paralelismos entre aquel éxodo y los desplazamientos de población actuales. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/74yLT4rnaSEjCWknZEKAln",
-      "episode_url": "https://open.spotify.com/episode/74yLT4rnaSEjCWknZEKAln",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abfca35555d7711fe3fd6aa57",
-      "duration_ms": 1449834,
       "explicit": false
     },
     {
@@ -2675,42 +2855,6 @@
       "episode_url": "https://open.spotify.com/episode/3EnQ5lv0m8MoYJR0Aqfmfc",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
       "duration_ms": 3146161,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-1c4xPGbpthO674vdbg3Cbq",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Sin límites | Jesús Reiriz: \"Me hice con la partida de defunción para certificar que, en efecto, estaba muerto cuando lo vi\"",
-      "description": "El historiador y periodista coruñés Jesús Reiriz relata a Miguel Pedrero en 'Sin límites' cuatro encuentros vividos entre 2008 y 2026 con personas que, según descubrió después, ya habían fallecido en el momento del saludo. En cada ocasión mantuvo conversaciones cotidianas sin notar nada extraño, hasta que más tarde comprobó, incluso con la partida de defunción en la mano, que esas personas estaban muertas cuando las vio. El último episodio, vivido este verano en un supermercado de A Coruña, resultó especialmente sorprendente al tratarse de una charla prolongada con una vecina que había fallecido semanas antes. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1c4xPGbpthO674vdbg3Cbq",
-      "episode_url": "https://open.spotify.com/episode/1c4xPGbpthO674vdbg3Cbq",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0c90ad5594754d6221a22bfd",
-      "duration_ms": 1557568,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-7vYNbrXpKkg8HLP5ajARMh",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Tertulia Zona Cero | ¿Es el misterioso 1998 KY26 la sonda soviética Fobos 1, perdida hace 40 años?",
-      "description": "La tertulia repasa el nuevo fracaso de la última cumbre del clima y analiza la inquietante hipótesis del astrofísico Avi Loeb, según la cual el objeto 1998 KY26, que se acerca a la Tierra, podría ser en realidad la sonda soviética Fobos 1, perdida en 1988. También se detalla un estudio que calcula el colapso casi total de los satélites en órbita si estallara una bomba nuclear a 500 kilómetros de altura, como ya sugirió en menor medida la prueba Starfish Prime de 1962. Completan el programa el hallazgo de un cadáver decapitado en una turbera de Irlanda del Norte, nuevos indicios de agua en Marte, un estudio sobre el lenguaje de los gatos y una reflexión sobre los riesgos de convertir la inteligencia artificial en un confidente emocional. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7vYNbrXpKkg8HLP5ajARMh",
-      "episode_url": "https://open.spotify.com/episode/7vYNbrXpKkg8HLP5ajARMh",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a191aed23d8258d54bbb82084",
-      "duration_ms": 5576213,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-7bM9KR2p51Ce4E130fdfKI",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La Rosa de los Vientos 23/11/2026 | Oro y marfil bajo las dunas de Trafalgar",
-      "description": "En este programa: - 'Tertulia Zona Cero': La tertulia repasa el nuevo fracaso de la última cumbre del clima y analiza la inquietante hipótesis del astrofísico Avi Loeb, según la cual el objeto 1998 KY26, que se acerca a la Tierra, podría ser en realidad la sonda soviética Fobos 1, perdida en 1988. También se detalla un estudio que calcula el colapso casi total de los satélites en órbita si estallara una bomba nuclear a 500 kilómetros de altura, como ya sugirió en menor medida la prueba Starfish Prime de 1962. Completan el programa el hallazgo de un cadáver decapitado en una turbera de Irlanda del Norte, nuevos indicios de agua en Marte, un estudio sobre el lenguaje de los gatos y una reflexión sobre los riesgos de convertir la inteligencia artificial en un confidente emocional. - 'Sin límites': El historiador y periodista coruñés Jesús Reiriz relata a Miguel Pedrero en 'Sin límites' cuatro encuentros vividos entre 2008 y 2026 con personas que, según descubrió después, ya habían falleci",
-      "published_at": "2026-11-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7bM9KR2p51Ce4E130fdfKI",
-      "episode_url": "https://open.spotify.com/episode/7bM9KR2p51Ce4E130fdfKI",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4b9a04636abcf1c9dca18359",
-      "duration_ms": 13100411,
       "explicit": false
     },
     {
@@ -2795,66 +2939,6 @@
       "episode_url": "https://open.spotify.com/episode/0OoCoNSUyMaJtnOEAmb4cV",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a1bcf08732887e016c7e8ffff",
       "duration_ms": 3171449,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-5dKPxLQosTDiiI18F84qgr",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Chispa nocturna | Por qué el Van Gogh más caro de la historia estuvo a punto de no subastarse",
-      "description": "La venta de \"Castaños en flor\" de Van Gogh por 190,4 millones de dólares, un récord para el pintor, estuvo a punto de frustrarse por una reclamación de última hora. Los herederos del editor judío alemán Samuel Fischer, antiguo propietario del cuadro, sostenían que su familia lo había malvendido en 1936 huyendo de la persecución nazi. Sotheby's medió entre esos herederos y la familia argentina de Carlos Pedro Blaquier y Nelly Arrieta de Blaquier, propietaria de la obra desde 1975, hasta cerrar un acuerdo que permitió que la subasta siguiera adelante. Según la experta en crímenes de arte Claribel Terré Morell, este tipo de pactos es habitual cuando una obra cambia de manos a lo largo de los años. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5dKPxLQosTDiiI18F84qgr",
-      "episode_url": "https://open.spotify.com/episode/5dKPxLQosTDiiI18F84qgr",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a09bf3b78033dec18f0594357",
-      "duration_ms": 175914,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-3GX9vVMu7GsRs2KbIdorwG",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Lo que la mentira esconde | Julian Sancton: \"Es un tesoro que pertenece a la humanidad\"",
-      "description": "El periodista Julian Sancton repasa en su libro \"La fortuna de Neptuno\" (Capitán Swing) la historia del galeón español San José, hundido frente a las costas de Cartagena de Indias en 1708 y localizado en 2015 por el arqueólogo Roger Dooley, tras décadas de investigación en el Archivo General de Indias de Sevilla. El cargamento de oro, plata y esmeraldas se estima, según los cálculos del propio autor, entre 1.000 y 2.000 millones de dólares. El hallazgo ha desatado una disputa legal entre Colombia y la empresa cazatesoros Sea Search Armada, a la que se suman las reclamaciones de España y de comunidades indígenas. Sancton defiende que, más allá de los litigios, se trata de un tesoro que pertenece a toda la humanidad. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3GX9vVMu7GsRs2KbIdorwG",
-      "episode_url": "https://open.spotify.com/episode/3GX9vVMu7GsRs2KbIdorwG",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7993c93ab81ab1a9b63ed5f5",
-      "duration_ms": 928298,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-31ldqnajzqyRWOHnP9t8CJ",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Mujeres con alma | Laia San José Beltrán: \"Freya es la diosa de la magia y de la guerra, no solo del amor\"",
-      "description": "La historiadora Laia San José Beltrán presenta \"Tejedoras de destinos\" (Roca Editorial), su nuevo ensayo sobre el papel oculto de las mujeres en la mitología nórdica, tras el éxito de \"La huella vikinga\". A partir de la diosa Freya, remonta su investigación hasta las figurillas femeninas del Paleolítico y las enigmáticas \"bailarinas del sol\" de la Edad del Bronce escandinava. La autora distingue entre hipótesis y certezas arqueológicas y explica cómo el cristianismo y la historiografía posterior transformaron y relegaron a estas divinidades femeninas. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/31ldqnajzqyRWOHnP9t8CJ",
-      "episode_url": "https://open.spotify.com/episode/31ldqnajzqyRWOHnP9t8CJ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a285ebab3ccb088eeb3dd77d6",
-      "duration_ms": 1908096,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-629Gelg7Q0pQ59rXs7qJn6",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Black Future | ¿Pueden secuestrar tu mente sin que lo notes?",
-      "description": "Un hombre se despierta un día convencido de que debe matar a su esposa, sin rastro de odio ni duda: simplemente \"sabe\" que tiene que hacerlo. Cuando la policía descubre que otros 17 hombres en distintas ciudades intentaron el mismo crimen la misma mañana, todos repitiendo la misma frase, surge la pregunta de si alguien consiguió secuestrar sus mentes sin que ellos lo supieran. A partir de ahí se analiza hasta qué punto la inteligencia artificial, las interfaces cerebro-ordenador, la neuroestimulación o la manipulación de la memoria podrían acercarnos a ese escenario, con referencias a experimentos reales como los de Elizabeth Loftus sobre falsos recuerdos o los estudios sobre el algoritmo de Twitter publicados en Nature. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/629Gelg7Q0pQ59rXs7qJn6",
-      "episode_url": "https://open.spotify.com/episode/629Gelg7Q0pQ59rXs7qJn6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8adb31aafc3906461a60de65d6",
-      "duration_ms": 1083626,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-53Jjs3oRUi6gvLaOeqZk9a",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Si no me crees, compruébalo | Los inviernos en España en 2050: hasta diez días menos de frío extremo al año",
-      "description": "Un estudio publicado en la revista Atmospheric Research, firmado por los investigadores Nieves Lorenzo, Alejandro Díaz, Alberto Martí y Dominic Royé, proyecta cómo serán los inviernos españoles en el horizonte de 2050. Las simulaciones climáticas apuntan a que los días de ola de frío en la Península Ibérica pasarán de una media histórica de 20,7 al año a solo unos diez, con una intensidad entre un 43% y un 54% menor. El trabajo constata además que las noches se calientan más deprisa que los días y recuerda que los ocho últimos inviernos en España ya han sido más cálidos de lo habitual. Los autores advierten, no obstante, de que esta tendencia no descarta la llegada puntual de alguna irrupción ártica excepcional para la que cada vez estaremos menos preparados. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/53Jjs3oRUi6gvLaOeqZk9a",
-      "episode_url": "https://open.spotify.com/episode/53Jjs3oRUi6gvLaOeqZk9a",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acaceb8516514a8acf3feb84b",
-      "duration_ms": 294058,
       "explicit": false
     },
     {
@@ -3562,7 +3646,7 @@
       "spotify_url": "https://open.spotify.com/episode/1SyEQuYYcMPWp3CsSauPT3",
       "episode_url": "https://open.spotify.com/episode/1SyEQuYYcMPWp3CsSauPT3",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5987344,
+      "duration_ms": 5987369,
       "explicit": false
     },
     {
@@ -4690,7 +4774,7 @@
       "spotify_url": "https://open.spotify.com/episode/1j5b0WapLtjFexUskkbqwh",
       "episode_url": "https://open.spotify.com/episode/1j5b0WapLtjFexUskkbqwh",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 937247,
+      "duration_ms": 937273,
       "explicit": false
     },
     {
@@ -5279,18 +5363,6 @@
       "episode_url": "https://open.spotify.com/episode/3YKhJb50UVLMebGE50IpAU",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae81d4bd4660d595f74b1af24",
       "duration_ms": 3762320,
-      "explicit": false
-    },
-    {
-      "id": "el-ojo-critico-6kjKUrAz6m8lAnrhI2miQM",
-      "podcast_id": "el-ojo-critico",
-      "title": "Eduardo Marco presenta el libro 'El centauro que no fui'",
-      "description": "¿Se puede escribir un libro sin utilizar una sola palabra propia? Eduardo Marco lo ha hecho en El centauro que no fui, un experimento literario construido a partir de fragmentos de 136 libros de 100 autores, entre ellos Fernando Pessoa, Paul Auster, Enrique Vila-Matas, Virginia Woolf, Sylvia Plath o Fiódor Dostoievski. El escritor y artista brasileño reorganiza las palabras de otros para crear una obra nueva. Hablamos con él y con Eva Serrano, editora del libro, sobre los límites de la autoría y la creación literaria.También nos adentramos en la historia de las hermanas Mitford, protagonistas de la nueva novela de Carmen Posadas, publicada por Espasa. Seis mujeres que escandalizaron a la sociedad británica y cuyas vidas reflejan las grandes contradicciones políticas e ideológicas del siglo XX, desde el fascismo y el nazismo hasta el comunismo y el antifascismo.En Asturias seguimos los encuentros previos a los Premios Princesa de Asturias 2026, donde estudiantes de Bachillerato y Formac",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6kjKUrAz6m8lAnrhI2miQM",
-      "episode_url": "https://open.spotify.com/episode/6kjKUrAz6m8lAnrhI2miQM",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8e11f8debe8adb7951a34932",
-      "duration_ms": 2695811,
       "explicit": false
     },
     {
@@ -6626,30 +6698,6 @@
       "explicit": false
     },
     {
-      "id": "ser-historia-5reL5w34vVqlT9HNsmffh1",
-      "podcast_id": "ser-historia",
-      "title": "Cronovisor | Bruce Lee: el hombre que cambió las artes marciales",
-      "description": "'Be water, my friend…' Esta frase de Bruce Lee, pronunciada en una entrevista de 1971, representa perfectamente la historia de superación que vivió el joven hongkonés y cómo hay que adaptarse, como el agua, al destino y a los obstáculos que este presenta. Bruce Lee será el protagonista del cronovisor junto a Jesús Callejo",
-      "published_at": "2026-10-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5reL5w34vVqlT9HNsmffh1",
-      "episode_url": "https://open.spotify.com/episode/5reL5w34vVqlT9HNsmffh1",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0283ae9792cc741af081348c",
-      "duration_ms": 2143974,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-6Cyt7tNlWoZ7SqoLY15uwo",
-      "podcast_id": "ser-historia",
-      "title": "SER Historia | Bruce Lee: Be water, my friend…",
-      "description": "Esta semana viajamos a China y Estados Unidos para descubrir la figura de Bruce Lee. Su eco sigue cautivando hoy a millones de personas con un legado que va más allá de las artes marciales. Fue actor, coreógrafo, pionero y filósofo. Jesús Callejo nos ayudará a conocerlo en profundidad en este cronovisor. Luego nos visitan Sebastián Celestino y Esther Rodríguez, del CSIC, para hablarnos de su último libro, Tarteso (Espasa, 2026). Pablo Arias retoma su sección de Historia y Ciencia 2.0 y nos trae la figura de Fidel Pagés, el inventor de la anestesia epidural. Acabamos el programa con César Cervera, autor del libro El crepúsculo de los reyes (Esfera, 2026). Con él descubrimos cómo las monarquías han perdido su impacto social en algunos lugares a lo largo del siglo XX y de lo que llevamos del XXI",
-      "published_at": "2026-10-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6Cyt7tNlWoZ7SqoLY15uwo",
-      "episode_url": "https://open.spotify.com/episode/6Cyt7tNlWoZ7SqoLY15uwo",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5812271,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-1ALV9DoOQjfm3y85DDS4hv",
       "podcast_id": "el-abrazo-del-oso",
       "title": "Dioniso - Una bacanal divina",
@@ -6767,30 +6815,6 @@
       "episode_url": "https://open.spotify.com/episode/142A3aXFnSeCyJfFdpPmjq",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
       "duration_ms": 940173,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-1WO2ZvMYWGSn08JXwTPa4X",
-      "podcast_id": "ser-historia",
-      "title": "Sala de cine | Los hombres más elegantes de Hollywood",
-      "description": "En nuestra Sala de Cine, Guillermo Balmori, editor de Notorius, nos habla de los hombres más elegantes de Hollywood",
-      "published_at": "2026-10-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1WO2ZvMYWGSn08JXwTPa4X",
-      "episode_url": "https://open.spotify.com/episode/1WO2ZvMYWGSn08JXwTPa4X",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a50a26006ef9d03f067534d92",
-      "duration_ms": 760999,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-1qwWmRhhYu79llXfnDMlDT",
-      "podcast_id": "ser-historia",
-      "title": "García Lorca a través de sus cartas",
-      "description": "Descubrimos un poco más sobre Federico García Lorca a través de las cartas a su familia. Nuestro guía es Víctor Fernández, autor del libro 'No te olvides de escribir'",
-      "published_at": "2026-10-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1qwWmRhhYu79llXfnDMlDT",
-      "episode_url": "https://open.spotify.com/episode/1qwWmRhhYu79llXfnDMlDT",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1303144,
       "explicit": false
     },
     {
@@ -8759,18 +8783,6 @@
       "episode_url": "https://open.spotify.com/episode/5xN8ByZa4W4F9luMKqezoC",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8acc500dee54aa4d8ea3b422f1",
       "duration_ms": 3257688,
-      "explicit": false
-    },
-    {
-      "id": "la-cultureta-5TKPHX3Nz3XCargrhDqcWc",
-      "podcast_id": "la-cultureta",
-      "title": "La cultureta 01/08/2026",
-      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
-      "published_at": "2026-07-31T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5TKPHX3Nz3XCargrhDqcWc",
-      "episode_url": "https://open.spotify.com/episode/5TKPHX3Nz3XCargrhDqcWc",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
-      "duration_ms": 6970906,
       "explicit": false
     },
     {
@@ -11675,18 +11687,6 @@
       "episode_url": "https://open.spotify.com/episode/5v6AUxJ13wUVsl795qIkDf",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8abf07d5d4bbceb407d6dc3ce4",
       "duration_ms": 1480176,
-      "explicit": false
-    },
-    {
-      "id": "el-abrazo-del-oso-0dmde9OWMrSkaz1Jnjt7pm",
-      "podcast_id": "el-abrazo-del-oso",
-      "title": "Arquitectura Franquista - Diseño de la sociedad de posguerra",
-      "description": "La historia de un país, de una sociedad, desde el rostro de sus edificios. Este es el reto que os proponemos hoy en El Abrazo del Oso, descubrir los secretos del diseño de una nueva sociedad surgida tras la guerra civil española desde los más profundo de sus barrios y sus avenidas. Nos vamos al Madrid de la posguerra. Allí, en los cimientos, los ladrillos y las fachadas de sus nuevas construcciones surgidas de las cenizas del conflicto armado, nos vamos a encontrar con la interesante lucha entre los nuevos poderes que dirigieron aquel nuevo tiempo. El choque inevitable entre ideología y beneficio económico, que determinó los nuevos usos y formas de control social del franquismo. Hoy en El Abrazo del Oso además, conoceremos otra lucha más cercana, una lucha que muchas de las que formamos parte del programa vivimos a través de los ojos de nuestros padres y abuelos. La lucha de todos aquellos que llegaron a Madrid tras la guerra, o de los que lo perdieron todo en ella y tuvieron que dejar",
-      "published_at": "2026-03-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0dmde9OWMrSkaz1Jnjt7pm",
-      "episode_url": "https://open.spotify.com/episode/0dmde9OWMrSkaz1Jnjt7pm",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0a09dc358b3708e8834ea384",
-      "duration_ms": 6998568,
       "explicit": false
     },
     {
