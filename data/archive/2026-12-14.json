@@ -690,8 +690,8 @@
       "unique_urls_on_edition_date": 36,
       "items_screened_by_title_and_summary": 36,
       "items_individually_opened_or_crosschecked": 6,
-      "items_included": 17,
-      "items_not_included_or_grouped": 19,
+      "items_included": 16,
+      "items_not_included_or_grouped": 20,
       "items_grouped": 6,
       "items_discarded": 14,
       "items_pending_verification": 0,
@@ -1414,7 +1414,7 @@
           "reason": "Información de movimientos internos sobre la portavocía; seguimiento especulativo sin decisión confirmada."
         }
       ],
-      "note": "Se han cribado los 36 registros con fecha Europe/Madrid 14-12-2026. El inventario se generó a las 02:56:46 y tenía 5 h 32 min al corte; no se ha podido disparar manualmente una nueva ingesta. Los dos feeds de Levante-EMV devolvieron HTTP 406 (WAF). Las fechas RSS se han convertido a Europe/Madrid. Seis artículos/páginas originales se abrieron directamente; otras piezas permanecen basadas en RSS y extractos, sin fingir lectura íntegra."
+      "note": "Se han cribado los 36 registros con fecha Europe/Madrid 14-12-2026. De ellos, 16 se incorporan a la edición desde RSS, seis se agrupan con coberturas diferenciadas ya incorporadas y 14 se descartan con motivo. Se añade además una noticia no procedente del inventario RSS (la actualización de La Vanguardia sobre Pasqual Maragall). El inventario se generó a las 02:56:46 y tenía 5 h 32 min al corte; no se ha podido disparar manualmente una nueva ingesta. Los dos feeds de Levante-EMV devolvieron HTTP 406 (WAF). Las fechas RSS se han convertido a Europe/Madrid. Cuatro páginas de artículos se abrieron directamente y dos piezas se contrastaron mediante resultados de búsqueda con texto y datos editoriales visibles; no se finge lectura íntegra del resto."
     },
     "web_research": {
       "urls_opened": [
@@ -1430,7 +1430,7 @@
         "https://www.filmaffinity.com/es/rdcat.php?id=upc_th_es",
         "https://agendacultural.cultura.gob.es/listado.html?desde=13%2F12%2F2026&hasta=20%2F12%2F2026&next=start"
       ],
-      "notes": "Consulta de artículos de RTVE, EL PAÍS y La Vanguardia. Las Provincias: los resultados de búsqueda mostraron texto, firma y actualización para los reportajes de Campanar y la trama portuaria, pero la apertura de las páginas originales no se completó. EL MUNDO y El Confidencial se descubrieron mediante RSS; no se afirma lectura de sus originales."
+      "notes": "Se abrieron directamente cuatro páginas de artículos: RTVE (terremoto y Paul Martin), La Vanguardia (seguimiento de Pasqual Maragall) y EL PAÍS (obituario de Paul Martin). Dos piezas de Las Provincias se contrastaron mediante resultados de búsqueda que mostraban cuerpo, firma y fecha de actualización, aunque sus originales no pudieron abrirse. EL MUNDO y El Confidencial se descubrieron mediante RSS; no se afirma lectura de sus originales."
     },
     "source_checks": {
       "EL PAÍS": {
@@ -1515,28 +1515,23 @@
     "section_audit": {
       "espana": {
         "included": 3,
-        "screened_candidates": 36,
-        "notes": "Conteo de piezas incorporadas; candidatos de RSS se auditan individualmente en rss_ingestion.candidate_audit."
+        "notes": "Tres piezas incorporadas: fallecimiento y luto por Maragall, traspaso de poderes y financiación de partidos."
       },
       "valencia": {
         "included": 4,
-        "screened_candidates": 36,
-        "notes": "Conteo de piezas incorporadas; candidatos de RSS se auditan individualmente en rss_ingestion.candidate_audit."
+        "notes": "Cuatro piezas incorporadas desde Las Provincias: investigación del puerto, hospital de Campanar, deterioro del centro histórico y representación sindical educativa. Levante-EMV inaccesible."
       },
       "internacional": {
         "included": 3,
-        "screened_candidates": 36,
-        "notes": "Conteo de piezas incorporadas; candidatos de RSS se auditan individualmente en rss_ingestion.candidate_audit."
+        "notes": "Tres piezas: terremoto de China, fallecimiento de Paul Martin y análisis sobre la carrera presidencial francesa."
       },
       "economia": {
         "included": 5,
-        "screened_candidates": 36,
-        "notes": "Conteo de piezas incorporadas; candidatos de RSS se auditan individualmente en rss_ingestion.candidate_audit."
+        "notes": "Cinco piezas: corte ferroviario, Mango, Telefónica, ranking empresarial y entrevista sobre infraestructuras."
       },
       "cultura": {
         "included": 2,
-        "screened_candidates": 36,
-        "notes": "Conteo de piezas incorporadas; candidatos de RSS se auditan individualmente en rss_ingestion.candidate_audit."
+        "notes": "Dos entrevistas de perfil en los feeds: Ágatha Ruiz de la Prada y Artur Ramon. No equivale a una revisión exhaustiva de todas las secciones culturales."
       }
     },
     "duplicate_groups": [
@@ -1585,7 +1580,7 @@
       ],
       "limitation": "El portal oficial no ha permitido comprobar número, fecha oficial ni versión. No se crea una entrada de ausencia ni se altera el archivo histórico."
     },
-    "cine": "Actualizado el lunes 14-12-2026 tras consultar el calendario de próximos estrenos de FilmAffinity. Se mantienen fichas individuales verificadas para Vengadores: Doomsday (17-12) y Dune: Parte Tres (18-12); el resto de fichas previas se conserva porque no se han contrastado todas las fichas adicionales.",
+    "cine": "Revisión de lunes iniciada. FilmAffinity confirma en su calendario Vengadores: Doomsday (17-12) y Dune: Parte Tres (18-12), con fichas individuales verificadas. Se conserva el resto de la relación anterior; no se da por verificada individualmente toda la cartelera de la semana.",
     "literary_releases": "Sin cambios: last_catalog_update=2026-12-05; no han transcurrido 14 días.",
     "featured_policy": "featured=true exclusivamente en importance=principal; orden global principal, relevante, seguimiento y hora descendente."
   }
