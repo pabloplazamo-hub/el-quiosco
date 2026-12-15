@@ -1,33 +1,26 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T08:28:00+01:00",
-  "edition_label": "Edición de la mañana · lunes 14 de diciembre de 2026",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T08:26:00+01:00",
+  "edition_label": "Edición de la mañana · martes 15 de diciembre de 2026 · revisión parcial",
   "stories": [
     {
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Muere Pasqual Maragall, en directo: Catalunya declara cuatro días de luto oficial y última hora de las reacciones al fallecimiento del expresident",
-      "summary": "El expresidente de la Generalitat y exalcalde de Barcelona ha fallecido a los 85 años. Catalunya ha decretado cuatro días de luto oficial, del 14 al 17 de diciembre; la capilla ardiente abrirá el miércoles en el Palau de la Generalitat.",
-      "source": "La Vanguardia",
-      "author": "Héctor Farrés",
-      "published_at": "14 dic 2026 · 06:00 · actualizado 07:59",
-      "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
-      "type": "Cataluña · Fallecimiento y legado institucional",
+      "title": "Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
+      "summary": "El Gobierno en funciones mantiene la tramitación del indulto de Álvaro García Ortiz pese a la petición de Alberto Núñez Feijóo para que no conceda la medida de gracia. La propuesta del Ministerio de Justicia cuenta con el informe favorable de la Fiscalía y la oposición del Tribunal Supremo.",
+      "source": "elDiario.es",
+      "author": "José Enrique Monrosi / Alberto Pozas",
+      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+      "url": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
+      "type": "Gobierno en funciones · Indulto al ex fiscal general",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "Muere Pasqual Maragall, en directo: Catalunya declara cuatro días de luto oficial y última hora de las reacciones al fallecimiento del expresident",
-          "author": "Héctor Farrés",
-          "published_at": "14 dic 2026 · 06:00 · actualizado 07:59",
-          "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html"
-        },
-        {
-          "source": "RTVE",
-          "title": "Muere el expresidente de la Generalitat Pascual Maragall a los 85 años",
-          "author": "RTVE Noticias",
-          "published_at": "13 dic 2026 · 22:50",
-          "url": "https://www.rtve.es/noticias/20261213/muere-expresidente-generalitat-pasqual-maragall/17355026.shtml"
+          "source": "elDiario.es",
+          "title": "Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
+          "author": "José Enrique Monrosi / Alberto Pozas",
+          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+          "url": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html"
         }
       ],
       "image": "",
@@ -36,29 +29,23 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "internacional",
+      "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Al menos 61 muertos y 121 heridos por un terremoto de magnitud 5,8 en el noroeste de China",
-      "summary": "El balance del seísmo de magnitud 5,8 en las provincias de Gansu y Ningxia asciende a 61 fallecidos y 121 heridos en la actualización consultada a las 06:20. Los equipos de rescate trabajan entre derrumbes y temperaturas bajo cero.",
-      "source": "RTVE",
-      "author": "RTVE.es / EFE",
-      "published_at": "14 dic 2026 · 04:27 · actualizado 06:20",
-      "url": "https://www.rtve.es/noticias/20261214/terremoto-china-muertos/17355926.shtml",
-      "type": "China · Terremoto y rescate",
+      "title": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
+      "summary": "PP y Vox compartirán representación en la comisión para el traspaso de poderes, aunque la formación de Santiago Abascal niega que su participación implique un acuerdo para entrar en el futuro Consejo de Ministros. La negociación sigue abierta y tiene la política exterior entre sus puntos de fricción.",
+      "source": "elDiario.es",
+      "author": "Aitor Riveiro / José Enrique Monrosi",
+      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+      "url": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
+      "type": "Partidos · Negociación PP-Vox y transición",
       "coverage": [
         {
-          "source": "RTVE",
-          "title": "Al menos 61 muertos y 121 heridos por un terremoto de magnitud 5,8 en el noroeste de China",
-          "author": "RTVE.es / EFE",
-          "published_at": "14 dic 2026 · 04:27 · actualizado 06:20",
-          "url": "https://www.rtve.es/noticias/20261214/terremoto-china-muertos/17355926.shtml"
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
-          "published_at": "Mon, 14 Dec 2026 02:38:48 +0100",
-          "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html"
+          "source": "elDiario.es",
+          "title": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
+          "author": "Aitor Riveiro / José Enrique Monrosi",
+          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+          "url": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html"
         }
       ],
       "image": "",
@@ -70,20 +57,20 @@
       "section": "valencia",
       "importance": "principal",
       "featured": true,
-      "title": "Los sindicalistas implicados en la mafia del puerto de Valencia paralizaban despidos de detenidos por tráfico de drogas",
-      "summary": "Las escuchas incorporadas a la causa relacionan a dirigentes sindicales del puerto de València con el supuesto líder de una trama de narcotráfico y con decisiones sobre contratación y despidos. La información se apoya en el auto judicial y debe leerse en el marco de una investigación en curso.",
-      "source": "Las Provincias",
-      "author": "Arturo Checa",
-      "published_at": "14 dic 2026 · 00:29",
-      "url": "https://www.lasprovincias.es/comunitat/sindicalistas-implicados-mafia-puerto-valencia-paralizaban-despidos-20261213001807-nt.html",
-      "type": "Tribunales · Investigación sobre el puerto de València",
+      "title": "Las escuchas a la red de narcos en el Puerto de València sobre el reparto de la estiba: \"Me van a corresponder ocho\"",
+      "summary": "Las conversaciones intervenidas en la operación Spider apuntan al presunto reparto irregular de puestos de estiba entre responsables del Centro Portuario de Empleo y dirigentes sindicales vinculados, según la investigación judicial, con clanes del narcotráfico. El auto judicial describe la influencia de esas redes en la asignación de plazas.",
+      "source": "elDiario.es",
+      "author": "Lucas Marco",
+      "published_at": "14 dic 2026 · 22:00 · actualizado 15 dic 2026 · 05:30",
+      "url": "https://www.eldiario.es/comunitat-valenciana/escuchas-red-narcos-puerto-valencia-reparto-estiba-corresponder-ocho_1_13734425.html",
+      "type": "Puerto de València · Operación Spider y estiba",
       "coverage": [
         {
-          "source": "Las Provincias",
-          "title": "Los sindicalistas implicados en la mafia del puerto de Valencia paralizaban despidos de detenidos por tráfico de drogas",
-          "author": "Arturo Checa",
-          "published_at": "14 dic 2026 · 00:29",
-          "url": "https://www.lasprovincias.es/comunitat/sindicalistas-implicados-mafia-puerto-valencia-paralizaban-despidos-20261213001807-nt.html"
+          "source": "elDiario.es",
+          "title": "Las escuchas a la red de narcos en el Puerto de València sobre el reparto de la estiba: \"Me van a corresponder ocho\"",
+          "author": "Lucas Marco",
+          "published_at": "14 dic 2026 · 22:00 · actualizado 15 dic 2026 · 05:30",
+          "url": "https://www.eldiario.es/comunitat-valenciana/escuchas-red-narcos-puerto-valencia-reparto-estiba-corresponder-ocho_1_13734425.html"
         }
       ],
       "image": "",
@@ -92,52 +79,23 @@
       "image_note": "Sin fotografía verificada para esta edición."
     },
     {
-      "section": "internacional",
+      "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Muere a los 88 años Paul Martin, exprimer ministro de Canadá e impulsor del G-20",
-      "summary": "El ex primer ministro canadiense ha fallecido a los 88 años. Como ministro de Finanzas contribuyó a cerrar tres décadas de déficit y fue uno de los impulsores del G-20; durante su mandato se aprobó el matrimonio igualitario en Canadá.",
-      "source": "EL PAÍS",
-      "author": "Jaime Porras Ferreyra",
-      "published_at": "14 dic 2026 · 04:07",
-      "url": "https://elpais.com/america/2026-12-14/muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada-e-impulsor-del-g-20.html",
-      "type": "Canadá · Fallecimiento y legado político",
+      "title": "Otra sentencia obliga a Sanidad a devolver 415.000 euros a Ribera Salud por las derivaciones de pacientes oncológicos",
+      "summary": "El TSJ de la Comunitat Valenciana ordena a la Generalitat devolver 415.272 euros a Torrevieja Salud por derivaciones de pacientes al Instituto Valenciano de Oncología entre 2012 y 2021. El tribunal considera que Sanidad no acreditó qué pacientes fueron derivados por indicación de la concesionaria y cuáles acudieron por libre elección.",
+      "source": "elDiario.es",
+      "author": "Carlos Navarro Castelló",
+      "published_at": "14 dic 2026 · 22:01 · actualizado 15 dic 2026 · 05:30",
+      "url": "https://www.eldiario.es/comunitat-valenciana/sentencia-obliga-sanidad-devolver-415-000-euros-ribera-salud-derivaciones-pacientes-oncologicos_1_13736019.html",
+      "type": "Sanidad · Litigios con concesionarias",
       "coverage": [
         {
-          "source": "EL PAÍS",
-          "title": "Muere a los 88 años Paul Martin, exprimer ministro de Canadá e impulsor del G-20",
-          "author": "Jaime Porras Ferreyra",
-          "published_at": "14 dic 2026 · 04:07",
-          "url": "https://elpais.com/america/2026-12-14/muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada-e-impulsor-del-g-20.html"
-        },
-        {
-          "source": "El Confidencial",
-          "title": "Muere a los 88 años Paul Martin, ex primer ministro de Canadá y arquitecto de su estabilidad fiscal",
-          "published_at": "2026-12-14T00:29:00+01:00",
-          "url": "https://www.elconfidencial.com/mundo/2026-12-14/fallece-paul-martin-canada-1hms_4483421/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Mango, dos años sin Isak Andic: récord de ventas y a las puertas de los 4.000 millones de facturación",
-      "summary": "La compañía se aproxima a los 4.000 millones de euros de facturación y culmina el plan estratégico 2024-2026 de su fundador, con más de 500 aperturas como una de sus metas.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 01:52",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1c3800e4d4d89e1b8b458b.html",
-      "type": "Empresas · Resultados y expansión",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Mango, dos años sin Isak Andic: récord de ventas y a las puertas de los 4.000 millones de facturación",
-          "published_at": "14 dic 2026 · 01:52",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1c3800e4d4d89e1b8b458b.html"
+          "source": "elDiario.es",
+          "title": "Otra sentencia obliga a Sanidad a devolver 415.000 euros a Ribera Salud por las derivaciones de pacientes oncológicos",
+          "author": "Carlos Navarro Castelló",
+          "published_at": "14 dic 2026 · 22:01 · actualizado 15 dic 2026 · 05:30",
+          "url": "https://www.eldiario.es/comunitat-valenciana/sentencia-obliga-sanidad-devolver-415-000-euros-ribera-salud-derivaciones-pacientes-oncologicos_1_13736019.html"
         }
       ],
       "image": "",
@@ -149,66 +107,20 @@
       "section": "espana",
       "importance": "relevante",
       "featured": false,
-      "title": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
-      "summary": "El Tribunal de Cuentas entrega a la UCO un informe sobre las donaciones recibidas por el PSOE que el órgano fiscalizador considera insuficientemente justificadas. La documentación pasa a la investigación judicial; no equivale por sí misma a una declaración de responsabilidad penal.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 01:35",
-      "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
-      "type": "Tribunales · Financiación de partidos",
+      "title": "Defensas del caso Leire Díez inician una ofensiva contra el juez Pedraz para apartarle de la causa",
+      "summary": "Varios investigados cuestionan que Santiago Pedraz mantenga la competencia sobre la rama de la causa relativa a las presuntas maniobras para entorpecer procedimientos judiciales que afectaban al PSOE, después de que el magistrado dividiera la investigación en dos procedimientos.",
+      "source": "elDiario.es",
+      "author": "Javier Lillo",
+      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+      "url": "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html",
+      "type": "Tribunales · Investigación del caso Leire Díez",
       "coverage": [
         {
-          "source": "EL MUNDO",
-          "title": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
-          "published_at": "14 dic 2026 · 01:35",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Cuando la ruina amenaza las zonas más turísticas de Valencia",
-      "summary": "El reportaje describe el deterioro de edificios en el entorno de la Lonja y de calles comerciales del centro histórico, con el reto añadido de la presión turística y de la futura exposición de Sorolla.",
-      "source": "Las Provincias",
-      "published_at": "14 dic 2026 · 00:50",
-      "url": "https://www.lasprovincias.es/valencia-ciudad/ruina-amenaza-zonas-turisticas-valencia-20261213002706-nt.html",
-      "type": "València · Conservación del centro histórico",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Cuando la ruina amenaza las zonas más turísticas de Valencia",
-          "published_at": "14 dic 2026 · 00:50",
-          "url": "https://www.lasprovincias.es/valencia-ciudad/ruina-amenaza-zonas-turisticas-valencia-20261213002706-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El hospital de Campanar tendrá cinco plantas y se empezará a construir en 2028",
-      "summary": "El proyecto del nuevo hospital de Campanar prevé dos bloques con 580 camas, 20 quirófanos y 30 consultas. La licitación se plantea para el primer trimestre de 2027 y el inicio de las obras para 2028; la información fue actualizada por el medio el 14 de diciembre.",
-      "source": "Las Provincias",
-      "author": "José Molins",
-      "published_at": "14 dic 2026 · 00:21",
-      "url": "https://www.lasprovincias.es/comunitat/hospital-campanar-cinco-plantas-empezara-construir-2028-20261210001924-nt.html",
-      "type": "Sanidad · Infraestructuras hospitalarias",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "El hospital de Campanar tendrá cinco plantas y se empezará a construir en 2028",
-          "author": "José Molins",
-          "published_at": "14 dic 2026 · 00:21",
-          "url": "https://www.lasprovincias.es/comunitat/hospital-campanar-cinco-plantas-empezara-construir-2028-20261210001924-nt.html"
+          "source": "elDiario.es",
+          "title": "Defensas del caso Leire Díez inician una ofensiva contra el juez Pedraz para apartarle de la causa",
+          "author": "Javier Lillo",
+          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+          "url": "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html"
         }
       ],
       "image": "",
@@ -218,210 +130,22 @@
     },
     {
       "section": "espana",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Sánchez y Feijóo se reúnen con la bronca del traspaso ya instalada en Bruselas",
-      "summary": "El presidente del Gobierno en funciones y el líder del PP se reúnen en La Moncloa para iniciar el traspaso de poderes. La disputa sobre el calendario europeo y las sanciones a Delcy Rodríguez ha añadido tensión al proceso.",
-      "source": "Las Provincias",
-      "published_at": "14 dic 2026 · 00:02",
-      "url": "https://www.lasprovincias.es/politica/sanchez-feijoo-reunen-bronca-traspaso-instalada-bruselas-20261214000209-ntrc.html",
-      "type": "Política · Transición de poderes y agenda europea",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "Sánchez y Feijóo se reúnen con la bronca del traspaso ya instalada en Bruselas",
-          "published_at": "Mon, 14 Dec 2026 00:02:10 +0100",
-          "url": "https://www.lasprovincias.es/politica/sanchez-feijoo-reunen-bronca-traspaso-instalada-bruselas-20261214000209-ntrc.html"
-        },
-        {
-          "source": "Cadena SER",
-          "title": "Sánchez y Feijóo se reúnen hoy en la Moncloa para preparar el traspaso de poderes",
-          "published_at": "13 dic 2026",
-          "url": "https://cadenaser.com/nacional/2026/12/13/sanchez-y-feijoo-se-reunen-este-lunes-en-la-moncloa-para-preparar-el-traspaso-de-poderes-cadena-ser/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "La alta velocidad entre Madrid y Andalucía sigue suspendida a 10 días de Nochebuena y el golpe económico alcanza los 60 millones de euros solo en Sevilla",
-      "summary": "La interrupción del corredor ferroviario de alta velocidad entre Madrid y Andalucía continúa a diez días de Nochebuena. El impacto económico estimado para Sevilla alcanza los 60 millones de euros, según la información del medio.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 00:01",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1a94f2fdddff670c8b458a.html",
-      "type": "Transporte · Impacto económico del corte ferroviario",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "La alta velocidad entre Madrid y Andalucía sigue suspendida a 10 días de Nochebuena y el golpe económico alcanza los 60 millones de euros solo en Sevilla",
-          "published_at": "14 dic 2026 · 00:01",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1a94f2fdddff670c8b458a.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "Ginés de Rus: \"Descuidar el mantenimiento de las infraestructuras abona el terreno para que ocurran cosas inconcebibles\"",
-      "summary": "El economista advierte de que el deterioro del mantenimiento de infraestructuras aumenta los riesgos y reclama revisar el modelo de gestión en transporte, electricidad y agua.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 00:01",
-      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/14/6b1ec94ce9cf4a13708b4576.html",
-      "type": "Infraestructuras · Entrevista económica",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Ginés de Rus: \"Descuidar el mantenimiento de las infraestructuras abona el terreno para que ocurran cosas inconcebibles\"",
-          "published_at": "14 dic 2026 · 00:01",
-          "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/14/6b1ec94ce9cf4a13708b4576.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "internacional",
       "importance": "seguimiento",
       "featured": false,
-      "title": "David Lisnard, el 'tercer hombre' de las elecciones francesas",
-      "summary": "El alcalde de Cannes gana espacio en el debate presidencial francés con una plataforma liberal que cuestiona la polarización entre Marine Le Pen y Jean-Luc Mélenchon, según el análisis publicado por EL MUNDO.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 01:51",
-      "url": "https://www.elmundo.es/internacional/2026/12/14/6b1e8f3e21efa009418b456f.html",
-      "type": "Francia · Escenario presidencial",
+      "title": "María Chivite: \"Ya va siendo hora de que se desclasifiquen los documentos de los GAL\"",
+      "summary": "En una entrevista, la presidenta navarra reclama desclasificar los documentos oficiales sobre los GAL, pide un PSOE más horizontal y sostiene que Navarra utilizará su autogobierno para defender los derechos civiles y sociales ante un eventual Gobierno de PP y Vox.",
+      "source": "elDiario.es",
+      "author": "Rodrigo Saiz",
+      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+      "url": "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html",
+      "type": "Entrevista · Memoria histórica y política territorial",
       "coverage": [
         {
-          "source": "EL MUNDO",
-          "title": "David Lisnard, el 'tercer hombre' de las elecciones francesas",
-          "published_at": "14 dic 2026 · 01:51",
-          "url": "https://www.elmundo.es/internacional/2026/12/14/6b1e8f3e21efa009418b456f.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Ágatha Ruiz de la Prada: \"Siempre he sido la diseñadora más conocida, pero nunca he sido reconocida. Me han llamado loca millones de veces\"",
-      "summary": "Entrevista de perfil a la diseñadora sobre su trayectoria, su reconocimiento público y su relación con la cultura popular española. El registro RSS indica publicación el 14 de diciembre, aunque la URL corresponde a la edición del 13.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 01:51",
-      "url": "https://www.elmundo.es/papel/2026/12/13/6b17fd49e85ece78698b456e.html",
-      "type": "Cultura · Entrevista y perfil",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Ágatha Ruiz de la Prada: \"Siempre he sido la diseñadora más conocida, pero nunca he sido reconocida. Me han llamado loca millones de veces\"",
-          "published_at": "14 dic 2026 · 01:51",
-          "url": "https://www.elmundo.es/papel/2026/12/13/6b17fd49e85ece78698b456e.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "Las mayores empresas de España en 2026: cuáles son, cuánto facturan y quién las dirige",
-      "summary": "La clasificación de mayores compañías por ingresos vuelve a situar a Mercadona en cabeza, seguida por grandes grupos de energía, infraestructuras y distribución. Se incorpora como radiografía empresarial, no como noticia de resultados del día.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 01:49",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html",
-      "type": "Empresas · Ranking de facturación",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "Las mayores empresas de España en 2026: cuáles son, cuánto facturan y quién las dirige",
-          "published_at": "14 dic 2026 · 01:49",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "economia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "El presidente de Telefónica promete al PP actuar con \"lealtad institucional\" a la espera de que Feijóo y Fainé decidan su futuro",
-      "summary": "Marc Murtra traslada su compromiso de lealtad institucional y evita anticipar decisiones relevantes en España mientras la futura propiedad y dirección de la compañía quedan pendientes de conversaciones entre sus principales accionistas.",
-      "source": "EL MUNDO",
-      "published_at": "14 dic 2026 · 01:36",
-      "url": "https://www.elmundo.es/economia/2026/12/14/6b1e7eb7fc6c83e34f8b4578.html",
-      "type": "Empresas · Telefónica y gobernanza",
-      "coverage": [
-        {
-          "source": "EL MUNDO",
-          "title": "El presidente de Telefónica promete al PP actuar con \"lealtad institucional\" a la espera de que Feijóo y Fainé decidan su futuro",
-          "published_at": "14 dic 2026 · 01:36",
-          "url": "https://www.elmundo.es/economia/2026/12/14/6b1e7eb7fc6c83e34f8b4578.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "valencia",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "El profesorado 'desentierra' el hacha de guerra contra Educación",
-      "summary": "Los resultados de las elecciones sindicales en la enseñanza valenciana refuerzan a las organizaciones más críticas con la Conselleria, especialmente STEPV, y alteran el equilibrio representativo del sector.",
-      "source": "Las Provincias",
-      "published_at": "14 dic 2026 · 00:16",
-      "url": "https://www.lasprovincias.es/comunitat/profesorado-desentierra-hacha-guerra-educacion-20261212001602-nt.html",
-      "type": "Educación · Representación sindical",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "El profesorado 'desentierra' el hacha de guerra contra Educación",
-          "published_at": "14 dic 2026 · 00:16",
-          "url": "https://www.lasprovincias.es/comunitat/profesorado-desentierra-hacha-guerra-educacion-20261212001602-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
-    },
-    {
-      "section": "cultura",
-      "importance": "seguimiento",
-      "featured": false,
-      "title": "“Me gusta más el arte que el dinero”",
-      "summary": "El galerista y anticuario Artur Ramon repasa su relación con el coleccionismo, el mercado del arte y la escritura en la entrevista publicada por La Vanguardia.",
-      "source": "La Vanguardia",
-      "published_at": "14 dic 2026 · 00:05",
-      "url": "https://www.lavanguardia.com/lacontra/20261214/11707442/artur-ramon-me-gusta-mas-arte-dinero.html",
-      "type": "Arte · Entrevista a Artur Ramon",
-      "coverage": [
-        {
-          "source": "La Vanguardia",
-          "title": "“Me gusta más el arte que el dinero”",
-          "published_at": "14 dic 2026 · 00:05",
-          "url": "https://www.lavanguardia.com/lacontra/20261214/11707442/artur-ramon-me-gusta-mas-arte-dinero.html"
+          "source": "elDiario.es",
+          "title": "María Chivite: \"Ya va siendo hora de que se desclasifiquen los documentos de los GAL\"",
+          "author": "Rodrigo Saiz",
+          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
+          "url": "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html"
         }
       ],
       "image": "",
@@ -678,910 +402,396 @@
   ],
   "dogv_analysis": [],
   "quality_control": {
-    "cutoff_local": "2026-12-14 08:28 Europe/Madrid",
+    "cutoff_local": "2026-12-15 08:26 Europe/Madrid",
+    "status": "partial",
+    "summary": "Edición parcial de primera hora. El inventario RSS disponible corresponde al 14 de diciembre por la tarde y no contiene registros del 15 de diciembre. Se han incorporado seis artículos originales abiertos, todos de elDiario.es, cuya fecha inicial es 14 de diciembre y cuya actualización sustancial consta el 15 de diciembre a las 05:30. No se afirma que la cobertura del día sea exhaustiva.",
+    "coverage_by_section": {
+      "espana": {
+        "screened_originals": 3,
+        "included": 3
+      },
+      "valencia": {
+        "screened_originals": 2,
+        "included": 2
+      },
+      "internacional": {
+        "screened_originals": 0,
+        "included": 0
+      },
+      "economia": {
+        "screened_originals": 0,
+        "included": 0
+      },
+      "cultura": {
+        "screened_originals": 1,
+        "included": 1
+      }
+    },
+    "priority_publications": {
+      "EL PAÍS": {
+        "feeds": "RSS registrados consultados solo en el último health check de 14-12 18:29; no hay inventario de hoy. Se consultó su página de Comunitat Valenciana, que mostraba noticias hasta el 14-12, y la hemeroteca de portada del 15-12; no se verificó un artículo individual actualizado hoy.",
+        "urls": [
+          "https://elpais.com/espana/comunidad-valenciana/",
+          "https://elpais.com/hemeroteca/portadas-papel/el-pais/2026-12-15/"
+        ],
+        "status": "revisión incompleta"
+      },
+      "EL MUNDO": {
+        "feeds": "RSS registrados constan como correctos en el health check de 14-12; no se ha podido abrir hoy su portada o artículos. Búsqueda directa bloqueada por robots.txt.",
+        "urls": [
+          "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+          "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+          "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+          "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
+          "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml"
+        ],
+        "status": "no verificada hoy; acceso web bloqueado"
+      },
+      "La Vanguardia": {
+        "feeds": "RSS registrados constan como correctos en el health check de 14-12; se consultó la edición digital del 15-12 mediante su hemeroteca, pero el enlace no permitió abrir los artículos individuales.",
+        "urls": [
+          "https://www.lavanguardia.com/rss/home.xml",
+          "https://www.lavanguardia.com/rss/economia.xml",
+          "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-15"
+        ],
+        "status": "revisión incompleta; artículos individuales no accesibles"
+      },
+      "El Confidencial": {
+        "feeds": "RSS registrados constan como correctos en el health check de 14-12; la búsqueda directa del dominio hoy fue bloqueada por robots.txt y no se pudieron verificar artículos.",
+        "urls": [
+          "http://rss.elconfidencial.com/",
+          "https://rss.elconfidencial.com/espana/",
+          "https://rss.elconfidencial.com/mundo/",
+          "https://rss.elconfidencial.com/economia/",
+          "https://rss.elconfidencial.com/cultura/"
+        ],
+        "status": "no verificada hoy; acceso web bloqueado"
+      }
+    },
+    "non_rss_sources_consulted": [
+      "https://www.eldiario.es/adelanto/15-de-diciembre-de-2026/",
+      "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
+      "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
+      "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html",
+      "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html",
+      "https://www.eldiario.es/comunitat-valenciana/escuchas-red-narcos-puerto-valencia-reparto-estiba-corresponder-ocho_1_13734425.html",
+      "https://www.eldiario.es/comunitat-valenciana/sentencia-obliga-sanidad-devolver-415-000-euros-ribera-salud-derivaciones-pacientes-oncologicos_1_13736019.html",
+      "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx?d=20261215",
+      "https://www.infobae.com/espana/agencias/2026/12/14/temas-del-dia-de-efe-espana-del-martes-15-de-diciembre-de-2026/"
+    ],
     "rss_ingestion": {
-      "generated_at": "2026-12-14T02:56:46+01:00",
+      "generated_at": "2026-12-14T18:29:26+01:00",
       "declared_feeds": 26,
       "ok_feeds": 24,
       "empty_feeds": 0,
       "failed_feeds": 2,
-      "articles_received": 801,
-      "items_published_on_edition_date": 36,
-      "unique_urls_on_edition_date": 36,
-      "items_screened_by_title_and_summary": 36,
+      "articles_received": 782,
+      "items_published_on_edition_date": 0,
+      "unique_urls_on_edition_date": 0,
+      "items_screened_by_title_and_summary": 0,
       "items_individually_opened_or_crosschecked": 6,
-      "items_included": 16,
-      "items_not_included_or_grouped": 20,
-      "items_grouped": 6,
-      "items_discarded": 14,
+      "items_included": 0,
+      "items_included_from_web": 6,
+      "items_grouped": 0,
+      "items_discarded": 0,
       "items_pending_verification": 0,
+      "limitation": "Inventario envejecido (13 h 56 min al corte), con cero candidatos fechados el 15-12. No se interpreta ese cero como ausencia de noticias. Dos feeds de Levante-EMV fallaron con HTTP 406; no se pudo lanzar una ingesta manual desde la conexión disponible.",
       "feed_results": [
         {
-          "source_id": "elpais",
           "source": "EL PAÍS",
-          "group": "Prensa general",
           "feed": "Últimas noticias",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elpais",
           "source": "EL PAÍS",
-          "group": "Prensa general",
           "feed": "España",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 19,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elpais",
           "source": "EL PAÍS",
-          "group": "Prensa general",
           "feed": "Internacional",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 24,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elpais",
           "source": "EL PAÍS",
-          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 41,
-          "error": null
+          "item_count": 42,
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elpais",
           "source": "EL PAÍS",
-          "group": "Prensa general",
           "feed": "Cultura",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 40,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elpais",
           "source": "EL PAÍS",
-          "group": "Prensa general",
           "feed": "Babelia",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 29,
-          "error": null
+          "item_count": 23,
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elmundo",
           "source": "EL MUNDO",
-          "group": "Prensa general",
           "feed": "Portada",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 28,
-          "error": null
+          "item_count": 26,
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elmundo",
           "source": "EL MUNDO",
-          "group": "Prensa general",
           "feed": "España",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elmundo",
           "source": "EL MUNDO",
-          "group": "Prensa general",
           "feed": "Internacional",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elmundo",
           "source": "EL MUNDO",
-          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elmundo",
           "source": "EL MUNDO",
-          "group": "Prensa general",
           "feed": "Cultura",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elmundo",
           "source": "EL MUNDO",
-          "group": "Prensa general",
           "feed": "Ciencia",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 47,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "Portada",
           "url": "http://rss.elconfidencial.com/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 7,
-          "error": null
+          "item_count": 6,
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "España",
           "url": "https://rss.elconfidencial.com/espana/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "Internacional",
           "url": "https://rss.elconfidencial.com/mundo/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://rss.elconfidencial.com/economia/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "Cultura",
           "url": "https://rss.elconfidencial.com/cultura/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "Sociedad",
           "url": "https://rss.elconfidencial.com/sociedad/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "elconfidencial",
           "source": "El Confidencial",
-          "group": "Prensa general",
           "feed": "Tecnología",
           "url": "https://rss.elconfidencial.com/tecnologia/",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "lavanguardia",
           "source": "La Vanguardia",
-          "group": "Prensa general",
           "feed": "Portada",
           "url": "https://www.lavanguardia.com/rss/home.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "lavanguardia",
           "source": "La Vanguardia",
-          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://www.lavanguardia.com/rss/economia.xml",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "levante",
           "source": "Levante-EMV",
-          "group": "Comunitat Valenciana",
           "feed": "Comunitat Valenciana",
           "url": "https://www.levante-emv.com/rss/section/4511",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "error",
           "http_status": 406,
           "item_count": 0,
-          "error": "HTTP 406: WAF Forbidden"
+          "error": "HTTP 406: WAF Forbidden",
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "levante",
           "source": "Levante-EMV",
-          "group": "Comunitat Valenciana",
           "feed": "Política",
           "url": "https://www.levante-emv.com/rss/section/4509",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "error",
           "http_status": 406,
           "item_count": 0,
-          "error": "HTTP 406: WAF Forbidden"
+          "error": "HTTP 406: WAF Forbidden",
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "las-provincias",
           "source": "Las Provincias",
-          "group": "Comunitat Valenciana",
           "feed": "Comunitat Valenciana",
           "url": "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "las-provincias",
           "source": "Las Provincias",
-          "group": "Comunitat Valenciana",
           "feed": "Política",
           "url": "https://www.lasprovincias.es/rss/2.0/?section=/politica",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         },
         {
-          "source_id": "las-provincias",
           "source": "Las Provincias",
-          "group": "Comunitat Valenciana",
           "feed": "Valencia ciudad",
           "url": "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
-          "checked_at": "2026-12-14T02:56:46+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
-          "error": null
+          "error": null,
+          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
         }
-      ],
-      "candidate_audit": [
-        {
-          "source": "EL MUNDO",
-          "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
-          "published_at": "Mon, 14 Dec 2026 02:38:48 +0100",
-          "feeds": [
-            "Portada",
-            "Internacional"
-          ],
-          "disposition": "incorporada",
-          "reason": "Actualizada en RTVE: el balance se amplió a 61 fallecidos; se conserva el enlace de EL MUNDO como cobertura adicional."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "La curiosa historia del collar de marca española que tiene lista de espera de más de un mes en Nueva York: oro blanco, diamantes de laboratorio y un revulsivo contra el consumo de la inmediatez",
-          "url": "https://www.elmundo.es/yodona/moda/2026/12/14/6b1bbff5fdddff15668b459f.html",
-          "published_at": "Mon, 14 Dec 2026 01:52:47 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Reportaje de consumo y moda; interés insuficiente para la agenda general."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Mango, dos años sin Isak Andic: récord de ventas y a las puertas de los 4.000 millones de facturación",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1c3800e4d4d89e1b8b458b.html",
-          "published_at": "Mon, 14 Dec 2026 01:52:13 +0100",
-          "feeds": [
-            "Portada",
-            "Economía"
-          ],
-          "disposition": "incorporada",
-          "reason": "Información empresarial con datos de facturación y ejecución del plan estratégico."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "David Lisnard, el 'tercer hombre' de las elecciones francesas",
-          "url": "https://www.elmundo.es/internacional/2026/12/14/6b1e8f3e21efa009418b456f.html",
-          "published_at": "Mon, 14 Dec 2026 01:51:45 +0100",
-          "feeds": [
-            "Portada",
-            "Internacional"
-          ],
-          "disposition": "incorporada",
-          "reason": "Análisis político sobre la carrera presidencial francesa."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Ágatha Ruiz de la Prada: \"Siempre he sido la diseñadora más conocida, pero nunca he sido reconocida. Me han llamado loca millones de veces\"",
-          "url": "https://www.elmundo.es/papel/2026/12/13/6b17fd49e85ece78698b456e.html",
-          "published_at": "Mon, 14 Dec 2026 01:51:21 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "incorporada",
-          "reason": "Entrevista cultural con enfoque propio; fecha RSS 14-D, URL de edición 13-D."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "De Las Rozas al corazón de Moncloa: el museo de la selección española encuentra nuevo hogar en un edificio municipal",
-          "url": "https://www.elmundo.es/madrid/2026/12/14/6b1de50be9cf4a8a4d8b458b.html",
-          "published_at": "Mon, 14 Dec 2026 01:50:47 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Información municipal de Madrid sin alcance general suficiente."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "De pagar 300 euros por un trastero sin contrato a abrir la puerta de su propio hogar: \"Aquí quien manda soy yo y no tengo que dar explicaciones a nadie\"",
-          "url": "https://www.elmundo.es/economia/2026/12/13/6b0d5b28fc6c835e378b4589.html",
-          "published_at": "Mon, 14 Dec 2026 01:49:46 +0100",
-          "feeds": [
-            "Portada",
-            "Economía"
-          ],
-          "disposition": "descartada",
-          "reason": "Reportaje social de interés, pero no se ha podido abrir el original ni verificar su fecha de actualización."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Las mayores empresas de España en 2026: cuáles son, cuánto facturan y quién las dirige",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html",
-          "published_at": "Mon, 14 Dec 2026 01:49:22 +0100",
-          "feeds": [
-            "Portada",
-            "Economía"
-          ],
-          "disposition": "incorporada",
-          "reason": "Radiografía de la estructura empresarial española; se clasifica como seguimiento."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "¿Es el fin de la era Netanyahu en Israel? \"Su objetivo es volver cuanto antes\"",
-          "url": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/12/14/6b1c36e421efa07f2d8b45ab.html",
-          "published_at": "Mon, 14 Dec 2026 01:42:15 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Podcast de análisis; no se ha podido contrastar el contenido original en esta revisión."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html",
-          "published_at": "Mon, 14 Dec 2026 01:36:17 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "agrupada",
-          "reason": "Misma reunión de traspaso de poderes; se conserva el enfoque propio en la pieza de Las Provincias."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "El presidente de Telefónica promete al PP actuar con \"lealtad institucional\" a la espera de que Feijóo y Fainé decidan su futuro",
-          "url": "https://www.elmundo.es/economia/2026/12/14/6b1e7eb7fc6c83e34f8b4578.html",
-          "published_at": "Mon, 14 Dec 2026 01:36:06 +0100",
-          "feeds": [
-            "Portada",
-            "Economía"
-          ],
-          "disposition": "incorporada",
-          "reason": "Información empresarial con desarrollo específico sobre gobernanza de Telefónica."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
-          "published_at": "Mon, 14 Dec 2026 01:35:57 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "incorporada",
-          "reason": "Novedad judicial/institucional sobre el informe del Tribunal de Cuentas remitido a la UCO."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Las familias, rehenes de una huelga educativa",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
-          "published_at": "Mon, 14 Dec 2026 01:35:56 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Columna de opinión, no noticia factual."
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "Los demócratas eligen Filadelfia como sede de su Convención Nacional de 2028",
-          "url": "https://elpais.com/us/2026-12-13/los-democratas-eligen-filadelfia-como-sede-de-su-convencion-nacional-de-2028.html",
-          "published_at": "Sun, 13 Dec 2026 23:59:31 GMT",
-          "feeds": [
-            "Últimas noticias"
-          ],
-          "disposition": "descartada",
-          "reason": "Publicación original fechada el 13-D GMT; no se considera actualización sustancial del 14-D."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Hígado encebollado, el rey de la casquería",
-          "url": "https://www.elmundo.es/vida-sana/2026/12/14/6b1f315dfdddffb5238b457e.html",
-          "published_at": "Mon, 14 Dec 2026 00:59:27 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Contenido gastronómico de servicio."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "Cuando la ruina amenaza las zonas más turísticas de Valencia",
-          "url": "https://www.lasprovincias.es/valencia-ciudad/ruina-amenaza-zonas-turisticas-valencia-20261213002706-nt.html",
-          "published_at": "Mon, 14 Dec 2026 00:50:25 +0100",
-          "feeds": [
-            "Valencia ciudad"
-          ],
-          "disposition": "incorporada",
-          "reason": "Reportaje local actualizado el 14-D sobre conservación del centro histórico."
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Extinguido un incendio en un edificio de 20 plantas de la plaza Tetuan de sin heridos",
-          "url": "https://www.lavanguardia.com/local/barcelona/20261214/11707629/extinguido-incendio-edificio-20-plantas-plaza-tetuan-barcelona-heridos.html",
-          "published_at": "14 Dec 2026 00:45:35 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Suceso local de Barcelona sin consecuencias duraderas ni víctimas."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "Los presidents Illa, Puigdemont, Aragonès y Torra rinden homenaje a Maragall",
-          "url": "https://www.lasprovincias.es/politica/presidents-illa-puigdemont-aragones-rinden-homenaje-maragall-20261213232921-ntrc.html",
-          "published_at": "Mon, 14 Dec 2026 00:31:05 +0100",
-          "feeds": [
-            "Política"
-          ],
-          "disposition": "agrupada",
-          "reason": "Homenaje institucional a Maragall, integrado en la noticia principal sobre fallecimiento y luto."
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Humanos, pese a todo",
-          "url": "https://www.lavanguardia.com/opinion/20261214/11704675/humanos-pese.html",
-          "published_at": "14 Dec 2026 00:30:00 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "descartada",
-          "reason": "Artículo de opinión; no se incorpora como noticia."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "Los sindicalistas implicados en la mafia del puerto de Valencia paralizaban despidos de detenidos por tráfico de drogas",
-          "url": "https://www.lasprovincias.es/comunitat/sindicalistas-implicados-mafia-puerto-valencia-paralizaban-despidos-20261213001807-nt.html",
-          "published_at": "Mon, 14 Dec 2026 00:29:16 +0100",
-          "feeds": [
-            "Comunitat Valenciana"
-          ],
-          "disposition": "incorporada",
-          "reason": "Investigación judicial sobre la presunta trama del puerto de València; enfoque propio."
-        },
-        {
-          "source": "El Confidencial",
-          "title": "Muere a los 88 años Paul Martin, ex primer ministro de Canadá y arquitecto de su estabilidad fiscal",
-          "url": "https://www.elconfidencial.com/mundo/2026-12-14/fallece-paul-martin-canada-1hms_4483421/",
-          "published_at": "2026-12-14T00:29:00+01:00",
-          "feeds": [
-            "Portada",
-            "Internacional"
-          ],
-          "disposition": "incorporada",
-          "reason": "Obituario internacional con trayectoria política y legado económico."
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "Un genio incomprendido",
-          "url": "https://www.lavanguardia.com/opinion/20261214/11707534/genio-incomprendido.html",
-          "published_at": "14 Dec 2026 00:26:05 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "agrupada",
-          "reason": "Columna de homenaje a Maragall, agrupada con la cobertura principal sin eliminar el enfoque."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "El hospital de Campanar tendrá cinco plantas y se empezará a construir en 2028",
-          "url": "https://www.lasprovincias.es/comunitat/hospital-campanar-cinco-plantas-empezara-construir-2028-20261210001924-nt.html",
-          "published_at": "Mon, 14 Dec 2026 00:21:12 +0100",
-          "feeds": [
-            "Comunitat Valenciana"
-          ],
-          "disposition": "incorporada",
-          "reason": "Reportaje local con actualización del 14-D y datos del proyecto hospitalario."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "El poder del Sobotka valenciano en el cártel del puerto",
-          "url": "https://www.lasprovincias.es/comunitat/poder-sobotka-valenciano-cartel-puerto-20261213001632-nt.html",
-          "published_at": "Mon, 14 Dec 2026 00:16:33 +0100",
-          "feeds": [
-            "Comunitat Valenciana"
-          ],
-          "disposition": "descartada",
-          "reason": "Segunda pieza sobre la misma trama portuaria; sin un enfoque adicional suficientemente diferenciado en el extracto RSS."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "El profesorado 'desentierra' el hacha de guerra contra Educación",
-          "url": "https://www.lasprovincias.es/comunitat/profesorado-desentierra-hacha-guerra-educacion-20261212001602-nt.html",
-          "published_at": "Mon, 14 Dec 2026 00:16:03 +0100",
-          "feeds": [
-            "Comunitat Valenciana"
-          ],
-          "disposition": "incorporada",
-          "reason": "Información sindical educativa valenciana con desarrollo propio."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Pasqual Maragall, el socialista que desafió al nacionalismo",
-          "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1dedb121efa09f7c8b4596.html",
-          "published_at": "Mon, 14 Dec 2026 00:15:30 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "agrupada",
-          "reason": "Perfil biográfico retrospectivo agrupado en la cobertura del fallecimiento."
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "Así te hemos contado la goleada del Real Madrid sobre el Osasuna",
-          "url": "https://elpais.com/deportes/futbol/2026-12-13/real-madrid-osasuna-en-directo-el-partido-de-laliga-en-vivo.html",
-          "published_at": "Sun, 13 Dec 2026 23:13:03 GMT",
-          "feeds": [
-            "Últimas noticias"
-          ],
-          "disposition": "descartada",
-          "reason": "Deporte, fuera de las secciones actuales."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "Muere Pasqual Maragall, mucho más que el alcalde olímpico",
-          "url": "https://www.lasprovincias.es/politica/muere-pasqual-maragall-alcalde-olimpico-20261211224900-ntrc.html",
-          "published_at": "Mon, 14 Dec 2026 00:09:22 +0100",
-          "feeds": [
-            "Política"
-          ],
-          "disposition": "agrupada",
-          "reason": "Obituario con URL original fechada el 11-D; el fallecimiento ya queda cubierto por actualización del día."
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "Mourinho reclama al Bernabéu el apoyo total y sin fisuras para Vinicius: “Es tiempo de dejarlo en paz”",
-          "url": "https://elpais.com/deportes/futbol/2026-12-13/mourinho-pide-el-apoyo-absoluto-de-la-grada-para-vinicius-es-tiempo-de-dejarlo-en-paz.html",
-          "published_at": "Sun, 13 Dec 2026 23:08:59 GMT",
-          "feeds": [
-            "Últimas noticias"
-          ],
-          "disposition": "descartada",
-          "reason": "Deporte y declaraciones futbolísticas."
-        },
-        {
-          "source": "La Vanguardia",
-          "title": "“Me gusta más el arte que el dinero”",
-          "url": "https://www.lavanguardia.com/lacontra/20261214/11707442/artur-ramon-me-gusta-mas-arte-dinero.html",
-          "published_at": "14 Dec 2026 00:05:00 +0100",
-          "feeds": [
-            "Portada"
-          ],
-          "disposition": "incorporada",
-          "reason": "Entrevista cultural individual de La Vanguardia."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "«Van a imputar al partido»: las cloacas querían un plan de lavado de cara del PSOE ante el temor de que fuera encausado",
-          "url": "https://www.lasprovincias.es/politica/van-imputar-partido-cloacas-querian-plan-lavado-20261214000230-ntrc.html",
-          "published_at": "Mon, 14 Dec 2026 00:04:15 +0100",
-          "feeds": [
-            "Política"
-          ],
-          "disposition": "descartada",
-          "reason": "Desarrollo de la misma investigación de financiación del PSOE, sin verificar enfoque autónomo adicional."
-        },
-        {
-          "source": "Las Provincias",
-          "title": "Sánchez y Feijóo se reúnen con la bronca del traspaso ya instalada en Bruselas",
-          "url": "https://www.lasprovincias.es/politica/sanchez-feijoo-reunen-bronca-traspaso-instalada-bruselas-20261214000209-ntrc.html",
-          "published_at": "Mon, 14 Dec 2026 00:02:10 +0100",
-          "feeds": [
-            "Política"
-          ],
-          "disposition": "incorporada",
-          "reason": "Cobertura individual de la reunión, con foco en los desacuerdos de la transición y la agenda europea."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "La alta velocidad entre Madrid y Andalucía sigue suspendida a 10 días de Nochebuena y el golpe económico alcanza los 60 millones de euros solo en Sevilla",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1a94f2fdddff670c8b458a.html",
-          "published_at": "Mon, 14 Dec 2026 00:01:20 +0100",
-          "feeds": [
-            "Economía"
-          ],
-          "disposition": "incorporada",
-          "reason": "Impacto económico y de transporte del corte del corredor ferroviario."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Ginés de Rus: \"Descuidar el mantenimiento de las infraestructuras abona el terreno para que ocurran cosas inconcebibles\"",
-          "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/14/6b1ec94ce9cf4a13708b4576.html",
-          "published_at": "Mon, 14 Dec 2026 00:01:19 +0100",
-          "feeds": [
-            "Economía"
-          ],
-          "disposition": "incorporada",
-          "reason": "Entrevista experta sobre mantenimiento y gestión de infraestructuras."
-        },
-        {
-          "source": "EL PAÍS",
-          "title": "La vida de Pasqual Maragall, en imágenes",
-          "url": "https://elpais.com/espana/catalunya/2026-12-13/la-vida-de-pasqual-maragall-en-imagenes.html",
-          "published_at": "Sun, 13 Dec 2026 23:01:15 GMT",
-          "feeds": [
-            "Últimas noticias"
-          ],
-          "disposition": "agrupada",
-          "reason": "Galería biográfica vinculada al fallecimiento; agrupada con el dossier principal."
-        },
-        {
-          "source": "EL MUNDO",
-          "title": "Un sector del PSOE quiere como portavoz en el Congreso a Armengol, que por ahora sólo se ha descartado como sucesora de Sánchez",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1e88f5fdddff36058b456f.html",
-          "published_at": "Mon, 14 Dec 2026 00:00:23 +0100",
-          "feeds": [
-            "España"
-          ],
-          "disposition": "descartada",
-          "reason": "Información de movimientos internos sobre la portavocía; seguimiento especulativo sin decisión confirmada."
-        }
-      ],
-      "note": "Se han cribado los 36 registros con fecha Europe/Madrid 14-12-2026. De ellos, 16 se incorporan a la edición desde RSS, seis se agrupan con coberturas diferenciadas ya incorporadas y 14 se descartan con motivo. Se añade además una noticia no procedente del inventario RSS (la actualización de La Vanguardia sobre Pasqual Maragall). El inventario se generó a las 02:56:46 y tenía 5 h 32 min al corte; no se ha podido disparar manualmente una nueva ingesta. Los dos feeds de Levante-EMV devolvieron HTTP 406 (WAF). Las fechas RSS se han convertido a Europe/Madrid. Cuatro páginas de artículos se abrieron directamente y dos piezas se contrastaron mediante resultados de búsqueda con texto y datos editoriales visibles; no se finge lectura íntegra del resto."
+      ]
     },
-    "web_research": {
-      "urls_opened": [
-        "https://www.rtve.es/noticias/20261214/terremoto-china-muertos/17355926.shtml",
-        "https://www.rtve.es/noticias/20261214/muere-paul-martin-ex-primer-ministro-canada/17355908.shtml",
-        "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
-        "https://elpais.com/america/2026-12-14/muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada-e-impulsor-del-g-20.html",
-        "https://dogv.gva.es/es/",
-        "https://dogv.gva.es/datos/2026/12/14/",
-        "https://dogv.gva.es/es/eli/es-vc/"
-      ],
-      "search_urls": [
-        "https://www.filmaffinity.com/es/rdcat.php?id=upc_th_es",
-        "https://agendacultural.cultura.gob.es/listado.html?desde=13%2F12%2F2026&hasta=20%2F12%2F2026&next=start"
-      ],
-      "notes": "Se abrieron directamente cuatro páginas de artículos: RTVE (terremoto y Paul Martin), La Vanguardia (seguimiento de Pasqual Maragall) y EL PAÍS (obituario de Paul Martin). Dos piezas de Las Provincias se contrastaron mediante resultados de búsqueda que mostraban cuerpo, firma y fecha de actualización, aunque sus originales no pudieron abrirse. EL MUNDO y El Confidencial se descubrieron mediante RSS; no se afirma lectura de sus originales."
+    "original_articles": {
+      "opened": 6,
+      "readable": 6,
+      "blocked": 0,
+      "not_opened": 0
     },
-    "source_checks": {
-      "EL PAÍS": {
-        "status": "RSS operativo; artículo Paul Martin abierto",
-        "feeds": [
-          "Últimas noticias",
-          "España",
-          "Internacional",
-          "Economía",
-          "Cultura",
-          "Babelia"
-        ],
-        "urls": [
-          "https://elpais.com/america/2026-12-14/muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada-e-impulsor-del-g-20.html"
-        ],
-        "limitations": "Los otros registros del día no se han abierto individualmente."
-      },
-      "EL MUNDO": {
-        "status": "RSS operativo; originales no abiertos",
-        "feeds": [
-          "Portada",
-          "España",
-          "Internacional",
-          "Economía",
-          "Cultura",
-          "Ciencia"
-        ],
-        "urls": [],
-        "limitations": "Se han cribado los registros del día del inventario; no se afirma lectura de artículos originales."
-      },
-      "La Vanguardia": {
-        "status": "RSS operativo; artículo individual de Maragall abierto",
-        "feeds": [
-          "Portada",
-          "Economía"
-        ],
-        "urls": [
-          "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html"
-        ],
-        "limitations": "Cobertura por feeds disponibles; no hay feeds individuales de cultura o política en el catálogo."
-      },
-      "El Confidencial": {
-        "status": "RSS operativo; original no abierto",
-        "feeds": [
-          "Portada",
-          "España",
-          "Internacional",
-          "Economía",
-          "Cultura",
-          "Sociedad",
-          "Tecnología"
-        ],
-        "urls": [],
-        "limitations": "Una noticia del día en RSS sobre Paul Martin; no se ha abierto su original."
-      },
-      "Levante-EMV": {
-        "status": "feeds inaccesibles",
-        "feeds": [
-          "Comunitat Valenciana",
-          "Política"
-        ],
-        "urls": [
-          "https://www.levante-emv.com/rss/section/4511",
-          "https://www.levante-emv.com/rss/section/4509"
-        ],
-        "limitations": "HTTP 406 WAF; sin alternativa verificada."
-      },
-      "Las Provincias": {
-        "status": "RSS operativo; dos resultados con extracto amplio y firma",
-        "feeds": [
-          "Comunitat Valenciana",
-          "Política",
-          "Valencia ciudad"
-        ],
-        "urls": [
-          "https://www.lasprovincias.es/comunitat/sindicalistas-implicados-mafia-puerto-valencia-paralizaban-despidos-20261213001807-nt.html",
-          "https://www.lasprovincias.es/comunitat/hospital-campanar-cinco-plantas-empezara-construir-2028-20261210001924-nt.html"
-        ],
-        "limitations": "Los originales no abrieron desde el navegador de consulta; se usan metadatos visibles en resultados y RSS."
-      }
-    },
-    "section_audit": {
-      "espana": {
-        "included": 3,
-        "notes": "Tres piezas incorporadas: fallecimiento y luto por Maragall, traspaso de poderes y financiación de partidos."
-      },
-      "valencia": {
-        "included": 4,
-        "notes": "Cuatro piezas incorporadas desde Las Provincias: investigación del puerto, hospital de Campanar, deterioro del centro histórico y representación sindical educativa. Levante-EMV inaccesible."
-      },
-      "internacional": {
-        "included": 3,
-        "notes": "Tres piezas: terremoto de China, fallecimiento de Paul Martin y análisis sobre la carrera presidencial francesa."
-      },
-      "economia": {
-        "included": 5,
-        "notes": "Cinco piezas: corte ferroviario, Mango, Telefónica, ranking empresarial y entrevista sobre infraestructuras."
-      },
-      "cultura": {
-        "included": 2,
-        "notes": "Dos entrevistas de perfil en los feeds: Ágatha Ruiz de la Prada y Artur Ramon. No equivale a una revisión exhaustiva de todas las secciones culturales."
-      }
-    },
-    "duplicate_groups": [
-      {
-        "title": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
-        "reason": "Misma reunión de traspaso de poderes; se conserva el enfoque propio en la pieza de Las Provincias."
-      },
-      {
-        "title": "Los presidents Illa, Puigdemont, Aragonès y Torra rinden homenaje a Maragall",
-        "reason": "Homenaje institucional a Maragall, integrado en la noticia principal sobre fallecimiento y luto."
-      },
-      {
-        "title": "Un genio incomprendido",
-        "reason": "Columna de homenaje a Maragall, agrupada con la cobertura principal sin eliminar el enfoque."
-      },
-      {
-        "title": "Pasqual Maragall, el socialista que desafió al nacionalismo",
-        "reason": "Perfil biográfico retrospectivo agrupado en la cobertura del fallecimiento."
-      },
-      {
-        "title": "Muere Pasqual Maragall, mucho más que el alcalde olímpico",
-        "reason": "Obituario con URL original fechada el 11-D; el fallecimiento ya queda cubierto por actualización del día."
-      },
-      {
-        "title": "La vida de Pasqual Maragall, en imágenes",
-        "reason": "Galería biográfica vinculada al fallecimiento; agrupada con el dossier principal."
-      }
-    ],
-    "access_limitations": "El inventario RSS no es fresco al corte (02:56); no se ha podido lanzar una nueva descarga. Levante-EMV devuelve WAF 406. Los feeds de las cuatro cabeceras prioritarias han respondido, pero la lectura individual de todos los artículos no ha sido posible. La sección de Cultura solo dispone de dos entrevistas de perfil en los feeds, sin revisión completa de las páginas culturales.",
-    "dogv": {
+    "duplicate_groups": [],
+    "dogv_check": {
       "official_url": "https://dogv.gva.es/es/",
-      "date_checked": "2026-12-14",
-      "checked_at_local": "2026-12-14 08:25 Europe/Madrid",
-      "number_or_version": null,
-      "result": "No verificable: la portada oficial, la ruta de datos del 14-12-2026 y el índice ELI devolvieron Internal Error / URL no accesible. No se confirma ausencia de publicación.",
-      "urls_attempted": [
+      "date_checked": "2026-12-15",
+      "checked_at": "2026-12-15 08:26 Europe/Madrid",
+      "number_or_version": "No confirmado",
+      "status": "inaccesible; no se puede afirmar ni publicación ni ausencia",
+      "attempted_urls": [
         "https://dogv.gva.es/es/",
-        "https://dogv.gva.es/datos/2026/12/14/",
+        "https://dogv.gva.es/datos/2026/12/15/",
         "https://dogv.gva.es/es/eli/es-vc/"
+      ],
+      "errors": [
+        "Las tres rutas devolvieron Internal Error."
       ],
       "documents_read": [],
       "files_updated": [],
-      "files_unchanged": [
-        "data/edition.json dogv_analysis conservado sin modificación",
-        "data/dogv_archive.json sin modificación"
-      ],
-      "limitation": "El portal oficial no ha permitido comprobar número, fecha oficial ni versión. No se crea una entrada de ausencia ni se altera el archivo histórico."
+      "files_verified": [],
+      "note": "No se modifica dogv_analysis ni data/dogv_archive.json porque no ha sido posible verificar el número oficial."
     },
-    "cine": "Revisión de lunes iniciada. FilmAffinity confirma en su calendario Vengadores: Doomsday (17-12) y Dune: Parte Tres (18-12), con fichas individuales verificadas. Se conserva el resto de la relación anterior; no se da por verificada individualmente toda la cartelera de la semana.",
-    "literary_releases": "Sin cambios: last_catalog_update=2026-12-05; no han transcurrido 14 días.",
-    "featured_policy": "featured=true exclusivamente en importance=principal; orden global principal, relevante, seguimiento y hora descendente."
+    "film": "Sin cambios: martes, no corresponde revisar ni modificar estrenos.",
+    "literary_releases": "Sin cambios: última actualización 2026-12-05; no han transcurrido 14 días.",
+    "editorial_counts": {
+      "principal": 3,
+      "relevante": 2,
+      "seguimiento": 1
+    },
+    "notes": "Las seis piezas incluidas fueron publicadas inicialmente el 14-12 y actualizadas el 15-12 a las 05:30. Se conserva la distinción entre fecha inicial y actualización sustancial. La edición es parcial y no se presenta como completa."
   }
 }
