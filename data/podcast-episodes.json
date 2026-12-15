@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-14T14:00:33.834070+00:00",
+  "updated_at": "2026-12-15T13:55:32.090865+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-5UqDNaRXPFPzk9mLkt7xlI",
+      "podcast_id": "el-ojo-critico",
+      "title": "'Temporada de ballenas' de Tamara Silva Bernaschina",
+      "description": "Charlamos con la escritora uruguaya Tamara Silva Bernaschina autora de Temporada de ballenas, libro que en España publica la editorial Tránsito. Además, seguimos con más literatura en la sección de Laura Fernández quine indaga en Philip K. Dick y su ciencia ficción en ¿Sueñan los androides con ovejas eléctricas? Cerramos hablando de cine con Vicente Monroy que hoy viene acompñado de Natalia Marín directora del cortometraje Crónica del cansancio.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5UqDNaRXPFPzk9mLkt7xlI",
+      "episode_url": "https://open.spotify.com/episode/5UqDNaRXPFPzk9mLkt7xlI",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af9847a56750487cffa4d06e3",
+      "duration_ms": 2787579,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-4ZNong85dQFyDyi3D1cBqL",
+      "podcast_id": "ser-historia",
+      "title": "Historia de la ciencia 2.0 | Blas Cabrera y Felipe",
+      "description": "Nuestro científico de cabecera, Pablo Arias, nos trae hoy la figura de un gran desconocido: Blas Cabrera y Felipe, padre de la física en España.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4ZNong85dQFyDyi3D1cBqL",
+      "episode_url": "https://open.spotify.com/episode/4ZNong85dQFyDyi3D1cBqL",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 917263,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-4BKsRNg7MK9eCqeZSg4XYJ",
+      "podcast_id": "ser-historia",
+      "title": "Entrevista | La época victoriana",
+      "description": "Eduardo Caamaño, autor de 'La época victoriana', nos habla de la historia menos conocida de esta etapa de la Inglaterra del siglo XIX.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4BKsRNg7MK9eCqeZSg4XYJ",
+      "episode_url": "https://open.spotify.com/episode/4BKsRNg7MK9eCqeZSg4XYJ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1343712,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-3KuN4IH51iCzvZ4z887tGy",
+      "podcast_id": "ser-historia",
+      "title": "Entrevista | La música de los Illuminati",
+      "description": "Terminamos hoy el programa con el músico Luis Antonio Muñoz que nos visita de nuevo para hablarnos del libro que acaba de publicar, 'La música de los Illuminati'.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3KuN4IH51iCzvZ4z887tGy",
+      "episode_url": "https://open.spotify.com/episode/3KuN4IH51iCzvZ4z887tGy",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1135307,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-6WNcFGRVBKS8rzRuXQ22kr",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La noche oscura | ¿Qué significa ser una persona altamente sensible?",
+      "description": "Juan Carlos Carrasco, divulgador y escritor que se define como persona altamente sensible, explica en qué consiste este rasgo de la personalidad, que no se diagnostica ni figura como trastorno. Repasa sus características, como el procesamiento profundo de la información, la elevada empatía y la intensidad emocional, y cómo influyen en las relaciones de pareja, en los duelos y en la autoestima. También cuenta cómo vivió él mismo el descubrimiento del rasgo tras una etapa de depresión. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6WNcFGRVBKS8rzRuXQ22kr",
+      "episode_url": "https://open.spotify.com/episode/6WNcFGRVBKS8rzRuXQ22kr",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aaa927204310d95df466af98f",
+      "duration_ms": 1047466,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-60CG6R3zsIX4fFlnVfDkxQ",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Cuéntame cómo pasó | ¿Por qué el dolor crónico sin explicación afecta más a las mujeres?",
+      "description": "La reumatóloga Tamara Rodríguez Araya, jefa de la Unidad de Síndromes de Sensibilización Central del Hospital Clínic de Barcelona, explica que el dolor crónico funcional es más frecuente en mujeres y que en su aparición parecen intervenir mecanismos inmunes, neurobiológicos, metabólicos y hormonales, más que la genética. Señala que los ciclos menstruales y la perimenopausia influyen en la sensibilidad al dolor, y que durante años los ensayos clínicos se han hecho sobre todo con animales macho y varones. Describe cómo abordan estos casos con una historia clínica exhaustiva y un equipo multidisciplinar, insiste en que lo emocional no implica que la enfermedad sea psicológica y avanza las líneas de investigación abiertas. En España, unos 12 millones de adultos padecen dolor crónico y el 40% carece de diagnóstico concreto. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/60CG6R3zsIX4fFlnVfDkxQ",
+      "episode_url": "https://open.spotify.com/episode/60CG6R3zsIX4fFlnVfDkxQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af9133e9d8cb5cd7a0e6f325d",
+      "duration_ms": 1253354,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-2baOgLtZNfxPbzhs7eIPVY",
+      "podcast_id": "un-tema-al-dia",
+      "title": "Felipe González y los GAL en los archivos secretos de Mitterrand",
+      "description": "En un especial que elDiario.es ha publicado este fin de semana junto al medio francés Mediapart se revelan nuevas informaciones sobre los GAL. En concreto: que Felipe González conocía las acciones de los GAL. En esta investigación han conseguido publicar toda una serie de documentos inéditos relacionados con los GAL. Esos documentos, exclusivos, corresponden a la presidencia de François Mitterand, que están en los Archivos Nacionales de Francia, y a los de la Fundación Jean Jaurès (del Partido Socialista Francés). Todos ellos corresponden y están firmados por los asesores y diplomáticos de los gobiernos de Mitterand y González. Lo abordamos con el periodista de investigación que ha publicado esta noticia en elDiario.es, Antonio Rubio. *** ESPECIAL: La tele en la era PP-Vox, con Manu Sánchez: https://cutt.ly/qyGl4COq *** Envíanos una nota de voz por Whatsapp contándonos alguna historia que conozcas o algún sonido que tengas cerca y que te llame la atención. Lo importante es que sea algo",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2baOgLtZNfxPbzhs7eIPVY",
+      "episode_url": "https://open.spotify.com/episode/2baOgLtZNfxPbzhs7eIPVY",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a05b515e0c2830289561a63df",
+      "duration_ms": 1128799,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-5pPUOMhtfMhoozB1Mz5u2s",
+      "podcast_id": "carne-cruda",
+      "title": "Gobierno ultra: lo que quieren y lo que pueden hacer (CARNE CRUDA  #1750)",
+      "description": "Quieren derogar la Ley Trans, la de Vivienda, la de Memoria Democrática, cuestionar una vez más el aborto, eliminar el Ministerio de Igualdad, estudiar si las pensiones son viables, reformar la ley de eutanasia… ¿Qué quieren y qué pueden hacer realmente PP y VOX en este nuevo gobierno? ¿Son viables sus planteamientos económicos? ¿Qué está en juego? Lo analizamos en este programa con el ex letrado del Tribunal Constitucional, Joaquin Urías, el periodista económico en ElSalto, Yago Álvarez, y la abogada y activista defensora de los derechos humanos Lorena Ruiz Huerta. Y hablamos con Fernando Marín, vicepresidente de la asociación Derecho a Morir Dignamente (DMD), la madre de una niña trans, el periodista especializado en vivienda, Germán Aranda, y Emilio Silva de ARMH para hablar de las consecuencias directas de los cambios de legislación que plantean.Más información aquí: https://www.eldiario.es/132_d19ae2 Haz posible Carne Cruda: ⁠carnecruda.es/hazte_productor/ Learn more about your ad",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5pPUOMhtfMhoozB1Mz5u2s",
+      "episode_url": "https://open.spotify.com/episode/5pPUOMhtfMhoozB1Mz5u2s",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a909b80bf4526d00271f9646f",
+      "duration_ms": 4197536,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-3l17hxHL34WKaiQ2vvKXqf",
+      "podcast_id": "la-brujula",
+      "title": "La huella social de las finanzas: cómo contribuye el sector financiero a mejorar la vida de las personas",
+      "description": "El sector financiero desempeña un papel que va más allá de la gestión del dinero. Esta semana, El Foco de Susana Burgos en La Brújula pone el acento en la huella social de las finanzas y en cómo su actividad contribuye al progreso del conjunto de la sociedad.\"El valor del sector no está tanto en el dinero que gestiona, sino en su contribución a mejorar la vida de las personas\", explica Susana Burgos. Para medir ese impacto existe el Centro de Finanzas Responsables y Sostenibles (Finresp), una alianza que reúne a las principales organizaciones representativas del sector financiero español.Aunque todavía no se han adelantado los datos de su memoria social, Burgos recuerda que detrás de los activos que gestiona el sistema financiero existen iniciativas relacionadas con \"la protección, la inclusión, la educación financiera y la financiación para la transición sostenible\".\"El progreso económico solo tiene sentido cuando se traduce en progreso social\", subraya. Una contribu",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3l17hxHL34WKaiQ2vvKXqf",
+      "episode_url": "https://open.spotify.com/episode/3l17hxHL34WKaiQ2vvKXqf",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1c8e5849490be8ec4036ad8b",
+      "duration_ms": 103497,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2e5CWaTCtnnFBXTr5xVYeO",
+      "podcast_id": "la-brujula",
+      "title": "Carlos Alsina: \"Ferrari fue la primera figura con galones en la radio que me dijo eres bueno en esto\"",
+      "description": "Carlos Alsina: \"Ferrari fue la primera figura con galones en la radio que me dijo eres bueno en esto\"",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2e5CWaTCtnnFBXTr5xVYeO",
+      "episode_url": "https://open.spotify.com/episode/2e5CWaTCtnnFBXTr5xVYeO",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac2ac98ca5915b98584589cae",
+      "duration_ms": 382066,
+      "explicit": false
+    },
     {
       "id": "las-hijas-de-felipe-5i6iBssKswn3TfGnAm3uzv",
       "podcast_id": "las-hijas-de-felipe",
@@ -11,6 +131,18 @@
       "episode_url": "https://open.spotify.com/episode/5i6iBssKswn3TfGnAm3uzv",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
       "duration_ms": 3652128,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-567SAE3iWbR9Q8F4xfpvGO",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | 12 de diciembre de 1930: La sublevación de Jaca",
+      "description": "Nieves Concostrina recorre el contexto de finales de 1930 contra Alfonso XIII, centrándose en la sublevación republicana de Jaca y en el fusilamiento de sus cabecillas, Fermín Galán y Ángel García Hernández.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/567SAE3iWbR9Q8F4xfpvGO",
+      "episode_url": "https://open.spotify.com/episode/567SAE3iWbR9Q8F4xfpvGO",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 747128,
       "explicit": false
     },
     {
@@ -119,6 +251,150 @@
       "episode_url": "https://open.spotify.com/episode/54AsU49IbsOzX6iylQDnob",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ac35e72cd0483ac0713ecc172",
       "duration_ms": 4718016,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-1AzhSKShoPdZp4PD4bDhEL",
+      "podcast_id": "carne-cruda",
+      "title": "EEUU vs Fergie Chambers: quién teme al activismo feroz  (CARNE CRUDA  #1749)",
+      "description": "Fergie Chambers es activista y filántropo estadounidense pro-palestino, fue encarcelado por España a petición del gobierno de Donald Trump, que lo acusa de financiar a Hamás y exige su extradición. A falta de pruebas, ha sido puesto en libertad provisional, pero su situación sigue en un limbo. Su caso pone cara a una tendencia global: la persecución de la disidencia por parte de gobiernos supuestamente democráticos. Le entrevistamos hoy en Carne Cruda en un programa en el que repasamos otros casos de represión del activismo. Hablamos con Javier Lázaro, de “los 4 de Valladolid”, activistas recién absueltos tras ser juzgados por acciones de apoyo a Gaza, Bernat Aragó, investigador de Novact, Roger Español, que perdió un ojo por balas de goma en una protesta el 1-O, y Daniel Canales, investigador de Amnistía Internacional, hablamos de cómo defendernos en la calle y en los juzgados cuando el delito es luchar por nuestros derechos.Más información aquí: https://www.eldiario.es/132_d17f23 Haz",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1AzhSKShoPdZp4PD4bDhEL",
+      "episode_url": "https://open.spotify.com/episode/1AzhSKShoPdZp4PD4bDhEL",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aedc90714aa43e4de43c0417e",
+      "duration_ms": 3842560,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-5DheUTp1ePEilTdQ4USAhe",
+      "podcast_id": "la-brujula",
+      "title": "Tertulia de La Brújula: La lucha por la sucesión en el PSOE y el adiós a Ferrari",
+      "description": "Tertulia de La Brújula: La lucha por la sucesión en el PSOE y el adiós a Ferrari",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5DheUTp1ePEilTdQ4USAhe",
+      "episode_url": "https://open.spotify.com/episode/5DheUTp1ePEilTdQ4USAhe",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a905ede1f050fb0a4948b3a23",
+      "duration_ms": 4886314,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6FdBrnGQGZUJSDl6jdfk39",
+      "podcast_id": "la-brujula",
+      "title": "El alcalde de León apunta a la necesidad \"de recuperar la coherencia\" en el PSOE: \"El sanchismo te invitaba a irte si no pensabas igual\"",
+      "description": "El alcalde de León apunta a la necesidad \"de recuperar la coherencia\" en el PSOE: \"El sanchismo te invitaba a irte si no pensabas igual\"",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6FdBrnGQGZUJSDl6jdfk39",
+      "episode_url": "https://open.spotify.com/episode/6FdBrnGQGZUJSDl6jdfk39",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa40d74abfd12f5f7dd448ffe",
+      "duration_ms": 1519850,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-0864ApE9AuRpdPFqMdOQRN",
+      "podcast_id": "la-brujula",
+      "title": "José Luis Gómez, presidente del Grupo Hijolusa: Una empresa tiene que ser un actor que genere cohesión social, bienestar y desarrollo local",
+      "description": "Marta García Aller ha entrevistado al empresario agrícola con motivo de la visita de La Brújula a León.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0864ApE9AuRpdPFqMdOQRN",
+      "episode_url": "https://open.spotify.com/episode/0864ApE9AuRpdPFqMdOQRN",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8acec437aba7ec92e728f223c5",
+      "duration_ms": 878293,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-3vEBEKpzeO80Yr1fHMs8C1",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Economía: El peligro de la deuda en las compañías de chips",
+      "description": "Amparo Polo, Macarena Muñoz, José Carlos Díez y Pedro Pablo González analizan la actualidad económica del día.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3vEBEKpzeO80Yr1fHMs8C1",
+      "episode_url": "https://open.spotify.com/episode/3vEBEKpzeO80Yr1fHMs8C1",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8880f7e6183f68002486f2d6",
+      "duration_ms": 2923221,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-72FVgIZE9mHLetAV5W9PoV",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de Radioestadio 14/12/2026",
+      "description": "Toda la actualidad política del día.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/72FVgIZE9mHLetAV5W9PoV",
+      "episode_url": "https://open.spotify.com/episode/72FVgIZE9mHLetAV5W9PoV",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3506619a22a4abd95f687500",
+      "duration_ms": 942785,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-0TiZrFEGrWbqw23h9ndoqW",
+      "podcast_id": "la-brujula",
+      "title": "Gerardo Álvarez Courel, presidente de la Diputación de León: \"Tenemos una tierra que es espectacular y tenemos que creernoslo\"",
+      "description": "El representante político ha sacado pecho de los atractivos de la provincia leonesa con motivo de la visita de La Brújula y Marta García Aller.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0TiZrFEGrWbqw23h9ndoqW",
+      "episode_url": "https://open.spotify.com/episode/0TiZrFEGrWbqw23h9ndoqW",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ade2928aa2102e4c0f61d821b",
+      "duration_ms": 719151,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6P2Hyrbfm1d2sFTuw6Bv75",
+      "podcast_id": "la-brujula",
+      "title": "Algoritmos cuánticos: ¿por qué logran romper el cifrado de internet?",
+      "description": "La seguridad de nuestras comunicaciones por internet depende de un número muy largo y público, que resulta de multiplicar dos números primos secretos. Desde León, Alberto Aparici explica a Marta García Aller en La Brújula de la Ciencia por qué la llegada de los ordenadores cuánticos obligaría a cambiar este sistema. Según el divulgador, la cuántica no tiene nada de mágico: simplemente es muy buena trabajando con ondas, y factorizar números puede convertirse en buscar algo que se repite, es decir, en una onda. A continuación, explica qué son los algoritmos poscuánticos, que esconden las claves tras operaciones matemáticas que se les dan mal a los ordenadores cuánticos y que muchas empresas ya están empezando a utilizar.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6P2Hyrbfm1d2sFTuw6Bv75",
+      "episode_url": "https://open.spotify.com/episode/6P2Hyrbfm1d2sFTuw6Bv75",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac9477ae3da4b8113373aa4ad",
+      "duration_ms": 647471,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-5Q9FG9dUOvVwE4HmIn9slK",
+      "podcast_id": "la-brujula",
+      "title": "Corresponsales Agujas de inyecciones para adelgazar en la basura: el nuevo riesgo para los trabajadores de reciclaje en Londres",
+      "description": "El auge de los fármacos para perder peso en Reino Unido ha generado un problema inesperado. Muchas personas tiran las agujas de estas inyecciones a la basura normal, y empresas de reciclaje y ayuntamientos de Londres han emitido alertas urgentes después de que varios operarios resultaran heridos en las plantas de procesamiento. Nuestro corresponsal en Londres, Daniel Postico, cuenta a Marta García Aller qué está pasando exactamente y por qué estos tratamientos se han extendido tanto en el país. Posteriormente, explica el crecimiento de las farmacias digitales, el peso del mercado negro y los riesgos para la salud de quienes compran estos medicamentos fuera de los canales oficiales.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5Q9FG9dUOvVwE4HmIn9slK",
+      "episode_url": "https://open.spotify.com/episode/5Q9FG9dUOvVwE4HmIn9slK",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ada18d24ca063b08464708269",
+      "duration_ms": 369408,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2VZMMMIRXtxhKRnApKjl1H",
+      "podcast_id": "la-brujula",
+      "title": "Monólogo Marta García Aller: \"Sánchez y Feijóo han intentado mostrarse cordiales los tres segundos que duran los flashes\"",
+      "description": "La directora de La Brújula ha afirmado que uno de los políticos ha tratado de hacer valer lo que ha sido, mientras el otro presume de lo que va a ser, sin llegar a entenderse.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2VZMMMIRXtxhKRnApKjl1H",
+      "episode_url": "https://open.spotify.com/episode/2VZMMMIRXtxhKRnApKjl1H",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
+      "duration_ms": 810527,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-10e871lavZJaijuoCTQXou",
+      "podcast_id": "la-brujula",
+      "title": "La portada de Marta García Aller: Hacía 641 días que no charlaban Alberto Núñez Feijóo y Pedro Sánchez",
+      "description": "La directora de La Brújula realiza un repaso de la actualidad de este lunes 14 de diciembre, en el que el presidente del Gobierno en funciones y más que probable relevo se han reunido en el palacio de la Moncloa para gestionar el traspaso de poderes.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/10e871lavZJaijuoCTQXou",
+      "episode_url": "https://open.spotify.com/episode/10e871lavZJaijuoCTQXou",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
+      "duration_ms": 614037,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6oYwCzKAP9vrymjA8VF31b",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula 14/12/2026",
+      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6oYwCzKAP9vrymjA8VF31b",
+      "episode_url": "https://open.spotify.com/episode/6oYwCzKAP9vrymjA8VF31b",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
+      "duration_ms": 13622016,
       "explicit": false
     },
     {
@@ -1754,66 +2030,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-5uxhrOgBNn64JGug52AGKb",
-      "podcast_id": "la-brujula",
-      "title": "Óscar Vara explica la estrategia rusa para presionar a ciudadanos europeos: \"Buscan cambiar el signo de los votos\"",
-      "description": "La tensión entre Rusia y los países bálticos ha aumentado tras el cierre de la frontera de Estonia y la advertencia de Tallin de que podría bloquear el tráfico marítimo ruso en el Báltico si Moscú ataca a un socio de la UE o de la OTAN. ¿Qué busca el Kremlin con estas provocaciones? ¿Qué papel juegan las operaciones híbridas y la desinformación? ¿Cómo está afectando la guerra de Ucrania a la economía rusa? Marta García Aller lo analiza con Óscar Vara, doctor en Ciencias Económicas por la Universidad Autónoma de Madrid y experto en geoestrategia y en la economía rusa.",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5uxhrOgBNn64JGug52AGKb",
-      "episode_url": "https://open.spotify.com/episode/5uxhrOgBNn64JGug52AGKb",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aeafba532ad48feec70be596e",
-      "duration_ms": 684486,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0QCwcfyPdm9meN6mjP2Ynr",
-      "podcast_id": "la-brujula",
-      "title": "Pueblos y Barrios: Allariz, el pueblo de los espíritus, el hombre lobo y los helados literarios",
-      "description": "Sergio del Molino lleva a Marta García Aller a Allariz, uno de los pueblos más bonitos de Ourense, al que él llegó por caminos casi paranormales. En la sección Pueblos y Barrios habla de las sesiones de espiritismo del escritor Vicente Risco y de Manuel Blanco Romasanta, el célebre \"hombre lobo de Allariz\". Pero el pueblo tiene mucho más: un río Arnoia recuperado en los años 80, un entorno que es reserva de la biosfera, helados inspirados en Álvaro Cunqueiro y una repostería de tradición monástica con almendrados, roscas de cazo y torta real.",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0QCwcfyPdm9meN6mjP2Ynr",
-      "episode_url": "https://open.spotify.com/episode/0QCwcfyPdm9meN6mjP2Ynr",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9b1dfcf5b5accb7df1ce6380",
-      "duration_ms": 559621,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-4MlW0PE0v3BIOrbactpEmf",
-      "podcast_id": "la-brujula",
-      "title": "Corresponsales: Narva, la ciudad estonia que se ha quedado sin puente a Rusia",
-      "description": "Estonia ha cerrado el paso fronterizo de Narva, donde el Puente de la Amistad separa la Unión Europea de Rusia. Nuestro corresponsal en los países bálticos, Xavi Colás, que lo ha cruzado muchas veces, cuenta a Marta García Aller cómo es esta ciudad estonia en la que casi todo el mundo habla ruso, por qué se ha tomado ahora la decisión y a quién le cambia más la vida. El alcalde lo resume así: ya no se puede visitar a la familia al otro lado, ni en el hospital ni en el cementerio, y el turismo se resentirá. Y un vecino tiene una propuesta sorprendente: traer a Dua Lipa a Narva.",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4MlW0PE0v3BIOrbactpEmf",
-      "episode_url": "https://open.spotify.com/episode/4MlW0PE0v3BIOrbactpEmf",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a02f47106bfbbb055b30a7943",
-      "duration_ms": 417828,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1201F6IRzVdqmXsyyIOfCM",
-      "podcast_id": "la-brujula",
-      "title": "Monólogo de Marta García Aller: \"Qué mejor que el aniversario de la Constitución para recordar lo que significa realmente dictador\"",
-      "description": "La directora de La Brújula ha ironizado al afirmar que \"deja mucho que desear\" un tirano que abandona todas sus responsabilidades después de perder unas elecciones.",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1201F6IRzVdqmXsyyIOfCM",
-      "episode_url": "https://open.spotify.com/episode/1201F6IRzVdqmXsyyIOfCM",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
-      "duration_ms": 430262,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-35yZAOuZ0DrX2qCFi8WvY1",
-      "podcast_id": "la-brujula",
-      "title": "La portada de Marta García Aller: La preparación del nuevo Gobierno y la digestión del anterior",
-      "description": "La directora de La Brújula realiza un repaso de la actualidad de este viernes 4 de diciembre en el que la Fiscalía Anticorrupción ha pedido interrogar a Cerdán, Leire Díez y Dolset antes de valorar la imputación de Pedro Sánchez.",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/35yZAOuZ0DrX2qCFi8WvY1",
-      "episode_url": "https://open.spotify.com/episode/35yZAOuZ0DrX2qCFi8WvY1",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
-      "duration_ms": 478275,
-      "explicit": false
-    },
-    {
       "id": "un-libro-una-hora-6tVgUX3MxtqEJIU6S4EqsD",
       "podcast_id": "un-libro-una-hora",
       "title": "Una hora más entre libros | ¿Por qué nos fascina el true crime? | Episodio 11",
@@ -1907,102 +2123,6 @@
       "episode_url": "https://open.spotify.com/episode/5GE3diKBZRjXLTKeEcV7x3",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a042b1529350b2c0652fde91b",
       "duration_ms": 4491620,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-2IvwpRL2k6AtU0K3degHfC",
-      "podcast_id": "la-brujula",
-      "title": "Tertulia de La Brújula: La UCO señala a Sánchez",
-      "description": "Gemma Martínez, José Manuel González y Javier Caraballo debaten sobre la actualidad política.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2IvwpRL2k6AtU0K3degHfC",
-      "episode_url": "https://open.spotify.com/episode/2IvwpRL2k6AtU0K3degHfC",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa4ffe6690a0325d7a97aeed0",
-      "duration_ms": 5236010,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0Z22YjbT9AqC6WDvYTGgvW",
-      "podcast_id": "la-brujula",
-      "title": "Tertulia La Brújula: Termina la pausa judicial por la convocatoria electoral",
-      "description": "María Llapart, Ramón G. Férriz y Daniel Gascón analizan la actualidad política del día.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0Z22YjbT9AqC6WDvYTGgvW",
-      "episode_url": "https://open.spotify.com/episode/0Z22YjbT9AqC6WDvYTGgvW",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac04543046a9cddd2f4ea2073",
-      "duration_ms": 4486058,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0EOYH1lWa3yqSZzCkc9CO0",
-      "podcast_id": "la-brujula",
-      "title": "La firma de Nativel Preciado: La derecha valiente contra las inasumibles exigencias de Vox",
-      "description": "La firma de Nativel Preciado: La derecha valiente contra las inasumibles exigencias de Vox",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0EOYH1lWa3yqSZzCkc9CO0",
-      "episode_url": "https://open.spotify.com/episode/0EOYH1lWa3yqSZzCkc9CO0",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a6a9c30adb7aed7dfdfc89d17",
-      "duration_ms": 165589,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1R7zGeWfhvAJGCuJ6ZgsXA",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la Economía: Jensen Huang comparece ante el Senado de Estados Unidos",
-      "description": "Natalia Hernández, Carlos Segovia, John Müller e Ignacio R. Burgos analizan la actualidad económica.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1R7zGeWfhvAJGCuJ6ZgsXA",
-      "episode_url": "https://open.spotify.com/episode/1R7zGeWfhvAJGCuJ6ZgsXA",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a35139a63e1b52db9331218fb",
-      "duration_ms": 3185109,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0R0RHFfYznKvEjJnxMLpp9",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de Radioestadio 03/12/2026",
-      "description": "Toda la actualidad deportiva con Edu Pidal.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0R0RHFfYznKvEjJnxMLpp9",
-      "episode_url": "https://open.spotify.com/episode/0R0RHFfYznKvEjJnxMLpp9",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8af348b27160ab71f64fdd7464",
-      "duration_ms": 1172166,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-3jMpHUXMZcfWdooc91djyE",
-      "podcast_id": "la-brujula",
-      "title": "Franco Delle Done explica el origen del concepto de remigración: \"La idea es trabajar en que el sentido común sea que los extranjeros no pueden estar en este país\"",
-      "description": "Vox incluyó en su programa electoral la \"remigración\", la expulsión de extranjeros que no trabajen o vivan de ayudas públicas, una idea que también defienden partidos de extrema derecha en Alemania, Austria o Italia. ¿Es aplicable un plan así? ¿Cuántas versiones del concepto existen y cómo ha pasado de los márgenes al debate político? Marta García Aller lo analiza con Franco Delle Donne, doctor en Comunicación por la Universidad Libre de Berlín e investigador experto en el avance de la ultraderecha en Europa.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3jMpHUXMZcfWdooc91djyE",
-      "episode_url": "https://open.spotify.com/episode/3jMpHUXMZcfWdooc91djyE",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab6b40df083dc439ea19ce0a9",
-      "duration_ms": 564767,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0QaeUo8b3wOSrDM0cUY4ZT",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula del presente: Las profecías de Merlín y Tezanos",
-      "description": "Hay nuevo Gobierno, el ganador promete gobernar para todos y el perdedor acepta el resultado. Para Daniel Gascón, lo que más sorprende es precisamente esa normalidad, y le confirma una máxima atribuida a Niels Bohr: es muy difícil hacer predicciones, sobre todo del futuro. En La Brújula del Presente compara con Marta García Aller las enigmáticas profecías de Merlín con los pronósticos del CIS de José Félix Tezanos, reflexiona sobre la insistencia de los demóscopos en que lo suyo es ciencia y presume de la encuestadora más precisa que conoce: su abuela, que a sus 96 años clavó los votos con los que su primo llegó a alcalde.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0QaeUo8b3wOSrDM0cUY4ZT",
-      "episode_url": "https://open.spotify.com/episode/0QaeUo8b3wOSrDM0cUY4ZT",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a773a8f89931aa863bbfb3f28",
-      "duration_ms": 615862,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-2QSYqN9OXhsxvInX7lfWr4",
-      "podcast_id": "la-brujula",
-      "title": "Corresponsales: Hacer periodismo en México, entre las \"mañaneras\" y la violencia",
-      "description": "México es uno de los países más peligrosos del mundo para ejercer el periodismo, y buena parte de su agenda informativa se marca cada mañana en \"La mañanera\", la rueda de prensa diaria que inició Andrés Manuel López Obrador y que mantiene Claudia Sheinbaum. Nuestro corresponsal, Marcos González, que ha asistido a ellas, cuenta a Marta García Aller cómo son, si funcionan como ejercicio de transparencia o como herramienta de propaganda, cómo es la relación del Gobierno con la prensa y a qué riesgos se enfrentan los periodistas mexicanos.",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2QSYqN9OXhsxvInX7lfWr4",
-      "episode_url": "https://open.spotify.com/episode/2QSYqN9OXhsxvInX7lfWr4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8adfbee85a9f2ee01769e014bb",
-      "duration_ms": 328981,
       "explicit": false
     },
     {
@@ -2471,30 +2591,6 @@
       "episode_url": "https://open.spotify.com/episode/4NJVsLxlqbEZ1now22vY2D",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4a471d90a6ae77de31c9e1c3",
       "duration_ms": 1994176,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-4cm0sE71LElK7lLbo13C31",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "El argonauta del misterio | El humanoide que sembró el pánico trece noches seguidas en el barrio coruñés de Penamoa",
-      "description": "En el verano de 1985, el barrio coruñés de Penamoa vivió trece noches consecutivas de alarma por la supuesta presencia de una criatura humanoide de gran tamaño y cubierta de pelo, que llevó a los vecinos a organizar batidas armadas. El investigador Manuel Carballal, que entonces era un adolescente aficionado al misterio, se desplazó al lugar con su grupo para recoger testimonios directos de vecinos, un soldado que llegó a disparar contra la figura y agentes de policía que confirmaron la agitación en la zona. Carballal repasa cómo descartó pistas como la fuga de un animal de circo y cómo surgieron después distintas hipótesis, desde lo sobrenatural hasta una posible maniobra para forzar el desalojo del asentamiento antes de una futura urbanización. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4cm0sE71LElK7lLbo13C31",
-      "episode_url": "https://open.spotify.com/episode/4cm0sE71LElK7lLbo13C31",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5e344076e0b963226c7466e3",
-      "duration_ms": 1683413,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-2xoPRNADLww16KF72kbJhx",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Materia reservada | Jorge Gómez: \"Quitando lo nuclear, el ejército convencional de Rusia es un bluf\"",
-      "description": "Jorge Gómez, exagente de contrainteligencia del CNI, presenta \"Operación Blackout\" (HarperCollins Ibérica), su primera novela protagonizada por el agente gallego Anxo Pereira, que debe reincorporarse al servicio secreto ante una conspiración internacional que deja a Europa paralizada por un gran apagón. En la entrevista analiza el riesgo real de una guerra híbrida contra Europa, el papel de Rusia como principal amenaza pese a lo que considera las limitaciones de su ejército convencional, y la posibilidad de que la masiva llegada de migrantes a España haya servido para tantear la capacidad de reacción del país. También repasa casos de agentes dobles en el CNI, como el de Roberto Flórez, y reivindica el papel de los colaboradores anónimos de los servicios de inteligencia frente al glamour de ficciones como James Bond. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2xoPRNADLww16KF72kbJhx",
-      "episode_url": "https://open.spotify.com/episode/2xoPRNADLww16KF72kbJhx",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8af5e3b070784d7512a9d34c59",
-      "duration_ms": 2068458,
       "explicit": false
     },
     {
@@ -5258,18 +5354,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-14oyicziG25FFyDS3YM1eS",
-      "podcast_id": "el-ojo-critico",
-      "title": "Centenario de Rafael Azcona: si no hubiera nacido, habría que inventarlo",
-      "description": "Rendimos homenaje al guionista de \"El pisito\" o \"El verdugo\", entre otras obras maestras del cine español, junto al cineasta e investigador del Instituto de Estudios Riojanos, Luis Alberto Cabezón, y el periodista cultural y colaborador de El ojo crítico, Guillermo Busutil. En la segunda parte del programa, nos hacemos eco de la polémica suscitada a raíz de las nuevas condiciones de \"neutralidad ideológica\" introducidas por la Junta de Castilla y León para la financiación de obras audiovisuales, y la reciente denuncia de la compañía de teatro \"Proyecto 43-2\", cofundada por María San Miguel, que atribuye la cancelación de su obra sobre Federico García Lorca en el Centro Cultural Miguel Delibes (dependiente de la Junta) a motivos políticos. Por último, en La tela de Aracne, María Zaragoza nos descubre la otra faceta de Delphine Seyrig, la creadora que luchó por una representación más justa de las mujeres en la industria cinematográfica.",
-      "published_at": "2026-10-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/14oyicziG25FFyDS3YM1eS",
-      "episode_url": "https://open.spotify.com/episode/14oyicziG25FFyDS3YM1eS",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac4ba99edbbe07318d2ff40cd",
-      "duration_ms": 3187136,
-      "explicit": false
-    },
-    {
       "id": "la-cultureta-2pUWwC7hxsbVrwPRCvMafo",
       "podcast_id": "la-cultureta",
       "title": "Vanesa Gutiérrez: \"Creemos en el derecho de acceso a la cultura, independientemente de dónde vivas\"",
@@ -6590,42 +6674,6 @@
       "explicit": false
     },
     {
-      "id": "ser-historia-1snupgbbmJtC5zdNX9tQc3",
-      "podcast_id": "ser-historia",
-      "title": "Los enigmas de Tarteso",
-      "description": "La civilización tartésica es una de las más trascendentales y enigmáticas de la la Antigüedad. Nos visitan Sebastián Celestino y Esther Rodríguez, investigadores del CSIC y grandes conocedores de esta cultura, para hablarnos de sus últimos descubrimientos arqueológicos",
-      "published_at": "2026-10-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1snupgbbmJtC5zdNX9tQc3",
-      "episode_url": "https://open.spotify.com/episode/1snupgbbmJtC5zdNX9tQc3",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1210305,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-5zJtHTDrHhq3qScjaLKfq3",
-      "podcast_id": "ser-historia",
-      "title": "Historia de la Ciencia 2.0 | Fidel Pagés y la epidural",
-      "description": "Vuelve nuestro científico favorito, el físico Pablo Arias, para hablarnos de ciencia. Hoy nos trae la figura de Fidel Pagés, oscense que inventó la anestesia epidural en 1921",
-      "published_at": "2026-10-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5zJtHTDrHhq3qScjaLKfq3",
-      "episode_url": "https://open.spotify.com/episode/5zJtHTDrHhq3qScjaLKfq3",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7e96b3ea64c0fe01bcf6ecae",
-      "duration_ms": 903889,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-0AqNDuT9KNYg16kjKkE3bX",
-      "podcast_id": "ser-historia",
-      "title": "El ocaso de las monarquías",
-      "description": "El periodista y escritor César Cervera es autor del libro 'El crepúsculo de los reyes'. Con él analizamos cómo las monarquías han perdido progresivamente su impacto social a lo largo del siglo XX y de lo que llevamos del XXI",
-      "published_at": "2026-10-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0AqNDuT9KNYg16kjKkE3bX",
-      "episode_url": "https://open.spotify.com/episode/0AqNDuT9KNYg16kjKkE3bX",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1075226,
-      "explicit": false
-    },
-    {
       "id": "un-tema-al-dia-3ZZU6RYPIhhUxPKqrTLSqK",
       "podcast_id": "un-tema-al-dia",
       "title": "29N: Las claves del adelanto electoral, con Ignacio Escolar",
@@ -6887,18 +6935,6 @@
       "episode_url": "https://open.spotify.com/episode/1cp1HJvO3IfTUpc6mnLOpp",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a1460722a8e4b369f724c6405",
       "duration_ms": 4837800,
-      "explicit": false
-    },
-    {
-      "id": "un-tema-al-dia-6vLn4ZkRQd8AsZpsB9yPyA",
-      "podcast_id": "un-tema-al-dia",
-      "title": "Día V, de Vivienda: la historia de un monstruo de muchas caras ",
-      "description": "🎟️¡Ven a ver Un tema Al día en directo! El 3 de octubre en el teatro Lope de Vega en Madrid. Consigue ya tus entradas. *** Llega el día en el que se decide el futuro de la legislatura, del Gobierno y de la acampada en Sol. Por eso, recuperamos el episodio que grabamos en el Festival de las Ideas y la Cultura de elDiario.es que se celebró en Rivas-Vaciamadrid el 26 y 27 de junio (ese que el PP de Madrid trató de evitar que se celebrara). En este episodio especial, grabado ante el público, hablamos del monstruo de la vivienda. Un monstruo que recorre la historia de España… y la vida de Maricarmen. Después de lo que ha pasado tras su desahucio (y su posterior victoria, volverá a su casa) merece la pena recuperar su historia. Esta sucesión de problemas sin solución en torno a algo tan básico como tener una casa ha sido una constante en los episodios que hemos preparado estas temporadas de Un tema Al día. Escuchamos esos sonidos que nos ayudan a entender la variedad y magnitud del problema.",
-      "published_at": "2026-10-02T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6vLn4ZkRQd8AsZpsB9yPyA",
-      "episode_url": "https://open.spotify.com/episode/6vLn4ZkRQd8AsZpsB9yPyA",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8afc3fa9839fed6d3b9add98e3",
-      "duration_ms": 2149183,
       "explicit": false
     },
     {
@@ -7382,18 +7418,6 @@
       "explicit": false
     },
     {
-      "id": "carne-cruda-4jsZekGMmsQMVYT2DxaB55",
-      "podcast_id": "carne-cruda",
-      "title": "Detectores de mentiras: desmontando la bulosfera (CARNE CRUDA #1708) ",
-      "description": "¿Cuál es el trabajo de fact checkers y por qué es tan importante en estos tiempos de bulos y desinformación? Hoy traemos un manual práctico de la mano de Somos Conexión y recorremos el oficio de verificar de la mano de quienes lo hacen cada día. Visitamos la redacción del medio especializado en desinformación Maldita.es, hablamos con los periodistas Guillermo Infantes (Newtral) y Sonia González (AFP Factual). Y contamos qué hábitos pueden ayudarnos a dejar de alimentar la desinformación con Lorenzo Marini, de Verificat. Más información aquí: https://www.eldiario.es/132_ce7d5d Haz posible Carne Cruda: carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-09-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4jsZekGMmsQMVYT2DxaB55",
-      "episode_url": "https://open.spotify.com/episode/4jsZekGMmsQMVYT2DxaB55",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abf47e19a9dfba8193ec45eb8",
-      "duration_ms": 3773013,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-2bBn6ebI4FqdDVdyV69Gcz",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | 27 de julio de 1854: El regreso de Espartero y el cerco a los Borbones",
@@ -7427,18 +7451,6 @@
       "episode_url": "https://open.spotify.com/episode/3GRX7DrxITgCHpUuId7fH7",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a6bc115ef6bdf689c08ee126d",
       "duration_ms": 2389952,
-      "explicit": false
-    },
-    {
-      "id": "carne-cruda-7xl5IoyMfo48lK3cVPmN3P",
-      "podcast_id": "carne-cruda",
-      "title": "Desahucian a Maricarmen (Cobertura en directo)",
-      "description": "Un programa especial de Carne Cruda para contar el desahucio en directo de Maricarmen, la mujer de 87 años que llevaba más de 70 viviendo en una casa en su casa de la calle Saínz de Baranda en Madrid En Carne Cruda hemos montado un capítulo extra, de urgencia, por el desahucio de Maria Carmen, la mujer de 87 años, en el cuarto intento de desahucio de su casa en Madrid donde vivieron sus abuelos, sus padres y ella. Su casa de toda la vida, donde tiene toda su vida. Y a dónde ahora ya no podrá volver. Una cobertura especial para contar le despliegue policial y la lucha de cientos de personas por intentar evitar este desahucio que finalmente se ejecutó pasadas las 13hs. con las imágenes de Maricarmen saliendo en camilla hacia una ambulancia. Lo contamos en directo con afiliadas y miembros de sindicato de inquilinas, vecinas y personas que han estado cerca de ella durante toda esta noche y estos años intentos de lucha. Y las imágenes en directo contando todo lo courrido durante esta mañana",
-      "published_at": "2026-09-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7xl5IoyMfo48lK3cVPmN3P",
-      "episode_url": "https://open.spotify.com/episode/7xl5IoyMfo48lK3cVPmN3P",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8afed552019f5729d888e5a1eb",
-      "duration_ms": 2794965,
       "explicit": false
     },
     {
@@ -7811,18 +7823,6 @@
       "episode_url": "https://open.spotify.com/episode/15qH3Ow1dXoHCwBQCp3OiT",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a3616e409bc2fae1d781ffa95",
       "duration_ms": 1201088,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-3l6MpH6eRK9qVmKSVzScYQ",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | Septiembre de 1936: La desmemoria extremeña",
-      "description": "Nieves Concostrina recuerda los 90 años del inicio de la represión franquista en Extremadura, recordando hechos como la huida de la Columna de los 8.000.",
-      "published_at": "2026-09-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3l6MpH6eRK9qVmKSVzScYQ",
-      "episode_url": "https://open.spotify.com/episode/3l6MpH6eRK9qVmKSVzScYQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 959164,
       "explicit": false
     },
     {
@@ -8639,42 +8639,6 @@
       "episode_url": "https://open.spotify.com/episode/49kQwf7mfW8LtAenpg0BoK",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a141a916c95c2afe9cfd8f613",
       "duration_ms": 3358464,
-      "explicit": false
-    },
-    {
-      "id": "la-estacion-azul-1MS64iRsK5GpMAejBQD2G0",
-      "podcast_id": "la-estacion-azul",
-      "title": "Joven poesía española vol. II",
-      "description": "Hace un par de semanas os ofrecimos un monográfico de joven poesía española. En el programa de hoy, vamos con la segunda entrega, en la que escuchamos dos voces completamente distintas que ilustran bien la riqueza y variedad de nuestro presente literario. Nos referimos al jovencísimo -todavía veinteañero- Juan de Salas, que este año conquistó el Premio Ojo Crítico que concede esta casa con el que es solo su segundo poemario, El siglo (Ed. Ultramarinos), un libro ambicioso, lleno de humor, con un gran componente homoerótico y una sorprendente capacidad para sacar partido a un asunto en apariencia tan poco inspirador como la arquitectura civil. Antes, nos metemos con Anidan minerales (Ed. Pre-Textos), el debut en la poesía de Julia Viejo, a la que hasta el momento teníamos por narradora, pero que hace unos meses se descubrió también como poeta gracias a este libro tan \"bonito\". El adjetivo, lo sabemos, suena rudimentario en el contexto del periodismo cultural, pero lo cierto es que se aj",
-      "published_at": "2026-08-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1MS64iRsK5GpMAejBQD2G0",
-      "episode_url": "https://open.spotify.com/episode/1MS64iRsK5GpMAejBQD2G0",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a61e583caf30cc40fd9499323",
-      "duration_ms": 3388056,
-      "explicit": false
-    },
-    {
-      "id": "de-pelicula-3aQXU7y85izzUQOAegb8Ty",
-      "podcast_id": "de-pelicula",
-      "title": "'Días de agosto', una película y un poeta",
-      "description": "De película no podía ser ajena a una fecha tan importante y dolorosa: el noventa aniversario del asesinato de Federico García Lorca. La luz del poeta de Fuente Vaqueros jamás se apagó, de hecho, su idilio con el cine sigue más vivo que nunca.Lorca en el cine, pero y ¿Lorca y el cine? Pocos saben que Lorca dejó su impronta directa en el séptimo arte con su único guion cinematográfico, Viaje a la luna, una joya surrealista escrita en Nueva York, que no se ha llevado a la gran pantalla, pero sí podemos disfrutar de su lectura.La música era el latido vital de Federico, y los temas universales que le obsesionaron siguen inspirando bandas sonoras y cineastas. Es Pedro Calvo quien nos acerca estos acordes tan especiales.Hablar de Lorca y no hacerlo de su mítica compañía teatral, La Barraca, es olvidarnos de una de sus iniciativas más interesantes, él llevo el teatro a las zonas rurales Y Patricia Luna rinde homenaje a esta mítica compañía teatral ambulante, en el estudio nos acompaña Patricia",
-      "published_at": "2026-08-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3aQXU7y85izzUQOAegb8Ty",
-      "episode_url": "https://open.spotify.com/episode/3aQXU7y85izzUQOAegb8Ty",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0358278f82796ad48130d21",
-      "duration_ms": 8082757,
-      "explicit": false
-    },
-    {
-      "id": "la-sala-rne-2NAmum9nXGwvGYAhwtgBEg",
-      "podcast_id": "la-sala-rne",
-      "title": "De feria en Tàrrega y Ciudad Rodrigo; mujeres creadoras en Covarrubias; y cómicos en festivales de música",
-      "description": "Noventa años del asesinato en Granada de Federico García Lorca. Lo recordamos por medio de intérpretes en sus obras o en su piel, así como con canciones a partir de letras suyas.Unimos tres estudios de nuestra península, en Lleida, Salamanca y Madrid, para hablar de dos ferias para profesionales y público general que apuestan por el territorio, el compromiso de recuperar la calle y los espacios públicos para la ciudadanía y por formatos de toda índole: del 10 al 13 de septiembre de celebra la 46ª FiraTàrrega, con dirección artística de Anna Giribet Argilès, y del 25 al 29 de agosto se desarrolla la 29ª Feria de Teatro de Castilla y León en Ciudad Rodrigo, con Manuel González Fernández al frente, también presidente de COFAE, Coordinador de Ferias de Artes Escénicas del Estado, que está de aniversario: 20 años de existencia.Charlamos con Cristina Izquierdo, directora artística del VIII Festival Internacional de Mujeres Creadoras de Castilla y León, que se celebra en la provincia de Burgo",
-      "published_at": "2026-08-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2NAmum9nXGwvGYAhwtgBEg",
-      "episode_url": "https://open.spotify.com/episode/2NAmum9nXGwvGYAhwtgBEg",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8af63bfbe50de3dff7404e5e5a",
-      "duration_ms": 9012664,
       "explicit": false
     },
     {
@@ -11650,7 +11614,7 @@
       "spotify_url": "https://open.spotify.com/episode/5hA1UtayCKfHDK0O2blBY2",
       "episode_url": "https://open.spotify.com/episode/5hA1UtayCKfHDK0O2blBY2",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
-      "duration_ms": 3244800,
+      "duration_ms": 3244824,
       "explicit": false
     },
     {
@@ -14399,6 +14363,42 @@
       "episode_url": "https://open.spotify.com/episode/3IOKm3jY8I0tIAYaESNJBg",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
       "duration_ms": 4911401,
+      "explicit": false
+    },
+    {
+      "id": "amiga-date-cuenta-7D16pMXWOYFQephFBbhRl4",
+      "podcast_id": "amiga-date-cuenta",
+      "title": "Estéticas del dinero",
+      "description": "Qué aspecto tiene el dinero en 2025? Uno multiforme y desconcertante. De locales de microcemento que igual pueden ser talleres de cerámica que locales de barre, de reels a lo American Paycho, dientes tintados de rojo, caterings con cascadas de endivias y pirámides de coliflor, de chicas que hacen cosplay de lecherita cachonda y otras que performan esposa de ministro tardofranquista. Too Much Information en este capítulo y toda bien inquietante.Links artículos/ Libros:Libros: ADA FUENTES Y BIEL LLINAS. Self Storage. Estéticas de la emergencia habitacional. (Edición limitada de las Becas de Investigación y Experimentación artística de La Escocesa, 2021)CHAYKA, KYLE. Desear menos. Gatopardo (2022)Links: THE BOOM BOOM AESTHETIC: https://www.8ball.report/p/the-boom-boom-aestheticLA ULTRAPERFECCION DE LOS OSCAR: https://www.washingtonpost.com/style/fashion/2025/03/03/fashion-oscars-dresses-ariana-grande/EL OZEMPIC Y LA IA HAN CREADO LA ESTÉTICA DE LA PERFECCIÓN https://www.washingtonpost.com",
+      "published_at": "2025-04-01T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
+      "episode_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a90b91b7697e4f892c5ee24df",
+      "duration_ms": 5466153,
+      "explicit": false
+    },
+    {
+      "id": "cualquier-tiempo-pasado-4UaHS5rja6qmHiqS987BkD",
+      "podcast_id": "cualquier-tiempo-pasado",
+      "title": "Cualquier tiempo pasado fue anterior | Lope de Vega, vida y muerte de un trueno vestido de nazareno",
+      "description": "Este nuevo “Cualquier Tiempo pasado fue anterior”, además de la perdida de los restos del más grande autor teatral, va de su afición a las mujeres, de por qué es el pionero en el marketing literario y, también, de lo actual que es en el siglo XXI para casi todo el mundo del arte.Un genio y un ‘trueno vestido de nazareno’. Todo esto lo cuentan Nieves Concostrina, Ana Valtierra, Jesús Pozo, Pepe Rubio y Emma Vallespinós con letras y músicas. Y con la técnica de María Jesús Rubio.",
+      "published_at": "2025-03-31T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4UaHS5rja6qmHiqS987BkD",
+      "episode_url": "https://open.spotify.com/episode/4UaHS5rja6qmHiqS987BkD",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8adc2d4e72145432565cc3d75b",
+      "duration_ms": 3285120,
+      "explicit": false
+    },
+    {
+      "id": "histocast-0I6jBp4jUPxKzEmEQoWGPC",
+      "podcast_id": "histocast",
+      "title": "HistoCast 315 - La enfermedad en la Historia II",
+      "description": "Esto es HistoCast. No es Esparta pero casi. Seguimos con saga para tratar la enfermedad a lo largo de la Historia y el impacto en ella. Por supuesto lo hacemos con Pablo Marina Losada acompañado por @goyix_salduero.Presentación de PabloSecciones Historia: - Resumen - 8:56 - Edad Media - 17:46 - Respuesta en el medievo - 1:07:00 - Hospitales - 1:57:36 - Reyes Católicos - 2:45:07 - La Peste Negra - 3:35:35 - El impacto - 4:05:35",
+      "published_at": "2025-03-31T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0I6jBp4jUPxKzEmEQoWGPC",
+      "episode_url": "https://open.spotify.com/episode/0I6jBp4jUPxKzEmEQoWGPC",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7e4d82af9b961e288d73494",
+      "duration_ms": 17351936,
       "explicit": false
     }
   ],
