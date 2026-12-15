@@ -407,8 +407,8 @@
     "summary": "Edición parcial de primera hora. El inventario RSS disponible corresponde al 14 de diciembre por la tarde y no contiene registros del 15 de diciembre. Se han incorporado seis artículos originales abiertos, todos de elDiario.es, cuya fecha inicial es 14 de diciembre y cuya actualización sustancial consta el 15 de diciembre a las 05:30. No se afirma que la cobertura del día sea exhaustiva.",
     "coverage_by_section": {
       "espana": {
-        "screened_originals": 3,
-        "included": 3
+        "screened_originals": 4,
+        "included": 4
       },
       "valencia": {
         "screened_originals": 2,
@@ -423,8 +423,8 @@
         "included": 0
       },
       "cultura": {
-        "screened_originals": 1,
-        "included": 1
+        "screened_originals": 0,
+        "included": 0
       }
     },
     "priority_publications": {
