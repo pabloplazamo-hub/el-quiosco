@@ -1,157 +1,343 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T08:26:00+01:00",
-  "edition_label": "Edición de la mañana · martes 15 de diciembre de 2026 · revisión parcial",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T08:31:20+01:00",
+  "edition_label": "Edición de la mañana · miércoles 16 de diciembre de 2026 · revisión parcial",
   "stories": [
     {
-      "section": "espana",
+      "section": "economia",
       "importance": "principal",
       "featured": true,
-      "title": "Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
-      "summary": "El Gobierno en funciones mantiene la tramitación del indulto de Álvaro García Ortiz pese a la petición de Alberto Núñez Feijóo para que no conceda la medida de gracia. La propuesta del Ministerio de Justicia cuenta con el informe favorable de la Fiscalía y la oposición del Tribunal Supremo.",
-      "source": "elDiario.es",
-      "author": "José Enrique Monrosi / Alberto Pozas",
-      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-      "url": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
-      "type": "Gobierno en funciones · Indulto al ex fiscal general",
+      "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+      "summary": "El BOE concreta la revalorización de 2027: subida general del 3,5%; entre el 8,8% y el 14,2% para las pensiones mínimas y no contributivas; y un 14,1% para el ingreso mínimo vital. La pensión máxima alcanzará 3.481 euros mensuales.",
+      "source": "EL PAÍS",
+      "published_at": "16 dic 2026 · 07:50",
+      "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+      "type": "Seguridad Social · Revalorización de pensiones",
       "coverage": [
         {
-          "source": "elDiario.es",
-          "title": "Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
-          "author": "José Enrique Monrosi / Alberto Pozas",
-          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-          "url": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html"
+          "source": "EL PAÍS",
+          "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+          "published_at": "16 dic 2026 · 07:50",
+          "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Emilio Sánchez Hidalgo"
     },
     {
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
-      "summary": "PP y Vox compartirán representación en la comisión para el traspaso de poderes, aunque la formación de Santiago Abascal niega que su participación implique un acuerdo para entrar en el futuro Consejo de Ministros. La negociación sigue abierta y tiene la política exterior entre sus puntos de fricción.",
-      "source": "elDiario.es",
-      "author": "Aitor Riveiro / José Enrique Monrosi",
-      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-      "url": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
-      "type": "Partidos · Negociación PP-Vox y transición",
+      "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+      "summary": "La Audiencia Nacional condena a Jorge Fernández Díaz y Francisco Martínez a 12 años y tres meses de prisión por la Operación Kitchen. La sentencia considera probado que desde Interior se organizó un dispositivo para obtener información y pruebas que Luis Bárcenas podía conservar contra el PP.",
+      "source": "EL PAÍS",
+      "published_at": "16 dic 2026 · 05:30",
+      "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+      "type": "Tribunales · Operación Kitchen",
       "coverage": [
         {
-          "source": "elDiario.es",
-          "title": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
-          "author": "Aitor Riveiro / José Enrique Monrosi",
-          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-          "url": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html"
+          "source": "EL PAÍS",
+          "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+          "published_at": "16 dic 2026 · 05:30",
+          "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "J. J. Gálvez"
+    },
+    {
+      "section": "economia",
+      "importance": "principal",
+      "featured": true,
+      "title": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
+      "summary": "El acuerdo europeo permitirá a la flota española del Mediterráneo faenar una media de 140 días en 2027, tres menos que en 2026. España evita el recorte inicial del 32% propuesto por la Comisión, pero no alcanza los 143 días que reclamaba.",
+      "source": "La Vanguardia",
+      "published_at": "16 dic 2026 · 05:07",
+      "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
+      "type": "Unión Europea · Cuotas pesqueras de 2027",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
+          "published_at": "16 dic 2026 · 05:07",
+          "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Anna Buj"
     },
     {
       "section": "valencia",
       "importance": "principal",
       "featured": true,
-      "title": "Las escuchas a la red de narcos en el Puerto de València sobre el reparto de la estiba: \"Me van a corresponder ocho\"",
-      "summary": "Las conversaciones intervenidas en la operación Spider apuntan al presunto reparto irregular de puestos de estiba entre responsables del Centro Portuario de Empleo y dirigentes sindicales vinculados, según la investigación judicial, con clanes del narcotráfico. El auto judicial describe la influencia de esas redes en la asignación de plazas.",
-      "source": "elDiario.es",
-      "author": "Lucas Marco",
-      "published_at": "14 dic 2026 · 22:00 · actualizado 15 dic 2026 · 05:30",
-      "url": "https://www.eldiario.es/comunitat-valenciana/escuchas-red-narcos-puerto-valencia-reparto-estiba-corresponder-ocho_1_13734425.html",
-      "type": "Puerto de València · Operación Spider y estiba",
+      "title": "La Policía reprocha la actuación del puerto de Valencia por permitir el monopolio en la estiba",
+      "summary": "La investigación policial sobre la trama de narcotráfico y corrupción en el Puerto de València reprocha a la Autoridad Portuaria no actuar frente al monopolio sindical de la estiba, no aplicar el régimen sancionador y permitir un sistema que debía inspeccionar y vigilar.",
+      "source": "Las Provincias",
+      "published_at": "16 dic 2026 · 02:06",
+      "url": "https://www.lasprovincias.es/comunitat/policia-reprocha-actuacion-puerto-valencia-permitir-monopolio-20261215001521-nt.html",
+      "type": "Puerto de València · Operación Spider",
       "coverage": [
         {
-          "source": "elDiario.es",
-          "title": "Las escuchas a la red de narcos en el Puerto de València sobre el reparto de la estiba: \"Me van a corresponder ocho\"",
-          "author": "Lucas Marco",
-          "published_at": "14 dic 2026 · 22:00 · actualizado 15 dic 2026 · 05:30",
-          "url": "https://www.eldiario.es/comunitat-valenciana/escuchas-red-narcos-puerto-valencia-reparto-estiba-corresponder-ocho_1_13734425.html"
+          "source": "Las Provincias",
+          "title": "La Policía reprocha la actuación del puerto de Valencia por permitir el monopolio en la estiba",
+          "published_at": "16 dic 2026 · 02:06",
+          "url": "https://www.lasprovincias.es/comunitat/policia-reprocha-actuacion-puerto-valencia-permitir-monopolio-20261215001521-nt.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Javier Gascó y A. Rallo"
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
+      "summary": "El Confidencial informa de un posible marco de cooperación entre Washington y Pekín en materia de chips, mientras Donald Trump evita respaldar las posiciones del presidente taiwanés. El original no ha podido abrirse en esta revisión.",
+      "source": "El Confidencial",
+      "published_at": "16 dic 2026 · 07:13",
+      "url": "https://www.elconfidencial.com/mundo/2026-12-16/china-eeuu-acuerdan-cooperar-semiconductores-1tps_4485294/",
+      "type": "Estados Unidos y China · Semiconductores",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
+          "published_at": "16 dic 2026 · 07:13",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-16/china-eeuu-acuerdan-cooperar-semiconductores-1tps_4485294/"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El Sahel se hunde en una guerra que ni los yihadistas ni las juntas militares pueden ganar",
+      "summary": "El conflicto del Sahel continúa estancado entre grupos yihadistas y juntas militares. Expertos plantean explorar vías de diálogo con sectores armados, mientras los regímenes de Malí, Níger y Burkina Faso rechazan negociar.",
+      "source": "EL PAÍS",
+      "published_at": "16 dic 2026 · 06:09",
+      "url": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html",
+      "type": "África occidental · Conflicto del Sahel",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "El Sahel se hunde en una guerra que ni los yihadistas ni las juntas militares pueden ganar",
+          "published_at": "16 dic 2026 · 06:09",
+          "url": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "José Naranjo"
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
+      "summary": "La explosión de una fábrica serbia de explosivos compromete una instalación clave para el suministro europeo de TNT, en un contexto de fuerte demanda de munición tras la invasión rusa de Ucrania.",
+      "source": "EL PAÍS",
+      "published_at": "16 dic 2026 · 06:07",
+      "url": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
+      "type": "Defensa europea · Suministro de explosivos",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
+          "published_at": "16 dic 2026 · 06:07",
+          "url": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Fernando Albero"
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La era del anonimato en internet ha terminado",
+      "summary": "Un análisis sobre cómo la inteligencia artificial permite cruzar rastros digitales dispersos e identificar personas, con consecuencias para el anonimato, la privacidad y la libertad de expresión en internet.",
+      "source": "La Vanguardia",
+      "published_at": "16 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/tecnologia/20261216/11709363/internet-inteligencia-artificial-ia.html",
+      "type": "Tecnología y sociedad · Privacidad digital",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "La era del anonimato en internet ha terminado",
+          "published_at": "16 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/tecnologia/20261216/11709363/internet-inteligencia-artificial-ia.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Xavier Cervera"
+    },
+    {
+      "section": "cultura",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Hallados 40 libros en braille del Lyceum Club Femenino en un archivo de la ONCE",
+      "summary": "La ONCE localiza 136 volúmenes —40 títulos— en braille vinculados al Comité del Libro para el Ciego, iniciativa del Lyceum Club Femenino para facilitar la lectura a personas ciegas y ofrecer empleo a mujeres con discapacidad visual. Entre los autores figuran Tagore, Zola, Bécquer y Galdós.",
+      "source": "EL PAÍS",
+      "published_at": "16 dic 2026 · 05:30",
+      "url": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
+      "type": "Patrimonio cultural · Lyceum Club Femenino",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Hallados 40 libros en braille del Lyceum Club Femenino en un archivo de la ONCE",
+          "published_at": "16 dic 2026 · 05:30",
+          "url": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Rut de las Heras Bretín"
     },
     {
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Otra sentencia obliga a Sanidad a devolver 415.000 euros a Ribera Salud por las derivaciones de pacientes oncológicos",
-      "summary": "El TSJ de la Comunitat Valenciana ordena a la Generalitat devolver 415.272 euros a Torrevieja Salud por derivaciones de pacientes al Instituto Valenciano de Oncología entre 2012 y 2021. El tribunal considera que Sanidad no acreditó qué pacientes fueron derivados por indicación de la concesionaria y cuáles acudieron por libre elección.",
-      "source": "elDiario.es",
-      "author": "Carlos Navarro Castelló",
-      "published_at": "14 dic 2026 · 22:01 · actualizado 15 dic 2026 · 05:30",
-      "url": "https://www.eldiario.es/comunitat-valenciana/sentencia-obliga-sanidad-devolver-415-000-euros-ribera-salud-derivaciones-pacientes-oncologicos_1_13736019.html",
-      "type": "Sanidad · Litigios con concesionarias",
+      "title": "La Generalitat escala a 2.480 millones al año los pagos tramitados fuera del procedimiento legal de contratación",
+      "summary": "El Confidencial cifra en 2.480 millones de euros anuales los pagos de la Generalitat tramitados fuera del procedimiento legal ordinario de contratación. La noticia consta en el inventario RSS, pero el artículo original no ha podido abrirse en esta revisión.",
+      "source": "El Confidencial",
+      "published_at": "16 dic 2026 · 05:00",
+      "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-16/generalitat-2-480-pagos-fuera-procedimiento-legal_4484717/",
+      "type": "Generalitat · Contratación pública",
       "coverage": [
         {
-          "source": "elDiario.es",
-          "title": "Otra sentencia obliga a Sanidad a devolver 415.000 euros a Ribera Salud por las derivaciones de pacientes oncológicos",
-          "author": "Carlos Navarro Castelló",
-          "published_at": "14 dic 2026 · 22:01 · actualizado 15 dic 2026 · 05:30",
-          "url": "https://www.eldiario.es/comunitat-valenciana/sentencia-obliga-sanidad-devolver-415-000-euros-ribera-salud-derivaciones-pacientes-oncologicos_1_13736019.html"
+          "source": "El Confidencial",
+          "title": "La Generalitat escala a 2.480 millones al año los pagos tramitados fuera del procedimiento legal de contratación",
+          "published_at": "16 dic 2026 · 05:00",
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-16/generalitat-2-480-pagos-fuera-procedimiento-legal_4484717/"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
     },
     {
-      "section": "espana",
+      "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Defensas del caso Leire Díez inician una ofensiva contra el juez Pedraz para apartarle de la causa",
-      "summary": "Varios investigados cuestionan que Santiago Pedraz mantenga la competencia sobre la rama de la causa relativa a las presuntas maniobras para entorpecer procedimientos judiciales que afectaban al PSOE, después de que el magistrado dividiera la investigación en dos procedimientos.",
-      "source": "elDiario.es",
-      "author": "Javier Lillo",
-      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-      "url": "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html",
-      "type": "Tribunales · Investigación del caso Leire Díez",
+      "title": "Ocean Race garantiza a Alicante más regatas y renovar el museo además de dos finales",
+      "summary": "El acuerdo garantiza que Alicante acogerá dos futuras ediciones de The Ocean Race Europe y contempla renovar el museo de la competición. También prevé un programa anual sobre salud oceánica, innovación marina y formación náutica.",
+      "source": "La Vanguardia",
+      "published_at": "16 dic 2026 · 05:00",
+      "url": "https://www.lavanguardia.com/local/valencia/20261216/11709350/ocean-race-garantiza-alicante-mas-regatas-renovar-museo-dos-finales.html",
+      "type": "Alicante · The Ocean Race",
       "coverage": [
         {
-          "source": "elDiario.es",
-          "title": "Defensas del caso Leire Díez inician una ofensiva contra el juez Pedraz para apartarle de la causa",
-          "author": "Javier Lillo",
-          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-          "url": "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html"
+          "source": "La Vanguardia",
+          "title": "Ocean Race garantiza a Alicante más regatas y renovar el museo además de dos finales",
+          "published_at": "16 dic 2026 · 05:00",
+          "url": "https://www.lavanguardia.com/local/valencia/20261216/11709350/ocean-race-garantiza-alicante-mas-regatas-renovar-museo-dos-finales.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Enrique Bolland"
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Dormir en la calle en Valencia, un drama que se recrudece en invierno",
+      "summary": "El último censo citado por el diario recoge al menos 671 personas que viven en la calle en València y describe la extensión del sinhogarismo por distintos barrios. El artículo original no se ha podido abrir en esta revisión.",
+      "source": "Las Provincias",
+      "published_at": "16 dic 2026 · 01:42",
+      "url": "https://www.lasprovincias.es/valencia-ciudad/coche-tienda-campana-carton-convierten-valencia-vivienda-20261216132917-nt.html",
+      "type": "València · Sinhogarismo",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Dormir en la calle en Valencia, un drama que se recrudece en invierno",
+          "published_at": "16 dic 2026 · 01:42",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/coche-tienda-campana-carton-convierten-valencia-vivienda-20261216132917-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "¿Tendrá estación el nuevo túnel del metro que cruzará el centro de Valencia?",
+      "summary": "El nuevo túnel previsto entre Alameda y Bailén dentro del plan de expansión de Metrovalencia aún no tiene decidida una estación intermedia. El RSS señala que la decisión dependerá de estudios técnicos y de las limitaciones patrimoniales y constructivas del centro.",
+      "source": "Las Provincias",
+      "published_at": "16 dic 2026 · 00:21",
+      "url": "https://www.lasprovincias.es/valencia-ciudad/estacion-nuevo-tunel-metro-cruzara-centro-valencia-20261216001330-nt.html",
+      "type": "Metrovalencia · Plan de expansión",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "¿Tendrá estación el nuevo túnel del metro que cruzará el centro de Valencia?",
+          "published_at": "16 dic 2026 · 00:21",
+          "url": "https://www.lasprovincias.es/valencia-ciudad/estacion-nuevo-tunel-metro-cruzara-centro-valencia-20261216001330-nt.html"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
     },
     {
       "section": "espana",
       "importance": "seguimiento",
       "featured": false,
-      "title": "María Chivite: \"Ya va siendo hora de que se desclasifiquen los documentos de los GAL\"",
-      "summary": "En una entrevista, la presidenta navarra reclama desclasificar los documentos oficiales sobre los GAL, pide un PSOE más horizontal y sostiene que Navarra utilizará su autogobierno para defender los derechos civiles y sociales ante un eventual Gobierno de PP y Vox.",
-      "source": "elDiario.es",
-      "author": "Rodrigo Saiz",
-      "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-      "url": "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html",
-      "type": "Entrevista · Memoria histórica y política territorial",
+      "title": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
+      "summary": "La capilla ardiente de Pasqual Maragall permanece abierta en el Palau de la Generalitat para que la ciudadanía pueda despedirse del expresident. La jornada reúne a representantes institucionales, antiguos cargos y ciudadanos en el homenaje público.",
+      "source": "La Vanguardia",
+      "published_at": "16 dic 2026 · 06:00",
+      "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html",
+      "type": "Cataluña · Despedida institucional a Pasqual Maragall",
       "coverage": [
         {
-          "source": "elDiario.es",
-          "title": "María Chivite: \"Ya va siendo hora de que se desclasifiquen los documentos de los GAL\"",
-          "author": "Rodrigo Saiz",
-          "published_at": "14 dic 2026 · 22:56 · actualizado 15 dic 2026 · 05:30",
-          "url": "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html"
+          "source": "La Vanguardia",
+          "title": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
+          "published_at": "16 dic 2026 · 06:00",
+          "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin fotografía verificada para esta edición."
+      "image_note": "Sin imagen incorporada en esta revisión.",
+      "author": "Iñaki Pardo Torregrosa y Luis B. García"
     }
   ],
   "analysis": [],
@@ -402,100 +588,108 @@
   ],
   "dogv_analysis": [],
   "quality_control": {
-    "cutoff_local": "2026-12-15 08:26 Europe/Madrid",
+    "cutoff_local": "2026-12-16 08:31 Europe/Madrid",
     "status": "partial",
-    "summary": "Edición parcial de primera hora. El inventario RSS disponible corresponde al 14 de diciembre por la tarde y no contiene registros del 15 de diciembre. Se han incorporado seis artículos originales abiertos, todos de elDiario.es, cuya fecha inicial es 14 de diciembre y cuya actualización sustancial consta el 15 de diciembre a las 05:30. No se afirma que la cobertura del día sea exhaustiva.",
+    "summary": "Edición parcial de primera hora. Inventario RSS generado a las 07:59:07, con 149 registros publicados en la fecha local. Los 149 registros tienen URL única. Se ha cribado el conjunto por titular y extracto y se han seleccionado las piezas con mayor interés público; no se afirma que todas las piezas seleccionadas estén leídas íntegramente ni que la revisión de cada medio sea exhaustiva.",
     "coverage_by_section": {
+      "economia": {
+        "included": 2,
+        "principal": 2,
+        "relevante": 0,
+        "seguimiento": 0
+      },
       "espana": {
-        "screened_originals": 4,
-        "included": 4
+        "included": 2,
+        "principal": 1,
+        "relevante": 0,
+        "seguimiento": 1
       },
       "valencia": {
-        "screened_originals": 2,
-        "included": 2
+        "included": 5,
+        "principal": 1,
+        "relevante": 4,
+        "seguimiento": 0
       },
       "internacional": {
-        "screened_originals": 0,
-        "included": 0
-      },
-      "economia": {
-        "screened_originals": 0,
-        "included": 0
+        "included": 3,
+        "principal": 0,
+        "relevante": 3,
+        "seguimiento": 0
       },
       "cultura": {
-        "screened_originals": 0,
-        "included": 0
+        "included": 2,
+        "principal": 0,
+        "relevante": 2,
+        "seguimiento": 0
       }
+    },
+    "candidates": {
+      "items_on_local_date": 149,
+      "unique_urls": 149,
+      "screened_by_title_and_summary": 149,
+      "selected": 14,
+      "opened_or_independently_crosschecked": 13,
+      "included": 14,
+      "duplicate_groups": 0,
+      "pending_original_verification": 4
+    },
+    "candidates_by_source": {
+      "EL PAÍS": 62,
+      "Las Provincias": 16,
+      "EL MUNDO": 17,
+      "El Confidencial": 18,
+      "La Vanguardia": 36
     },
     "priority_publications": {
       "EL PAÍS": {
-        "feeds": "RSS registrados consultados solo en el último health check de 14-12 18:29; no hay inventario de hoy. Se consultó su página de Comunitat Valenciana, que mostraba noticias hasta el 14-12, y la hemeroteca de portada del 15-12; no se verificó un artículo individual actualizado hoy.",
-        "urls": [
-          "https://elpais.com/espana/comunidad-valenciana/",
-          "https://elpais.com/hemeroteca/portadas-papel/el-pais/2026-12-15/"
-        ],
-        "status": "revisión incompleta"
+        "feeds": "Seis feeds consultados (últimas, España, Internacional, Economía, Cultura y Babelia), todos correctos. Abiertos originales sobre pensiones, Kitchen, Sahel, Serbia y Lyceum Club.",
+        "status": "RSS revisado; originales relevantes abiertos; revisión web no exhaustiva."
       },
       "EL MUNDO": {
-        "feeds": "RSS registrados constan como correctos en el health check de 14-12; no se ha podido abrir hoy su portada o artículos. Búsqueda directa bloqueada por robots.txt.",
-        "urls": [
-          "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
-          "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
-          "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
-          "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
-          "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml"
-        ],
-        "status": "no verificada hoy; acceso web bloqueado"
+        "feeds": "Seis feeds consultados (portada, España, Internacional, Economía, Cultura y Ciencia), todos correctos. Se identificaron piezas sobre pesca, Kiev, pensiones, Redsys y Cuba; acceso a varios originales no conseguido.",
+        "status": "RSS revisado; originales pendientes o inaccesibles."
       },
       "La Vanguardia": {
-        "feeds": "RSS registrados constan como correctos en el health check de 14-12; se consultó la edición digital del 15-12 mediante su hemeroteca, pero el enlace no permitió abrir los artículos individuales.",
-        "urls": [
-          "https://www.lavanguardia.com/rss/home.xml",
-          "https://www.lavanguardia.com/rss/economia.xml",
-          "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-15"
-        ],
-        "status": "revisión incompleta; artículos individuales no accesibles"
+        "feeds": "Portada y Economía, ambos correctos. Abiertos originales sobre cuotas pesqueras, Maragall, privacidad digital y The Ocean Race.",
+        "status": "RSS revisado; originales relevantes abiertos."
       },
       "El Confidencial": {
-        "feeds": "RSS registrados constan como correctos en el health check de 14-12; la búsqueda directa del dominio hoy fue bloqueada por robots.txt y no se pudieron verificar artículos.",
-        "urls": [
-          "http://rss.elconfidencial.com/",
-          "https://rss.elconfidencial.com/espana/",
-          "https://rss.elconfidencial.com/mundo/",
-          "https://rss.elconfidencial.com/economia/",
-          "https://rss.elconfidencial.com/cultura/"
-        ],
-        "status": "no verificada hoy; acceso web bloqueado"
+        "feeds": "Siete feeds consultados (portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología), todos correctos. Identificadas piezas sobre contratación de la Generalitat y cooperación EEUU-China; originales no abiertos.",
+        "status": "RSS revisado; artículos individuales pendientes de verificación."
       }
     },
-    "non_rss_sources_consulted": [
-      "https://www.eldiario.es/adelanto/15-de-diciembre-de-2026/",
-      "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
-      "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
-      "https://www.eldiario.es/politica/defensas-caso-leire-diez-inician-ofensiva-juez-pedraz-apartarle-causa_1_13735541.html",
-      "https://www.eldiario.es/navarra/maria-chivite-hora-desclasifiquen-documentos-gal_128_13735880.html",
-      "https://www.eldiario.es/comunitat-valenciana/escuchas-red-narcos-puerto-valencia-reparto-estiba-corresponder-ocho_1_13734425.html",
-      "https://www.eldiario.es/comunitat-valenciana/sentencia-obliga-sanidad-devolver-415-000-euros-ribera-salud-derivaciones-pacientes-oncologicos_1_13736019.html",
-      "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx?d=20261215",
-      "https://www.infobae.com/espana/agencias/2026/12/14/temas-del-dia-de-efe-espana-del-martes-15-de-diciembre-de-2026/"
+    "non_rss_sources": [
+      "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+      "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+      "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
+      "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html",
+      "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
+      "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
+      "https://www.lavanguardia.com/tecnologia/20261216/11709363/internet-inteligencia-artificial-ia.html",
+      "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html",
+      "https://www.lavanguardia.com/local/valencia/20261216/11709350/ocean-race-garantiza-alicante-mas-regatas-renovar-museo-dos-finales.html",
+      "https://www.lasprovincias.es/comunitat/policia-reprocha-actuacion-puerto-valencia-permitir-monopolio-20261215001521-nt.html",
+      "https://www.rtve.es/noticias/20261216/guerra-ucrania-rusia-ataque-misiles-kiev/17359521.shtml",
+      "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
+      "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx?d=20261216",
+      "https://dogv.gva.es/es/",
+      "https://dogv.gva.es/datos/2026/12/16/"
     ],
     "rss_ingestion": {
-      "generated_at": "2026-12-14T18:29:26+01:00",
+      "generated_at": "2026-12-16T07:59:07+01:00",
+      "timezone": "Europe/Madrid",
       "declared_feeds": 26,
       "ok_feeds": 24,
       "empty_feeds": 0,
       "failed_feeds": 2,
-      "articles_received": 782,
-      "items_published_on_edition_date": 0,
-      "unique_urls_on_edition_date": 0,
-      "items_screened_by_title_and_summary": 0,
-      "items_individually_opened_or_crosschecked": 6,
-      "items_included": 0,
-      "items_included_from_web": 6,
+      "articles_received": 766,
+      "items_published_on_edition_date": 149,
+      "unique_urls_on_edition_date": 149,
+      "items_screened_by_title_and_summary": 149,
+      "items_individually_opened_or_crosschecked": 13,
+      "items_included": 14,
+      "items_pending_original_verification": 4,
       "items_grouped": 0,
-      "items_discarded": 0,
-      "items_pending_verification": 0,
-      "limitation": "Inventario envejecido (13 h 56 min al corte), con cero candidatos fechados el 15-12. No se interpreta ese cero como ausencia de noticias. Dos feeds de Levante-EMV fallaron con HTTP 406; no se pudo lanzar una ingesta manual desde la conexión disponible.",
       "feed_results": [
         {
           "source": "EL PAÍS",
@@ -505,7 +699,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL PAÍS",
@@ -515,7 +709,7 @@
           "http_status": 200,
           "item_count": 19,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL PAÍS",
@@ -525,7 +719,7 @@
           "http_status": 200,
           "item_count": 24,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL PAÍS",
@@ -535,7 +729,7 @@
           "http_status": 200,
           "item_count": 42,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL PAÍS",
@@ -543,9 +737,9 @@
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
           "status": "ok",
           "http_status": 200,
-          "item_count": 40,
+          "item_count": 39,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL PAÍS",
@@ -555,7 +749,7 @@
           "http_status": 200,
           "item_count": 23,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL MUNDO",
@@ -563,9 +757,9 @@
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
           "status": "ok",
           "http_status": 200,
-          "item_count": 26,
+          "item_count": 25,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL MUNDO",
@@ -575,7 +769,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL MUNDO",
@@ -585,7 +779,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL MUNDO",
@@ -595,7 +789,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL MUNDO",
@@ -605,7 +799,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "EL MUNDO",
@@ -613,9 +807,9 @@
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
           "status": "ok",
           "http_status": 200,
-          "item_count": 47,
+          "item_count": 46,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -623,9 +817,9 @@
           "url": "http://rss.elconfidencial.com/",
           "status": "ok",
           "http_status": 200,
-          "item_count": 6,
+          "item_count": 1,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -633,9 +827,9 @@
           "url": "https://rss.elconfidencial.com/espana/",
           "status": "ok",
           "http_status": 200,
-          "item_count": 15,
+          "item_count": 13,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -645,7 +839,7 @@
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -655,7 +849,7 @@
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -665,7 +859,7 @@
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -675,7 +869,7 @@
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "El Confidencial",
@@ -683,9 +877,9 @@
           "url": "https://rss.elconfidencial.com/tecnologia/",
           "status": "ok",
           "http_status": 200,
-          "item_count": 15,
+          "item_count": 9,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "La Vanguardia",
@@ -695,7 +889,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "La Vanguardia",
@@ -705,7 +899,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "Levante-EMV",
@@ -715,7 +909,7 @@
           "http_status": 406,
           "item_count": 0,
           "error": "HTTP 406: WAF Forbidden",
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed inaccesible (HTTP 406); no se ha podido recuperar por esta vía."
         },
         {
           "source": "Levante-EMV",
@@ -725,7 +919,7 @@
           "http_status": 406,
           "item_count": 0,
           "error": "HTTP 406: WAF Forbidden",
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed inaccesible (HTTP 406); no se ha podido recuperar por esta vía."
         },
         {
           "source": "Las Provincias",
@@ -735,7 +929,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "Las Provincias",
@@ -745,7 +939,7 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         },
         {
           "source": "Las Provincias",
@@ -755,43 +949,43 @@
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "No se ejecutó alternativa RSS en este corte; la consulta web de las cabeceras queda documentada separadamente."
+          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
         }
-      ]
+      ],
+      "limitation": "El inventario tiene 32 minutos al corte. 24 feeds correctos y dos feeds de Levante-EMV con HTTP 406. El recuento 149 es de registros del día, no de lecturas completas."
     },
     "original_articles": {
-      "opened": 6,
-      "readable": 6,
-      "blocked": 0,
-      "not_opened": 0
+      "opened_or_crosschecked": 13,
+      "readable": 13,
+      "identified_from_rss_only": 4,
+      "not_individually_opened": 136
     },
     "duplicate_groups": [],
     "dogv_check": {
       "official_url": "https://dogv.gva.es/es/",
-      "date_checked": "2026-12-15",
-      "checked_at": "2026-12-15 08:26 Europe/Madrid",
+      "date_checked": "2026-12-16",
+      "checked_at": "2026-12-16 08:31 Europe/Madrid",
       "number_or_version": "No confirmado",
-      "status": "inaccesible; no se puede afirmar ni publicación ni ausencia",
+      "status": "portal oficial inaccesible; no se puede afirmar ni publicación ni ausencia",
       "attempted_urls": [
         "https://dogv.gva.es/es/",
-        "https://dogv.gva.es/datos/2026/12/15/",
-        "https://dogv.gva.es/es/eli/es-vc/"
+        "https://dogv.gva.es/datos/2026/12/16/"
       ],
       "errors": [
-        "Las tres rutas devolvieron Internal Error."
+        "Ambas rutas devuelven Internal Error."
       ],
       "documents_read": [],
       "files_updated": [],
       "files_verified": [],
-      "note": "No se modifica dogv_analysis ni data/dogv_archive.json porque no ha sido posible verificar el número oficial."
+      "note": "No se reutiliza análisis de fechas anteriores. No se modifica data/dogv_archive.json porque no se ha podido verificar un número oficial del día."
     },
-    "film": "Sin cambios: martes, no corresponde revisar ni modificar estrenos.",
-    "literary_releases": "Sin cambios: última actualización 2026-12-05; no han transcurrido 14 días.",
+    "film": "Sin cambios: miércoles; los estrenos solo se actualizan los lunes.",
+    "literary_releases": "Sin cambios: last_catalog_update=2026-12-05; han transcurrido 11 días, menos de los 14 requeridos.",
     "editorial_counts": {
-      "principal": 3,
-      "relevante": 2,
+      "principal": 4,
+      "relevante": 9,
       "seguimiento": 1
     },
-    "notes": "Las seis piezas incluidas fueron publicadas inicialmente el 14-12 y actualizadas el 15-12 a las 05:30. Se conserva la distinción entre fecha inicial y actualización sustancial. La edición es parcial y no se presenta como completa."
+    "notes": "Todas las historias tienen importance y se ordenan por jerarquía editorial y hora local descendente. featured se reserva para las principales. Algunas noticias locales y económicas se mantienen con aviso de verificación pendiente, a partir de sus registros RSS."
   }
 }
