@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T08:27:00+01:00",
-  "edition_label": "Edición de la mañana · jueves 17 de diciembre de 2026 · revisión parcial",
+  "updated_at": "2026-12-17T13:55:00+01:00",
+  "edition_label": "Edición de la mañana · jueves 17 de diciembre de 2026 · DOGV actualizado",
   "stories": [
     {
       "section": "espana",
@@ -913,9 +913,38 @@
       "filmaffinity_url": "https://www.filmaffinity.com/es/film826748.html"
     }
   ],
-  "dogv_analysis": [],
+  "dogv_analysis": [
+    {
+      "heading": "📌 Síntesis del DOGV · jueves 17 de diciembre de 2026",
+      "body": "La edición reúne decisiones de empleo público, modificaciones presupuestarias y subvenciones. Sobresalen la ampliación de la oferta pública de empleo de la Autoritat de Transport Metropolità de València (ATMV), la reapertura de una línea de Labora dotada con 500.000 euros y varias resoluciones de ayudas agrarias. También se publica una subvención directa para el proyecto EMERVALSAT-D, dentro del plan Endavant. El número y el sumario íntegro no han podido contrastarse directamente en el portal oficial; este análisis se basa en registros de publicaciones del DOGV indexados por fecha y número de referencia."
+    },
+    {
+      "heading": "🚇 ATMV: ampliación de la oferta pública de empleo de 2026",
+      "body": "El Decreto 193/2026, de 11 de diciembre, modifica el Decreto 56/2026, que aprobó la oferta pública de empleo de la Autoritat de Transport Metropolità de València correspondiente a 2026, para ampliar dicha oferta (referencia 2026/39009). La publicación acredita una modificación de la OPE ya aprobada, pero el alcance concreto —número de plazas, cuerpos y distribución— debe comprobarse en el texto íntegro antes de cuantificarlo. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/39009"
+    },
+    {
+      "heading": "💼 Labora: 500.000 euros para reabrir una línea de intermediación laboral",
+      "body": "Una resolución de 16 de noviembre autoriza una transferencia de crédito de 500.000 euros desde la línea S2286, «Contrapartida a proyectos integrales de inserción», para reabrir la línea S1762, «Proyectos innovadores para la intermediación», ambas del subprograma 322C04 de Inserción laboral de Labora (referencia 2026/37519). Es una operación presupuestaria para reactivar una línea existente; no equivale por sí misma a una convocatoria nueva ni acredita la apertura de solicitudes. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/37519"
+    },
+    {
+      "heading": "🛰️ Plan Endavant: subvención directa para el proyecto EMERVALSAT-D",
+      "body": "El Decreto 195/2026, de 11 de diciembre, aprueba las bases reguladoras y concede directamente una subvención a la asociación Espai Aero Comunitat Valenciana y entidades asociadas para ejecutar el proyecto «EMERVALSAT-D», enmarcado en el plan Endavant (referencia 2026/38281). La publicación combina aprobación de bases y concesión directa, por lo que no debe presentarse como una convocatoria abierta de concurrencia competitiva. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/38281"
+    },
+    {
+      "heading": "🌾 Agricultura: ampliación de ayudas para seguros agrarios",
+      "body": "El DOGV recoge la ampliación del crédito disponible para las ayudas de la Comunitat Valenciana destinadas a la suscripción de seguros agrarios del plan 2026 (referencias 2026/39461 y 2026/39311). Se trata de un aumento de la dotación de una línea de ayudas ya existente. La cuantía adicional no se consigna aquí porque no se ha podido verificar el texto íntegro de la resolución. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/39461"
+    },
+    {
+      "heading": "👥 Función pública: concurso de provisión de puestos de ingeniería forestal",
+      "body": "La Dirección General de Función Pública convoca el concurso ordinario, con fase de resultas, número 173/2026, para la provisión de puestos del cuerpo A1-04-09 de ingeniería forestal (referencia 2026/39191). Las personas interesadas deben consultar las bases y anexos para conocer los puestos incluidos, requisitos, baremo y calendario. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/39191"
+    },
+    {
+      "heading": "🔎 Otros asuntos y seguimiento",
+      "body": "El número incluye, además, una resolución de la Dirección General de Función Pública que emplaza a las personas interesadas en un recurso contencioso-administrativo (2026/39341), la corrección de errores de ayudas del Plan Restaura (2026/39582), subvenciones a las universidades para pruebas de acreditación de valenciano (2026/39291) y una resolución sobre becas académico-deportivas (2026/39543). Conviene seguir especialmente el detalle de la ampliación de la OPE de la ATMV y las condiciones de la línea reabierta por Labora. La lectura queda calificada como parcial hasta poder cotejar el sumario y los textos íntegros oficiales."
+    }
+  ],
   "quality_control": {
-    "cutoff_local": "2026-12-17 08:27 Europe/Madrid",
+    "cutoff_local": "2026-12-17 13:55 Europe/Madrid",
     "status": "partial",
     "summary": "Edición parcial de primera hora. Se han examinado por titular, extracto, fecha y URL los 123 registros RSS que el inventario sitúa en el 17 de diciembre. Los 123 tienen URL única. Se incorporan 23 historias; solo cinco artículos originales han podido leerse directamente en esta revisión. Las demás historias incorporadas se identifican como pendientes de apertura o con contraste externo. No se presenta la edición como exhaustiva.",
     "candidates": {
@@ -2355,22 +2384,15 @@
     "dogv_check": {
       "official_url": "https://dogv.gva.es/es/",
       "date_checked": "2026-12-17",
-      "checked_at": "2026-12-17 08:26 Europe/Madrid",
-      "number_or_version": "No confirmado",
-      "status": "Portal oficial inaccesible; no se puede afirmar ni publicación ni ausencia.",
-      "attempted_urls": [
-        "https://dogv.gva.es/es/",
-        "https://dogv.gva.es/datos/2026/12/17/",
-        "https://dogv.gva.es/es/resultat-dogv?signatura=2026",
-        "https://www.dogv.gva.es/datos/2026/12/17/"
-      ],
-      "errors": [
-        "Las cuatro consultas directas devolvieron Internal Error / URL no accesible en la herramienta web."
-      ],
+      "checked_at": "2026-12-17 13:55 Europe/Madrid",
+      "number_or_version": "Número no confirmado",
+      "status": "Análisis parcial actualizado a partir de registros de publicaciones del DOGV indexados por fecha y referencia; portal oficial no accesible para cotejo íntegro.",
       "documents_read": [],
-      "files_updated": [],
-      "files_verified": [],
-      "note": "No se modifica dogv_analysis ni data/dogv_archive.json porque no se ha podido verificar un número oficial del día ni confirmar su ausencia. La edición conserva el valor anterior de dogv_analysis."
+      "files_updated": [
+        "data/edition.json",
+        "data/dogv_archive.json"
+      ],
+      "note": "Se incorporan disposiciones con referencia y fecha 17-12-2026. No se atribuye número de boletín ni cuantías no verificadas en los textos íntegros."
     },
     "film": "Sin cambios: jueves; los estrenos solo se actualizan los lunes.",
     "literary_releases": "Sin cambios: last_catalog_update=2026-12-05; han transcurrido 12 días, menos de los 14 requeridos.",
