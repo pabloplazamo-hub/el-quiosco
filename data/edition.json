@@ -1,343 +1,670 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T08:31:20+01:00",
-  "edition_label": "Edición de la mañana · miércoles 16 de diciembre de 2026 · revisión parcial",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T08:27:00+01:00",
+  "edition_label": "Edición de la mañana · jueves 17 de diciembre de 2026 · revisión parcial",
   "stories": [
     {
-      "section": "economia",
+      "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-      "summary": "El BOE concreta la revalorización de 2027: subida general del 3,5%; entre el 8,8% y el 14,2% para las pensiones mínimas y no contributivas; y un 14,1% para el ingreso mínimo vital. La pensión máxima alcanzará 3.481 euros mensuales.",
-      "source": "EL PAÍS",
-      "published_at": "16 dic 2026 · 07:50",
-      "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-      "type": "Seguridad Social · Revalorización de pensiones",
+      "title": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
+      "summary": "La línea de alta velocidad entre Andalucía y Madrid reabrió a las 06:05 con la salida del primer tren desde Sevilla. La recuperación comienza con alrededor del 60% de los servicios y Adif prevé normalizar progresivamente las circulaciones durante los próximos dos meses, tras inspecciones y pruebas extraordinarias. El original de El Confidencial no se ha podido abrir; la reapertura y sus condiciones se han contrastado con El HuffPost.",
+      "source": "El Confidencial",
+      "author": null,
+      "published_at": "2026-12-17T06:17:00+01:00",
+      "url": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
+      "type": "Transporte ferroviario · Reapertura del corredor",
       "coverage": [
         {
-          "source": "EL PAÍS",
-          "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-          "published_at": "16 dic 2026 · 07:50",
-          "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
+          "source": "El Confidencial",
+          "title": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
+          "published_at": "2026-12-17T06:17:00+01:00",
+          "url": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
+          "verification_status": "contraste_externo"
+        },
+        {
+          "source": "El HuffPost",
+          "title": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
+          "url": "https://www.huffingtonpost.es/sociedad/sale-primer-tren-ave-andalucia-madrid-accidente-urda-toledo-f202612.html",
+          "published_at": "2026-12-17T06:47:00+01:00",
+          "verification_status": "original_leido"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Emilio Sánchez Hidalgo"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "contraste_externo"
+    },
+    {
+      "section": "internacional",
+      "importance": "principal",
+      "featured": true,
+      "title": "Trump veta la ley para forzar la publicación de los archivos de Epstein minutos antes de que entrara en vigor",
+      "summary": "El presidente de Estados Unidos ha vetado una iniciativa que buscaba reforzar la capacidad de víctimas, fiscales estatales y congresistas para exigir la entrega de documentos sobre Jeffrey Epstein. Associated Press y otros medios informan del veto y de la posibilidad de que el Congreso intente anularlo. El artículo original de El Confidencial no ha podido abrirse.",
+      "source": "El Confidencial",
+      "author": null,
+      "published_at": "2026-12-17T06:01:00+01:00",
+      "url": "https://www.elconfidencial.com/mundo/2026-12-17/trump-veta-documentos-jeffrey-epstein-1tps_4486210/",
+      "type": "Estados Unidos · Transparencia y archivos Epstein",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "Trump veta la ley de transparencia de archivos Epstein minutos antes de vencer el plazo",
+          "published_at": "2026-12-17T06:01:00+01:00",
+          "url": "https://www.elconfidencial.com/mundo/2026-12-17/trump-veta-documentos-jeffrey-epstein-1tps_4486210/",
+          "verification_status": "rss_contraste_externo"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+          "url": "https://apnews.com/article/14fa6bd167f3d963478b39b570112299",
+          "verification_status": "resumen_de_busqueda"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_contraste_externo"
     },
     {
       "section": "espana",
       "importance": "principal",
       "featured": true,
-      "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
-      "summary": "La Audiencia Nacional condena a Jorge Fernández Díaz y Francisco Martínez a 12 años y tres meses de prisión por la Operación Kitchen. La sentencia considera probado que desde Interior se organizó un dispositivo para obtener información y pruebas que Luis Bárcenas podía conservar contra el PP.",
+      "title": "La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara",
+      "summary": "La Fiscalía Europea quiere investigar a Jorge Buxadé y a tres eurodiputados de AfD por presunto fraude en la contratación de asistentes y malversación. Ha pedido al Parlamento Europeo que tramite el levantamiento de su inmunidad. Vox sostiene que los contratos son legales. El artículo detalla que el partido dispone de 22 asistentes acreditados en Bruselas y siete locales, con una asignación mensual conjunta de 192.432 euros.",
       "source": "EL PAÍS",
-      "published_at": "16 dic 2026 · 05:30",
-      "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
-      "type": "Tribunales · Operación Kitchen",
+      "author": "Miguel González",
+      "published_at": "2026-12-17T05:30:01+01:00",
+      "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html",
+      "type": "Justicia europea · Contratación de asistentes parlamentarios",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
-          "published_at": "16 dic 2026 · 05:30",
-          "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html"
+          "title": "La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara",
+          "published_at": "2026-12-17T05:30:01+01:00",
+          "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html",
+          "verification_status": "original_leido"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "J. J. Gálvez"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "original_leido"
     },
     {
       "section": "economia",
-      "importance": "principal",
-      "featured": true,
-      "title": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
-      "summary": "El acuerdo europeo permitirá a la flota española del Mediterráneo faenar una media de 140 días en 2027, tres menos que en 2026. España evita el recorte inicial del 32% propuesto por la Comisión, pero no alcanza los 143 días que reclamaba.",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El mercado de la vivienda pierde fuelle lastrado por la escasez y los precios",
+      "summary": "La Vanguardia apunta a una pérdida de actividad en el mercado residencial al cierre de 2026, con la escasez de oferta y los precios como factores de presión. La edición impresa del 17 de diciembre recoge una previsión de caída de operaciones del 8,3% atribuida a BBVA Research; el artículo individual no se ha abierto.",
       "source": "La Vanguardia",
-      "published_at": "16 dic 2026 · 05:07",
-      "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
-      "type": "Unión Europea · Cuotas pesqueras de 2027",
+      "author": null,
+      "published_at": "2026-12-17T06:00:00+01:00",
+      "url": "https://www.lavanguardia.com/economia/20261217/11710376/mercado-vivienda-pierde-fuelle-lastrado-escasez-precios.html",
+      "type": "Vivienda · Mercado inmobiliario",
       "coverage": [
         {
           "source": "La Vanguardia",
-          "title": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
-          "published_at": "16 dic 2026 · 05:07",
-          "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html"
+          "title": "El mercado de la vivienda pierde fuelle lastrado por la escasez y los precios",
+          "published_at": "2026-12-17T06:00:00+01:00",
+          "url": "https://www.lavanguardia.com/economia/20261217/11710376/mercado-vivienda-pierde-fuelle-lastrado-escasez-precios.html",
+          "verification_status": "rss_y_edicion_impresa"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Anna Buj"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_y_edicion_impresa"
     },
     {
-      "section": "valencia",
-      "importance": "principal",
-      "featured": true,
-      "title": "La Policía reprocha la actuación del puerto de Valencia por permitir el monopolio en la estiba",
-      "summary": "La investigación policial sobre la trama de narcotráfico y corrupción en el Puerto de València reprocha a la Autoridad Portuaria no actuar frente al monopolio sindical de la estiba, no aplicar el régimen sancionador y permitir un sistema que debía inspeccionar y vigilar.",
-      "source": "Las Provincias",
-      "published_at": "16 dic 2026 · 02:06",
-      "url": "https://www.lasprovincias.es/comunitat/policia-reprocha-actuacion-puerto-valencia-permitir-monopolio-20261215001521-nt.html",
-      "type": "Puerto de València · Operación Spider",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "La Policía reprocha la actuación del puerto de Valencia por permitir el monopolio en la estiba",
-          "published_at": "16 dic 2026 · 02:06",
-          "url": "https://www.lasprovincias.es/comunitat/policia-reprocha-actuacion-puerto-valencia-permitir-monopolio-20261215001521-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Javier Gascó y A. Rallo"
-    },
-    {
-      "section": "internacional",
+      "section": "economia",
       "importance": "relevante",
       "featured": false,
-      "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
-      "summary": "El Confidencial informa de un posible marco de cooperación entre Washington y Pekín en materia de chips, mientras Donald Trump evita respaldar las posiciones del presidente taiwanés. El original no ha podido abrirse en esta revisión.",
-      "source": "El Confidencial",
-      "published_at": "16 dic 2026 · 07:13",
-      "url": "https://www.elconfidencial.com/mundo/2026-12-16/china-eeuu-acuerdan-cooperar-semiconductores-1tps_4485294/",
-      "type": "Estados Unidos y China · Semiconductores",
-      "coverage": [
-        {
-          "source": "El Confidencial",
-          "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
-          "published_at": "16 dic 2026 · 07:13",
-          "url": "https://www.elconfidencial.com/mundo/2026-12-16/china-eeuu-acuerdan-cooperar-semiconductores-1tps_4485294/"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
-    },
-    {
-      "section": "internacional",
-      "importance": "relevante",
-      "featured": false,
-      "title": "El Sahel se hunde en una guerra que ni los yihadistas ni las juntas militares pueden ganar",
-      "summary": "El conflicto del Sahel continúa estancado entre grupos yihadistas y juntas militares. Expertos plantean explorar vías de diálogo con sectores armados, mientras los regímenes de Malí, Níger y Burkina Faso rechazan negociar.",
+      "title": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
+      "summary": "El Ejecutivo en funciones estudia extender durante enero el paquete de ayudas energéticas, cuyo coste acumulado ronda los 12.000 millones de euros. La eventual prórroga mantendría apoyos al gasóleo, al transporte y el límite de la tarifa regulada del gas, mientras podría decaer la bonificación de 20 céntimos por litro de gasolina. La decisión aún no está tomada y el margen para aprobarla se estrecha al Consejo de Ministros del 21 de diciembre.",
       "source": "EL PAÍS",
-      "published_at": "16 dic 2026 · 06:09",
-      "url": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html",
-      "type": "África occidental · Conflicto del Sahel",
+      "author": null,
+      "published_at": "2026-12-17T05:45:01+01:00",
+      "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+      "type": "Política económica · Ayudas energéticas",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "El Sahel se hunde en una guerra que ni los yihadistas ni las juntas militares pueden ganar",
-          "published_at": "16 dic 2026 · 06:09",
-          "url": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html"
+          "title": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
+          "published_at": "2026-12-17T05:45:01+01:00",
+          "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+          "verification_status": "original_leido"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "José Naranjo"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "original_leido"
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
+      "summary": "La pieza recoge el escepticismo europeo ante el desarrollo de la inteligencia artificial, con preocupación por sus riesgos, la posibilidad de una burbuja de inversión y las dudas sobre su retorno económico. El original no se ha podido abrir en esta revisión; se conserva como candidato relevante del RSS.",
+      "source": "EL PAÍS",
+      "author": null,
+      "published_at": "2026-12-17T05:45:00+01:00",
+      "url": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
+      "type": "Tecnología y economía · Inteligencia artificial",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
+          "published_at": "2026-12-17T05:45:00+01:00",
+          "url": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     },
     {
       "section": "internacional",
       "importance": "relevante",
       "featured": false,
-      "title": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
-      "summary": "La explosión de una fábrica serbia de explosivos compromete una instalación clave para el suministro europeo de TNT, en un contexto de fuerte demanda de munición tras la invasión rusa de Ucrania.",
+      "title": "La destrucción de la fábrica serbia de explosivos reaviva el debate sobre la influencia de Putin en los Balcanes",
+      "summary": "La explosión de la planta Prva Iskra ha destruido una instalación relevante para el suministro europeo de TNT y ha reabierto el debate sobre la influencia rusa en Serbia. La causa sigue sin esclarecerse y no hay pruebas publicadas que acrediten la implicación de Moscú. La pieza explica también la dependencia energética serbia y las consecuencias para el abastecimiento europeo.",
       "source": "EL PAÍS",
-      "published_at": "16 dic 2026 · 06:07",
-      "url": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
-      "type": "Defensa europea · Suministro de explosivos",
+      "author": "Francisco Peregil",
+      "published_at": "2026-12-17T05:40:00+01:00",
+      "url": "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html",
+      "type": "Balcanes · Industria de defensa y relaciones con Rusia",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
-          "published_at": "16 dic 2026 · 06:07",
-          "url": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html"
+          "title": "La destrucción de la fábrica serbia de explosivos reaviva el debate sobre la influencia de Putin en los Balcanes",
+          "published_at": "2026-12-17T05:40:00+01:00",
+          "url": "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html",
+          "verification_status": "original_leido"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Fernando Albero"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "original_leido"
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+      "summary": "La información apunta a los perfiles que el líder del PP baraja para organizar su equipo en La Moncloa y a la búsqueda de responsables ministeriales entre gestores del partido. Se trata de una composición en preparación, no de nombramientos confirmados.",
+      "source": "EL PAÍS",
+      "author": null,
+      "published_at": "2026-12-17T05:30:01+01:00",
+      "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+      "type": "Transición de Gobierno · Equipo del próximo Ejecutivo",
+      "coverage": [
+        {
+          "source": "EL PAÍS",
+          "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+          "published_at": "2026-12-17T05:30:01+01:00",
+          "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     },
     {
       "section": "cultura",
       "importance": "relevante",
       "featured": false,
-      "title": "La era del anonimato en internet ha terminado",
-      "summary": "Un análisis sobre cómo la inteligencia artificial permite cruzar rastros digitales dispersos e identificar personas, con consecuencias para el anonimato, la privacidad y la libertad de expresión en internet.",
-      "source": "La Vanguardia",
-      "published_at": "16 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/tecnologia/20261216/11709363/internet-inteligencia-artificial-ia.html",
-      "type": "Tecnología y sociedad · Privacidad digital",
+      "title": "Taryn Simon: un agente del FBI, 42 historias y una memoria familiar",
+      "summary": "Babelia presenta el trabajo de la artista Taryn Simon en torno a un agente del FBI, 42 historias y la memoria familiar. La pieza aporta una mirada cultural sobre archivo, representación y memoria, aunque el original no se ha podido abrir en esta revisión.",
+      "source": "EL PAÍS / Babelia",
+      "author": null,
+      "published_at": "2026-12-17T05:30:01+01:00",
+      "url": "https://elpais.com/babelia/2026-12-17/taryn-simon-un-agente-del-fbi-42-historias-y-una-memoria-familiar.html",
+      "type": "Arte y fotografía · Memoria y archivo",
       "coverage": [
         {
-          "source": "La Vanguardia",
-          "title": "La era del anonimato en internet ha terminado",
-          "published_at": "16 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/tecnologia/20261216/11709363/internet-inteligencia-artificial-ia.html"
+          "source": "EL PAÍS / Babelia",
+          "title": "Taryn Simon: un agente del FBI, 42 historias y una memoria familiar",
+          "published_at": "2026-12-17T05:30:01+01:00",
+          "url": "https://elpais.com/babelia/2026-12-17/taryn-simon-un-agente-del-fbi-42-historias-y-una-memoria-familiar.html",
+          "verification_status": "rss_pendiente"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Xavier Cervera"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     },
     {
       "section": "cultura",
       "importance": "relevante",
       "featured": false,
-      "title": "Hallados 40 libros en braille del Lyceum Club Femenino en un archivo de la ONCE",
-      "summary": "La ONCE localiza 136 volúmenes —40 títulos— en braille vinculados al Comité del Libro para el Ciego, iniciativa del Lyceum Club Femenino para facilitar la lectura a personas ciegas y ofrecer empleo a mujeres con discapacidad visual. Entre los autores figuran Tagore, Zola, Bécquer y Galdós.",
+      "title": "El auge de la autoedición: ventajas, polémicas y riesgos de un fenómeno al alza",
+      "summary": "Reportaje sobre el crecimiento de la autoedición y sus efectos en el ecosistema editorial, con atención a las oportunidades de publicación y a las controversias sobre calidad, distribución y visibilidad. El original permanece pendiente de apertura.",
       "source": "EL PAÍS",
-      "published_at": "16 dic 2026 · 05:30",
-      "url": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
-      "type": "Patrimonio cultural · Lyceum Club Femenino",
+      "author": null,
+      "published_at": "2026-12-17T05:30:01+01:00",
+      "url": "https://elpais.com/cultura/2026-12-17/el-auge-de-la-autoedicion-ventajas-polemicas-y-riesgos-de-un-fenomeno-al-alza.html",
+      "type": "Industria cultural · Edición y autoedición",
       "coverage": [
         {
           "source": "EL PAÍS",
-          "title": "Hallados 40 libros en braille del Lyceum Club Femenino en un archivo de la ONCE",
-          "published_at": "16 dic 2026 · 05:30",
-          "url": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html"
+          "title": "El auge de la autoedición: ventajas, polémicas y riesgos de un fenómeno al alza",
+          "published_at": "2026-12-17T05:30:01+01:00",
+          "url": "https://elpais.com/cultura/2026-12-17/el-auge-de-la-autoedicion-ventajas-polemicas-y-riesgos-de-un-fenomeno-al-alza.html",
+          "verification_status": "rss_pendiente"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Rut de las Heras Bretín"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     },
     {
-      "section": "valencia",
+      "section": "economia",
       "importance": "relevante",
       "featured": false,
-      "title": "La Generalitat escala a 2.480 millones al año los pagos tramitados fuera del procedimiento legal de contratación",
-      "summary": "El Confidencial cifra en 2.480 millones de euros anuales los pagos de la Generalitat tramitados fuera del procedimiento legal ordinario de contratación. La noticia consta en el inventario RSS, pero el artículo original no ha podido abrirse en esta revisión.",
+      "title": "Las administraciones públicas españolas disparan la compra de IA y alcanzan los 148 millones este año",
+      "summary": "Cinco Días cifra en 148 millones de euros las compras públicas españolas vinculadas a inteligencia artificial durante 2026. La noticia se conserva como información económica y de contratación pública; el original no se ha podido abrir en esta revisión.",
+      "source": "Cinco Días / EL PAÍS",
+      "author": null,
+      "published_at": "2026-12-17T05:15:00+01:00",
+      "url": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
+      "type": "Contratación pública · Inteligencia artificial",
+      "coverage": [
+        {
+          "source": "Cinco Días / EL PAÍS",
+          "title": "Las administraciones públicas españolas disparan la compra de IA y alcanzan los 148 millones este año",
+          "published_at": "2026-12-17T05:15:00+01:00",
+          "url": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Indra logra un contrato millonario en Singapur para impulsar su negocio de control de tráfico aéreo",
+      "summary": "La compañía española anuncia un nuevo contrato internacional para su negocio de gestión del tráfico aéreo en Singapur. Se incorpora por su interés empresarial y tecnológico, pendiente de comprobar el importe y las condiciones en el original.",
+      "source": "Cinco Días / EL PAÍS",
+      "author": null,
+      "published_at": "2026-12-17T05:15:00+01:00",
+      "url": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
+      "type": "Empresas · Tecnología aeronáutica",
+      "coverage": [
+        {
+          "source": "Cinco Días / EL PAÍS",
+          "title": "Indra logra un contrato millonario en Singapur para impulsar su negocio de control de tráfico aéreo",
+          "published_at": "2026-12-17T05:15:00+01:00",
+          "url": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "espana",
+      "importance": "relevante",
+      "featured": false,
+      "title": "El PSOE andaluz se resquebraja entre las dudas sobre Montero y la fecha del congreso para sustituir a Sánchez",
+      "summary": "La información describe las tensiones internas del PSOE andaluz en torno al liderazgo de María Jesús Montero y al calendario para elegir la sucesión de Pedro Sánchez. El original de El Confidencial no ha podido abrirse en esta revisión.",
       "source": "El Confidencial",
-      "published_at": "16 dic 2026 · 05:00",
-      "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-16/generalitat-2-480-pagos-fuera-procedimiento-legal_4484717/",
-      "type": "Generalitat · Contratación pública",
+      "author": null,
+      "published_at": "2026-12-17T05:00:00+01:00",
+      "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-17/el-psoe-andaluz-se-resquebraja-entre-las-dudas-sobre-montero-y-la-fecha-del-congreso-para-sustituir-a-sanchez_4485761/",
+      "type": "Partidos · Reorganización del PSOE",
       "coverage": [
         {
           "source": "El Confidencial",
-          "title": "La Generalitat escala a 2.480 millones al año los pagos tramitados fuera del procedimiento legal de contratación",
-          "published_at": "16 dic 2026 · 05:00",
-          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-16/generalitat-2-480-pagos-fuera-procedimiento-legal_4484717/"
+          "title": "El PSOE andaluz se resquebraja entre las dudas sobre Montero y la fecha del congreso para sustituir a Sánchez",
+          "published_at": "2026-12-17T05:00:00+01:00",
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-17/el-psoe-andaluz-se-resquebraja-entre-las-dudas-sobre-montero-y-la-fecha-del-congreso-para-sustituir-a-sanchez_4485761/",
+          "verification_status": "rss_pendiente"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     },
     {
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Ocean Race garantiza a Alicante más regatas y renovar el museo además de dos finales",
-      "summary": "El acuerdo garantiza que Alicante acogerá dos futuras ediciones de The Ocean Race Europe y contempla renovar el museo de la competición. También prevé un programa anual sobre salud oceánica, innovación marina y formación náutica.",
+      "title": "“Que no se entere Elías”: un directivo de Cosco que el narco quería evitar dirigirá la estiba en Valencia",
+      "summary": "El Confidencial vincula la designación de un directivo relacionado con Cosco para dirigir la estiba del puerto de València con la investigación policial sobre la presunta trama de narcotráfico y el sistema de cupos. Es una información de interés singular para el puerto y el funcionamiento de la estiba, pero el artículo original no ha podido abrirse: queda pendiente de verificación documental.",
+      "source": "El Confidencial",
+      "author": null,
+      "published_at": "2026-12-17T05:00:00+01:00",
+      "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-17/navieras-estiba-cosco-valencia-directivo-detenidos-narco_4485661/",
+      "type": "Puerto de València · Investigación sobre la estiba",
+      "coverage": [
+        {
+          "source": "El Confidencial",
+          "title": "\"Que no se entere Elías\": un directivo de Cosco que el narco quería evitar dirigirá la estiba en Valencia",
+          "published_at": "2026-12-17T05:00:00+01:00",
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-17/navieras-estiba-cosco-valencia-directivo-detenidos-narco_4485661/",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Los flamencos pasan de largo y este año no se verán en la Albufera",
+      "summary": "La noticia recoge la ausencia de flamencos en la Albufera durante esta temporada, un dato de interés ambiental local. El original no se ha podido abrir y no se atribuyen causas ecológicas concretas sin consultar el texto.",
+      "source": "Las Provincias",
+      "author": null,
+      "published_at": "2026-12-17T02:17:42+01:00",
+      "url": "https://www.lasprovincias.es/comunitat/flamencos-vienen-albufera-20261217014019-nt.html",
+      "type": "Medio ambiente · Albufera",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Los flamencos pasan de largo y este año no se verán en la Albufera",
+          "published_at": "2026-12-17T02:17:42+01:00",
+          "url": "https://www.lasprovincias.es/comunitat/flamencos-vienen-albufera-20261217014019-nt.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "valencia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Sanidad tiene diez centros de salud en obras o en proyecto en Valencia",
+      "summary": "Las Provincias informa de diez centros de salud de València que se encuentran en obras o en distintas fases de proyecto. El dato apunta a actuaciones de infraestructura sanitaria en varios barrios y pedanías; queda pendiente la lectura del original para precisar calendarios y dotaciones.",
+      "source": "Las Provincias",
+      "author": null,
+      "published_at": "2026-12-17T01:39:23+01:00",
+      "url": "https://www.lasprovincias.es/comunitat/sanidad-diez-centros-salud-obras-proyecto-valencia-20261217013922-nt.html",
+      "type": "Sanidad · Infraestructuras sanitarias",
+      "coverage": [
+        {
+          "source": "Las Provincias",
+          "title": "Sanidad tiene diez centros de salud en obras o en proyecto en Valencia",
+          "published_at": "2026-12-17T01:39:23+01:00",
+          "url": "https://www.lasprovincias.es/comunitat/sanidad-diez-centros-salud-obras-proyecto-valencia-20261217013922-nt.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Europa pide a Rusia un alto el fuego energético como “primer paso” hacia la paz",
+      "summary": "La Vanguardia informa de una iniciativa europea para plantear un alto el fuego sobre infraestructuras energéticas como primer paso hacia una desescalada. La pieza se mantiene pendiente de apertura individual y de contraste con el texto de la propuesta.",
       "source": "La Vanguardia",
-      "published_at": "16 dic 2026 · 05:00",
-      "url": "https://www.lavanguardia.com/local/valencia/20261216/11709350/ocean-race-garantiza-alicante-mas-regatas-renovar-museo-dos-finales.html",
-      "type": "Alicante · The Ocean Race",
+      "author": null,
+      "published_at": "2026-12-17T01:23:13+01:00",
+      "url": "https://www.lavanguardia.com/internacional/20261217/11710649/ue-pide-rusia-alto-fuego-energetico-primer-paso-paz.html",
+      "type": "Unión Europea · Guerra de Ucrania",
       "coverage": [
         {
           "source": "La Vanguardia",
-          "title": "Ocean Race garantiza a Alicante más regatas y renovar el museo además de dos finales",
-          "published_at": "16 dic 2026 · 05:00",
-          "url": "https://www.lavanguardia.com/local/valencia/20261216/11709350/ocean-race-garantiza-alicante-mas-regatas-renovar-museo-dos-finales.html"
+          "title": "Europa pide a Rusia un alto el fuego energético como “primer paso” hacia la paz",
+          "published_at": "2026-12-17T01:23:13+01:00",
+          "url": "https://www.lavanguardia.com/internacional/20261217/11710649/ue-pide-rusia-alto-fuego-energetico-primer-paso-paz.html",
+          "verification_status": "rss_pendiente"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Enrique Bolland"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "La Habana lanza una cortina de humo ante el temor de una intervención militar de EEUU",
+      "summary": "EL MUNDO publica un análisis sobre la estrategia comunicativa del Gobierno cubano ante el temor a una posible intervención estadounidense. El original no se ha podido abrir y la interpretación se mantiene atribuida al medio.",
+      "source": "EL MUNDO",
+      "author": null,
+      "published_at": "2026-12-17T01:17:38+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/17/6b22df6521efa02c298b4572.html",
+      "type": "Cuba · Relaciones con Estados Unidos",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "La Habana lanza una cortina de humo ante el temor de una intervención militar de EEUU",
+          "published_at": "2026-12-17T01:17:38+01:00",
+          "url": "https://www.elmundo.es/internacional/2026/12/17/6b22df6521efa02c298b4572.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "internacional",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Freyja, un escudo antimisiles para una Europa que ya no cuenta con Donald Trump",
+      "summary": "Reportaje sobre el desarrollo de capacidades europeas de defensa antimisiles ante las dudas sobre la continuidad del respaldo estadounidense. El artículo original no ha podido abrirse en esta revisión.",
+      "source": "EL MUNDO",
+      "author": null,
+      "published_at": "2026-12-17T00:33:57+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/17/6b22cc10fdddffb2198b4593.html",
+      "type": "Defensa europea · Seguridad",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Freyja, un escudo antimisiles para una Europa que ya no cuenta con Donald Trump",
+          "published_at": "2026-12-17T00:33:57+01:00",
+          "url": "https://www.elmundo.es/internacional/2026/12/17/6b22cc10fdddffb2198b4593.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "economia",
+      "importance": "relevante",
+      "featured": false,
+      "title": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
+      "summary": "Telefónica ha culminado la venta del 100% de sus entidades mexicanas a Melisa Acquisition por 450 millones de dólares, unos 420 millones de euros. El comprador abonará 100 millones de dólares inicialmente y los 309 millones restantes en un plazo máximo de 24 meses. La operación forma parte de la salida progresiva del grupo de Hispanoamérica.",
+      "source": "La Vanguardia",
+      "author": "Agencias",
+      "published_at": "2026-12-17T00:05:00+01:00",
+      "url": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
+      "type": "Empresas · Desinversión de Telefónica",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
+          "published_at": "2026-12-17T00:05:00+01:00",
+          "url": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
+          "verification_status": "original_leido"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "original_leido"
     },
     {
       "section": "valencia",
       "importance": "relevante",
       "featured": false,
-      "title": "Dormir en la calle en Valencia, un drama que se recrudece en invierno",
-      "summary": "El último censo citado por el diario recoge al menos 671 personas que viven en la calle en València y describe la extensión del sinhogarismo por distintos barrios. El artículo original no se ha podido abrir en esta revisión.",
-      "source": "Las Provincias",
-      "published_at": "16 dic 2026 · 01:42",
-      "url": "https://www.lasprovincias.es/valencia-ciudad/coche-tienda-campana-carton-convierten-valencia-vivienda-20261216132917-nt.html",
-      "type": "València · Sinhogarismo",
+      "title": "Morant afianza su control sobre el PSOE valenciano entre críticas y a la espera del pulso por las listas autonómicas: “Todo es de ella”",
+      "summary": "EL MUNDO describe la consolidación del liderazgo orgánico de Diana Morant en el PSPV y las tensiones internas ante la futura elaboración de las listas autonómicas. El original no se ha podido abrir; una reproducción secundaria atribuye la información a Noa de la Torre, pero se mantiene como pendiente de lectura directa.",
+      "source": "EL MUNDO",
+      "author": "Noa de la Torre",
+      "published_at": "2026-12-17T00:00:19+01:00",
+      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b22c2bce4d4d88d5d8b45ac.html",
+      "type": "PSPV-PSOE · Organización interna",
       "coverage": [
         {
-          "source": "Las Provincias",
-          "title": "Dormir en la calle en Valencia, un drama que se recrudece en invierno",
-          "published_at": "16 dic 2026 · 01:42",
-          "url": "https://www.lasprovincias.es/valencia-ciudad/coche-tienda-campana-carton-convierten-valencia-vivienda-20261216132917-nt.html"
+          "source": "EL MUNDO",
+          "title": "Morant afianza su control sobre el PSOE valenciano entre críticas y a la espera del pulso por las listas autonómicas: \"Todo es de ella\"",
+          "published_at": "2026-12-17T00:00:19+01:00",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b22c2bce4d4d88d5d8b45ac.html",
+          "verification_status": "rss_pendiente"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
-    },
-    {
-      "section": "valencia",
-      "importance": "relevante",
-      "featured": false,
-      "title": "¿Tendrá estación el nuevo túnel del metro que cruzará el centro de Valencia?",
-      "summary": "El nuevo túnel previsto entre Alameda y Bailén dentro del plan de expansión de Metrovalencia aún no tiene decidida una estación intermedia. El RSS señala que la decisión dependerá de estudios técnicos y de las limitaciones patrimoniales y constructivas del centro.",
-      "source": "Las Provincias",
-      "published_at": "16 dic 2026 · 00:21",
-      "url": "https://www.lasprovincias.es/valencia-ciudad/estacion-nuevo-tunel-metro-cruzara-centro-valencia-20261216001330-nt.html",
-      "type": "Metrovalencia · Plan de expansión",
-      "coverage": [
-        {
-          "source": "Las Provincias",
-          "title": "¿Tendrá estación el nuevo túnel del metro que cruzará el centro de Valencia?",
-          "published_at": "16 dic 2026 · 00:21",
-          "url": "https://www.lasprovincias.es/valencia-ciudad/estacion-nuevo-tunel-metro-cruzara-centro-valencia-20261216001330-nt.html"
-        }
-      ],
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "access_note": "Identificada en el inventario RSS; artículo original pendiente de apertura y contraste."
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     },
     {
       "section": "espana",
       "importance": "seguimiento",
       "featured": false,
-      "title": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
-      "summary": "La capilla ardiente de Pasqual Maragall permanece abierta en el Palau de la Generalitat para que la ciudadanía pueda despedirse del expresident. La jornada reúne a representantes institucionales, antiguos cargos y ciudadanos en el homenaje público.",
+      "title": "Maragall y la sucesión de Sánchez",
+      "summary": "La Vanguardia incorpora una lectura política vinculada al fallecimiento de Pasqual Maragall y al debate sobre el futuro liderazgo socialista. Se conserva como análisis de seguimiento, no como noticia institucional nueva.",
       "source": "La Vanguardia",
-      "published_at": "16 dic 2026 · 06:00",
-      "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html",
-      "type": "Cataluña · Despedida institucional a Pasqual Maragall",
+      "author": null,
+      "published_at": "2026-12-17T06:00:00+01:00",
+      "url": "https://www.lavanguardia.com/politica/20261217/11710257/maragall-sucesion-sanchez.html",
+      "type": "Política · Análisis",
       "coverage": [
         {
           "source": "La Vanguardia",
-          "title": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
-          "published_at": "16 dic 2026 · 06:00",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html"
+          "title": "Maragall y la sucesión de Sánchez",
+          "published_at": "2026-12-17T06:00:00+01:00",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710257/maragall-sucesion-sanchez.html",
+          "verification_status": "rss_pendiente"
         }
       ],
       "image": "",
       "image_alt": "",
       "image_credit": "",
-      "image_note": "Sin imagen incorporada en esta revisión.",
-      "author": "Iñaki Pardo Torregrosa y Luis B. García"
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "economia",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Un inversor mexicano se queda con Màgic Badalona",
+      "summary": "La Vanguardia informa de un cambio de propiedad en el complejo comercial Màgic Badalona. Se incorpora como seguimiento empresarial; no se ha abierto el original para comprobar el alcance de la operación.",
+      "source": "La Vanguardia",
+      "author": null,
+      "published_at": "2026-12-17T06:00:00+01:00",
+      "url": "https://www.lavanguardia.com/economia/20261217/11710414/inversor-mexicano-queda-magic-badalona.html",
+      "type": "Empresas · Activos comerciales",
+      "coverage": [
+        {
+          "source": "La Vanguardia",
+          "title": "Un inversor mexicano se queda con Màgic Badalona",
+          "published_at": "2026-12-17T06:00:00+01:00",
+          "url": "https://www.lavanguardia.com/economia/20261217/11710414/inversor-mexicano-queda-magic-badalona.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "internacional",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Nithya Raman: el viraje socialista de Los Ángeles tiene nombre de mujer",
+      "summary": "Perfil sobre la evolución de la política municipal de Los Ángeles y el ascenso de Nithya Raman. Se conserva como información internacional secundaria, pendiente de lectura del original.",
+      "source": "EL MUNDO",
+      "author": null,
+      "published_at": "2026-12-17T00:32:06+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/17/6b2256eee9cf4a046c8b45aa.html",
+      "type": "Estados Unidos · Perfil político",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Nithya Raman: el viraje socialista de Los Ángeles tiene nombre de mujer",
+          "published_at": "2026-12-17T00:32:06+01:00",
+          "url": "https://www.elmundo.es/internacional/2026/12/17/6b2256eee9cf4a046c8b45aa.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
+    },
+    {
+      "section": "cultura",
+      "importance": "seguimiento",
+      "featured": false,
+      "title": "Los mejores discos españoles de 2026",
+      "summary": "Selección anual de discos españoles publicada por La Lectura de EL MUNDO. Se incorpora como contenido cultural de cierre de año, con carácter de seguimiento y pendiente de lectura del artículo.",
+      "source": "EL MUNDO",
+      "author": null,
+      "published_at": "2026-12-17T00:08:56+01:00",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html",
+      "type": "Música · Balance anual",
+      "coverage": [
+        {
+          "source": "EL MUNDO",
+          "title": "Los mejores discos españoles de 2026",
+          "published_at": "2026-12-17T00:08:56+01:00",
+          "url": "https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html",
+          "verification_status": "rss_pendiente"
+        }
+      ],
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_note": "No se ha incorporado imagen en esta revisión.",
+      "verification_status": "rss_pendiente"
     }
   ],
   "analysis": [],
@@ -588,404 +915,1470 @@
   ],
   "dogv_analysis": [],
   "quality_control": {
-    "cutoff_local": "2026-12-16 08:31 Europe/Madrid",
+    "cutoff_local": "2026-12-17 08:27 Europe/Madrid",
     "status": "partial",
-    "summary": "Edición parcial de primera hora. Inventario RSS generado a las 07:59:07, con 149 registros publicados en la fecha local. Los 149 registros tienen URL única. Se ha cribado el conjunto por titular y extracto y se han seleccionado las piezas con mayor interés público; no se afirma que todas las piezas seleccionadas estén leídas íntegramente ni que la revisión de cada medio sea exhaustiva.",
-    "coverage_by_section": {
-      "economia": {
-        "included": 2,
-        "principal": 2,
-        "relevante": 0,
-        "seguimiento": 0
+    "summary": "Edición parcial de primera hora. Se han examinado por titular, extracto, fecha y URL los 123 registros RSS que el inventario sitúa en el 17 de diciembre. Los 123 tienen URL única. Se incorporan 23 historias; solo cinco artículos originales han podido leerse directamente en esta revisión. Las demás historias incorporadas se identifican como pendientes de apertura o con contraste externo. No se presenta la edición como exhaustiva.",
+    "candidates": {
+      "items_on_local_date": 123,
+      "unique_urls": 123,
+      "screened_by_title_and_summary": 123,
+      "included": 25,
+      "opened_or_crosschecked_originals": 5,
+      "pending_original_verification": 21,
+      "not_included_pending": 71,
+      "not_included_date_check": 6,
+      "discarded_with_reason": 21,
+      "duplicate_groups": 0
+    },
+    "candidate_audit": [
+      {
+        "source": "EL PAÍS",
+        "title": "LEGO y ‘gaming’ a precios mínimos históricos en PcComponentes: aprovecha las ofertas antes de Navidad",
+        "published_at": "Thu, 17 Dec 2026 05:45:00 GMT",
+        "url": "https://elpais.com/escaparate/ofertas-y-descuentos/ofertas-pccomponentes-lego-y-gaming-navidad-2026.html",
+        "status": "descartada",
+        "reason": "Contenido comercial/promocional o de escaparate, sin interés informativo suficiente para la edición general."
       },
+      {
+        "source": "EL PAÍS",
+        "title": "Geox desploma sus zapatos y zapatillas más cómodos antes de Navidad: ofertas desde 51 euros con entrega en 24 horas",
+        "published_at": "Thu, 17 Dec 2026 05:30:00 GMT",
+        "url": "https://elpais.com/escaparate/ofertas-y-descuentos/zapatos-geox.html",
+        "status": "descartada",
+        "reason": "Contenido comercial/promocional o de escaparate, sin interés informativo suficiente para la edición general."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
+        "published_at": "2026-12-17T06:17:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "De cafeteras a planchas de pelo: 9 regalos útiles de Moulinex, Rowenta y Tefal para esta Navidad",
+        "published_at": "Thu, 17 Dec 2026 05:15:00 GMT",
+        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-hogar-moulinex-rowenta-tefal.html",
+        "status": "descartada",
+        "reason": "Contenido comercial/promocional o de escaparate, sin interés informativo suficiente para la edición general."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Trump veta la ley de transparencia de archivos Epstein minutos antes de vencer el plazo",
+        "published_at": "2026-12-17T06:01:00+01:00",
+        "url": "https://www.elconfidencial.com/mundo/2026-12-17/trump-veta-documentos-jeffrey-epstein-1tps_4486210/",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Don Pettit, astronauta de la NASA, sobre la última foto inédita de Artemis II: \"Este nivel de daño después de 5 días es comparable a 6 meses a bordo de la ISS\"",
+        "published_at": "2026-12-17T06:00:00+01:00",
+        "url": "https://www.elconfidencial.com/tecnologia/2026-12-17/don-pettit-foto-artemis-ii-nivel-dano-1qrt_4485558/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Maragall y la sucesión de Sánchez",
+        "published_at": "17 Dec 2026 06:00:00 +0100",
+        "url": "https://www.lavanguardia.com/politica/20261217/11710257/maragall-sucesion-sanchez.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Una ceremonia llena de detalles simbólicos cierra hoy los actos funerarios por Maragall",
+        "published_at": "17 Dec 2026 06:00:00 +0100",
+        "url": "https://www.lavanguardia.com/politica/20261217/11710406/ceremonia-llena-detalles-simbolicos-cierra-hoy-actos-funerarios-maragall.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Un inversor mexicano se queda con Màgic Badalona",
+        "published_at": "17 Dec 2026 06:00:00 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11710414/inversor-mexicano-queda-magic-badalona.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "El mercado de la vivienda pierde fuelle lastrado por la escasez y los precios",
+        "published_at": "17 Dec 2026 06:00:00 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11710376/mercado-vivienda-pierde-fuelle-lastrado-escasez-precios.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "La IA deja sin trabajo a los padres: los agentes empiezan a comprar regalos navideños",
+        "published_at": "17 Dec 2026 06:00:00 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11710296/ia-navidad-pablo-foncillas-pf-video-seo-lv.html",
+        "status": "descartada",
+        "reason": "Contenido comercial/promocional o de escaparate, sin interés informativo suficiente para la edición general."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "¿Puede la empresa prohibir a un trabajador tener un segundo empleo?",
+        "published_at": "17 Dec 2026 06:00:00 +0100",
+        "url": "https://www.lavanguardia.com/dinero/bolsillo/20261217/11709254/puede-empresa-prohibir-segundo-trabajo.html",
+        "status": "pendiente_verificacion",
+        "reason": "Contenido de servicio o análisis divulgativo; pendiente de comprobar su alcance y novedad antes de decidir incorporación."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Cuando el baloncesto se alía con la investigación científica",
+        "published_at": "17 Dec 2026 05:55:00 +0100",
+        "url": "https://www.lavanguardia.com/vida/20261217/11708321/endesa-marato-baloncesto-solidaridad-investigacion-salud-deporte-donaciones-sensibilizacion-compromiso-colaboracion-brl.html",
+        "status": "descartada",
+        "reason": "Información deportiva fuera de las secciones informativas cubiertas en esta edición."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Última hora del tráfico y trenes de Rodalies en Catalunya",
+        "published_at": "17 Dec 2026 05:55:00 +0100",
+        "url": "https://www.lavanguardia.com/local/catalunya/20261217/11709954/trafico-carreteras-cortes-trenes-rodalies-accesos-barcelona-cataluna-jueves-17-diciembre-en-directo.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Aeropuertos que acercan personas y hacen posible la magia de la Navidad",
+        "published_at": "17 Dec 2026 05:55:00 +0100",
+        "url": "https://www.lavanguardia.com/vida/20261217/11708157/loquillo-ruslana-protagonizan-navidad-inesperada-aeropuerto-brl.html",
+        "status": "descartada",
+        "reason": "Contenido de estilo de vida, gastronomía, entretenimiento o promoción; interés público limitado para la edición general."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Los canelones de Nandu: tradición, producto y alta gastronomía",
+        "published_at": "17 Dec 2026 05:50:00 +0100",
+        "url": "https://www.lavanguardia.com/comer/20261217/11708312/canelones-nandu-tradicion-producto-alta-gastronomia-brl.html",
+        "status": "descartada",
+        "reason": "Contenido de estilo de vida, gastronomía, entretenimiento o promoción; interés público limitado para la edición general."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Comparativa de secadores de pelo 2026: los mejores para cuidar tu cabello",
+        "published_at": "17 Dec 2026 05:50:00 +0100",
+        "url": "https://www.lavanguardia.com/comprar/mas-valorados/20261217/11704901/mejores-secadores-pelo-comparativa-mkt-eo.html",
+        "status": "descartada",
+        "reason": "Contenido comercial/promocional o de escaparate, sin interés informativo suficiente para la edición general."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
+        "published_at": "Thu, 17 Dec 2026 04:45:01 GMT",
+        "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "¿Quién va a asumir las responsabilidades políticas del ‘caso Kitchen’?",
+        "published_at": "Thu, 17 Dec 2026 04:45:01 GMT",
+        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-17/quien-va-a-asumir-las-responsabilidades-politicas-del-caso-kitchen.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Peridis: ¿qué te parece, Mariano?",
+        "published_at": "Thu, 17 Dec 2026 04:45:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/peridis-que-te-parece-mariano.html",
+        "status": "descartada",
+        "reason": "Viñeta, columna o pieza de opinión sin información nueva verificable; no se incorpora como noticia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El Roto: silencio",
+        "published_at": "Thu, 17 Dec 2026 04:45:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/el-roto-silencio.html",
+        "status": "descartada",
+        "reason": "Viñeta, columna o pieza de opinión sin información nueva verificable; no se incorpora como noticia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Riki Blanco: origami",
+        "published_at": "Thu, 17 Dec 2026 04:45:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/riki-blanco-origami.html",
+        "status": "descartada",
+        "reason": "Viñeta, columna o pieza de opinión sin información nueva verificable; no se incorpora como noticia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
+        "published_at": "Thu, 17 Dec 2026 04:45:00 GMT",
+        "url": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Pérez Reverte, escritor: \"Mi padre, mi abuelo y mi tío lucharon con los republicanos, pero eso no significa que tuvieran siempre la razón\"",
+        "published_at": "2026-12-17T05:45:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/2026-12-17/perez-reverte-republicanos-guerra-civil-1qrt_4485939/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Alain Berset, secretario general del Consejo de Europa: “La ‘prioridad nacional’ plantea riesgos de discriminación, pero hay que juzgar caso por caso”",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://elpais.com/internacional/2026-12-17/alain-berset-secretario-general-del-consejo-de-europa-la-prioridad-nacional-plantea-riesgos-de-discriminacion-pero-hay-que-juzgar-caso-por-caso.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La destrucción de la fábrica serbia de explosivos reaviva el debate sobre la influencia de Putin en los Balcanes",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El petróleo alcanzará su máximo en 2027 y después se desplomará",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-petroleo-alcanzara-su-maximo-en-2027-y-despues-se-desplomara.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Las claves: Inditex adelanta a LVMH mientras el lujo se traslada de lo material a las experiencias",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://cincodias.elpais.com/opinion/2026-12-17/las-claves-inditex-adelanta-a-lvmh-mientras-el-lujo-se-traslada-de-lo-material-a-las-experiencias.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "España crece, pero su competitividad no: seis tareas para el nuevo Gobierno",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El nuevo Gobierno haría bien en mantener la cuenta de inversiones",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-nuevo-gobierno-haria-bien-en-mantener-la-cuenta-de-inversiones.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Si quieres evitar sustos con la computación cuántica, aprende este concepto: agilidad criptográfica",
+        "published_at": "Thu, 17 Dec 2026 04:40:00 GMT",
+        "url": "https://cincodias.elpais.com/opinion/2026-12-17/si-quieres-evitar-sustos-con-la-computacion-cuantica-aprende-este-concepto-agilidad-criptografica.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Bayona vuelve al accidente aéreo de los Andes con ‘Más allá de la sociedad’: “Por prudencia se instauró un silencio que fue muy doloroso”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/television/2026-12-17/bayona-vuelve-al-accidente-aereo-de-los-andes-con-mas-alla-de-la-sociedad-por-prudencia-se-instauro-un-silencio-que-fue-muy-doloroso.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Lecciones sobre la Kitchen",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/lecciones-sobre-la-kitchen.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Inma Grass: “Durante años empezaba mis reuniones de marketing, con treinta personas en doce países, con unos minutos de meditación”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/smoda/placeres/2026-12-17/inma-grass-durante-anos-empezaba-mis-reuniones-de-marketing-con-treinta-personas-en-doce-paises-con-tres-minutos-de-meditacion.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El Getafe es una bola de fuego",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/deportes/futbol/2026-12-17/el-getafe-es-una-bola-de-fuego.html",
+        "status": "descartada",
+        "reason": "Información deportiva fuera de las secciones informativas cubiertas en esta edición."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Pedro Martínez y Xavi Albert, el reencuentro entre el maestro y el último de sus grandes alumnos",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/deportes/baloncesto/2026-12-17/pedro-martinez-y-xavi-albert-el-reencuentro-entre-el-maestro-y-el-ultimo-de-sus-grandes-alumnos.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Israel después de Netanyahu",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/israel-despues-de-netanyahu.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Cuando la prioridad no es tu empresa, sino tu salud mental",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/videos/2026-12-17/cuando-la-prioridad-no-es-tu-empresa-sino-tu-salud-mental.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El auge de la autoedición: ventajas, polémicas y riesgos de un fenómeno al alza",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/cultura/2026-12-17/el-auge-de-la-autoedicion-ventajas-polemicas-y-riesgos-de-un-fenomeno-al-alza.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "50 años de historias de la editorial Pre-Textos: del gesto inesperado de Nick Cave a la gran idea de dos nietos de Valle-Inclán",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/cultura/2026-12-17/50-anos-de-historias-de-la-editorial-pre-textos-del-gesto-inesperado-de-nick-cave-a-la-gran-idea-de-dos-nietos-de-valle-inclan.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Ghazi Zaatari, experto en tabaquismo: “Se está intentando normalizar de nuevo el consumo y asociarlo con una imagen de glamour”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/salud-y-bienestar/2026-12-17/ghazi-zaatari-experto-en-tabaquismo-se-esta-intentando-normalizar-de-nuevo-el-consumo-y-asociarlo-con-una-imagen-de-glamour.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Reflexiones de una lectora: “Nadie nos enseña a querer bonito”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/reflexiones-de-una-lectora-nadie-nos-ensena-a-querer-bonito.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Mitch, entre el punk cervecero y Cannes: “Eskorbuto debería estudiarse en las escuelas”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/icon/2026-12-17/mitch-entre-el-punk-cervecero-y-los-canapes-en-cannes-eskorbuto-deberia-estudiarse-en-las-escuelas.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Collboni se reúne con los vecinos de la Sagrada Familia para abordar el futuro del templo",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/catalunya/2026-12-17/collboni-se-reune-con-los-vecinos-de-la-sagrada-familia-para-abordar-el-futuro-del-templo.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "‘Dune’ y ‘Vengadores, el nuevo duelo en las salas de cine",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/videos/2026-12-17/dune-y-vengadores-doomsday-comparten-estreno-por-casualidad-o-se-busca-replicar-el-fenomeno-barbenheimmer.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Alguien va a matar a alguien",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/alguien-va-a-matar-a-alguien.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Que la Copa del Rey no estropee la Supercopa",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/deportes/futbol/2026-12-17/que-la-copa-del-rey-no-estropee-la-supercopa.html",
+        "status": "descartada",
+        "reason": "Información deportiva fuera de las secciones informativas cubiertas en esta edición."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Los mejores discos de música de 2026 para La Ruta Norteamericana",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/cultura/2026-12-17/los-mejores-discos-de-musica-de-2026-para-la-ruta-norteamericana.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Nagore, la mujer que aguantó 53 horas con la mano pegada a un Fiat 500: “Lo hice por aventura, no por pobreza”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/sociedad/2026-12-17/nagore-la-mujer-que-aguanto-53-horas-con-la-mano-pegada-a-un-fiat-500-lo-hice-por-aventura-no-por-pobreza.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La víctima que denunció la pasividad de Omella ante un sacerdote abusador: “Quiero que el cardenal me pida perdón por escrito”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/sociedad/2026-12-17/la-victima-que-denuncio-la-pasividad-de-omella-ante-un-sacerdote-abusador-quiero-que-el-cardenal-me-pida-perdon-por-escrito.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El retorno de los toros a TVE: maltrato animal financiado con el dinero de todos",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/television/2026-12-17/el-retorno-de-los-toros-a-tve-maltrato-animal-financiado-con-el-dinero-de-todos.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Un paso hacia la libertad en Venezuela",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/un-paso-hacia-la-libertad-en-venezuela.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Generación del 27, 2027",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/generacion-del-27-2027.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "¿Cómo es nuestro día? El mayor estudio en 15 años revela a qué dedicamos nuestra vida minuto a minuto",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/sociedad/2026-12-17/el-dia-a-dia-de-espanoles-y-espanolas-minuto-a-minuto-lo-que-revelan-los-datos-del-mayor-estudio-en-15-anos-sobre-nuestra-vida.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Tóxica “remigración”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/toxica-remigracion.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Cuando la crisis de vivienda deriva en una crisis psicológica",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/eps/2026-12-17/cuando-la-crisis-de-vivienda-deriva-en-una-crisis-psicologica.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La IA está bien, pero ¿habéis visto este cubo?",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/opinion/2026-12-17/la-ia-esta-bien-pero-habeis-visto-este-cubo.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Construir un hogar en un terreno de vértigo: así se levantó una espectacular casa de 215 metros en un valle escarpado",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/icon-design/arquitectura/2026-12-17/construir-un-hogar-en-un-terreno-de-vertigo-asi-se-levanto-una-espectacular-casa-de-215-metros-en-un-valle-escarpado.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Taryn Simon: un agente del FBI, 42 historias y una memoria familiar",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/babelia/2026-12-17/taryn-simon-un-agente-del-fbi-42-historias-y-una-memoria-familiar.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La abogada de Bárcenas: “Me parece injusto que Cospedal no esté en Kitchen. Tenía más implicación que Fernández Díaz”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/2026-12-17/la-abogada-de-barcenas-que-no-este-cospedal-me-parece-injusto-tenia-mas-implicacion-que-fernandez-diaz.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Joaquín Almunia: “La fecha del congreso debe ser la mejor para el PSOE, no para un dirigente municipal o autonómico”",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-12-17/joaquin-almunia-sanchez-ha-hecho-politicas-con-los-principios-y-valores-que-tuvimos-en-los-ochenta-y-noventa.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El banco tendrá que probar que la culpa fue del cliente: las claves de la nueva norma europea contra el fraude",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-tendra-que-probar-que-la-culpa-fue-del-cliente-las-claves-de-la-nueva-norma-europea-contra-el-fraude.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Las películas de Manolo Millares: cuando el gran artista de la abstracción contó sus inquietudes con una cámara",
+        "published_at": "Thu, 17 Dec 2026 04:30:01 GMT",
+        "url": "https://elpais.com/cultura/2026-12-17/las-peliculas-de-manolo-millares-cuando-el-gran-artista-de-la-abstraccion-conto-sus-inquietudes-con-una-camara.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Llevo tres años sin actualizar el alquiler de mi inquilino. ¿Puedo aplicar ahora las subidas acumuladas?",
+        "published_at": "Thu, 17 Dec 2026 04:30:00 GMT",
+        "url": "https://elpais.com/economia/vivienda/consultorio/2026-12-17/llevo-tres-anos-sin-actualizar-el-alquiler-de-mi-inquilino-puedo-aplicar-ahora-las-subidas-acumuladas.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Gerard García, el emprendedor con vértigo que quiere ser empresario",
+        "published_at": "Thu, 17 Dec 2026 04:30:00 GMT",
+        "url": "https://elpais.com/economia/negocios/2026-12-17/gerard-garcia-el-emprendedor-con-vertigo-que-quiere-ser-empresario.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Hausum, la ‘start-up’ que destapa vicios ocultos de una vivienda antes de comprarla",
+        "published_at": "Thu, 17 Dec 2026 04:30:00 GMT",
+        "url": "https://elpais.com/economia/negocios/2026-12-17/hausum-la-start-up-que-destapa-vicios-ocultos-de-una-vivienda-antes-de-comprarla.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La justicia tumba la reclamación de 1.050 millones de Trinitario Casanova en Madrid Nuevo Norte",
+        "published_at": "Thu, 17 Dec 2026 04:15:00 GMT",
+        "url": "https://elpais.com/economia/2026-12-17/la-justicia-tumba-la-reclamacion-de-1050-millones-de-trinitario-casanova-en-madrid-nuevo-norte.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Indra logra un contrato millonario en Singapur para impulsar su negocio de control de tráfico aéreo",
+        "published_at": "Thu, 17 Dec 2026 04:15:00 GMT",
+        "url": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Vivanta analiza nuevas ofertas por sus clínicas tras fracasar la venta a los dueños de Vitaldent",
+        "published_at": "Thu, 17 Dec 2026 04:15:00 GMT",
+        "url": "https://cincodias.elpais.com/companias/2026-12-17/vivanta-analiza-nuevas-ofertas-por-sus-clinicas-tras-fracasar-la-venta-a-los-duenos-de-vitaldent.html",
+        "status": "descartada",
+        "reason": "Contenido comercial/promocional o de escaparate, sin interés informativo suficiente para la edición general."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "Las administraciones públicas españolas disparan la compra de IA y alcanzan los 148 millones este año",
+        "published_at": "Thu, 17 Dec 2026 04:15:00 GMT",
+        "url": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "La herida de Auschwitz torpedea el blanqueamiento ultra en Francia",
+        "published_at": "Thu, 17 Dec 2026 04:04:00 GMT",
+        "url": "https://elpais.com/internacional/2026-12-17/la-herida-de-auschwitz-torpedea-el-blanqueamiento-ultra-en-francia.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Ayuso ejerce de 'poli malo' frente a Vox y la prioridad nacional en mitad de las negociaciones de Gobierno",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/madrid/2026-12-17/ayuso-poli-malo-vox-prioridad-nacional-negociaciones-gobierno_4485766/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "El PSOE andaluz se resquebraja entre las dudas sobre Montero y la fecha del congreso para sustituir a Sánchez",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-17/el-psoe-andaluz-se-resquebraja-entre-las-dudas-sobre-montero-y-la-fecha-del-congreso-para-sustituir-a-sanchez_4485761/",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Cataluña refuerza la prevención laboral ante el calor extremo y las lluvias torrenciales",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-17/riesgos-laborales-bra_4484634/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "La pinza entre Sílvia Orriols y el nuevo Albiol complica el renacer político de Junts y Carles Puigdemont",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-17/pinza-silvia-orriols-nuevo-albiol-complica-renacer-politico-junts-puigdemont_4486017/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "\"Que no se entere Elías\": un directivo de Cosco que el narco quería evitar dirigirá la estiba en Valencia",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-17/navieras-estiba-cosco-valencia-directivo-detenidos-narco_4485661/",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Jugar a dos bandas no siempre funciona: la guerra que truncó la relación entre China y las petromonarquías",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/mundo/2026-12-17/jugar-dos-bandas-guerra-iran-trunco-relacion-china-petromonarquias_4486001/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Los 10 mejores libros de no ficción de 2026: del fascismo y los oligarcas matones a la filosofía de la intimidad",
+        "published_at": "2026-12-17T05:00:00+01:00",
+        "url": "https://www.elconfidencial.com/cultura/2026-12-17/mejores-libros-no-ficcion-2026_4484990/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Guitarricadelafuente, cantante y actor, 29 años: \"Me puse este nombre como una manera de alter ego, que nadie supiese quién soy. Ni mis padres sabían que yo cantaba\"",
+        "published_at": "2026-12-17T04:00:00+01:00",
+        "url": "https://www.elconfidencial.com/cultura/cine/2026-12-17/guitarricadelafuente-nombre-alter-ego-padres-no-sabian-cantaba-1qrt_4485361/",
+        "status": "descartada",
+        "reason": "Contenido de estilo de vida, gastronomía, entretenimiento o promoción; interés público limitado para la edición general."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "Alfonso Muñoz, funcionario de la Seguridad Social: \"Tenemos una parrilla de citas desde las 9 de la mañana hasta las 2 con un hueco para desayunar de media hora\"",
+        "published_at": "2026-12-17T03:00:00+01:00",
+        "url": "https://www.elconfidencial.com/economia/2026-12-17/alfonso-munoz-cita-previa-oficinas-1qrt_4485589/",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "La Sala Dorada de la Lonja de Valencia descubre su espectacular color azul",
+        "published_at": "Thu, 17 Dec 2026 02:27:44 +0100",
+        "url": "https://www.lasprovincias.es/valencia-ciudad/sala-dorada-lonja-valencia-descubre-espectacular-color-20261216125645-nt.html",
+        "status": "pendiente_fecha_actualizacion",
+        "reason": "El RSS marca actividad el 17 de diciembre, pero la URL conserva fecha del 16; falta acreditar una actualización sustancial antes de tratarlo como pieza del día."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Las comunidades autónomas que estarán en aviso por nevadas este jueves 17, viernes 18, sábado 19 y domingo 20 de diciembre",
+        "published_at": "Thu, 17 Dec 2026 02:23:19 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/el-tiempo/comunidades-autonomas-aviso-nevadas-jueves-viernes-sabado-20261216022219-nt.html",
+        "status": "pendiente_fecha_actualizacion",
+        "reason": "El RSS marca actividad el 17 de diciembre, pero la URL conserva fecha del 16; falta acreditar una actualización sustancial antes de tratarlo como pieza del día."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Aemet confirma la llegada de lluvias a toda la Comunitat este jueves, que persistirán el fin de semana",
+        "published_at": "Thu, 17 Dec 2026 02:23:11 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/el-tiempo/aemet-confirma-llegada-lluvias-comunitat-jueves-persistiran-20261216183544-nt.html",
+        "status": "pendiente_fecha_actualizacion",
+        "reason": "El RSS marca actividad el 17 de diciembre, pero la URL conserva fecha del 16; falta acreditar una actualización sustancial antes de tratarlo como pieza del día."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Más colegios podrán aplicar la jornada continua sin fecha de caducidad: hasta que el profesorado quiera",
+        "published_at": "Thu, 17 Dec 2026 02:20:53 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/colegios-podran-aplicar-jornada-continua-fecha-caducidad-20261216164346-nt.html",
+        "status": "pendiente_fecha_actualizacion",
+        "reason": "El RSS marca actividad el 17 de diciembre, pero la URL conserva fecha del 16; falta acreditar una actualización sustancial antes de tratarlo como pieza del día."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Los flamencos pasan de largo y este año no se verán en la Albufera",
+        "published_at": "Thu, 17 Dec 2026 02:17:42 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/flamencos-vienen-albufera-20261217014019-nt.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Los promotores aprueban el plan de gestión de la futura Reserva de la Biosfera",
+        "published_at": "Thu, 17 Dec 2026 02:11:31 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/promotores-aprueban-plan-gestion-futura-reserva-biosfera-20261216021047-nt.html",
+        "status": "pendiente_fecha_actualizacion",
+        "reason": "El RSS marca actividad el 17 de diciembre, pero la URL conserva fecha del 16; falta acreditar una actualización sustancial antes de tratarlo como pieza del día."
+      },
+      {
+        "source": "El Confidencial",
+        "title": "El refugio de Nuria Roca en Valencia: el pueblo de la Sierra Calderona donde conserva la casa familiar y al que vuelve para desconectar",
+        "published_at": "2026-12-17T02:00:00+01:00",
+        "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-17/el-refugio-de-nuria-roca-en-valencia-el-pueblo-de-la-sierra-calderona-donde-conserva-la-casa-familiar-y-al-que-vuelve-para-desconectar_4485329/",
+        "status": "descartada",
+        "reason": "Contenido de estilo de vida, gastronomía, entretenimiento o promoción; interés público limitado para la edición general."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "HPE se abona a la empresa agéntica",
+        "published_at": "17 Dec 2026 02:00:00 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11706979/hpe-abona-empresa-agentica.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Sanidad tiene diez centros de salud en obras o en proyecto en Valencia",
+        "published_at": "Thu, 17 Dec 2026 01:39:23 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/sanidad-diez-centros-salud-obras-proyecto-valencia-20261217013922-nt.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "El director de APM, la única gran empresa que rechaza el sistema de cupos en la estiba: «Nos decían que éramos tontos»",
+        "published_at": "Thu, 17 Dec 2026 01:36:25 +0100",
+        "url": "https://www.lasprovincias.es/comunitat/director-apm-unica-gran-empresa-rechaza-sistema-20261216013625-nt.html",
+        "status": "pendiente_fecha_actualizacion",
+        "reason": "El RSS marca actividad el 17 de diciembre, pero la URL conserva fecha del 16; falta acreditar una actualización sustancial antes de tratarlo como pieza del día."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Europa pide a Rusia un alto el fuego energético como “primer paso” hacia la paz",
+        "published_at": "17 Dec 2026 01:23:13 +0100",
+        "url": "https://www.lavanguardia.com/internacional/20261217/11710649/ue-pide-rusia-alto-fuego-energetico-primer-paso-paz.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "La Habana lanza una cortina de humo ante el temor de una intervención militar de EEUU",
+        "published_at": "Thu, 17 Dec 2026 01:17:38 +0100",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b22df6521efa02c298b4572.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "El PP pedirá al Gobierno acelerar la información económica y de la UE en la nueva reunión del traspaso de poderes",
+        "published_at": "Thu, 17 Dec 2026 01:17:38 +0100",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b22dd63e85ececd098b457d.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Marruecos y Turquía presionan a la desesperada a gobiernos de la UE tras ser excluidos del 'Made in Europe' en la Eurocámara",
+        "published_at": "Thu, 17 Dec 2026 01:17:31 +0100",
+        "url": "https://www.elmundo.es/economia/2026/12/17/6b22d927fdddff9b4f8b45a4.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Querido vecino, ¿sufre usted \"acoso inmobiliario\"?: Barcelona sondea a los residentes de edificios vendidos enteros sobre el \"malestar con la propiedad\"",
+        "published_at": "Thu, 17 Dec 2026 01:17:30 +0100",
+        "url": "https://www.elmundo.es/economia/vivienda/2026/12/17/6b1fcc5d21efa0734d8b459d.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "El cribado de la vivienda: los tipos al alza y los precios altos expulsan a los compradores y desploman las ventas en el final de año",
+        "published_at": "Thu, 17 Dec 2026 01:17:29 +0100",
+        "url": "https://www.elmundo.es/economia/vivienda/2026/12/17/6b2292b6e9cf4a473c8b458b.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Los líderes de la UE celebrarán la cumbre sobre el próximo presupuesto europeo el 21 de enero",
+        "published_at": "17 Dec 2026 01:12:50 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11710646/lideres-ue-celebraran-cumbre-sobre-proximo-presupuesto-europeo-21-enero.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El presidente de Portugal viaja en tren sin avisar para comprobar las quejas de los usuarios y sufre una hora de retraso",
+        "published_at": "Wed, 16 Dec 2026 23:42:52 GMT",
+        "url": "https://elpais.com/internacional/2026-12-16/el-presidente-de-portugal-viaja-en-tren-sin-avisar-para-comprobar-las-quejas-de-los-usuarios-y-sufre-una-hora-de-retraso.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "El poder empresarial",
+        "published_at": "17 Dec 2026 00:40:44 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11710624/empresarial.html",
+        "status": "descartada",
+        "reason": "Viñeta, columna o pieza de opinión sin información nueva verificable; no se incorpora como noticia."
+      },
+      {
+        "source": "EL PAÍS",
+        "title": "El Consejo Europeo despliega su apoyo total a Ucrania tras el desplante de Trump en Miami",
+        "published_at": "Wed, 16 Dec 2026 23:36:11 GMT",
+        "url": "https://elpais.com/internacional/2026-12-16/el-consejo-europeo-despliega-su-apoyo-total-a-ucrania-tras-el-desplante-de-trump-en-miami.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Freyja, un escudo antimisiles para una Europa que ya no cuenta con Donald Trump",
+        "published_at": "Thu, 17 Dec 2026 00:33:57 +0100",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b22cc10fdddffb2198b4593.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Nithya Raman: el viraje socialista de Los Ángeles tiene nombre de mujer",
+        "published_at": "Thu, 17 Dec 2026 00:32:06 +0100",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b2256eee9cf4a046c8b45aa.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "La más sensual",
+        "published_at": "17 Dec 2026 00:30:00 +0100",
+        "url": "https://www.lavanguardia.com/opinion/20261217/11709947/mas-sensual.html",
+        "status": "descartada",
+        "reason": "Viñeta, columna o pieza de opinión sin información nueva verificable; no se incorpora como noticia."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "El año en el que Europa y sus marcas de coches levantaron la voz",
+        "published_at": "Thu, 17 Dec 2026 00:15:32 +0100",
+        "url": "https://www.elmundo.es/motor/2026/12/17/6b231783e85ecefd528b45b9.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Los mejores discos españoles de 2026",
+        "published_at": "Thu, 17 Dec 2026 00:08:56 +0100",
+        "url": "https://www.elmundo.es/la-lectura/2026/12/17/6b199177e9cf4a097d8b45c1.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "El negocio del ganadero leonés José Gordón y sus bueyes felices: \"Todo ese bienestar se traslada al plato y se saborea en la carne\"",
+        "published_at": "Thu, 17 Dec 2026 00:07:23 +0100",
+        "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/17/6b1bd877fc6c83a6438b4570.html",
+        "status": "descartada",
+        "reason": "Contenido de estilo de vida, gastronomía, entretenimiento o promoción; interés público limitado para la edición general."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Sobrio y solemne, el protocolo de despedida a Pasqual Maragall recibe el elogio unánime",
+        "published_at": "17 Dec 2026 00:05:00 +0100",
+        "url": "https://www.lavanguardia.com/politica/20261217/11710421/sobrio-solemne-protocolo-despedida-pasqual-maragall-recibe-elogio-unanime.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Un G-20 ‘trumpizado’",
+        "published_at": "17 Dec 2026 00:05:00 +0100",
+        "url": "https://www.lavanguardia.com/opinion/20261217/11710442/g-20-trumpizado.html",
+        "status": "descartada",
+        "reason": "Viñeta, columna o pieza de opinión sin información nueva verificable; no se incorpora como noticia."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "El exministro del Interior Jorge Fernández Díaz recurrirá la condena de 12 años",
+        "published_at": "17 Dec 2026 00:05:00 +0100",
+        "url": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "“El incienso es poder, el pachulí es libertad, la madera es seguridad”",
+        "published_at": "17 Dec 2026 00:05:00 +0100",
+        "url": "https://www.lavanguardia.com/lacontra/20261217/11710444/ramon-monegal-incienso-pachuli-libertad-madera-seguridad.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
+        "published_at": "17 Dec 2026 00:05:00 +0100",
+        "url": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      },
+      {
+        "source": "Las Provincias",
+        "title": "Feijóo intenta blindar su investidura de la sombra de 'Kitchen' y levanta un cortafuegos en torno a Rajoy",
+        "published_at": "Thu, 17 Dec 2026 00:04:30 +0100",
+        "url": "https://www.lasprovincias.es/politica/feijoo-intenta-blindar-investidura-sombra-kitchen-levanta-20261217000255-ntrc.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Por qué el eyeliner es el maquillaje de ojos definitivo (aunque no le guste a la Generación Z): \"Un delineado con carácter es una declaración de intenciones: estoy aquí y me apetece jugar\"",
+        "published_at": "Thu, 17 Dec 2026 00:03:28 +0100",
+        "url": "https://www.elmundo.es/yodona/belleza/2026/12/17/6b21401cfc6c83be7b8b45a1.html",
+        "status": "descartada",
+        "reason": "Contenido de estilo de vida, gastronomía, entretenimiento o promoción; interés público limitado para la edición general."
+      },
+      {
+        "source": "La Vanguardia",
+        "title": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
+        "published_at": "17 Dec 2026 00:03:09 +0100",
+        "url": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "La cara oculta de la ofensiva de Bukele contra las pandillas",
+        "published_at": "Thu, 17 Dec 2026 00:01:55 +0100",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b22c71ee4d4d8af348b457f.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "El valor de la bolsa española iguala por primera vez desde 2014 a toda la economía nacional",
+        "published_at": "Thu, 17 Dec 2026 00:01:13 +0100",
+        "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/17/6b22a68ee85ece4b718b45bd.html",
+        "status": "pendiente_verificacion",
+        "reason": "Candidato examinado por titular y extracto; no se descarta editorialmente, pero no se incorpora en esta primera versión porque falta abrir y contrastar el artículo individual."
+      },
+      {
+        "source": "EL MUNDO",
+        "title": "Morant afianza su control sobre el PSOE valenciano entre críticas y a la espera del pulso por las listas autonómicas: \"Todo es de ella\"",
+        "published_at": "Thu, 17 Dec 2026 00:00:19 +0100",
+        "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b22c2bce4d4d88d5d8b45ac.html",
+        "status": "incorporada",
+        "reason": "Supera el criterio de interés informativo y se incorpora; el estado de lectura individual se indica en la ficha de la historia."
+      }
+    ],
+    "candidates_by_source": {
+      "EL PAÍS": 64,
+      "El Confidencial": 14,
+      "La Vanguardia": 22,
+      "Las Provincias": 9,
+      "EL MUNDO": 14
+    },
+    "coverage_by_section": {
       "espana": {
-        "included": 2,
-        "principal": 1,
-        "relevante": 0,
+        "included": 5,
+        "principal": 2,
+        "relevante": 2,
         "seguimiento": 1
       },
       "valencia": {
-        "included": 5,
-        "principal": 1,
+        "included": 4,
+        "principal": 0,
         "relevante": 4,
         "seguimiento": 0
       },
       "internacional": {
-        "included": 3,
+        "included": 6,
+        "principal": 1,
+        "relevante": 4,
+        "seguimiento": 1
+      },
+      "economia": {
+        "included": 7,
         "principal": 0,
-        "relevante": 3,
-        "seguimiento": 0
+        "relevante": 6,
+        "seguimiento": 1
       },
       "cultura": {
-        "included": 2,
+        "included": 3,
         "principal": 0,
         "relevante": 2,
-        "seguimiento": 0
+        "seguimiento": 1
       }
-    },
-    "candidates": {
-      "items_on_local_date": 149,
-      "unique_urls": 149,
-      "screened_by_title_and_summary": 149,
-      "selected": 14,
-      "opened_or_independently_crosschecked": 13,
-      "included": 14,
-      "duplicate_groups": 0,
-      "pending_original_verification": 4
-    },
-    "candidates_by_source": {
-      "EL PAÍS": 62,
-      "Las Provincias": 16,
-      "EL MUNDO": 17,
-      "El Confidencial": 18,
-      "La Vanguardia": 36
     },
     "priority_publications": {
       "EL PAÍS": {
-        "feeds": "Seis feeds consultados (últimas, España, Internacional, Economía, Cultura y Babelia), todos correctos. Abiertos originales sobre pensiones, Kitchen, Sahel, Serbia y Lyceum Club.",
-        "status": "RSS revisado; originales relevantes abiertos; revisión web no exhaustiva."
+        "feeds": "Seis feeds RSS consultados: Últimas noticias, España, Internacional, Economía, Cultura y Babelia; los seis respondieron HTTP 200. Se abrieron directamente los originales sobre asistentes de Vox, prórroga del escudo energético y fábrica serbia. Otras piezas de portada y cultura siguen pendientes.",
+        "status": "RSS revisado; tres originales leídos; revisión web no exhaustiva."
       },
       "EL MUNDO": {
-        "feeds": "Seis feeds consultados (portada, España, Internacional, Economía, Cultura y Ciencia), todos correctos. Se identificaron piezas sobre pesca, Kiev, pensiones, Redsys y Cuba; acceso a varios originales no conseguido.",
-        "status": "RSS revisado; originales pendientes o inaccesibles."
+        "feeds": "Seis feeds RSS consultados: Portada, España, Internacional, Economía, Cultura y Ciencia; los seis respondieron HTTP 200. Se identificaron piezas sobre política española, PSPV, defensa europea, Cuba y música; no se pudo abrir directamente ningún artículo original.",
+        "status": "RSS revisado; originales pendientes. Una ficha secundaria atribuye a Noa de la Torre la información sobre Morant, sin sustituir el original."
       },
       "La Vanguardia": {
-        "feeds": "Portada y Economía, ambos correctos. Abiertos originales sobre cuotas pesqueras, Maragall, privacidad digital y The Ocean Race.",
-        "status": "RSS revisado; originales relevantes abiertos."
+        "feeds": "Dos feeds RSS consultados: Portada y Economía; ambos respondieron HTTP 200. Se abrió el artículo individual sobre la venta de Telefónica México y se consultó la edición impresa digital del 17 de diciembre para comprobar la pieza sobre vivienda.",
+        "status": "RSS revisado; un original leído y una pieza contrastada en la edición impresa; otras noticias pendientes."
       },
       "El Confidencial": {
-        "feeds": "Siete feeds consultados (portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología), todos correctos. Identificadas piezas sobre contratación de la Generalitat y cooperación EEUU-China; originales no abiertos.",
-        "status": "RSS revisado; artículos individuales pendientes de verificación."
+        "feeds": "Siete feeds RSS consultados: Portada, España, Internacional, Economía, Cultura, Sociedad y Tecnología; todos respondieron HTTP 200. Se identificaron noticias sobre el AVE, el veto de Trump, la estiba valenciana y el PSOE andaluz. Los originales de El Confidencial no se pudieron abrir.",
+        "status": "RSS revisado; originales pendientes. La reapertura del AVE se contrastó con El HuffPost y el veto con un resumen de AP."
       }
     },
-    "non_rss_sources": [
-      "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
-      "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-      "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
-      "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html",
-      "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
-      "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
-      "https://www.lavanguardia.com/tecnologia/20261216/11709363/internet-inteligencia-artificial-ia.html",
-      "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html",
-      "https://www.lavanguardia.com/local/valencia/20261216/11709350/ocean-race-garantiza-alicante-mas-regatas-renovar-museo-dos-finales.html",
-      "https://www.lasprovincias.es/comunitat/policia-reprocha-actuacion-puerto-valencia-permitir-monopolio-20261215001521-nt.html",
-      "https://www.rtve.es/noticias/20261216/guerra-ucrania-rusia-ataque-misiles-kiev/17359521.shtml",
-      "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
-      "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx?d=20261216",
-      "https://dogv.gva.es/es/",
-      "https://dogv.gva.es/datos/2026/12/16/"
-    ],
     "rss_ingestion": {
-      "generated_at": "2026-12-16T07:59:07+01:00",
+      "generated_at": "2026-12-17T06:55:08+01:00",
       "timezone": "Europe/Madrid",
       "declared_feeds": 26,
       "ok_feeds": 24,
       "empty_feeds": 0,
       "failed_feeds": 2,
-      "articles_received": 766,
-      "items_published_on_edition_date": 149,
-      "unique_urls_on_edition_date": 149,
-      "items_screened_by_title_and_summary": 149,
-      "items_individually_opened_or_crosschecked": 13,
-      "items_included": 14,
-      "items_pending_original_verification": 4,
+      "articles_received": 773,
+      "items_published_on_edition_date": 123,
+      "unique_urls_on_edition_date": 123,
+      "items_screened_by_title_and_summary": 123,
+      "items_included": 25,
+      "items_opened_as_original": 5,
+      "items_pending_original_verification": 21,
       "items_grouped": 0,
       "feed_results": [
         {
+          "source_id": "elpais",
           "source": "EL PAÍS",
+          "group": "Prensa general",
           "feed": "Últimas noticias",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ultimas-noticias/portada",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elpais",
           "source": "EL PAÍS",
+          "group": "Prensa general",
           "feed": "España",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 19,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elpais",
           "source": "EL PAÍS",
+          "group": "Prensa general",
           "feed": "Internacional",
           "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 24,
-          "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Economía",
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 42,
-          "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Cultura",
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
-          "status": "ok",
-          "http_status": 200,
-          "item_count": 39,
-          "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
-        },
-        {
-          "source": "EL PAÍS",
-          "feed": "Babelia",
-          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 23,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elpais",
+          "source": "EL PAÍS",
+          "group": "Prensa general",
+          "feed": "Economía",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+          "checked_at": "2026-12-17T06:55:08+01:00",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 42,
+          "error": null,
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
+        },
+        {
+          "source_id": "elpais",
+          "source": "EL PAÍS",
+          "group": "Prensa general",
+          "feed": "Cultura",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
+          "checked_at": "2026-12-17T06:55:08+01:00",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 40,
+          "error": null,
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
+        },
+        {
+          "source_id": "elpais",
+          "source": "EL PAÍS",
+          "group": "Prensa general",
+          "feed": "Babelia",
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
+          "checked_at": "2026-12-17T06:55:08+01:00",
+          "status": "ok",
+          "http_status": 200,
+          "item_count": 24,
+          "error": null,
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
+        },
+        {
+          "source_id": "elmundo",
           "source": "EL MUNDO",
+          "group": "Prensa general",
           "feed": "Portada",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 25,
+          "item_count": 23,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elmundo",
           "source": "EL MUNDO",
+          "group": "Prensa general",
           "feed": "España",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elmundo",
           "source": "EL MUNDO",
+          "group": "Prensa general",
           "feed": "Internacional",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elmundo",
           "source": "EL MUNDO",
+          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://estaticos.elmundo.es/elmundo/rss/economia.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elmundo",
           "source": "EL MUNDO",
+          "group": "Prensa general",
           "feed": "Cultura",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elmundo",
           "source": "EL MUNDO",
+          "group": "Prensa general",
           "feed": "Ciencia",
           "url": "https://e00-elmundo.uecdn.es/elmundo/rss/ciencia.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 46,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "Portada",
           "url": "http://rss.elconfidencial.com/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 1,
+          "item_count": 2,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "España",
           "url": "https://rss.elconfidencial.com/espana/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 13,
+          "item_count": 15,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "Internacional",
           "url": "https://rss.elconfidencial.com/mundo/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://rss.elconfidencial.com/economia/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "Cultura",
           "url": "https://rss.elconfidencial.com/cultura/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "Sociedad",
           "url": "https://rss.elconfidencial.com/sociedad/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 15,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "elconfidencial",
           "source": "El Confidencial",
+          "group": "Prensa general",
           "feed": "Tecnología",
           "url": "https://rss.elconfidencial.com/tecnologia/",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
-          "item_count": 9,
+          "item_count": 15,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "lavanguardia",
           "source": "La Vanguardia",
+          "group": "Prensa general",
           "feed": "Portada",
           "url": "https://www.lavanguardia.com/rss/home.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "lavanguardia",
           "source": "La Vanguardia",
+          "group": "Prensa general",
           "feed": "Economía",
           "url": "https://www.lavanguardia.com/rss/economia.xml",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "levante",
           "source": "Levante-EMV",
+          "group": "Comunitat Valenciana",
           "feed": "Comunitat Valenciana",
           "url": "https://www.levante-emv.com/rss/section/4511",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "error",
           "http_status": 406,
           "item_count": 0,
           "error": "HTTP 406: WAF Forbidden",
-          "alternative": "Feed inaccesible (HTTP 406); no se ha podido recuperar por esta vía."
+          "alternative": "Feed inaccesible por HTTP 406; se conserva el fallo y no se interpreta como ausencia de noticias. No se ha conseguido una recuperación RSS alternativa."
         },
         {
+          "source_id": "levante",
           "source": "Levante-EMV",
+          "group": "Comunitat Valenciana",
           "feed": "Política",
           "url": "https://www.levante-emv.com/rss/section/4509",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "error",
           "http_status": 406,
           "item_count": 0,
           "error": "HTTP 406: WAF Forbidden",
-          "alternative": "Feed inaccesible (HTTP 406); no se ha podido recuperar por esta vía."
+          "alternative": "Feed inaccesible por HTTP 406; se conserva el fallo y no se interpreta como ausencia de noticias. No se ha conseguido una recuperación RSS alternativa."
         },
         {
+          "source_id": "las-provincias",
           "source": "Las Provincias",
+          "group": "Comunitat Valenciana",
           "feed": "Comunitat Valenciana",
           "url": "https://www.lasprovincias.es/rss/2.0/?section=/comunitat",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "las-provincias",
           "source": "Las Provincias",
+          "group": "Comunitat Valenciana",
           "feed": "Política",
           "url": "https://www.lasprovincias.es/rss/2.0/?section=/politica",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         },
         {
+          "source_id": "las-provincias",
           "source": "Las Provincias",
+          "group": "Comunitat Valenciana",
           "feed": "Valencia ciudad",
           "url": "https://www.lasprovincias.es/rss/2.0/?section=/valencia-ciudad",
+          "checked_at": "2026-12-17T06:55:08+01:00",
           "status": "ok",
           "http_status": 200,
           "item_count": 50,
           "error": null,
-          "alternative": "Feed accesible; los artículos originales se han contrastado por separado cuando ha sido posible."
+          "alternative": "Feed accesible; se han cribado los registros de la fecha local. Los artículos originales requieren comprobación individual."
         }
       ],
-      "limitation": "El inventario tiene 32 minutos al corte. 24 feeds correctos y dos feeds de Levante-EMV con HTTP 406. El recuento 149 es de registros del día, no de lecturas completas."
+      "limitation": "Inventario generado a las 06:55:08, con aproximadamente 1 h 32 min de antigüedad al corte. La hora de corte precede a las 08:30; no se ha generado una nueva ingesta durante esta revisión. Los dos feeds de Levante-EMV devuelven HTTP 406."
     },
     "original_articles": {
-      "opened_or_crosschecked": 13,
-      "readable": 13,
-      "identified_from_rss_only": 4,
-      "not_individually_opened": 136
+      "opened_or_crosschecked": 5,
+      "readable_originals": 5,
+      "identified_from_rss_only": 21,
+      "not_individually_opened": 118
     },
     "duplicate_groups": [],
+    "non_rss_sources": [
+      "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html",
+      "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+      "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html",
+      "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
+      "https://www.huffingtonpost.es/sociedad/sale-primer-tren-ave-andalucia-madrid-accidente-urda-toledo-f202612.html",
+      "https://apnews.com/article/14fa6bd167f3d963478b39b570112299",
+      "https://e.lavanguardia.milibris.com/",
+      "https://lavanguardia.prod.milibris.com/la-vanguardia/la-vanguardia-castellano/2026-12-17",
+      "https://www.uv.es/uvweb/uv-noticias/es/noticias/universitat-valencia-celebra-50-anos-pre-textos-exposicion-recorre-historia-editorial-traves-sus-libros-archivo-sus-afectos-1285973304159/Novetat.html?id=1286517162974&plantilla=UV_Noticies%2FPage%2FTPGDetaillNews",
+      "https://dogv.gva.es/es/",
+      "https://dogv.gva.es/datos/2026/12/17/",
+      "https://dogv.gva.es/es/resultat-dogv?signatura=2026",
+      "https://www.dogv.gva.es/datos/2026/12/17/"
+    ],
     "dogv_check": {
       "official_url": "https://dogv.gva.es/es/",
-      "date_checked": "2026-12-16",
-      "checked_at": "2026-12-16 08:31 Europe/Madrid",
+      "date_checked": "2026-12-17",
+      "checked_at": "2026-12-17 08:26 Europe/Madrid",
       "number_or_version": "No confirmado",
-      "status": "portal oficial inaccesible; no se puede afirmar ni publicación ni ausencia",
+      "status": "Portal oficial inaccesible; no se puede afirmar ni publicación ni ausencia.",
       "attempted_urls": [
         "https://dogv.gva.es/es/",
-        "https://dogv.gva.es/datos/2026/12/16/"
+        "https://dogv.gva.es/datos/2026/12/17/",
+        "https://dogv.gva.es/es/resultat-dogv?signatura=2026",
+        "https://www.dogv.gva.es/datos/2026/12/17/"
       ],
       "errors": [
-        "Ambas rutas devuelven Internal Error."
+        "Las cuatro consultas directas devolvieron Internal Error / URL no accesible en la herramienta web."
       ],
       "documents_read": [],
       "files_updated": [],
       "files_verified": [],
-      "note": "No se reutiliza análisis de fechas anteriores. No se modifica data/dogv_archive.json porque no se ha podido verificar un número oficial del día."
+      "note": "No se modifica dogv_analysis ni data/dogv_archive.json porque no se ha podido verificar un número oficial del día ni confirmar su ausencia. La edición conserva el valor anterior de dogv_analysis."
     },
-    "film": "Sin cambios: miércoles; los estrenos solo se actualizan los lunes.",
-    "literary_releases": "Sin cambios: last_catalog_update=2026-12-05; han transcurrido 11 días, menos de los 14 requeridos.",
+    "film": "Sin cambios: jueves; los estrenos solo se actualizan los lunes.",
+    "literary_releases": "Sin cambios: last_catalog_update=2026-12-05; han transcurrido 12 días, menos de los 14 requeridos.",
     "editorial_counts": {
-      "principal": 4,
-      "relevante": 9,
-      "seguimiento": 1
+      "principal": 3,
+      "relevante": 18,
+      "seguimiento": 4
     },
-    "notes": "Todas las historias tienen importance y se ordenan por jerarquía editorial y hora local descendente. featured se reserva para las principales. Algunas noticias locales y económicas se mantienen con aviso de verificación pendiente, a partir de sus registros RSS."
+    "notes": "Cada historia tiene importance con uno de los tres valores permitidos. featured se reserva para las principales. Orden global: principal, relevante, seguimiento; dentro de cada nivel, fecha/hora local descendente. Las piezas con fecha de URL del 16 de diciembre no se incorporan automáticamente: permanecen pendientes de acreditar actualización sustancial. Las noticias locales de Las Provincias no se consideran ausencia de cobertura por el fallo de Levante-EMV."
   }
 }
