@@ -1,6 +1,40 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "edition_label": "DOGV · jueves 17 de diciembre de 2026 · análisis parcial (número no confirmado)",
+      "dogv_analysis": [
+        {
+          "heading": "📌 Síntesis del DOGV · jueves 17 de diciembre de 2026",
+          "body": "La edición reúne decisiones de empleo público, modificaciones presupuestarias y subvenciones. Sobresalen la ampliación de la oferta pública de empleo de la Autoritat de Transport Metropolità de València (ATMV), la reapertura de una línea de Labora dotada con 500.000 euros y varias resoluciones de ayudas agrarias. También se publica una subvención directa para el proyecto EMERVALSAT-D, dentro del plan Endavant. El número y el sumario íntegro no han podido contrastarse directamente en el portal oficial; este análisis se basa en registros de publicaciones del DOGV indexados por fecha y número de referencia."
+        },
+        {
+          "heading": "🚇 ATMV: ampliación de la oferta pública de empleo de 2026",
+          "body": "El Decreto 193/2026, de 11 de diciembre, modifica el Decreto 56/2026, que aprobó la oferta pública de empleo de la Autoritat de Transport Metropolità de València correspondiente a 2026, para ampliar dicha oferta (referencia 2026/39009). La publicación acredita una modificación de la OPE ya aprobada, pero el alcance concreto —número de plazas, cuerpos y distribución— debe comprobarse en el texto íntegro antes de cuantificarlo. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/39009"
+        },
+        {
+          "heading": "💼 Labora: 500.000 euros para reabrir una línea de intermediación laboral",
+          "body": "Una resolución de 16 de noviembre autoriza una transferencia de crédito de 500.000 euros desde la línea S2286, «Contrapartida a proyectos integrales de inserción», para reabrir la línea S1762, «Proyectos innovadores para la intermediación», ambas del subprograma 322C04 de Inserción laboral de Labora (referencia 2026/37519). Es una operación presupuestaria para reactivar una línea existente; no equivale por sí misma a una convocatoria nueva ni acredita la apertura de solicitudes. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/37519"
+        },
+        {
+          "heading": "🛰️ Plan Endavant: subvención directa para el proyecto EMERVALSAT-D",
+          "body": "El Decreto 195/2026, de 11 de diciembre, aprueba las bases reguladoras y concede directamente una subvención a la asociación Espai Aero Comunitat Valenciana y entidades asociadas para ejecutar el proyecto «EMERVALSAT-D», enmarcado en el plan Endavant (referencia 2026/38281). La publicación combina aprobación de bases y concesión directa, por lo que no debe presentarse como una convocatoria abierta de concurrencia competitiva. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/38281"
+        },
+        {
+          "heading": "🌾 Agricultura: ampliación de ayudas para seguros agrarios",
+          "body": "El DOGV recoge la ampliación del crédito disponible para las ayudas de la Comunitat Valenciana destinadas a la suscripción de seguros agrarios del plan 2026 (referencias 2026/39461 y 2026/39311). Se trata de un aumento de la dotación de una línea de ayudas ya existente. La cuantía adicional no se consigna aquí porque no se ha podido verificar el texto íntegro de la resolución. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/39461"
+        },
+        {
+          "heading": "👥 Función pública: concurso de provisión de puestos de ingeniería forestal",
+          "body": "La Dirección General de Función Pública convoca el concurso ordinario, con fase de resultas, número 173/2026, para la provisión de puestos del cuerpo A1-04-09 de ingeniería forestal (referencia 2026/39191). Las personas interesadas deben consultar las bases y anexos para conocer los puestos incluidos, requisitos, baremo y calendario. Referencia: https://dogv.gva.es/es/resultat-dogv?signatura=2026/39191"
+        },
+        {
+          "heading": "🔎 Otros asuntos y seguimiento",
+          "body": "El número incluye, además, una resolución de la Dirección General de Función Pública que emplaza a las personas interesadas en un recurso contencioso-administrativo (2026/39341), la corrección de errores de ayudas del Plan Restaura (2026/39582), subvenciones a las universidades para pruebas de acreditación de valenciano (2026/39291) y una resolución sobre becas académico-deportivas (2026/39543). Conviene seguir especialmente el detalle de la ampliación de la OPE de la ATMV y las condiciones de la línea reabierta por Labora. La lectura queda calificada como parcial hasta poder cotejar el sumario y los textos íntegros oficiales."
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "edition_label": "DOGV núm. 10.510 · miércoles 9 de diciembre de 2026",
       "dogv_analysis": [
