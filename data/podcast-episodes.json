@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:00:29.050098+00:00",
+  "updated_at": "2026-12-17T22:03:31.406906+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-5wBo6TS0zkyl59oKs8sB2f",
@@ -23,6 +23,42 @@
       "episode_url": "https://open.spotify.com/episode/1zfsRoy4UyYavUPeWjlP0F",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a8c3d960e1252bb5d0217efa4",
       "duration_ms": 4081050,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-5O6Zd6T2fswU0FdXz09BGb",
+      "podcast_id": "el-ojo-critico",
+      "title": "'Más allá de la sociedad': sobrevivir después de la tragedia de los Andes",
+      "description": "¿Qué ocurre cuando sobrevivir es solo el principio? Más allá de la sociedad, la serie documental de Juan Antonio Bayona y Carlos Torres que se estrena el 18 de diciembre en Netflix, explora los cincuenta años posteriores a la tragedia aérea de los Andes y cómo aquel accidente marcó para siempre la vida de quienes sobrevivieron y de las familias de quienes fallecieron.Conversamos con Roberto Canessa, uno de los supervivientes; Teresita Vázquez, hermana de Fernando Vázquez, fallecido en la tragedia, y Carlos Torres, responsable de una serie documental de tres episodios que aborda el regreso a casa, la reconstrucción de sus vidas, el duelo de las familias y la repercusión mundial de una historia que ha inspirado libros, películas y documentales. Una producción que reúne más de cien horas de entrevistas y abundante material de archivo para ofrecer una mirada coral sobre lo sucedido después de abandonar aquellas montañas.En la actualidad cultural, conocemos la elección de \"vivienda\" como pa",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5O6Zd6T2fswU0FdXz09BGb",
+      "episode_url": "https://open.spotify.com/episode/5O6Zd6T2fswU0FdXz09BGb",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abeb86ccb44c2f82152088cb0",
+      "duration_ms": 2865790,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-5g7qcqV7ty7CZ7QU77PCS8",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | Manzanas para Atalanta, la leona del Congreso",
+      "description": "Nieves Concostrina recorre la historia de las esculturas de los leones del Congreso de los Diputados desmintiendo leyendas populares y vinculándolos con el mito de Hipómenes y Atalanta.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5g7qcqV7ty7CZ7QU77PCS8",
+      "episode_url": "https://open.spotify.com/episode/5g7qcqV7ty7CZ7QU77PCS8",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 925022,
+      "explicit": false
+    },
+    {
+      "id": "la-ventana-del-cine-6s10pBY7uUW7Z0SlM3K4Gq",
+      "podcast_id": "la-ventana-del-cine",
+      "title": "La Ventana del Cine con Carlos Boyero | Las nominaciones a los Goya",
+      "description": "Nuestro crítico de cine Carlos Boyero visita 'La Ventana' para hablarnos de los nuevos estrenos que llegan a la cartelera esta semana. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6s10pBY7uUW7Z0SlM3K4Gq",
+      "episode_url": "https://open.spotify.com/episode/6s10pBY7uUW7Z0SlM3K4Gq",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3616e409bc2fae1d781ffa95",
+      "duration_ms": 1589376,
       "explicit": false
     },
     {
@@ -71,6 +107,78 @@
       "episode_url": "https://open.spotify.com/episode/2CWo4Yyo0QgxaBkWNctx1h",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7e10a2ba19e9879cc7395dd",
       "duration_ms": 3685000,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1aHFC7ovmFsS4QtontKIgu",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Economía: La piratería alcanza a la Agencia Tributaria",
+      "description": "Natalia Hernández, Pablo Rodríguez Suanzes, Laura Blanco e Ignacio R. Burgos analizan la actualidad económica del día.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1aHFC7ovmFsS4QtontKIgu",
+      "episode_url": "https://open.spotify.com/episode/1aHFC7ovmFsS4QtontKIgu",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af01b61e4da738e0c6f212d7e",
+      "duration_ms": 2923506,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-0cmmsQGaWDJ49d8xMEx6nQ",
+      "podcast_id": "la-brujula",
+      "title": "Josep Tabernero y Luis Paz-Ares, Premio Constantes y Vitales a la Trayectoria Científica",
+      "description": "Los oncólogos Josep Tabernero y Luis Paz-Ares han recibido el Premio a la Trayectoria Científica en Investigación Biomédica en la duodécima edición de los Premios Constantes y Vitales, impulsados por laSexta y la Fundación AXA. Tabernero, director del Vall d'Hebron Institute of Oncology, es una de las grandes figuras internacionales de la oncología de precisión, y Paz-Ares, una referencia mundial en cáncer de pulmón, ha sido clave para incorporar la inmunoterapia al tratamiento estándar de esta enfermedad. En el espacio de diálogo de Constantes y Vitales, Marta García Aller habla con ambos sobre cómo se complementan sus investigaciones, en qué consiste la medicina personalizada y cuánto ha cambiado el pronóstico de los pacientes con cáncer. Posteriormente, reflexionan sobre lo que supone este reconocimiento y sobre el apoyo público y privado a la investigación.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0cmmsQGaWDJ49d8xMEx6nQ",
+      "episode_url": "https://open.spotify.com/episode/0cmmsQGaWDJ49d8xMEx6nQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab924b68de0ee7a28ce11a696",
+      "duration_ms": 793364,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-57WAhyfSfAdp7ZzQm1wS5R",
+      "podcast_id": "la-brujula",
+      "title": "Monólogo de Marta García Aller: \"Al final Vox va a ser verdad que cada vez es menos antisistema\"",
+      "description": "La directora de La Brújula ha destacado cómo en todas las ocasiones que un partido español ha sufrido un registro a su sede, las formaciones han denunciado que son producto de unos movimientos interesados contra ellas.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/57WAhyfSfAdp7ZzQm1wS5R",
+      "episode_url": "https://open.spotify.com/episode/57WAhyfSfAdp7ZzQm1wS5R",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
+      "duration_ms": 469159,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-5C84W7zY8UpYxFln70zVvr",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula del presente: El miedo al cambio permanece",
+      "description": "En La Brújula del Presente, Daniel Gascón repasa con Marta García Aller las cosas que siguen igual a pesar del paso del tiempo. La condena, aún no firme, al exministro Jorge Fernández Díaz por el caso Kitchen le sirve para recordar que la justicia es lenta, que encubrir un delito suele ser peor que el propio delito y que cada bando sigue usando los escándalos para atacar al contrario. Frente al desánimo, el columnista reivindica el ingenio humano, del zaragozano que ha patentado un sistema para tirar la caña perfecta a los vecinos de tres pueblos extremeños que han pedido a Giorgia Meloni que arregle una calzada romana. Por el camino, reflexiona sobre una constante: el miedo al cambio, ya sea a la inteligencia artificial, a la inmigración o a la desaparición de las cañas. Y para terminar, las tradiciones navideñas que nunca fallan.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5C84W7zY8UpYxFln70zVvr",
+      "episode_url": "https://open.spotify.com/episode/5C84W7zY8UpYxFln70zVvr",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4725d832874b6eedc71c0569",
+      "duration_ms": 513671,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-5pH0VZWEmtPeUoY38LATkn",
+      "podcast_id": "la-brujula",
+      "title": "Cómo enseña Alemania el nazismo en las aulas y qué propone cambiar AfD",
+      "description": "En Alemania, el nazismo y el Holocausto son materia obligatoria en los 16 estados federados. Aparecen ya en primaria en asignaturas como ciencias sociales, literatura o ética, y se estudian a fondo entre los 14 y los 16 años y en bachillerato. El país se pone a menudo como ejemplo de cómo mantener viva la memoria de un pasado oscuro, pero ahora el partido Alternativa para Alemania (AfD) plantea por primera vez restarle peso en la educación y destacar episodios más positivos de la historia alemana. Nuestra corresponsal en Berlín, Paola Álvarez, explica a Marta García Aller cómo se enseña hoy este periodo y por qué las nuevas generaciones se sienten cada vez más alejadas de él. Posteriormente, analiza en qué se basa la propuesta de AfD, qué implicaría para los jóvenes, si refleja un sentir extendido entre la población y si sigue existiendo un sentimiento de culpa entre los alemanes.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5pH0VZWEmtPeUoY38LATkn",
+      "episode_url": "https://open.spotify.com/episode/5pH0VZWEmtPeUoY38LATkn",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a10fc18e407cc92eba54f976c",
+      "duration_ms": 372062,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-57xd6m9LFOJeo74yqjRlsA",
+      "podcast_id": "la-brujula",
+      "title": "La portada de Marta García Aller: ¿No quería Vox ser tratado como un partido más? Pues ya tiene su primer registro a su sede",
+      "description": "La directora de La Brújula realiza un repaso de la actualidad de este jueves 17 de diciembre en el que la UDEF ha registrado durante 7 horas la sede nacional del partido dirigido por Santiago Abascal en la calle madrileña de Bambú.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/57xd6m9LFOJeo74yqjRlsA",
+      "episode_url": "https://open.spotify.com/episode/57xd6m9LFOJeo74yqjRlsA",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
+      "duration_ms": 741034,
       "explicit": false
     },
     {
@@ -146,18 +254,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-1DESb69KqqWQndBcYUE3x9",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de Radioestadio 16/12/2026",
-      "description": "Toda la actualidad política del día con Edu Pidal",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1DESb69KqqWQndBcYUE3x9",
-      "episode_url": "https://open.spotify.com/episode/1DESb69KqqWQndBcYUE3x9",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1f4bebdb3c662aef36ca7f65",
-      "duration_ms": 1160382,
-      "explicit": false
-    },
-    {
       "id": "la-brujula-0CmHmF6hKSLlksEGebzmN6",
       "podcast_id": "la-brujula",
       "title": "La tertulia de La Brújula: La reacciones de Rajoy y el PP a la sentencia de la Kitchen",
@@ -191,6 +287,18 @@
       "episode_url": "https://open.spotify.com/episode/0wXaij42k1TeQsPrQ1OPr3",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aca5ba51fc76baaf5e77aef06",
       "duration_ms": 418533,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1DESb69KqqWQndBcYUE3x9",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de Radioestadio 16/12/2026",
+      "description": "Toda la actualidad política del día con Edu Pidal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1DESb69KqqWQndBcYUE3x9",
+      "episode_url": "https://open.spotify.com/episode/1DESb69KqqWQndBcYUE3x9",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1f4bebdb3c662aef36ca7f65",
+      "duration_ms": 1160382,
       "explicit": false
     },
     {
@@ -1463,78 +1571,6 @@
       "episode_url": "https://open.spotify.com/episode/1pZ9G0uBQen9Y3DUitiXS7",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a568c0773057a661120dd3128",
       "duration_ms": 365453,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-7aQE3fYiebQHQpGLOdGeDQ",
-      "podcast_id": "la-brujula",
-      "title": "José Carlos Romero alerta sobre los problemas de las familias en alquiler para obtener al bono social: \"Poder acceder a esta ayuda para muchas es ciencia ficción\"",
-      "description": "Vive de alquiler, se calienta con radiadores eléctricos, gasóleo o leña, tiene hijos a su cargo y lo sostiene, a menudo, una sola persona adulta, que en el 80% de los casos es una mujer. Ese es el retrato robot del hogar en pobreza energética que dibuja el informe \"Indicadores de Pobreza Energética en España 2025\", elaborado por la Cátedra de Energía y Pobreza de la Universidad Pontificia Comillas. Para analizarlo, Marta García Aller habla con José Carlos Romero, coordinador de la cátedra e investigador principal del estudio. A lo largo de la entrevista, el investigador explica qué pesa más en el problema, si el precio de la energía, los bajos ingresos o la mala eficiencia de las viviendas, y por qué muchos hogares que cumplen los requisitos del bono social no lo solicitan. Posteriormente, aborda las estrategias de \"pobreza energética oculta\" con las que las familias recortan su consumo, sus efectos sobre la salud y el impacto creciente del calor en verano.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7aQE3fYiebQHQpGLOdGeDQ",
-      "episode_url": "https://open.spotify.com/episode/7aQE3fYiebQHQpGLOdGeDQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a09be698f92ed907d32d3c0a9",
-      "duration_ms": 651968,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-2JB8jcSKhE9R6ppDTP2Syk",
-      "podcast_id": "la-brujula",
-      "title": "Tertulia de La Brújula: Primeros roces en las negociaciones entre PP y Vox",
-      "description": "Ainhoa Martínez, Ramón G. Férriz, y Daniel Gascón debaten sobre la actualidad política e informativa.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2JB8jcSKhE9R6ppDTP2Syk",
-      "episode_url": "https://open.spotify.com/episode/2JB8jcSKhE9R6ppDTP2Syk",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0474bd87e2928510c2f65c81",
-      "duration_ms": 4738730,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1kTYv2bbbhOpvNf6Oxc6M6",
-      "podcast_id": "la-brujula",
-      "title": "La brújula de la Economía: Sánchez pospone los presupuestos europeos",
-      "description": "Natalia Hernández, Clarisa Sekulits, John Müller e Ignacio R. Burgos analizan la actualidad económica del día.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1kTYv2bbbhOpvNf6Oxc6M6",
-      "episode_url": "https://open.spotify.com/episode/1kTYv2bbbhOpvNf6Oxc6M6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aeb1b1fa666687599f340bbbd",
-      "duration_ms": 2902506,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0H4bsUlsABTbso7TJleu8M",
-      "podcast_id": "la-brujula",
-      "title": "Sémper se desmarca de la \"remigración\" de Vox: \"Nuestras fronteras están abiertas para gente que venga a trabajar\"",
-      "description": "Sémper se desmarca de la \"remigración\" de Vox: \"Nuestras fronteras están abiertas para gente que venga a trabajar\"",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0H4bsUlsABTbso7TJleu8M",
-      "episode_url": "https://open.spotify.com/episode/0H4bsUlsABTbso7TJleu8M",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aca25123fcf5358cabe33135f",
-      "duration_ms": 2595970,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-5zst0Q0wMRBgH92Vpts6TQ",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula del Presente: Así ha cambiado el juego: ahora se puede apostar a que van a secuestrar a un presidente",
-      "description": "Hace casi un año, un soldado estadounidense apostó 33.000 dólares a que Nicolás Maduro perdería el poder en enero de 2026. Cuando ocurrió, el militar se embolsó 400.000 dólares, pero ahora se enfrenta a un juicio por haber usado presuntamente información privilegiada. Con este caso como punto de partida, Ramón González Férriz explica a Marta García Aller en La Brújula del Presente cómo los mercados de predicciones y las apuestas online han convertido casi cualquier acontecimiento en algo sobre lo que apostar. A continuación, el ensayista repasa los datos: en Estados Unidos, las apuestas deportivas mueven unos 200.000 millones de dólares, y en España el juego online creció el año pasado un 17%, hasta los 1.700 millones de euros. Posteriormente, analiza las causas de este auge, del móvil a la \"gamificación\" de la vida cotidiana, y sus efectos perversos, como los partidos amañados o el sensor de temperatura del aeropuerto Charles de Gaulle que alguien manipuló para",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5zst0Q0wMRBgH92Vpts6TQ",
-      "episode_url": "https://open.spotify.com/episode/5zst0Q0wMRBgH92Vpts6TQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a84c6005e40a93f80b2d17696",
-      "duration_ms": 532138,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-4ZQC7rocnNtRMraXwMGqWE",
-      "podcast_id": "la-brujula",
-      "title": "Corresponsales: La Quinta Avenida en Navidad: escaparates, luces y aceras imposibles",
-      "description": "En Navidad, la ciudad que nunca duerme se convierte en la ciudad donde no se puede caminar. Nuestro corresponsal en Nueva York, Agustín Alcalá, lleva a Marta García Aller a dar un paseo por la Quinta Avenida en estas fechas, entre escaparates de lujo iluminados, música en la calle, frío y miles de personas. Nos cuenta qué ofrecen este año las vitrinas de las tiendas más famosas y quién es el personaje más popular en Macy's.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4ZQC7rocnNtRMraXwMGqWE",
-      "episode_url": "https://open.spotify.com/episode/4ZQC7rocnNtRMraXwMGqWE",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7dcbf31ecb0601c3a08131b4",
-      "duration_ms": 363964,
       "explicit": false
     },
     {
@@ -5246,18 +5282,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-7gmJFzQBZOwdwdIaXDrt7Y",
-      "podcast_id": "el-ojo-critico",
-      "title": "Enrique Vila-Matas, Premio Nacional de las Letras Españolas 2026: entrevista al escritor",
-      "description": "El Ojo Crítico celebra el Premio Nacional de las Letras Españolas 2026 concedido a Enrique Vila-Matas con un programa especial dedicado al escritor y a su universo literario. Conversamos con el autor sobre su trayectoria, el humor, la ironía, las fronteras entre realidad y ficción y su particular manera de entender la literatura.El Ministerio de Cultura ha reconocido a Vila-Matas por su influencia en la narrativa contemporánea, su aportación a la tradición literaria de Jorge Luis Borges y su fidelidad al espíritu metaficcional de Cervantes. Un autor que ha construido una obra inclasificable, marcada por la experimentación, la reflexión sobre la escritura y la relación entre literatura y vida.En nuestra entrevista, Enrique Vila-Matas reflexiona sobre la ironía como una característica innata que ha perfeccionado con el tiempo y que aplica incluso a sus propios textos. Nos habla de su desconfianza hacia lo escrito y de su búsqueda de la verdad dentro de la ficción. También aborda su maner",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7gmJFzQBZOwdwdIaXDrt7Y",
-      "episode_url": "https://open.spotify.com/episode/7gmJFzQBZOwdwdIaXDrt7Y",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad4ec0009e9e0ab512d5c37b9",
-      "duration_ms": 2714463,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-0beWtfDhBYUkQXVMxaUPkJ",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | 28 de octubre de 1871: “Doctor Livingstone, supongo” (1)",
@@ -8699,18 +8723,6 @@
       "episode_url": "https://open.spotify.com/episode/04Ja3r6LxppKZQlbTt8FPL",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ed05d5cd9cbb51f70ef797f",
       "duration_ms": 5891498,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-2KbTLLmEIgKFsqszIF5cx5",
-      "podcast_id": "todo-concostrina",
-      "title": "Cualquier tiempo pasado fue anterior | Víctor Jara y otras víctimas del golpe de Pinochet en Chile",
-      "description": "Salvador Allende es el muerto más famoso del golpe de Estado de 1973 que dejó casi 4.000 asesinados en Chile. Pero hubo otras víctimas que se están olvidando en la desmemoria: Víctor Jara, Pablo Neruda o Carmelo Soria, por ejemplo, merecen un 'CTPFA' de cómo el golpe de Estado de la extrema derecha que vuelve a gobernar aquel país americano, intentaron acabar también con su obra. Nuestra invitada de hoy es María Antonia Poca, jefa clínica del Servicio de Neurocirugía del Hospital Universitario Vall d'Hebron de Barcelona, experta en hidrocefalia, la enfermedad de la hija de Pablo Neruda. Nuevo episodio con Nieves Concostrina, Emma Vallespinós, Ana Valtierra, Jesús Pozo, Pepe Rubio y en la técnica María Jesús Rodríguez.",
-      "published_at": "2026-08-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2KbTLLmEIgKFsqszIF5cx5",
-      "episode_url": "https://open.spotify.com/episode/2KbTLLmEIgKFsqszIF5cx5",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
-      "duration_ms": 3497116,
       "explicit": false
     },
     {
@@ -14174,18 +14186,6 @@
       "explicit": true
     },
     {
-      "id": "punzadas-sonoras-6V6oYo2qLiO4FR1AHjwFCB",
-      "podcast_id": "punzadas-sonoras",
-      "title": "Amor no correspondido: ¿Por qué?",
-      "description": "Paula e Inés se preguntan cómo reaccionamos cuando una persona no nos corresponde: ¿cómo gestionamos el rechazo? ¿Qué consecuencias tiene en nosotras? Para indagar sobre este tema acuden a la Biblia del amor no correspondido (y de todo en general): «Fragmentos de un discurso amoroso». A través de figuras como «Por qué» o «Mutismo» explican cómo Barthes construyó un discurso amoroso en el que el sujeto enamorado no es amado. Hablan también de tipos de amor no correspondido a través de distintos ejemplos y de «Amor de invierno» de Han Suyin. Después se centran en el papel de los implicados: sujeto y objeto, amante y amado. Para ello comentan un artículo de psicología y «La balada del café triste» de Carson McCullers. ¿Sufre más el rechazado o el rechazante o hay dolor en ambas partes? ¿De quién han contado más historias el cine y la literatura? ¿Hay una buena manera de rechazar a alguien? Finalmente, hablan sobre los efectos que tiene el rechazo en las personas a través de la película «L",
-      "published_at": "2025-04-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6V6oYo2qLiO4FR1AHjwFCB",
-      "episode_url": "https://open.spotify.com/episode/6V6oYo2qLiO4FR1AHjwFCB",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4443e996a37bb337961408fb",
-      "duration_ms": 4136190,
-      "explicit": false
-    },
-    {
       "id": "amiga-date-cuenta-5VoYdWKO8MPXYKsHx5j4Xo",
       "podcast_id": "amiga-date-cuenta",
       "title": "A nadie le gusta la palabra madrastra",
@@ -14243,18 +14243,6 @@
       "episode_url": "https://open.spotify.com/episode/5PTKSPU2Lz9yFlLc4goCaK",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a0505ddb06fd0dabf61627d4d",
       "duration_ms": 5933103,
-      "explicit": false
-    },
-    {
-      "id": "punzadas-sonoras-18vOgvfeiNEjClQJ7ckqja",
-      "podcast_id": "punzadas-sonoras",
-      "title": "Los cuatro elementos: fuego",
-      "description": "Inés y Paula concluyen la serie de episodios especiales en colaboración con Anagrama hablando del último elemento: el fuego. Partiendo de la mitología maorí, las chicas exploran los orígenes de la importancia del fuego en el imaginario colectivo: desde el dios Maui hasta la historia de la diosa Hestia. Continúan con «arché» a través de la propuesta de Heráclito: ¿cómo se articula la idea de fuego como principio material y como metáfora? Finalmente, hacen un recorrido de la mano de distintos libros y pensadores para preguntarse por la relación entre el fuego y el deseo, la violencia y los cuidados. Todo esto a través de los libros «El placer del texto», de Roland Barthes; «En las manos el paraíso quema», de Pol Guasch; «Te di ojos y miraste las tinieblas», de Irene Solà; «Las cosas que perdimos en el fuego», de Mariana Enriquez; «Fámulas», de Cristina Sánchez Andrade y el texto «Fuego» de Yayo Herrero en Contexto. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2025-04-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/18vOgvfeiNEjClQJ7ckqja",
-      "episode_url": "https://open.spotify.com/episode/18vOgvfeiNEjClQJ7ckqja",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a79198d37dae871bf23277de8",
-      "duration_ms": 2649598,
       "explicit": false
     },
     {
@@ -14399,6 +14387,18 @@
       "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
       "duration_ms": 5334548,
+      "explicit": false
+    },
+    {
+      "id": "amiga-date-cuenta-48TnBgZ5aeQvCasJGYEbum",
+      "podcast_id": "amiga-date-cuenta",
+      "title": "FASCISMO DEL CUERPO II: natalismo y eugenesia",
+      "description": "Los 14 hijos de El*n M*sk, el repugnante retorno de términos como “retrasado”, la obsesión de los broligarcas con el Coeficiente Intelectual y la fijación de Tik Tok con la armonización facial son todo síntomas de la misma pesadilla. No queremos ponernos catastrofistas pero el horror está aquí y se está dando un nuevo envoltorio a ideas que tienen muy mal pasado.Links artículos:Sobre el encuentro de natalistas y tecnopuritanos: US natalist conference to host race-science promoters and eugenicists (The Guardian)Perfil de Simone y Malcolm Collins, el matrimonio del ‘pronatalismo hipster’ (New York Magazine)‘Baby Talk’, Moira Donegan escribe en Bookforum sobre el pronatalismo entre la izquierda“Idiota”, “imbécil”, “débil mental”: el Gobierno de Milei resucita insultos para clasificar la discapacidad (El País)‘The cruel kids of the table’: los votantes de Trump porque quieren volver a decir “retrasado” (New York Magazine)‘The basis of eugenics’: Elon Musk and the menacing return of the R-w",
+      "published_at": "2025-03-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
+      "episode_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac32dbb408c6648f63082be",
+      "duration_ms": 4091903,
       "explicit": false
     }
   ],
