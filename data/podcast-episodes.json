@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:50:15.844467+00:00",
+  "updated_at": "2026-12-17T13:00:29.050098+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-5wBo6TS0zkyl59oKs8sB2f",
@@ -14,15 +14,27 @@
       "explicit": false
     },
     {
+      "id": "punzadas-sonoras-1zfsRoy4UyYavUPeWjlP0F",
+      "podcast_id": "punzadas-sonoras",
+      "title": "Las Glosas: «Historias de amor», Julia Kristeva",
+      "description": "En este episodio en vivo de Las Glosas desde el Instituto Francés de Madrid, Paula e Inés glosan «Historias de amor», de Julia Kristeva, reeditado ahora por Siglo XXI, que colabora en el episodio. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1zfsRoy4UyYavUPeWjlP0F",
+      "episode_url": "https://open.spotify.com/episode/1zfsRoy4UyYavUPeWjlP0F",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8c3d960e1252bb5d0217efa4",
+      "duration_ms": 4081050,
+      "explicit": false
+    },
+    {
       "id": "kinotico-10ANSVcrK1B0hl1prqaFFR",
       "podcast_id": "kinotico",
-      "title": "Kinótico 535. El futuro del audiovisual español y el récord de 'La bola negra' en los Premios Goya",
+      "title": "Kinótico 535. El futuro del audiovisual español con Marta Serrano (ICAA) y el récord de ‘La bola neg",
       "description": "Nuevo episodio del programa semanal de Kinótico en el que analizamos el nuevo panorama del audiovisual español con el cambio de gobierno con la visita de Marta Serrano, directora del ICAA. Con ella hablamos de varios temas de actualidad como la suspensión del Tribunal Constitucional a la orden de Castilla y León que veta ayudas a las producciones “por adoctrinamiento ideológico” o a los datos de inversión de cine y televisión en España. En la taquilla toca hablar de un flojo fin de semana, el peor del año, antes del 'Dunesday', que promete reventar las salas con la llegada de ‘Vengadores: Doomsday’ y ‘Dune: Parte tres’. Hablaremos de estas dos películas además de las posibilidades de ‘La bola negra’ en los premios en un Observatorio en el que nos visita Alberto Gutiérrez, montador de la cinta, con el que haremos un repaso a las nominaciones de los Goya, a las shortlists de los Oscar, y una quiniela de los Forqué. Todo en un programa dirigido por David Martos, con Mariajo Arias, Marina ",
       "published_at": "2026-12-17T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/10ANSVcrK1B0hl1prqaFFR",
       "episode_url": "https://open.spotify.com/episode/10ANSVcrK1B0hl1prqaFFR",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a1266910848879ad2768c93bc",
-      "duration_ms": 5646456,
+      "duration_ms": 5634120,
       "explicit": false
     },
     {
@@ -47,6 +59,18 @@
       "episode_url": "https://open.spotify.com/episode/0LJJcNLRW0PJZdo9JrTIwx",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a3cbb35ccba555b4b58b6c378",
       "duration_ms": 5174080,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-2CWo4Yyo0QgxaBkWNctx1h",
+      "podcast_id": "carne-cruda",
+      "title": "Alerta flequillos: cómo sobrevivir a la Navidad (CARNE CRUDA  #1752)",
+      "description": "Llevamos semanas viendo los turrones en la entrada de los supermercados, achicharrados con las luces de Navidad, escuchando villancicos, haciendo listas de regalos y compras para enfrentarnos a las cenas y comidas navideñas, así que llegamos agotados. Y este año los encuentros se producen en plena formación de gobierno, tras unas elecciones que nos han pegado un buen meneo. Así que se viene una sesión intensiva con nuestras chicas de flequillos favoritas para superar las fiestas: Violeta Navas, “La Prados”; Lu Antimorbo y “Adela por Dios”. Más información aquí: https://www.eldiario.es/132_d1ade7 Haz posible Carne Cruda: ⁠carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2CWo4Yyo0QgxaBkWNctx1h",
+      "episode_url": "https://open.spotify.com/episode/2CWo4Yyo0QgxaBkWNctx1h",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7e10a2ba19e9879cc7395dd",
+      "duration_ms": 3685000,
       "explicit": false
     },
     {
@@ -5938,7 +5962,7 @@
       "spotify_url": "https://open.spotify.com/episode/5VEPTKYm31P42Wq2EcZcgQ",
       "episode_url": "https://open.spotify.com/episode/5VEPTKYm31P42Wq2EcZcgQ",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a56b4f33f3778ea7c9dec9039",
-      "duration_ms": 3336280,
+      "duration_ms": 3336312,
       "explicit": false
     },
     {
@@ -7094,18 +7118,6 @@
       "explicit": false
     },
     {
-      "id": "carne-cruda-6CbWqhdo3TD7YTkziQM8j0",
-      "podcast_id": "carne-cruda",
-      "title": "Decreto Maricarmen: lo que pides, lo que te llega (CARNE CRUDA #1711) ",
-      "description": "Tras años de lucha de Maricarmen, al final ha sido la inmensa movilización popular la que ha hecho torcer el brazo a Urbagestión y podrá volver a su casa. Conocimos esta noticia en el mismo día que PSOE y Sumar anunciaron dos decretos de vivienda para dar respuesta a las miles de personas acampadas en Sol y movilizadas en diferentes ciudades de España. Desde sindicatos y organizaciones ya han dicho que van a seguir exigiendo medidas por una vivienda digna y critican los textos. Hoy analizamos qué dicen estos decretos y su letra pequeña, qué piden las organizaciones y hasta dónde quieren llegar. Conectamos con la Puerta del Sol y analizamos los detalles de las medidas acordadas con Javier Gil, doctor en Sociología, y los periodistas Marta Nebot, y Pablo Elorduy, coordinador de El Salto. Y hablamos con Argia Langarika, bombera de Navarra, y de colectivos y activistas acampados en Sol. Nos despedimos con sección de Antía Lousada Más información aquí: https://www.eldiario.es/132_ceb656 Haz",
-      "published_at": "2026-09-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6CbWqhdo3TD7YTkziQM8j0",
-      "episode_url": "https://open.spotify.com/episode/6CbWqhdo3TD7YTkziQM8j0",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ab7fc91e90f307f0c71f45e",
-      "duration_ms": 3632810,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-6ERwkBprckrLGjDq5j8v6y",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | 29 de septiembre de 1871: Los benedictinos de Brasil liberan a sus esclavos",
@@ -7139,18 +7151,6 @@
       "episode_url": "https://open.spotify.com/episode/5q177btUGBsTsJVa8UtSnH",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8af3e1d6bc414f24daf475be5b",
       "duration_ms": 5190932,
-      "explicit": false
-    },
-    {
-      "id": "carne-cruda-5JeUw9seqCLW6zLdhMuQjZ",
-      "podcast_id": "carne-cruda",
-      "title": "Contra la Ilustración oscura, el pensamiento del mal (#1710 CARNE CRUDA TOUR)",
-      "description": "El Carne Cruda Tour viaja por primera vez a Uviéu para hacer un programa en directo desde el FESTIVAL PAN Y ROSES de literatura social para reivindicar a quienes luchan contra la conocida como “ilustración oscura”, ese pensamiento del mal que abraza la ultraderecha en el mundo. Hablamos con el filósofo Carlos Fernández Liria, sobre su último ensayo ‘Contra la Ilustración oscura’ y la corriente de pensamiento que se encuentra detrás de la ola reaccionaria que estamos viviendo y con el filósofo Juan Ponte, director general de Agenda 2030 en el Gobierno de Asturias. Y pone la banda sonora la cantante asturiana Lorena Álvarez con su último disco ‘El poder sobre una misma’. Más información aquí: https://www.eldiario.es/132_ce6cca Haz posible Carne Cruda: carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-09-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5JeUw9seqCLW6zLdhMuQjZ",
-      "episode_url": "https://open.spotify.com/episode/5JeUw9seqCLW6zLdhMuQjZ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a17844f86332391d87d4241a6",
-      "duration_ms": 4736960,
       "explicit": false
     },
     {
@@ -14270,18 +14270,6 @@
       "explicit": false
     },
     {
-      "id": "punzadas-sonoras-0azR8cXT5wf9QvrZX2KCPN",
-      "podcast_id": "punzadas-sonoras",
-      "title": "Real e irreal: una dicotomía incierta",
-      "description": "Paula e Inés hablan sobre una de las dicotomías más importantes en la historia de la filosofía: lo real y lo irreal (ficticio, imaginario). ¿Se sigue sosteniendo esta distinción de manera tajante hoy en día? ¿Podemos distinguir entre lo que es real y lo que no? ¿Acaso hemos perdido cierta noción de realidad? Parten de ideas de Jean Baudrillard y Donna Haraway y reflexionan sobre cómo la dualidad real/irreal se ve cuestionada por distintos medios, formas artísticas y tendencias. En primer lugar, piensan en cómo la llegada de internet ha afectado a nuestras nociones de verdad y realidad con fenómenos como las fake news y la desinformación. ¿Estamos sumidos en una «confusión epistemológica»? También se preguntan qué papel juega la ficción en todo esto: ¿Qué poder tienen las novelas o películas para cuestionar esta dicotomía? Hablan de todo esto a través de la serie «Adolescencia» (Netflix) y los libros «El mejor de los mundos posibles», de Gabriel Ventura (sobre el fenómeno del «reality s",
-      "published_at": "2025-04-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0azR8cXT5wf9QvrZX2KCPN",
-      "episode_url": "https://open.spotify.com/episode/0azR8cXT5wf9QvrZX2KCPN",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4443e996a37bb337961408fb",
-      "duration_ms": 4342910,
-      "explicit": false
-    },
-    {
       "id": "amiga-date-cuenta-3RJwXW7tjxyS8fJyM6jKQe",
       "podcast_id": "amiga-date-cuenta",
       "title": "NORTECORE: Estéticas del Norte",
@@ -14399,6 +14387,18 @@
       "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
       "duration_ms": 4143725,
+      "explicit": false
+    },
+    {
+      "id": "deforme-semanal-0kCUci0MPgAeT2NUjsE9E6",
+      "podcast_id": "deforme-semanal",
+      "title": "08x14 - UNA HABITACIÓN PROPIA",
+      "description": "UNA HABITACIÓN PROPIA es el tema del Deforme de hoy. Tras el éxito de los pulpos, Lucía habla de bichejos varios y sus prácticas reproductivas: suricatas cooperativas del Opus (a las que nunca volverás a ver igual tras este podcast haga Disney lo que haga…), chimpancés, el hamster Mister Wilson de Isabel Calderon, el mono de Gibraltar ovulando, babuino amarillo, orcas menopáusicas lesbianas, arañas caníbales, escorpiones,.. Vamos, un circo.Y siguiendo con los apareamientos en el reino animal, Isabel nos trae su visión de LA ISLA DE LAS TENTACIONES. Sí, amigas. Está pasando. A lo mejor crees que sabes cómo funciona ese programa, peroooo te lo cuenta Isabel y bueno,… ehhh. No sabemos bien que escribir aquí. Esto ha sido casi una experiencia religiosa con anabolizantes, piscina y alcohol, mucho alcohol.Pero no te pierdas este programa. Yo personalmente es lo que me llevaría a una isla desierta. ___________________________________ Este contenido y todo lo demás es posible gracias a persona",
+      "published_at": "2025-03-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
+      "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
+      "duration_ms": 5334548,
       "explicit": false
     }
   ],
