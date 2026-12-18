@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-17T22:03:31.406906+00:00",
+  "updated_at": "2026-12-18T05:20:25.182331+00:00",
   "episodes": [
+    {
+      "id": "la-escobula-de-la-brujula-6Ky3qoecPzRI2Ic7GrUkRT",
+      "podcast_id": "la-escobula-de-la-brujula",
+      "title": "Programa 636: La Navidad antes de la Navidad: La magia del solsticio de invierno",
+      "description": "Conoce el grado en Historia de CEF.-UDIMA: https://landing.udima.es/grados/grado-en-historia?web_origen=Escobula_Podcast_Brand_Escobula_Dic&utm_source=Escobula&utm_medium=Podcast&utm_campaign=Brand_Escobula_Dic ¡Hazte con el libro de los Cuentos de Callejo! https://www.verkami.com/locale/es/projects/44527-los-cuentos-de-callejo ¿Por qué celebramos la llegada del invierno cuando la naturaleza parece dormirse y las noches son más largas? ¿Qué tienen en común las Saturnales romanas y el Yule de los pueblos nórdicos? Desde tiempos remotos, el solsticio de invierno ha representado un momento de renovación, esperanza y renacimiento de la luz, cuya importancia quedó reflejada incluso en la orientación astronómica de algunos monumentos. Para descubrir las raíces de estas celebraciones contamos con Begoña Imaz, farmacéutica, herbolera, perfumista y autora del libro Tradición silvestre, con quien recorreremos un fascinante universo de creencias, símbolos y rituales que nos invitan a reconectar c",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6Ky3qoecPzRI2Ic7GrUkRT",
+      "episode_url": "https://open.spotify.com/episode/6Ky3qoecPzRI2Ic7GrUkRT",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a61bf2b104fe91a299c256341",
+      "duration_ms": 7256328,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-7l4mLAHie5dH5oOR71931A",
+      "podcast_id": "un-tema-al-dia",
+      "title": "¿Me he equivocado de carrera? Dilema en la universidad",
+      "description": "Uno de cada diez estudiantes (casi, un 9%) cambia de grado, de carrera, después del primer año académico. Hay otra cifra más alta, quizá más problemática: la cifra de la gente que sencillamente abandona la carrera… y abandona la universidad en ese primer año. Es un 22%. Por eso, ahora que llegan las vacaciones de Navidad, quizás muchos jóvenes temen con miedo la pregunta… ¿Te gusta lo que estudias? Esto es lo que puede que les haya pasado en algún momento a Natalia, Ana y Pablo, tres jóvenes que nos cuentan su proceso de cambio de carrera. Se remontan a cómo fue la toma de decisión en bachillerato, a la gestión familiar del giro vital y a cómo se sienten tras probar algo nuevo. *** ESPECIAL | Caerse de la risa, con Jordi Évole: https://cutt.ly/UyKPTSle *** Envíanos una nota de voz por Whatsapp contándonos alguna historia que conozcas o algún sonido que tengas cerca y que te llame la atención. Lo importante es que sea algo que tenga que ver contigo. Guárdanos en la agenda como “Un tema ",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7l4mLAHie5dH5oOR71931A",
+      "episode_url": "https://open.spotify.com/episode/7l4mLAHie5dH5oOR71931A",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a14bf84205756283128e11e7c",
+      "duration_ms": 1006238,
+      "explicit": false
+    },
     {
       "id": "un-libro-una-hora-5wBo6TS0zkyl59oKs8sB2f",
       "podcast_id": "un-libro-una-hora",
@@ -110,6 +134,30 @@
       "explicit": false
     },
     {
+      "id": "la-brujula-76eNCz1wwDnVdc4Y41PmuU",
+      "podcast_id": "la-brujula",
+      "title": "La tertulia de La Brújula: El registro a la sede de Vox y el avance de las negociaciones por el nuevo Gobierno",
+      "description": "Marisa Cruz, Ramón G. Férriz y Daniel Gascón debaten sobre la actulidad política e informativa.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/76eNCz1wwDnVdc4Y41PmuU",
+      "episode_url": "https://open.spotify.com/episode/76eNCz1wwDnVdc4Y41PmuU",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afd7e55f6b3bced2b805f03da",
+      "duration_ms": 4705932,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-0BjVYao1ignG9KaIyG7xmz",
+      "podcast_id": "la-brujula",
+      "title": "La firma de Nativel Preciado: El peligro de los cigarrillos electrónicos",
+      "description": "La firma de Nativel Preciado: El peligro de los cigarrillos electrónicos",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0BjVYao1ignG9KaIyG7xmz",
+      "episode_url": "https://open.spotify.com/episode/0BjVYao1ignG9KaIyG7xmz",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a6a9c30adb7aed7dfdfc89d17",
+      "duration_ms": 241397,
+      "explicit": false
+    },
+    {
       "id": "la-brujula-1aHFC7ovmFsS4QtontKIgu",
       "podcast_id": "la-brujula",
       "title": "La Brújula de la Economía: La piratería alcanza a la Agencia Tributaria",
@@ -179,6 +227,18 @@
       "episode_url": "https://open.spotify.com/episode/57xd6m9LFOJeo74yqjRlsA",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
       "duration_ms": 741034,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-496T6wEYohdtmoLAYiEmYv",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula 17/12/2026",
+      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/496T6wEYohdtmoLAYiEmYv",
+      "episode_url": "https://open.spotify.com/episode/496T6wEYohdtmoLAYiEmYv",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
+      "duration_ms": 13511573,
       "explicit": false
     },
     {
@@ -1430,30 +1490,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-6PTTSbYsn8kgRHHaLMAFc7",
-      "podcast_id": "la-brujula",
-      "title": "Monólogo de Marta García Aller: \"No parece razonable que PP y PSOE sean incapaces de negociar sin dar esta imagen a Europa\"",
-      "description": "La directora de La Brújula ha explicado las diferentes posturas que defienden ambos partidos ante la propuesta elaborada por Kaja Kallas para levantar las sanciones a la presidenta en funciones de Venezuela y el resto de miembros de la cúpula del país.",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6PTTSbYsn8kgRHHaLMAFc7",
-      "episode_url": "https://open.spotify.com/episode/6PTTSbYsn8kgRHHaLMAFc7",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
-      "duration_ms": 601965,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-78dXAeiqS4vrubgcyCoh4K",
-      "podcast_id": "la-brujula",
-      "title": "La portada de Marta García Aller: ¿Va Estados Unidos a invadir Cuba?",
-      "description": "La directora de La Brújula realiza un repaso de la actualidad de este viernes 11 de diciembre en el que Donald Trump ha ofrecido al presidente de Cuba, Díaz Canel, que abandone el poder a cambio del exilio.",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/78dXAeiqS4vrubgcyCoh4K",
-      "episode_url": "https://open.spotify.com/episode/78dXAeiqS4vrubgcyCoh4K",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
-      "duration_ms": 700969,
-      "explicit": false
-    },
-    {
       "id": "punzadas-sonoras-4pnBeMFExbr2KAvJxNcW81",
       "podcast_id": "punzadas-sonoras",
       "title": "Acontecimiento: ser tocado por algo",
@@ -1559,18 +1595,6 @@
       "episode_url": "https://open.spotify.com/episode/1C80Lb6IBXwCCJ9lAzzoQI",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a91de3270ea843228905fa580",
       "duration_ms": 3698602,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1pZ9G0uBQen9Y3DUitiXS7",
-      "podcast_id": "la-brujula",
-      "title": "Wegovy y Ozempic: los fármacos que están cambiando mucho más que nuestra báscula",
-      "description": "Unos 89 millones de personas en todo el mundo usan ya medicamentos como Wegovy o Ozempic, y sus ventas superaron el año pasado los 70.000 millones de euros, más de lo que factura Inditex en un ejercicio. En Pasemos un buen dato, Natalia explica a Marta García Aller cómo estos fármacos, nacidos en los laboratorios daneses de Novo Nordisk para tratar la diabetes, saltaron a la cultura popular de la mano de las celebridades y las redes sociales. A continuación, la colaboradora repasa su impacto en la economía: menos gasto en alimentación, cadenas de comida rápida en apuros, más compras de ropa, nuevos cosméticos contra la llamada \"cara Ozempic\" e incluso posibles ahorros de combustible para las aerolíneas.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1pZ9G0uBQen9Y3DUitiXS7",
-      "episode_url": "https://open.spotify.com/episode/1pZ9G0uBQen9Y3DUitiXS7",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a568c0773057a661120dd3128",
-      "duration_ms": 365453,
       "explicit": false
     },
     {
@@ -6791,18 +6815,6 @@
       "episode_url": "https://open.spotify.com/episode/3Uj112pFO9E4SylI3QAMXT",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a3616e409bc2fae1d781ffa95",
       "duration_ms": 1351680,
-      "explicit": false
-    },
-    {
-      "id": "un-tema-al-dia-2vLi1bB4MejydsRiG78cEI",
-      "podcast_id": "un-tema-al-dia",
-      "title": "Operación Diputación Permanente: elecciones por aquí, decretos por allá",
-      "description": "La convocatoria electoral ya está publicada en el BOE. También, de nuevo, los dos decretos de vivienda que el Congreso tumbó al Gobierno la semana pasada. Lo que pasa es que ahora, con las elecciones convocadas, el parlamento está disuelto… Y PP, Vox y Junts ya no pueden tumbar las medidas de vivienda. Están en vigor, y lo siguiente, en 30 días… Es que la Diputación Permanente, una representación del Congreso hasta que se vuelva a conformar la cámara legislativa, las convalide o las tumbe. ¿Entonces? Pues el truco consiste en que en esta Diputación Permanente las mayorías son distintas. Y el Gobierno no necesita el voto de Junts, le vale con el PNV para intentar, al menos, convalidar el primer decreto. ¿Es cuestionable este método? ¿Tiene amortizadas las críticas a este tipo de procedimientos Pedro Sánchez y lo apuesta todo por la vivienda? Lo abordamos con los periodistas de elDiario.es José Enrique Monrosi y Germán Aranda. Fe de erratas: en una versión anterior de este episodio se af",
-      "published_at": "2026-10-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2vLi1bB4MejydsRiG78cEI",
-      "episode_url": "https://open.spotify.com/episode/2vLi1bB4MejydsRiG78cEI",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a17d2578c0bf2b26ed24005e0",
-      "duration_ms": 1034011,
       "explicit": false
     },
     {
@@ -12671,18 +12683,6 @@
       "episode_url": "https://open.spotify.com/episode/4mhrEUxm4wXSZPqsq4Ghre",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a0818672a1966d97ccc342032",
       "duration_ms": 2896770,
-      "explicit": false
-    },
-    {
-      "id": "la-escobula-de-la-brujula-3mZaUK8DKZ5ilNhC8FeR25",
-      "podcast_id": "la-escobula-de-la-brujula",
-      "title": "Programa 595: Experiencias desde el más allá",
-      "description": "Las experiencias cercanas a la muerte (ECM) son vivencias intensas que algunas personas reportan cuando están al borde de morir o en situaciones de riesgo extremo (como paros cardíacos o estados de inconsciencia profunda). Suelen incluir elementos como sensación de salir del cuerpo (desdoblamiento), percepción de un túnel, sensación de paz profunda, ausencia de dolor o encuentros con seres queridos fallecidos. Dos personas que saben mucho de eso, porque las han experimentado en su propio cuerpo, son el médico Miguel Ángel Pertierra, autor de “No tengo miedo a la muerte”, que nos contará lo que sintió cuando tuvo un accidente de moto en 2007 y una ECM que le marcó su vida, así como las investigaciones y evidencias científicas de los que han investigado el proceso de tránsito y la permanencia de la consciencia tras el óbito. También contamos con el testimonio del terapeuta y osteópata Andrés Sampedro García que en 2017 estuvo tres días en coma. Mientras su cuerpo estaba en el hospital, s",
-      "published_at": "2026-01-02T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3mZaUK8DKZ5ilNhC8FeR25",
-      "episode_url": "https://open.spotify.com/episode/3mZaUK8DKZ5ilNhC8FeR25",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb5b3a947aaaf630b82e8ecc",
-      "duration_ms": 7585410,
       "explicit": false
     },
     {
