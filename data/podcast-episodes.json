@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:20:25.182331+00:00",
+  "updated_at": "2026-12-18T12:42:46.447704+00:00",
   "episodes": [
     {
       "id": "la-escobula-de-la-brujula-6Ky3qoecPzRI2Ic7GrUkRT",
@@ -23,6 +23,18 @@
       "episode_url": "https://open.spotify.com/episode/7l4mLAHie5dH5oOR71931A",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a14bf84205756283128e11e7c",
       "duration_ms": 1006238,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-54I0kDTwJagxT03Bg1HBNg",
+      "podcast_id": "carne-cruda",
+      "title": "Derroteros: Un país pequeño y gris, con Santiago Alba Rico (CARNE CRUDA EXTRA)",
+      "description": "Derroteros número 138 de esta temporada donde hablamos sobre lo que ha pasado en nuestro país el 29N, al acto, con Santiago Alba Rico Escucha todos los Derroteros aquí: https://spoti.fi/3VrfZrG Haz posible Carne Cruda con tu donación aquí: http://www.carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/54I0kDTwJagxT03Bg1HBNg",
+      "episode_url": "https://open.spotify.com/episode/54I0kDTwJagxT03Bg1HBNg",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abc6327e0f2d21e616bdb03a1",
+      "duration_ms": 1951320,
       "explicit": false
     },
     {
@@ -4534,7 +4546,7 @@
       "spotify_url": "https://open.spotify.com/episode/3G7ZJJXRr4Y0IiprBBknzZ",
       "episode_url": "https://open.spotify.com/episode/3G7ZJJXRr4Y0IiprBBknzZ",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5210122,
+      "duration_ms": 5210148,
       "explicit": false
     },
     {
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
       "duration_ms": 5334548,
-      "explicit": false
-    },
-    {
-      "id": "amiga-date-cuenta-48TnBgZ5aeQvCasJGYEbum",
-      "podcast_id": "amiga-date-cuenta",
-      "title": "FASCISMO DEL CUERPO II: natalismo y eugenesia",
-      "description": "Los 14 hijos de El*n M*sk, el repugnante retorno de términos como “retrasado”, la obsesión de los broligarcas con el Coeficiente Intelectual y la fijación de Tik Tok con la armonización facial son todo síntomas de la misma pesadilla. No queremos ponernos catastrofistas pero el horror está aquí y se está dando un nuevo envoltorio a ideas que tienen muy mal pasado.Links artículos:Sobre el encuentro de natalistas y tecnopuritanos: US natalist conference to host race-science promoters and eugenicists (The Guardian)Perfil de Simone y Malcolm Collins, el matrimonio del ‘pronatalismo hipster’ (New York Magazine)‘Baby Talk’, Moira Donegan escribe en Bookforum sobre el pronatalismo entre la izquierda“Idiota”, “imbécil”, “débil mental”: el Gobierno de Milei resucita insultos para clasificar la discapacidad (El País)‘The cruel kids of the table’: los votantes de Trump porque quieren volver a decir “retrasado” (New York Magazine)‘The basis of eugenics’: Elon Musk and the menacing return of the R-w",
-      "published_at": "2025-03-18T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
-      "episode_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac32dbb408c6648f63082be",
-      "duration_ms": 4091903,
       "explicit": false
     }
   ],
