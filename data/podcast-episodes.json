@@ -1,15 +1,27 @@
 {
-  "updated_at": "2026-12-19T05:09:15.517128+00:00",
+  "updated_at": "2026-12-19T12:02:00.896522+00:00",
   "episodes": [
+    {
+      "id": "la-estacion-azul-1Kl1my7HrRGPFfeB3sCXnh",
+      "podcast_id": "la-estacion-azul",
+      "title": "'Munda', con Juan Cárdenas",
+      "description": "El escritor colombiano Juan Cárdenas nos presenta Munda (Ed. Periférica), un libro con muchas texturas \"montado\" a partir de fragmentos extraídos de otra obra suya anterior y que —entre otras cosas— nos da pie a preguntarnos por las infinitas posibilidades de la novela y de la traducción (incluidas las \"malas\" traducciones).Luego, Javier Lostalé nos lee unos versos de Buenos días, medianoche (Ed. Pre-Textos), el decimocuarto poemario de la valenciana Susana Benet.En nuestra gira por librerías de todo el Estado, hacemos parada en Taiga, situada en Torrelavega, que, además de contar con muy buen fondo, presume de tener una sección específica dedicada a autores locales y libros sobre Cantabria, algo que se aprecia en las recomendaciones que nos sugiere su equipo: El último soldurio (Ed. Planeta), de Javier Lorenzo, La siciliana (Ed. Plaza y Janés), de Conchi Revuelta e Intemperie (Ed. Seix Barral), de Jesús Carrasco.Además, nuestro colaborador Sergio C. Fanjul nos habla de 1929: La histor",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1Kl1my7HrRGPFfeB3sCXnh",
+      "episode_url": "https://open.spotify.com/episode/1Kl1my7HrRGPFfeB3sCXnh",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a771c9a0acca6796a4f0cb5bc",
+      "duration_ms": 3431733,
+      "explicit": false
+    },
     {
       "id": "la-cultureta-7MmsrhNfEq4QW10BGCx07k",
       "podcast_id": "la-cultureta",
-      "title": "La cultureta 19/12/2026",
-      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
+      "title": "La Cultureta Gran Reserva: Especial navideño",
+      "description": "Programa misceláneo para despedir el año. Con Rubén Amón, Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
       "published_at": "2026-12-19T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/7MmsrhNfEq4QW10BGCx07k",
       "episode_url": "https://open.spotify.com/episode/7MmsrhNfEq4QW10BGCx07k",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5bdc349a453dd16d9c627a62",
       "duration_ms": 5457237,
       "explicit": false
     },
@@ -23,6 +35,18 @@
       "episode_url": "https://open.spotify.com/episode/5MXx4wKcsgupzNQL3yr5kX",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a66703eaa6876acb7701cc020",
       "duration_ms": 7452579,
+      "explicit": false
+    },
+    {
+      "id": "la-sala-rne-3RnwsKn5R8wiftBnXbRbw8",
+      "podcast_id": "la-sala-rne",
+      "title": "María Callas, un 'Cuento de Navidad' y 'Take off (Nada de esto tuvo que haber ocurrido)'",
+      "description": "Hoy, los protagonistas, son nuestros cómplices. Inko Martín y Saioa Royo, los amigos de \"Mondo Bambalino\", nos proponen una pieza navideña, para seguir perpetuando las buenas costumbres. Esta entrega va sobre los y las figurantes: si en el mundo sólo hubiese estrellitas, sería todo muy aburrido y poco real. Un alegato en favor de esos y esas que dan realismo a la ficción.Nos trasladamos a Londres, el 24 de diciembre de 1842 de la mano de José Padilla en una versión libre del Cuento de Navidad de Charles Dickens. Una ficción sonora interpretada por Aitor Tejada, Juan Vinuesa, José Luis Torrijo, Javier Lara, Raúl Prieto, Israel Elejalde, Inma Cuevas, Mamen Camacho y Rocío Calvo, y ambientada por Estudio 340Quinta entrega de \"Mis archivos ocultos\", de Luis Miguel Cobo, una sesión para nuestra colección integrada por varias piezas incluidas en diferentes montajes. Lola Barroso nos presenta una edición distinta en La sala de RNE de su sección \"Silbando entre bastidores\", un especial para qu",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3RnwsKn5R8wiftBnXbRbw8",
+      "episode_url": "https://open.spotify.com/episode/3RnwsKn5R8wiftBnXbRbw8",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad2d9fdf6a03560164b31dfe2",
+      "duration_ms": 7726734,
       "explicit": false
     },
     {
@@ -5626,7 +5650,7 @@
       "spotify_url": "https://open.spotify.com/episode/0E9a0VIcZbmUrFpAdwAWI2",
       "episode_url": "https://open.spotify.com/episode/0E9a0VIcZbmUrFpAdwAWI2",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5809528,
+      "duration_ms": 5809554,
       "explicit": false
     },
     {
@@ -14375,30 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/0I6jBp4jUPxKzEmEQoWGPC",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7e4d82af9b961e288d73494",
       "duration_ms": 17351936,
-      "explicit": false
-    },
-    {
-      "id": "biblioteca-publica-7FDlyQujWPGJ2voRJE4mSQ",
-      "podcast_id": "biblioteca-publica",
-      "title": "HISTORIAS PARA ANORMALES 06",
-      "description": "El libro de Jason Offutt está repleto de historias que van desde lo espeluznante hasta lo escalofriante, y desde lo extraño hasta lo sorprendente. Los cuentos de hombres lobo arrasadores se combinan cómodamente con relatos salvajes de monstruos de lago de cuello largo. Historias de mamuts vivos y poderosos; de feroces humanoides alados; de gnomos malvados y espeluznantes; y de los hombres salvajes de los bosques, te hará reflexionar sobre cuánto sabemos (o no sabemos) sobre los Estados Unidos y lo que realmente se esconde en sus bosques, ríos, lagos, bosques y cuevas.Nos encantan los libros y compartimos nuestro gusto por la lectura. Hablamos de cómics y libros, también publicamos noticias del mundo literario y lo que se nos ocurra sobre lo que amamos, los libros.Tienda: https://www.redbubble.com/people/bpmundial/shop?asc=uApóyenos con una donación en:https://www.patreon.com/bpmundialhttps://ko-fi.com/bpmundialhttps://www.paypal.me/bpmundialhttps://streamlabs.com/bpmundialhttps://strea",
-      "published_at": "2025-03-27T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
-      "episode_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae10eb7adf567c75a09c54699",
-      "duration_ms": 4056111,
-      "explicit": false
-    },
-    {
-      "id": "las-hijas-de-felipe-2fgOi4BL5jkEPB6gGoT1Vb",
-      "podcast_id": "las-hijas-de-felipe",
-      "title": "La Caridad Carnal",
-      "description": "Turbadísimas y apesadumbradas al darnos cuenta de que en esta temporada escasean los estrellatos conventuales, y resignadas a transitar una vez más el calvario del sonrojo, en esta ordinariez de episodio os regalamos la incorporación más socialité, estratega y casquivana de vuestros cuadernitos de monjas. ¿Su nombre? Giulia di Marco. ¿Su pecado? Haber jugado, como haría cualquiera, a fingir un poquito de santidad y haber fundado, en secreto, la secta poliamorosa más exclusiva de Nápoles. Bienvenidas, amigas, a este recorrido por los cuartos oscuros del virreinato napolitano, la trieja más maquinadora de Italia, un club de swingers frecuentado por monjas, curas, obispos, virreyes, tarifas planas con dios, insólitas terapias de fertilidad, el inquietante espacio Santo Amor y guerras encarnizadas entre dominicos y jesuitas. Acompañadnos en nuestra incursión en las truculencias de la Caridad Carnal: la comunidad pansexual, el cenáculo orgiástico, los Illuminati de Eros. Os garantizamos, es",
-      "published_at": "2025-03-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
-      "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
-      "duration_ms": 4143725,
       "explicit": false
     }
   ],
