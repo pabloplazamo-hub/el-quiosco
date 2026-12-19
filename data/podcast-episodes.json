@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-18T21:57:59.520254+00:00",
+  "updated_at": "2026-12-19T05:09:15.517128+00:00",
   "episodes": [
+    {
+      "id": "la-cultureta-7MmsrhNfEq4QW10BGCx07k",
+      "podcast_id": "la-cultureta",
+      "title": "La cultureta 19/12/2026",
+      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7MmsrhNfEq4QW10BGCx07k",
+      "episode_url": "https://open.spotify.com/episode/7MmsrhNfEq4QW10BGCx07k",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
+      "duration_ms": 5457237,
+      "explicit": false
+    },
+    {
+      "id": "de-pelicula-5MXx4wKcsgupzNQL3yr5kX",
+      "podcast_id": "de-pelicula",
+      "title": "¿Vengadores o Dune? difícil elección",
+      "description": "Este fin de semana los cines van a vivir algo poco usual, llegan a la cartelera y a De película, dos universos gigantescos: el regreso de los superhéroes más poderosos de la Tierra y el desenlace de la epopeya galáctica de Denis Villeneuve más esperada. Vengadores: Doomsday, dirigida por los hermanos Joe y Anthony Russo, supone un punto de inflexión absoluto en el Universo Marvel, Robert Downey Jr. vuelve a la franquicia, esta vez encarnando al gran villano, el Doctor Doom. Más allá de los puñetazos y viajes entre dimensiones los hermanos Russo en dos horas y media nos llevan a un conflicto profundamente emocional. Por otra parte, Denis Villeneuve nos invita a viajar al planeta desértico de Arrakis, con Dune: Parte 3. Muchas sorpresas, con caras que ya vimos en anteriores películas, Timothée Chalamet, Javier Barden, Zendaya, y nuevas incorporaciones como Robert Pattinson. El broche de oro a una de las trilogías de ciencia ficción más ambiciosas de las últimas décadas.Cambiamos las bata",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5MXx4wKcsgupzNQL3yr5kX",
+      "episode_url": "https://open.spotify.com/episode/5MXx4wKcsgupzNQL3yr5kX",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a66703eaa6876acb7701cc020",
+      "duration_ms": 7452579,
+      "explicit": false
+    },
     {
       "id": "el-ojo-critico-282J6GoBtFghMxA4RU7p9t",
       "podcast_id": "el-ojo-critico",
@@ -14,6 +38,18 @@
       "explicit": false
     },
     {
+      "id": "la-cultureta-3cLmr1NFbxuDLSChrVbzgX",
+      "podcast_id": "la-cultureta",
+      "title": "La Cultureta 13x16: El mito del buen paleto (o ‘La ciudad no es para mí’)",
+      "description": "Sesenta años después, la historia de Paco Martínez Soria resolviendo entuertos desde la Aragón profunda hasta la gran ciudad sigue haciendo reír (y rimando con asuntos de hoy). Celebramos este aniversario de ‘La ciudad no es para mí’ volviendo a ver el clásico de Pedro Lazaga con Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino y Nacho Vigalondo. Además, elegimos los mejores programas de La Cultureta de este año y volvemos a innovar con nuestro polémico concurso de adivinar películas.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3cLmr1NFbxuDLSChrVbzgX",
+      "episode_url": "https://open.spotify.com/episode/3cLmr1NFbxuDLSChrVbzgX",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5b761cda2f9193b6a81b4dc2",
+      "duration_ms": 2002319,
+      "explicit": false
+    },
+    {
       "id": "la-escobula-de-la-brujula-6Ky3qoecPzRI2Ic7GrUkRT",
       "podcast_id": "la-escobula-de-la-brujula",
       "title": "Programa 636: La Navidad antes de la Navidad: La magia del solsticio de invierno",
@@ -23,6 +59,18 @@
       "episode_url": "https://open.spotify.com/episode/6Ky3qoecPzRI2Ic7GrUkRT",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a61bf2b104fe91a299c256341",
       "duration_ms": 7256328,
+      "explicit": false
+    },
+    {
+      "id": "cowboys-de-medianoche-1ocXrlCKxawEtIGX61kbPo",
+      "podcast_id": "cowboys-de-medianoche",
+      "title": "Cowboys de Medianoche: La maestría de 'Fatherland'",
+      "description": "José Luis Garci habla de cine con Inocencio Arias, Luis Alberto de Cuenca y Eduardo Torres-Dulce.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1ocXrlCKxawEtIGX61kbPo",
+      "episode_url": "https://open.spotify.com/episode/1ocXrlCKxawEtIGX61kbPo",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1460722a8e4b369f724c6405",
+      "duration_ms": 5018880,
       "explicit": false
     },
     {
@@ -47,6 +95,54 @@
       "episode_url": "https://open.spotify.com/episode/54I0kDTwJagxT03Bg1HBNg",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8abc6327e0f2d21e616bdb03a1",
       "duration_ms": 1951320,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2Wzri68UEWU08pETLNO0s8",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula 18/12/2026",
+      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2Wzri68UEWU08pETLNO0s8",
+      "episode_url": "https://open.spotify.com/episode/2Wzri68UEWU08pETLNO0s8",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
+      "duration_ms": 16195753,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-63J6OebRV04X2crMARjLFa",
+      "podcast_id": "la-brujula",
+      "title": "Mapas 1x15: El mapa de lo que no debimos perdernos en 2026. Con Laura Ferrero, Sergio Bang y Marta Medina",
+      "description": "Antes de que acabe el año, Marta García Aller abre en Mapas el mapa de 2026 para repasar sus mejores libros, películas y series: lo que no deberíamos habernos perdido y lo que todavía estamos a tiempo de descubrir. Para ello cuenta con una crítica de cine, Marta Medina, con la escritora Laura Ferrero y con su librero de cabecera, Sergio Bang, regente de la librería Grant.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/63J6OebRV04X2crMARjLFa",
+      "episode_url": "https://open.spotify.com/episode/63J6OebRV04X2crMARjLFa",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac15f9653606d43f91ca34063",
+      "duration_ms": 3690449,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4U7Llma92rI1niEtjw4EM2",
+      "podcast_id": "la-brujula",
+      "title": "Cómo evitar que te hackeen: las claves de Fernando Suárez, presidente de los ingenieros informáticos",
+      "description": "El presidente del Consejo General de Ingeniería Informática, Fernando Suárez, repasa en La Brújula las medidas que están en nuestra mano para prevenir un ciberataque en la era de la inteligencia artificial.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4U7Llma92rI1niEtjw4EM2",
+      "episode_url": "https://open.spotify.com/episode/4U7Llma92rI1niEtjw4EM2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a2dba0d80c4c563cc07a120bc",
+      "duration_ms": 281856,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1JEvGZP23gG2vhQNOPgX9W",
+      "podcast_id": "la-brujula",
+      "title": "La firma de Pedro Narváez: Un corte al bies a las reuniones del traspaso de poderes",
+      "description": "La firma de Pedro Narváez: Un corte al bies a las reuniones del traspaso de poderes",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1JEvGZP23gG2vhQNOPgX9W",
+      "episode_url": "https://open.spotify.com/episode/1JEvGZP23gG2vhQNOPgX9W",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae2971739d36367377179b8db",
+      "duration_ms": 168489,
       "explicit": false
     },
     {
@@ -1046,42 +1142,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-2VZMMMIRXtxhKRnApKjl1H",
-      "podcast_id": "la-brujula",
-      "title": "Monólogo Marta García Aller: \"Sánchez y Feijóo han intentado mostrarse cordiales los tres segundos que duran los flashes\"",
-      "description": "La directora de La Brújula ha afirmado que uno de los políticos ha tratado de hacer valer lo que ha sido, mientras el otro presume de lo que va a ser, sin llegar a entenderse.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2VZMMMIRXtxhKRnApKjl1H",
-      "episode_url": "https://open.spotify.com/episode/2VZMMMIRXtxhKRnApKjl1H",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
-      "duration_ms": 810527,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-10e871lavZJaijuoCTQXou",
-      "podcast_id": "la-brujula",
-      "title": "La portada de Marta García Aller: Hacía 641 días que no charlaban Alberto Núñez Feijóo y Pedro Sánchez",
-      "description": "La directora de La Brújula realiza un repaso de la actualidad de este lunes 14 de diciembre, en el que el presidente del Gobierno en funciones y más que probable relevo se han reunido en el palacio de la Moncloa para gestionar el traspaso de poderes.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/10e871lavZJaijuoCTQXou",
-      "episode_url": "https://open.spotify.com/episode/10e871lavZJaijuoCTQXou",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
-      "duration_ms": 614037,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6oYwCzKAP9vrymjA8VF31b",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula 14/12/2026",
-      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6oYwCzKAP9vrymjA8VF31b",
-      "episode_url": "https://open.spotify.com/episode/6oYwCzKAP9vrymjA8VF31b",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
-      "duration_ms": 13622016,
-      "explicit": false
-    },
-    {
       "id": "un-libro-una-hora-4ugm22fb4PN4pyIofi44d5",
       "podcast_id": "un-libro-una-hora",
       "title": "'Al otro lado del río y entre los árboles', una novela sobre el amor y sobre la muerte",
@@ -1391,18 +1451,6 @@
       "episode_url": "https://open.spotify.com/episode/4sv3pMwF78q0LT1n1DFMg3",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a2456d57fe1179d8cfc7663cf",
       "duration_ms": 7689562,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1EIJrY531dpo4S6gzmIg1X",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la Economía: Rebotes continuos en bolsa",
-      "description": "Bea Triguero, Jesús Rivasés, Amador Ayora e Ignacio R. Burgos analizan la actualidad económica.",
-      "published_at": "2026-12-12T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1EIJrY531dpo4S6gzmIg1X",
-      "episode_url": "https://open.spotify.com/episode/1EIJrY531dpo4S6gzmIg1X",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aac812443faf9d7aef9152071",
-      "duration_ms": 2918784,
       "explicit": false
     },
     {
@@ -5086,7 +5134,7 @@
       "spotify_url": "https://open.spotify.com/episode/6mjtnrg5wbCcOShxYO1ELC",
       "episode_url": "https://open.spotify.com/episode/6mjtnrg5wbCcOShxYO1ELC",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5487046,
+      "duration_ms": 5487073,
       "explicit": false
     },
     {
@@ -8630,18 +8678,6 @@
       "explicit": false
     },
     {
-      "id": "la-cultureta-1o71yB0CjTmsZVG21weVIh",
-      "podcast_id": "la-cultureta",
-      "title": "La cultureta 22/08/2026",
-      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
-      "published_at": "2026-08-21T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1o71yB0CjTmsZVG21weVIh",
-      "episode_url": "https://open.spotify.com/episode/1o71yB0CjTmsZVG21weVIh",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
-      "duration_ms": 5398125,
-      "explicit": false
-    },
-    {
       "id": "la-escobula-de-la-brujula-2iLRlOb2VDjzkKdT3mXqCW",
       "podcast_id": "la-escobula-de-la-brujula",
       "title": "06. ESCOBUVERANO: Misterios patagones",
@@ -8819,18 +8855,6 @@
       "episode_url": "https://open.spotify.com/episode/2atQOrumgj6v3wWrlK7MHl",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a68e9e0c6e8e9e80cfebe4032",
       "duration_ms": 7729008,
-      "explicit": false
-    },
-    {
-      "id": "la-cultureta-5YEoh5jwO6l0p92k7jFP5N",
-      "podcast_id": "la-cultureta",
-      "title": "La cultureta 08/08/2026",
-      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
-      "published_at": "2026-08-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5YEoh5jwO6l0p92k7jFP5N",
-      "episode_url": "https://open.spotify.com/episode/5YEoh5jwO6l0p92k7jFP5N",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
-      "duration_ms": 6945933,
       "explicit": false
     },
     {
@@ -13118,18 +13142,6 @@
       "explicit": false
     },
     {
-      "id": "cowboys-de-medianoche-5OYG1eT6vzoSR97xeNwKPm",
-      "podcast_id": "cowboys-de-medianoche",
-      "title": "Cowboys de Medianoche: Los motivos por los que 'Frankenstein' de Del Toro \"pierde gas\"",
-      "description": "Luis Herrero habla de cine con Inocencio Arias, Luis Alberto de Cuenca, Noemí Guillermo, Luis Enríquez y José Luis Garci.",
-      "published_at": "2025-11-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5OYG1eT6vzoSR97xeNwKPm",
-      "episode_url": "https://open.spotify.com/episode/5OYG1eT6vzoSR97xeNwKPm",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1460722a8e4b369f724c6405",
-      "duration_ms": 5150616,
-      "explicit": false
-    },
-    {
       "id": "punzadas-sonoras-7flCDSA6lstZ2xDs51G3CU",
       "podcast_id": "punzadas-sonoras",
       "title": "Las Glosas: «La tragedia de los comunes», Garrett Hardin",
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
       "duration_ms": 4143725,
-      "explicit": false
-    },
-    {
-      "id": "deforme-semanal-0kCUci0MPgAeT2NUjsE9E6",
-      "podcast_id": "deforme-semanal",
-      "title": "08x14 - UNA HABITACIÓN PROPIA",
-      "description": "UNA HABITACIÓN PROPIA es el tema del Deforme de hoy. Tras el éxito de los pulpos, Lucía habla de bichejos varios y sus prácticas reproductivas: suricatas cooperativas del Opus (a las que nunca volverás a ver igual tras este podcast haga Disney lo que haga…), chimpancés, el hamster Mister Wilson de Isabel Calderon, el mono de Gibraltar ovulando, babuino amarillo, orcas menopáusicas lesbianas, arañas caníbales, escorpiones,.. Vamos, un circo.Y siguiendo con los apareamientos en el reino animal, Isabel nos trae su visión de LA ISLA DE LAS TENTACIONES. Sí, amigas. Está pasando. A lo mejor crees que sabes cómo funciona ese programa, peroooo te lo cuenta Isabel y bueno,… ehhh. No sabemos bien que escribir aquí. Esto ha sido casi una experiencia religiosa con anabolizantes, piscina y alcohol, mucho alcohol.Pero no te pierdas este programa. Yo personalmente es lo que me llevaría a una isla desierta. ___________________________________ Este contenido y todo lo demás es posible gracias a persona",
-      "published_at": "2025-03-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
-      "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
-      "duration_ms": 5334548,
       "explicit": false
     }
   ],
