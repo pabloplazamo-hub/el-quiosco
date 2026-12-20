@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:20:14.880131+00:00",
+  "updated_at": "2026-12-20T21:35:27.288947+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-42ZCrD5qgiHwFxd01Rlxl1",
@@ -7730,18 +7730,6 @@
       "explicit": false
     },
     {
-      "id": "todo-concostrina-2JlnO50j0EglBi3q6uMS1b",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 30 de junio de 1854: La Vicalvarada que llevó a la expulsión de Cristina de Borbón… otra vez",
-      "description": "Nieves Concostrina habla de cómo el 30 de junio de 1854 se produjo la Vicalvarada, una insurrección militar que degeneró en una revolución popular contra el gobierno absolutista y corrupto del Partido Moderado bajo Isabel II.",
-      "published_at": "2026-09-21T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2JlnO50j0EglBi3q6uMS1b",
-      "episode_url": "https://open.spotify.com/episode/2JlnO50j0EglBi3q6uMS1b",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 785920,
-      "explicit": false
-    },
-    {
       "id": "documentos-rne-1Kv9QI5eVPYNAeIEVPh6Xs",
       "podcast_id": "documentos-rne",
       "title": "Paralímpicos: ni más ni menos, deportistas",
@@ -8867,6 +8855,18 @@
       "episode_url": "https://open.spotify.com/episode/04Ja3r6LxppKZQlbTt8FPL",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ed05d5cd9cbb51f70ef797f",
       "duration_ms": 5891498,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-2KbTLLmEIgKFsqszIF5cx5",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Víctor Jara y otras víctimas del golpe de Pinochet en Chile",
+      "description": "Salvador Allende es el muerto más famoso del golpe de Estado de 1973 que dejó casi 4.000 asesinados en Chile. Pero hubo otras víctimas que se están olvidando en la desmemoria: Víctor Jara, Pablo Neruda o Carmelo Soria, por ejemplo, merecen un 'CTPFA' de cómo el golpe de Estado de la extrema derecha que vuelve a gobernar aquel país americano, intentaron acabar también con su obra. Nuestra invitada de hoy es María Antonia Poca, jefa clínica del Servicio de Neurocirugía del Hospital Universitario Vall d'Hebron de Barcelona, experta en hidrocefalia, la enfermedad de la hija de Pablo Neruda. Nuevo episodio con Nieves Concostrina, Emma Vallespinós, Ana Valtierra, Jesús Pozo, Pepe Rubio y en la técnica María Jesús Rodríguez.",
+      "published_at": "2026-08-10T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2KbTLLmEIgKFsqszIF5cx5",
+      "episode_url": "https://open.spotify.com/episode/2KbTLLmEIgKFsqszIF5cx5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3497116,
       "explicit": false
     },
     {
