@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:12:55.293500+00:00",
+  "updated_at": "2026-12-20T17:20:14.880131+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-42ZCrD5qgiHwFxd01Rlxl1",
@@ -11,6 +11,18 @@
       "episode_url": "https://open.spotify.com/episode/42ZCrD5qgiHwFxd01Rlxl1",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
       "duration_ms": 3153792,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-0Hg346DUzrGMg5diUcDdvU",
+      "podcast_id": "el-ojo-critico",
+      "title": "La revolución de Manuel Segade en el Reino Sofía",
+      "description": "Nos visita el director del Museo Reina Sofía, Manuel Segade, que nos habla de sus tres años al frente de esta institución de arte contemporáneo. En la segunda parte del programa, nuestro compañero Iván Romero aborda la importancia de la lectura en las edades tempranas. Terminamos con nuestro colaborador Joaquín Pérez Azaústre, que nos redescubre la figura de Ignacio Sánchez Mejías en la sección Gentes del 27.",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0Hg346DUzrGMg5diUcDdvU",
+      "episode_url": "https://open.spotify.com/episode/0Hg346DUzrGMg5diUcDdvU",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7dcc5757bf1f3dcd9d523cc1",
+      "duration_ms": 3185111,
       "explicit": false
     },
     {
@@ -5303,18 +5315,6 @@
       "episode_url": "https://open.spotify.com/episode/2kORBcV3v1I024hIUiGYEm",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac2a29b74f4c15d5ad00536",
       "duration_ms": 7641967,
-      "explicit": false
-    },
-    {
-      "id": "el-ojo-critico-0erSjp98zs2rAOcoQEVfwE",
-      "podcast_id": "el-ojo-critico",
-      "title": "La inteligencia artificial en los libros: los retos del sector editorial español, con Manuel González",
-      "description": "La inteligencia artificial y sus consecuencias para el sector editorial centran nuestra entrevista con Manuel González, presidente de la Federación de Gremios de Editores de España. Tras la detección mediante el programa “Pangram” de libros que podrían haber sido escritos con IA, analizamos los desafíos de la creación literaria, el uso de obras protegidas para entrenar modelos generativos, el fomento de la lectura, la subida de los costes, la supervivencia de las pequeñas editoriales y la piratería digital.Los estrenos de cine del viernes y las últimas jornadas de la 71.ª Semana Internacional de Cine de Valladolid (SEMINCI) con Conxita Casanovas, directora de “Va de cine” en Radio 4 y Radio 5, repasamos las novedades de la cartelera, desde la ciencia ficción y el terror de “Hope”, “Wicker” y “Leviticus” hasta la película francesa “Tiempo de ilusión”, protagonizada por Louis Garrel. También nos detenemos en las producciones españolas “Karateka”, sobre la historia de superación de la dep",
-      "published_at": "2026-10-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0erSjp98zs2rAOcoQEVfwE",
-      "episode_url": "https://open.spotify.com/episode/0erSjp98zs2rAOcoQEVfwE",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a2f6fffbaa12706381b1b2775",
-      "duration_ms": 2814590,
       "explicit": false
     },
     {
