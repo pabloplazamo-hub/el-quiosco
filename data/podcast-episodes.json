@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22T13:58:16.743309+00:00",
+  "updated_at": "2026-12-22T23:04:56.898398+00:00",
   "episodes": [
+    {
+      "id": "todo-concostrina-0VtItYQOA7ZJNLfhp8JFUF",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | El Congreso que se edificó sobre un cementerio",
+      "description": "Nieves Concostrina repasa el origen del Congreso de los Diputados sobre un antiguo convento y cementerio en la Carrera de San Jerónimo, la colocación de su primera piedra por Isabel II en 1843 y el hallazgo en 1988 de su cápsula del tiempo, junto a la ampliación de 1988 protagonizada por Juan Carlos I.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0VtItYQOA7ZJNLfhp8JFUF",
+      "episode_url": "https://open.spotify.com/episode/0VtItYQOA7ZJNLfhp8JFUF",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 1017808,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-6DLVZlzeLxWxyVKUtLSTsi",
+      "podcast_id": "ser-historia",
+      "title": "Los Baños Árabes de Jaén",
+      "description": "Junto al arqueólogo de la Diputación de Jaén Vicente Barba viajamos al tiempo de los iberos en Jaén y también al legado andalusí, descubriendo los baños árabes de la ciudad que recientemente han abierto sus puertas al público, una visita imprescindible",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6DLVZlzeLxWxyVKUtLSTsi",
+      "episode_url": "https://open.spotify.com/episode/6DLVZlzeLxWxyVKUtLSTsi",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1324329,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-5BdYH3cso563hYcvQmnBC4",
+      "podcast_id": "ser-historia",
+      "title": "Jaén, patrimonio monumental",
+      "description": "Nos visita Pilar Parra, vicepresidenta primera de la Diputación de Jaén. Con ella conocemos el rico patrimonio monumental con que cuenta la provincia",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5BdYH3cso563hYcvQmnBC4",
+      "episode_url": "https://open.spotify.com/episode/5BdYH3cso563hYcvQmnBC4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 862641,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-5l8tItJW8DrRulQnPxVSjO",
+      "podcast_id": "ser-historia",
+      "title": "La historia pasada y presente del convento de Santo Domingo de Jaén",
+      "description": "Ana Gabucio, restauradora, e Irene Montilla, codirectora del proyecto y profesora de Historia Medieval de la Universidad de Jaén, nos hablan de la parte previa a la historia del convento, la época árabe",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5l8tItJW8DrRulQnPxVSjO",
+      "episode_url": "https://open.spotify.com/episode/5l8tItJW8DrRulQnPxVSjO",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1363591,
+      "explicit": false
+    },
     {
       "id": "la-rosa-de-los-vientos-79QV7kjTYrbC3E6DXrZyhI",
       "podcast_id": "la-rosa-de-los-vientos",
@@ -58,7 +106,103 @@
       "spotify_url": "https://open.spotify.com/episode/5P0c4z6PpvnLz089tNaCah",
       "episode_url": "https://open.spotify.com/episode/5P0c4z6PpvnLz089tNaCah",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aea1129cbc589780ff7cba046",
-      "duration_ms": 4873116,
+      "duration_ms": 4922791,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4Bu5Wor75wJtUN31kgeQcb",
+      "podcast_id": "la-brujula",
+      "title": "La firma de Peláez: Las bolitas",
+      "description": "Mientras Aranda de Duero celebra el 11.076, el número que Pedro Barrios propuso jugar a sus compañeros de la Michelin, José Peláez dedica su firma de los martes a la historia de la bolita de madera en la que iba escrito. Este año, Loterías y Apuestas del Estado ha renovado las bolas del sorteo, y el encargo ha acabado en Can Cels, un pequeño taller familiar de Sant Pere de Torelló (Barcelona) que tornea madera desde 1950 y cuyo fuerte son las peonzas. Tres personas han pasado meses fabricando casi 200.000 bolas de boj, con madera traída incluso de Turquía, para obtener las más de 100.000 que se han visto en el Teatro Real. Para Peláez, el sorteo encierra una idea de justicia muy valiosa: no exigimos que a todos nos toque lo mismo, sino que todas las bolas pesen igual.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4Bu5Wor75wJtUN31kgeQcb",
+      "episode_url": "https://open.spotify.com/episode/4Bu5Wor75wJtUN31kgeQcb",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a648cd63770179acd90b32ee9",
+      "duration_ms": 218096,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1Hk92tJHXCINlBKIqAoUVq",
+      "podcast_id": "la-brujula",
+      "title": "La Tertulia de la Brújula: Cayetana Álvarez de Toledo será la nueva presidenta del Congreso",
+      "description": "Marisa Cruz, Javier Caraballo y Ramón G. Férriz debaten sobre la actualidad política e informativa.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1Hk92tJHXCINlBKIqAoUVq",
+      "episode_url": "https://open.spotify.com/episode/1Hk92tJHXCINlBKIqAoUVq",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a69665c64adebaebb216338cf",
+      "duration_ms": 4641436,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-7bc6e97qNoB92pW4ddO8SZ",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Economía: La lotería de Navidad y casi despedida de Ignacio Rodríguez Burgos",
+      "description": "José Ramón Iturriaga, Natalia Hernández, Miquel Roig e Ignacio R. Burgos analizan la actualidad económica del día.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7bc6e97qNoB92pW4ddO8SZ",
+      "episode_url": "https://open.spotify.com/episode/7bc6e97qNoB92pW4ddO8SZ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a589d1abd8f6b8660d94de007",
+      "duration_ms": 3101048,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4dRM8ITEDlrldqye9VfGQX",
+      "podcast_id": "la-brujula",
+      "title": "El Hospital Niño Jesús hace balance de su unidad de hospitalización a domicilio: \"El mejor sitio para que un niño se recupere es su entorno\"",
+      "description": "Desde junio, 31 niños y adolescentes con cáncer han recibido en su propia casa tratamientos que hasta ahora solo se administraban en el hospital, gracias a la Unidad de Hospitalización Oncohematológica en Domicilio del Hospital Niño Jesús de Madrid. En sus seis primeros meses, el servicio ha evitado 162 visitas al hospital de día y 114 días de ingreso convencional. Para conocer cómo funciona, Marta García Aller habla con Andrea Mora, subdirectora médica y directora de Continuidad Asistencial del hospital. A lo largo de la entrevista, la doctora explica qué perfil deben cumplir los pacientes, cómo se administra la quimioterapia a domicilio y cuándo se decide que un niño debe volver al hospital. Posteriormente, aborda la diferencia emocional que supone recibir el tratamiento en casa, la satisfacción de las familias y cómo nació el proyecto.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4dRM8ITEDlrldqye9VfGQX",
+      "episode_url": "https://open.spotify.com/episode/4dRM8ITEDlrldqye9VfGQX",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a086db6fc8e5bb5a9954c0715",
+      "duration_ms": 607895,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6wkrz5O5dBBS3omJTySfP2",
+      "podcast_id": "la-brujula",
+      "title": "Monólogo de Marta García Aller: \"A la presidenta del Congreso le toca ser neutral, aunque no siempre haya sido así\"",
+      "description": "La directora de La Brújula ha recordado el papel que debe jugar la que es la tercera autoridad del Estado, quien tiene que representar a todos los ciudadanos sin marcar un perfil propio, algo que puede chocar con la personalidad de la política popular.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6wkrz5O5dBBS3omJTySfP2",
+      "episode_url": "https://open.spotify.com/episode/6wkrz5O5dBBS3omJTySfP2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
+      "duration_ms": 483866,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4mtpJ5vlbdA9pWLiE6dwnR",
+      "podcast_id": "la-brujula",
+      "title": "Artistas a los que les tocó la lotería (o casi)",
+      "description": "Después del sorteo del Gordo, Rebeca Marín dedica La Brújula del Arte a los artistas y pensadores que tuvieron suerte con la lotería. Cuenta a Marta García Aller cómo el pintor Armand Guillaumin, amigo de Cézanne y Gauguin, ganó en 1891 un premio que le permitió dejar su trabajo y dedicarse por completo a pintar, y repasa la leyenda, nunca comprobada, de que a Monet también le tocó. A continuación, recuerda cómo Voltaire, junto al matemático La Condamine, descubrió un fallo en la lotería francesa y ganó durante meses de forma completamente legal. Para terminar, recomienda tres planes navideños: el nuevo Guggenheim de Abu Dabi diseñado por Frank Gehry, la entrada gratuita a la Galería de las Colecciones Reales de Madrid y la exposición de Joana Vasconcelos en el IVAM de Valencia.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4mtpJ5vlbdA9pWLiE6dwnR",
+      "episode_url": "https://open.spotify.com/episode/4mtpJ5vlbdA9pWLiE6dwnR",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a081d7339cab0bb6447723706",
+      "duration_ms": 547754,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4fFupOXEtcu06N4Kdc6h0f",
+      "podcast_id": "la-brujula",
+      "title": "Corresponsales: Navidad en Portugal: bacalao, hogueras gigantes y un plátano con moscatel",
+      "description": "Compartimos frontera con Portugal, pero no necesariamente las mismas tradiciones navideñas. Nuestra corresponsal en Lisboa, Virginia López, que lleva más de veinte años viviendo en el país vecino, cuenta a Marta García Aller lo que más le sorprendió de sus primeras Navidades allí: ni turrones ni polvorones, dulces caseros elaborados en familia, bacalao cocido en la cena de Nochebuena y niños despiertos hasta medianoche esperando al Pai Natal. A continuación, repasa algunas costumbres muy curiosas, como el plátano y la copa de moscatel con los que se celebra la Nochebuena en Braga, las hogueras gigantescas de algunos pueblos o los personajes enmascarados que sacan a relucir los trapos sucios de los vecinos. Posteriormente, explica qué tiene que ver el contrabando entre España y Portugal con la cena de Nochebuena y comparte una tradición especialmente emotiva dedicada a los familiares que ya no están.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4fFupOXEtcu06N4Kdc6h0f",
+      "episode_url": "https://open.spotify.com/episode/4fFupOXEtcu06N4Kdc6h0f",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad5ff559686d0158573d7fd86",
+      "duration_ms": 402364,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-7v8vJ1qJilQTGlNLJzFY3r",
+      "podcast_id": "la-brujula",
+      "title": "La portada de Marta García Aller: \"Si eres Cayetana Álvarez de Toledo te ha tocado la presidencia del Congreso\"",
+      "description": "La directora de La Brújula realiza un repaso de la actualidad de este martes 22 diciembre en el que se ha celebrado el sorteo de la lotería de Navidad y el PP y Vox han alcanzado un acuerdo para que Cayetana Álvarez de Toledo sea la presidenta del Congreso para esta legislatura.",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7v8vJ1qJilQTGlNLJzFY3r",
+      "episode_url": "https://open.spotify.com/episode/7v8vJ1qJilQTGlNLJzFY3r",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
+      "duration_ms": 459441,
       "explicit": false
     },
     {
@@ -160,7 +304,7 @@
     {
       "id": "carne-cruda-6SUullIbCT5xTKgb0bDp4V",
       "podcast_id": "carne-cruda",
-      "title": "Vivir del mar sin destruirlo (CARNE CRUDA  #1753)",
+      "title": " ¿Aún podemos salvar el Mediterráneo? (CARNE CRUDA  #1753)",
       "description": "El Mediterráneo es uno de los mares más sobreexplotados del mundo. Durante años, la pesca y la conservación parecieron enemigas. O se protegía el mar o se vivía de él. Pero en la costa catalana hay pescadores, científicas y administraciones que llevan tiempo demostrando lo contrario. Se ponen sus propias vedas, cambian sus redes y sus motores, devuelven corales al fondo marino y se sientan a negociar juntos el futuro de su mar. Entonces, ¿sí se puede vivir del mar sin vaciarlo? En este documental sonoro, hecho de la mano de Ecologistas en Acción, recorremos la Costa Brava de L'Estartit a Palamós y al Cap de Creus, en Girona. Lo hacemos con Joan, un pescador artesanal que ayuda a criar las sepias que luego pescará. Conocemos el proyecto LIFE Ecorest, los comités de cogestión pesquera y las medidas de la flota de Palamós para reducir su impacto en los ecosistemas. Nos acompañan en el estudio Raúl García, de WWF, y Marta García Pallares, de Ecologistas en Acción. Más información aquí: htt",
       "published_at": "2026-12-21T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/6SUullIbCT5xTKgb0bDp4V",
@@ -1331,102 +1475,6 @@
       "episode_url": "https://open.spotify.com/episode/0ymT7556cdxIGBE3TNw6yY",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a659ae9ff86052fd56046bc51",
       "duration_ms": 4693312,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0CLTkfhNtjSpJ3nYoK9S0s",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la Economía: El espacio que ocupa el oro y la visión de Garamendi",
-      "description": "José Ramón Iturriaga, Clarisa Sekulits, Miquel Roig e Ignacio R. Burgos analizan la actualidad económica del día.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0CLTkfhNtjSpJ3nYoK9S0s",
-      "episode_url": "https://open.spotify.com/episode/0CLTkfhNtjSpJ3nYoK9S0s",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3bb60ab4ccdf70967f4d3029",
-      "duration_ms": 3257312,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1qOYzOMvmifZmExt4XXM4s",
-      "podcast_id": "la-brujula",
-      "title": "Antonio Garamendi: “Si en España no entran más migrantes, se caerá la economía”",
-      "description": "El presidente de la CEOE ha defendido una \"inmigración legal y coordinada en los términos que establece la UE\" y ha expresado que España es \"un país de acogida\".",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1qOYzOMvmifZmExt4XXM4s",
-      "episode_url": "https://open.spotify.com/episode/1qOYzOMvmifZmExt4XXM4s",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3bb60ab4ccdf70967f4d3029",
-      "duration_ms": 1420356,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-3Oytxb2rOOI9ZeDHtETPjB",
-      "podcast_id": "la-brujula",
-      "title": "Banksy y otros artistas que eligieron el anonimato",
-      "description": "Banksy ha vuelto a aparecer, o al menos su obra, con un grafiti en homenaje al actor Michael Caine. Con ese pretexto, Rebeca Marín reflexiona en La Brújula del Arte sobre por qué algunos artistas deciden ocultar su identidad: para escapar de la justicia, para huir del mercado del arte, para alimentar el misterio o para que el protagonismo sea de la obra. A continuación, repasa con Marta García Aller algunas de las acciones más críticas de Banksy, como los grafitis que pintó en Gaza en 2015, y otros casos de anonimato, del colectivo feminista Guerrilla Girls al artista urbano Invader o el grupo español Da-Cat. Para terminar, recomienda el Palacio del Capricho de Madrid, que abre sus puertas tras más de dos siglos cerrado al público, y la performance \"Sobre Lorca\", con Alberto San Juan, en La Laboral de Gijón.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3Oytxb2rOOI9ZeDHtETPjB",
-      "episode_url": "https://open.spotify.com/episode/3Oytxb2rOOI9ZeDHtETPjB",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a636b6480e5416c9f9f415d63",
-      "duration_ms": 592535,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-4PWpqt1GZkarnZn0Jj2wbN",
-      "podcast_id": "la-brujula",
-      "title": "Tulum, el paraíso del Caribe mexicano que se ha quedado sin turistas",
-      "description": "El Caribe mexicano sigue siendo uno de los destinos favoritos de los españoles, pero quien viaje estas Navidades a Tulum puede encontrárselo más vacío de lo que esperaba. La ciudad atraviesa una de las peores crisis de su historia, y para entender qué está pasando, Marta García Aller conecta con nuestro corresponsal en México, Marcos González. A lo largo de la conversación, el periodista cuenta cómo ha cambiado Tulum en los últimos años hasta convertirse en lo que es hoy y qué ha provocado la caída del turismo. Posteriormente, explica qué se está haciendo para recuperar el destino y cómo vive la crisis una población que depende casi por completo de los visitantes.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4PWpqt1GZkarnZn0Jj2wbN",
-      "episode_url": "https://open.spotify.com/episode/4PWpqt1GZkarnZn0Jj2wbN",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5cf4df72017fb6d3a919dca2",
-      "duration_ms": 404558,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-1GvQUjElkrg4jYt4SzVLac",
-      "podcast_id": "la-brujula",
-      "title": "Monólogo de Marta García Aller: \"Un aparato parapolicial para tratar de tapar las vergüenzas del PP\"",
-      "description": "La Audiencia Nacional ha condenado a 12 años y tres meses de cárcel al que fuera ministro de Interior durante el Gobierno de Mariano Rajoy. Considera probado que puso en marcha un despliegue policial ilegal, para robar pruebas que podría tener el ex tesorero del partido, Luis Bárcenas.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1GvQUjElkrg4jYt4SzVLac",
-      "episode_url": "https://open.spotify.com/episode/1GvQUjElkrg4jYt4SzVLac",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
-      "duration_ms": 587136,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-045XYyQBJ1pBiuIGUpChSp",
-      "podcast_id": "la-brujula",
-      "title": "La portada de Marta García Aller: ¿Puede el ministro más poderoso de un gobierno, mano derecha del presidente, montar una trama criminal para entorpecer una investigación de corrupción contra el partido y el entorno del presidente, pero sin que el presidente se entere?",
-      "description": "La directora de La Brújula realiza un repaso de la actualidad de este martes 15 de diciembre, en el que la Audiencia Nacional ha condenado a 12 años de prisión por el caso Kitchen a Jorge Fernández Díaz, exministro de Interior durante el Gobierno de Mariano Rajoy.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/045XYyQBJ1pBiuIGUpChSp",
-      "episode_url": "https://open.spotify.com/episode/045XYyQBJ1pBiuIGUpChSp",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
-      "duration_ms": 652956,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-2GJVbqiizRVR5GoZRQgYYL",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula 15/12/2026",
-      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2GJVbqiizRVR5GoZRQgYYL",
-      "episode_url": "https://open.spotify.com/episode/2GJVbqiizRVR5GoZRQgYYL",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
-      "duration_ms": 13582144,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-3l17hxHL34WKaiQ2vvKXqf",
-      "podcast_id": "la-brujula",
-      "title": "La huella social de las finanzas: cómo contribuye el sector financiero a mejorar la vida de las personas",
-      "description": "El sector financiero desempeña un papel que va más allá de la gestión del dinero. Esta semana, El Foco de Susana Burgos en La Brújula pone el acento en la huella social de las finanzas y en cómo su actividad contribuye al progreso del conjunto de la sociedad.\"El valor del sector no está tanto en el dinero que gestiona, sino en su contribución a mejorar la vida de las personas\", explica Susana Burgos. Para medir ese impacto existe el Centro de Finanzas Responsables y Sostenibles (Finresp), una alianza que reúne a las principales organizaciones representativas del sector financiero español.Aunque todavía no se han adelantado los datos de su memoria social, Burgos recuerda que detrás de los activos que gestiona el sistema financiero existen iniciativas relacionadas con \"la protección, la inclusión, la educación financiera y la financiación para la transición sostenible\".\"El progreso económico solo tiene sentido cuando se traduce en progreso social\", subraya. Una contribu",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3l17hxHL34WKaiQ2vvKXqf",
-      "episode_url": "https://open.spotify.com/episode/3l17hxHL34WKaiQ2vvKXqf",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1c8e5849490be8ec4036ad8b",
-      "duration_ms": 103497,
       "explicit": false
     },
     {
@@ -6554,42 +6602,6 @@
       "explicit": false
     },
     {
-      "id": "ser-historia-3MirZIOvdHjYE0d11NINJq",
-      "podcast_id": "ser-historia",
-      "title": "La luna es un queso gigante | Las 13 de Mercury | SER Historia | Cadena SER",
-      "description": "Retomamos nuestra nueva sección dedicada a la historia espacial. En esta ocasión Candela Asenjo nos recuerda los avatares de trece mujeres que, en la década de 1960, fueron seleccionadas para ir al espacio, pero… ¿lo consiguieron? Descubre su historia con nosotros",
-      "published_at": "2026-10-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3MirZIOvdHjYE0d11NINJq",
-      "episode_url": "https://open.spotify.com/episode/3MirZIOvdHjYE0d11NINJq",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9c7cf1209813c9ee94ff8d4d",
-      "duration_ms": 717505,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-79J1iXzkwGoeOMaFc4Me39",
-      "podcast_id": "ser-historia",
-      "title": "El último cine de barrio",
-      "description": "Mario Escobar es autor del libro “El último cine de barrio”. Con él descubrimos cómo eran los cines a principios del siglo XX y cómo evolucionaron tras la Guerra Civil española",
-      "published_at": "2026-10-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/79J1iXzkwGoeOMaFc4Me39",
-      "episode_url": "https://open.spotify.com/episode/79J1iXzkwGoeOMaFc4Me39",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1274044,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-2xSc8SEnaGS5fKumsZZ1MI",
-      "podcast_id": "ser-historia",
-      "title": "El mal en la historia",
-      "description": "Nos visita Francisco Pérez Caballero, autor del libro “Lobos entre corderos” que nos invita a comprender el concepto del mal en la historia y cómo hemos convivido con él sin darnos cuenta",
-      "published_at": "2026-10-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2xSc8SEnaGS5fKumsZZ1MI",
-      "episode_url": "https://open.spotify.com/episode/2xSc8SEnaGS5fKumsZZ1MI",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1248444,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-0Q4cCV6mouv54MgFcbNjBl",
       "podcast_id": "el-abrazo-del-oso",
       "title": "De la ruta dorada a la ruta de la seda china - La Contraportada",
@@ -7691,18 +7703,6 @@
       "episode_url": "https://open.spotify.com/episode/3st5gpu7Uv7EtLU8CdOrPv",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a13d5e9ff3d16b4c9986e4f99",
       "duration_ms": 6125739,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-2bBn6ebI4FqdDVdyV69Gcz",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 27 de julio de 1854: El regreso de Espartero y el cerco a los Borbones",
-      "description": "Tras el estallido revolucionario, explica Nieves Concostrina, Isabel II cedió a las duras condiciones de Baldomero Espartero para nombrarlo presidente del Gobierno y lograr calmar a los sublevados, aceptando restablecer los principios constitucionales de 1837. Pese a estar sitiados en Palacio, la corte conspiró para organizar la salida al extranjero de la corrupta reina madre, María Cristina de Borbón, cuya impune huida amenazaba con echar abajo las negociaciones para pacificar el país.",
-      "published_at": "2026-09-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2bBn6ebI4FqdDVdyV69Gcz",
-      "episode_url": "https://open.spotify.com/episode/2bBn6ebI4FqdDVdyV69Gcz",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 850886,
       "explicit": false
     },
     {
@@ -9923,18 +9923,6 @@
       "episode_url": "https://open.spotify.com/episode/1XXTF5tOTdNJhIJJd0M2K3",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
       "duration_ms": 3716880,
-      "explicit": false
-    },
-    {
-      "id": "no-es-el-fin-del-mundo-0WRizP7IUC3NgvHC12o2w4",
-      "podcast_id": "no-es-el-fin-del-mundo",
-      "title": "279. Aguacate: el oro verde que mueve la geopolítica mundial",
-      "description": "El aguacate se ha convertido en el ingrediente estrella de la gastronomía mundial: de las tostadas de brunch al guacamole de la Super Bowl. Pero detrás del boom del aguacate hay mucho más que una moda alimentaria saludable: hay geopolítica, comercio internacional, aranceles entre Estados Unidos y México, crimen organizado en Michoacán, narcotráfico y un fuerte impacto medioambiental por el consumo masivo de agua. En este episodio de \"No es el fin del mundo\", el podcast de El Orden Mundial, analizamos el origen del aguacate Hass, su expansión global desde los años 90, el papel de México, Estados Unidos, Perú, Colombia, España y China en el mercado mundial del aguacate, y por qué este fruto se ha convertido en el símbolo perfecto del siglo XXI: globalización, redes sociales, cultura healthy y homogeneización gastronómica. 📚 Recomendación: \"Oro, petróleo y aguacates: las nuevas venas abiertas de América Latina\" de Andy Robinson. Este episodio contiene una mención publicitaria del podcast ",
-      "published_at": "2026-06-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0WRizP7IUC3NgvHC12o2w4",
-      "episode_url": "https://open.spotify.com/episode/0WRizP7IUC3NgvHC12o2w4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a43d6a7289d9bb8f0ee866e8c",
-      "duration_ms": 5018816,
       "explicit": false
     },
     {
@@ -14399,6 +14387,18 @@
       "episode_url": "https://open.spotify.com/episode/0I6jBp4jUPxKzEmEQoWGPC",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7e4d82af9b961e288d73494",
       "duration_ms": 17351936,
+      "explicit": false
+    },
+    {
+      "id": "biblioteca-publica-7FDlyQujWPGJ2voRJE4mSQ",
+      "podcast_id": "biblioteca-publica",
+      "title": "HISTORIAS PARA ANORMALES 06",
+      "description": "El libro de Jason Offutt está repleto de historias que van desde lo espeluznante hasta lo escalofriante, y desde lo extraño hasta lo sorprendente. Los cuentos de hombres lobo arrasadores se combinan cómodamente con relatos salvajes de monstruos de lago de cuello largo. Historias de mamuts vivos y poderosos; de feroces humanoides alados; de gnomos malvados y espeluznantes; y de los hombres salvajes de los bosques, te hará reflexionar sobre cuánto sabemos (o no sabemos) sobre los Estados Unidos y lo que realmente se esconde en sus bosques, ríos, lagos, bosques y cuevas.Nos encantan los libros y compartimos nuestro gusto por la lectura. Hablamos de cómics y libros, también publicamos noticias del mundo literario y lo que se nos ocurra sobre lo que amamos, los libros.Tienda: https://www.redbubble.com/people/bpmundial/shop?asc=uApóyenos con una donación en:https://www.patreon.com/bpmundialhttps://ko-fi.com/bpmundialhttps://www.paypal.me/bpmundialhttps://streamlabs.com/bpmundialhttps://strea",
+      "published_at": "2025-03-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
+      "episode_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae10eb7adf567c75a09c54699",
+      "duration_ms": 4056111,
       "explicit": false
     }
   ],
