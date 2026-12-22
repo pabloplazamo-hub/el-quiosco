@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:15:30.131359+00:00",
+  "updated_at": "2026-12-22T00:33:27.973605+00:00",
   "episodes": [
     {
       "id": "punzadas-sonoras-2QSETkpjSqYqHjN2sG044r",
@@ -11,6 +11,30 @@
       "episode_url": "https://open.spotify.com/episode/2QSETkpjSqYqHjN2sG044r",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4443e996a37bb337961408fb",
       "duration_ms": 4806185,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-0ljeo76eGrSTGcp0wfJdcF",
+      "podcast_id": "el-ojo-critico",
+      "title": "Lisa Blumen presenta \"Jabalíes\", un cómic sobre el precio de aspirar al lujo",
+      "description": "¿Qué ocurre cuando el lujo se convierte en una aspiración vital? ¿Hasta dónde somos capaces de llegar para conseguirlo? La autora francesa Lisa Blumen nos presenta “Jabalíes”, un cómic publicado por Garbuix Books que pone el foco en la sociedad de consumo, el deseo de pertenencia y la idealización de determinados estilos de vida a través de las redes sociales. Una reflexión sobre el materialismo, las desigualdades y el precio que estamos dispuestos a pagar para alcanzar aquello que deseamos.En la actualidad musical, escuchamos a Ariel Rot y Travis Birds versionando “Me estás atrapando otra vez”, de Los Rodríguez, un nuevo adelanto de “Vals de los recuerdos”, el álbum con el que Rot celebra sus cincuenta años de carrera. También despedimos a Frankie Valli, fallecido a los 92 años. El cantante estadounidense, integrante de The Four Seasons y una de las voces más reconocibles de la música popular, deja siete décadas de trayectoria musical.Celebramos la concesión del Goya de Honor 2027 a C",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0ljeo76eGrSTGcp0wfJdcF",
+      "episode_url": "https://open.spotify.com/episode/0ljeo76eGrSTGcp0wfJdcF",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a45e8aca77209faf98898b7ff",
+      "duration_ms": 2934701,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-4o0gp2iq5zOquzrOH0Bpxf",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | 90 años desde que los británicos se quedaron (menos mal) sin Eduardo VIII",
+      "description": "Nieves Concostrina habla sobre el 90.º aniversario de la abdicación de Eduardo VIII por casarse con Wallis Simpson y los intentos recientes de blanquear su figura —en especial la de ella— mediante próximos libros y películas.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4o0gp2iq5zOquzrOH0Bpxf",
+      "episode_url": "https://open.spotify.com/episode/4o0gp2iq5zOquzrOH0Bpxf",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 1017260,
       "explicit": false
     },
     {
@@ -82,7 +106,115 @@
       "spotify_url": "https://open.spotify.com/episode/6SUullIbCT5xTKgb0bDp4V",
       "episode_url": "https://open.spotify.com/episode/6SUullIbCT5xTKgb0bDp4V",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aa0ca7c6664c4849818dc52b4",
-      "duration_ms": 3002586,
+      "duration_ms": 2890240,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2IOkPc3nfn6y6YyzwWzjt0",
+      "podcast_id": "la-brujula",
+      "title": "Rubén Amón: \"Letizia es una reina impecable, pero no creo que haya sido una mujer feliz\"",
+      "description": "El periodista Rubén Amón acaba de publicar \"Letizia, la intrusa que salvó la monarquía\" (Espasa), un libro que va más allá de cómo viste o de lo que calla la reina y que Marta García Aller define como un ensayo político. En la entrevista, el autor explica por qué la llama \"intrusa\": a su juicio, Letizia llegó como un cuerpo extraño que introdujo valores como la transparencia, la ejemplaridad y el mérito en una institución en decadencia. A continuación, describe una vida que considera \"durísima\" y analiza el papel del rey Juan Carlos y de las infantas en la mala imagen que, según él, se construyó de la reina. Posteriormente, destaca episodios como la visita a Paiporta, la influencia de Letizia en la formación de la princesa Leonor y lo que revelan de ella sus lecturas y sus películas favoritas.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2IOkPc3nfn6y6YyzwWzjt0",
+      "episode_url": "https://open.spotify.com/episode/2IOkPc3nfn6y6YyzwWzjt0",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8d6aae20bc4f56e60203e4f3",
+      "duration_ms": 1033456,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4eUpCmeV1enREus1Uhx96X",
+      "podcast_id": "la-brujula",
+      "title": "Tertulia de La Brújula: El indulto al exfiscal general y las negociaciones entre PP y Vox",
+      "description": "David Jiménez Torres, Pilar Cernuda y Ángel Villarino dabaten sobre la actualidad política e informativa.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4eUpCmeV1enREus1Uhx96X",
+      "episode_url": "https://open.spotify.com/episode/4eUpCmeV1enREus1Uhx96X",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a920ff61d44176028da54d05c",
+      "duration_ms": 4678100,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4LDvGtbVucMl9U5zzjSobR",
+      "podcast_id": "la-brujula",
+      "title": "Canciones económicas: 'Big man in town' de Frankie Valli",
+      "description": "El profesor Rodríguez Braun esta vez nos presenta en su sección musical de La Brújula de la Economía, 'Big man in town' de Frankie Valli.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4LDvGtbVucMl9U5zzjSobR",
+      "episode_url": "https://open.spotify.com/episode/4LDvGtbVucMl9U5zzjSobR",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a21c43ad03e5f2068c79685d0",
+      "duration_ms": 363511,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-3i9ixcp6P8qyk8jgFm9USQ",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Economía: El BCE recomienda guardar dinero en efectivo",
+      "description": "Carlos R. Braun, Amparo Polo, Andrés Rodríguez e Ignacio R. Burgos analizan la actualidad económica del día.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3i9ixcp6P8qyk8jgFm9USQ",
+      "episode_url": "https://open.spotify.com/episode/3i9ixcp6P8qyk8jgFm9USQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afe73f58c3de2287750a608f0",
+      "duration_ms": 2934491,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-74HqgT3Gbhv5dZdA82iCz6",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Ciencia: ¿Por qué cuesta tanto romper un huevo?",
+      "description": "Alberto Aparici confiesa que es de esas personas que no saben cascar un huevo: o no lo rompe o le caen trocitos de cáscara en el plato. Por eso le llamó tanto la atención un artículo publicado en la revista Nature a principios de diciembre que explica por qué es tan difícil romperlo. En La Brújula de la Ciencia, el divulgador cuenta a Marta García Aller que la cáscara no es una simple pared de carbonato de calcio, sino un material compuesto con una forma de arco que reparte la fuerza de los golpes y una membrana flexible que aguanta sin romperse. A continuación, explica por qué esa misma estructura, tan resistente desde fuera, es frágil desde dentro, lo que permite al pollito abrirse paso: una pequeña maravilla de la naturaleza diseñada para romperse.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/74HqgT3Gbhv5dZdA82iCz6",
+      "episode_url": "https://open.spotify.com/episode/74HqgT3Gbhv5dZdA82iCz6",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a07b4ba3188784a4a64716497",
+      "duration_ms": 554730,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1mM523pJhDsTz3zss1dytl",
+      "podcast_id": "la-brujula",
+      "title": "Corresponsales: Navidades en los países bálticos",
+      "description": "La sección de Corresponsales de La Brújula sigue recorriendo el mundo para descubrir cómo se celebra la Navidad en otros países, y esta vez la parada es Polonia y el entorno báltico. Nuestro corresponsal, Xavi Colás, cuenta a Marta García Aller qué queda de la vieja costumbre de guardar viva en la bañera la carpa de Nochebuena y qué se encuentra en la mesa de una casa polaca el 24 de diciembre, incluido el plato que siempre sobra. A continuación, explica qué ha cambiado para los trabajadores del comercio ahora que la Nochebuena es festiva en el país y qué tienen en común las celebraciones de Polonia, Lituania y Ucrania, que la UNESCO acaba de reconocer. Para terminar, una curiosidad del pasado: el telediario que seguía la llegada del barco de las naranjas de Navidad.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1mM523pJhDsTz3zss1dytl",
+      "episode_url": "https://open.spotify.com/episode/1mM523pJhDsTz3zss1dytl",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3233526fda8b78519df81af0",
+      "duration_ms": 409182,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6Ygp7Kkj9ZSHGU4VrJlUwS",
+      "podcast_id": "la-brujula",
+      "title": "Monólogo Marta García Aller: \"El Gobierno se preocupa por la reputación del condenado, no por la de la institución\"",
+      "description": "La directora de La Brújula ha cargado contra el final de la historia de amor entre Álvaro García Ortiz y el Ejecutivo de Pedro Sánchez.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6Ygp7Kkj9ZSHGU4VrJlUwS",
+      "episode_url": "https://open.spotify.com/episode/6Ygp7Kkj9ZSHGU4VrJlUwS",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
+      "duration_ms": 479582,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-7pQWprj1QGcaTgYsts8EZT",
+      "podcast_id": "la-brujula",
+      "title": "La portada de Marta García Aller: ¿Cuánto daño reputacional repara un indulto y cuánto daño crea?",
+      "description": "La directora de La Brújula realiza un repaso de la actualidad de este lunes 21 de diciembre en el que el Gobierno en funciones ha decidido amnistiar al exfiscal general del Estado, Álvaro García Ortiz.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7pQWprj1QGcaTgYsts8EZT",
+      "episode_url": "https://open.spotify.com/episode/7pQWprj1QGcaTgYsts8EZT",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
+      "duration_ms": 630386,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-1OSXKnNioGiZYLs4HNSbXO",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula 21/12/2026",
+      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1OSXKnNioGiZYLs4HNSbXO",
+      "episode_url": "https://open.spotify.com/episode/1OSXKnNioGiZYLs4HNSbXO",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
+      "duration_ms": 13822656,
       "explicit": false
     },
     {
@@ -1238,18 +1370,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-2e5CWaTCtnnFBXTr5xVYeO",
-      "podcast_id": "la-brujula",
-      "title": "Carlos Alsina: \"Ferrari fue la primera figura con galones en la radio que me dijo eres bueno en esto\"",
-      "description": "Carlos Alsina: \"Ferrari fue la primera figura con galones en la radio que me dijo eres bueno en esto\"",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2e5CWaTCtnnFBXTr5xVYeO",
-      "episode_url": "https://open.spotify.com/episode/2e5CWaTCtnnFBXTr5xVYeO",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac2ac98ca5915b98584589cae",
-      "duration_ms": 382066,
-      "explicit": false
-    },
-    {
       "id": "las-hijas-de-felipe-5i6iBssKswn3TfGnAm3uzv",
       "podcast_id": "las-hijas-de-felipe",
       "title": "Autómatas barrocos",
@@ -1391,102 +1511,6 @@
       "episode_url": "https://open.spotify.com/episode/1AzhSKShoPdZp4PD4bDhEL",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aedc90714aa43e4de43c0417e",
       "duration_ms": 3842560,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-5DheUTp1ePEilTdQ4USAhe",
-      "podcast_id": "la-brujula",
-      "title": "Tertulia de La Brújula: La lucha por la sucesión en el PSOE y el adiós a Ferrari",
-      "description": "Tertulia de La Brújula: La lucha por la sucesión en el PSOE y el adiós a Ferrari",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5DheUTp1ePEilTdQ4USAhe",
-      "episode_url": "https://open.spotify.com/episode/5DheUTp1ePEilTdQ4USAhe",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a905ede1f050fb0a4948b3a23",
-      "duration_ms": 4886314,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6FdBrnGQGZUJSDl6jdfk39",
-      "podcast_id": "la-brujula",
-      "title": "El alcalde de León apunta a la necesidad \"de recuperar la coherencia\" en el PSOE: \"El sanchismo te invitaba a irte si no pensabas igual\"",
-      "description": "José Antonio Díez Díaz, uno de los más críticos con Pedro Sánchez, ha hablado en La Brújula sobre las características que debe tener el nuevo secretario general y considera que debe elegirse tras las elecciones autonómicas y municipales.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6FdBrnGQGZUJSDl6jdfk39",
-      "episode_url": "https://open.spotify.com/episode/6FdBrnGQGZUJSDl6jdfk39",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa40d74abfd12f5f7dd448ffe",
-      "duration_ms": 1519850,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0864ApE9AuRpdPFqMdOQRN",
-      "podcast_id": "la-brujula",
-      "title": "José Luis Gómez, presidente del Grupo Hijolusa: Una empresa tiene que ser un actor que genere cohesión social, bienestar y desarrollo local",
-      "description": "Marta García Aller ha entrevistado al empresario agrícola con motivo de la visita de La Brújula a León.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0864ApE9AuRpdPFqMdOQRN",
-      "episode_url": "https://open.spotify.com/episode/0864ApE9AuRpdPFqMdOQRN",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acec437aba7ec92e728f223c5",
-      "duration_ms": 878293,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-3vEBEKpzeO80Yr1fHMs8C1",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la Economía: El peligro de la deuda en las compañías de chips",
-      "description": "Amparo Polo, Macarena Muñoz, José Carlos Díez y Pedro Pablo González analizan la actualidad económica del día.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3vEBEKpzeO80Yr1fHMs8C1",
-      "episode_url": "https://open.spotify.com/episode/3vEBEKpzeO80Yr1fHMs8C1",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8880f7e6183f68002486f2d6",
-      "duration_ms": 2923221,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-72FVgIZE9mHLetAV5W9PoV",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de Radioestadio 14/12/2026",
-      "description": "Toda la actualidad política del día.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/72FVgIZE9mHLetAV5W9PoV",
-      "episode_url": "https://open.spotify.com/episode/72FVgIZE9mHLetAV5W9PoV",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3506619a22a4abd95f687500",
-      "duration_ms": 942785,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0TiZrFEGrWbqw23h9ndoqW",
-      "podcast_id": "la-brujula",
-      "title": "Gerardo Álvarez Courel, presidente de la Diputación de León: \"Tenemos una tierra que es espectacular y tenemos que creernoslo\"",
-      "description": "El representante político ha sacado pecho de los atractivos de la provincia leonesa con motivo de la visita de La Brújula y Marta García Aller.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0TiZrFEGrWbqw23h9ndoqW",
-      "episode_url": "https://open.spotify.com/episode/0TiZrFEGrWbqw23h9ndoqW",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ade2928aa2102e4c0f61d821b",
-      "duration_ms": 719151,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6P2Hyrbfm1d2sFTuw6Bv75",
-      "podcast_id": "la-brujula",
-      "title": "Algoritmos cuánticos: ¿por qué logran romper el cifrado de internet?",
-      "description": "La seguridad de nuestras comunicaciones por internet depende de un número muy largo y público, que resulta de multiplicar dos números primos secretos. Desde León, Alberto Aparici explica a Marta García Aller en La Brújula de la Ciencia por qué la llegada de los ordenadores cuánticos obligaría a cambiar este sistema. Según el divulgador, la cuántica no tiene nada de mágico: simplemente es muy buena trabajando con ondas, y factorizar números puede convertirse en buscar algo que se repite, es decir, en una onda. A continuación, explica qué son los algoritmos poscuánticos, que esconden las claves tras operaciones matemáticas que se les dan mal a los ordenadores cuánticos y que muchas empresas ya están empezando a utilizar.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6P2Hyrbfm1d2sFTuw6Bv75",
-      "episode_url": "https://open.spotify.com/episode/6P2Hyrbfm1d2sFTuw6Bv75",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac9477ae3da4b8113373aa4ad",
-      "duration_ms": 647471,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-5Q9FG9dUOvVwE4HmIn9slK",
-      "podcast_id": "la-brujula",
-      "title": "Corresponsales Agujas de inyecciones para adelgazar en la basura: el nuevo riesgo para los trabajadores de reciclaje en Londres",
-      "description": "El auge de los fármacos para perder peso en Reino Unido ha generado un problema inesperado. Muchas personas tiran las agujas de estas inyecciones a la basura normal, y empresas de reciclaje y ayuntamientos de Londres han emitido alertas urgentes después de que varios operarios resultaran heridos en las plantas de procesamiento. Nuestro corresponsal en Londres, Daniel Postico, cuenta a Marta García Aller qué está pasando exactamente y por qué estos tratamientos se han extendido tanto en el país. Posteriormente, explica el crecimiento de las farmacias digitales, el peso del mercado negro y los riesgos para la salud de quienes compran estos medicamentos fuera de los canales oficiales.",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5Q9FG9dUOvVwE4HmIn9slK",
-      "episode_url": "https://open.spotify.com/episode/5Q9FG9dUOvVwE4HmIn9slK",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ada18d24ca063b08464708269",
-      "duration_ms": 369408,
       "explicit": false
     },
     {
@@ -5270,18 +5294,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-6b0nbdUgaA8bFJCHkoJQpw",
-      "podcast_id": "el-ojo-critico",
-      "title": "Oriol Pla, en su mejor momento",
-      "description": "Ángeles Caso entrevista al actor Oriol Pla, ganador del Premio Nacional de Teatro 2026, en el día después del estreno de \"Esta soledad\", su nuevo trabajo bajo la dirección de Javier Giner. Recordamos también a la compositora Marisa Manchado, fallecida en el accidente ferroviario de Urda, con la participación de nuestra compañera de RNE, Ana Vega Toscano, y la pianista Carmen Martínez-Pierret. Más tarde, Conchita Casanovas nos acerca al palmarés de la 71 SEMINCI y, en La maestra de arte, Carla Serrano analiza cómo el urbanismo condiciona nuestra forma de vivir.",
-      "published_at": "2026-10-31T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6b0nbdUgaA8bFJCHkoJQpw",
-      "episode_url": "https://open.spotify.com/episode/6b0nbdUgaA8bFJCHkoJQpw",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1afc7ffe2a4f1d7a2c2d627a",
-      "duration_ms": 3272704,
-      "explicit": false
-    },
-    {
       "id": "la-cultureta-6mYOv00iv40b8P9BauRd45",
       "podcast_id": "la-cultureta",
       "title": "Coaching, Berger, Woody Allen",
@@ -7718,18 +7730,6 @@
       "explicit": false
     },
     {
-      "id": "todo-concostrina-0w4TSTpw4p3GuZ3izHMDb8",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 17 de julio de 1854: Arde Madrid… la otra revolución francesa",
-      "description": "El 17 de julio de 1854, cuenta Nieves Concostrina, la revolución conocida como la Vicalvarada estalló violentamente en Madrid con asaltos, barricadas y el asedio al Palacio Real debido al descontento popular y a la corrupción de la Monarquía",
-      "published_at": "2026-09-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0w4TSTpw4p3GuZ3izHMDb8",
-      "episode_url": "https://open.spotify.com/episode/0w4TSTpw4p3GuZ3izHMDb8",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 857521,
-      "explicit": false
-    },
-    {
       "id": "kinotico-7eXx5WldPZaDzbtHfYehAa",
       "podcast_id": "kinotico",
       "title": "Kinótico Especial San Sebastián 2026 [5]. Una jornada de Google y Kinótico sobre el futuro de la industria audiovisual española",
@@ -8747,18 +8747,6 @@
       "episode_url": "https://open.spotify.com/episode/5nkCRziv33ujRaMtxuhCVf",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a3970f9d6108813f03b7b4b47",
       "duration_ms": 8210328,
-      "explicit": false
-    },
-    {
-      "id": "de-pelicula-4VZo1FfjwJw7A05gMmUYUK",
-      "podcast_id": "de-pelicula",
-      "title": "'A fuego': así es como viene 'De película', con mucho fuego",
-      "description": "Propuestas para todos los públicos, aventuras para ver en familia hasta historias de adolescentes que nos encogen el corazón.Iniciamos este recorrido con nuestro arqueólogo favorito y personaje de animación más internacional. Nos adelantamos al estreno de Tadeo Jones y la lámpara maravillosa para contarlo todo. Es la cuarta entrega, llega con personajes, nuevos escenarios y un emocionante viaje a través del tiempo, desde la ciudad perdida de Paititi hasta la Grecia clásica, pasando por los escenarios legendarios de Las mil y una noches. Vuelve a estar dirigida por Enrique Gato, con el que hablamos. También lo hacemos con Carlos Latre, que pone voz a tres personajes. No dejamos el cine español porque llega a salas la esperada ópera prima de Estel Díaz, A fuego, una propuesta valiente, asfixiante, que nos va hacer disfrutar y reflexionar por igual, con la música y la danza de fondo. Estel Díaz y sus dos protagonistas, Marc Solé y Zoe Bonafonte, pasan por nuestros micrófonos.De la gran pa",
-      "published_at": "2026-08-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4VZo1FfjwJw7A05gMmUYUK",
-      "episode_url": "https://open.spotify.com/episode/4VZo1FfjwJw7A05gMmUYUK",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3e9064df99b57294b03d1c35",
-      "duration_ms": 6915475,
       "explicit": false
     },
     {
@@ -14399,6 +14387,18 @@
       "episode_url": "https://open.spotify.com/episode/3IOKm3jY8I0tIAYaESNJBg",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
       "duration_ms": 4911401,
+      "explicit": false
+    },
+    {
+      "id": "amiga-date-cuenta-7D16pMXWOYFQephFBbhRl4",
+      "podcast_id": "amiga-date-cuenta",
+      "title": "Estéticas del dinero",
+      "description": "Qué aspecto tiene el dinero en 2025? Uno multiforme y desconcertante. De locales de microcemento que igual pueden ser talleres de cerámica que locales de barre, de reels a lo American Paycho, dientes tintados de rojo, caterings con cascadas de endivias y pirámides de coliflor, de chicas que hacen cosplay de lecherita cachonda y otras que performan esposa de ministro tardofranquista. Too Much Information en este capítulo y toda bien inquietante.Links artículos/ Libros:Libros: ADA FUENTES Y BIEL LLINAS. Self Storage. Estéticas de la emergencia habitacional. (Edición limitada de las Becas de Investigación y Experimentación artística de La Escocesa, 2021)CHAYKA, KYLE. Desear menos. Gatopardo (2022)Links: THE BOOM BOOM AESTHETIC: https://www.8ball.report/p/the-boom-boom-aestheticLA ULTRAPERFECCION DE LOS OSCAR: https://www.washingtonpost.com/style/fashion/2025/03/03/fashion-oscars-dresses-ariana-grande/EL OZEMPIC Y LA IA HAN CREADO LA ESTÉTICA DE LA PERFECCIÓN https://www.washingtonpost.com",
+      "published_at": "2025-04-01T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
+      "episode_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a90b91b7697e4f892c5ee24df",
+      "duration_ms": 5466153,
       "explicit": false
     }
   ],
