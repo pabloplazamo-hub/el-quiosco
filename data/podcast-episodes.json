@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:46:19.052589+00:00",
+  "updated_at": "2026-12-23T22:55:28.782642+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-45wgpYcThEzLl8jNhRCshy",
@@ -11,6 +11,30 @@
       "episode_url": "https://open.spotify.com/episode/45wgpYcThEzLl8jNhRCshy",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a8fa41f65018972f3af7e9a4b",
       "duration_ms": 3494448,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-0mII0avm11cUwymnD4qgdQ",
+      "podcast_id": "el-ojo-critico",
+      "title": "Clint Eastwood: adiós a una vida delante y detrás de las cámaras",
+      "description": "En El Ojo Crítico despedimos a Clint Eastwood, fallecido a los 96 años, con un programa especial dedicado a su legado como actor, director, productor y músico.Conversamos con el crítico de cine Quim Casas, autor de “Clint Eastwood. Avatares del último cineasta clásico”, sobre una trayectoria que transformó el wéstern y dejó títulos imprescindibles como “Harry el Sucio”, “Sin perdón”, “Los puentes de Madison”, “Mystic River”, “Million Dollar Baby” y “Gran Torino”.Con el periodista Francisco Reyero, autor de “Eastwood: desde que mi nombre me defiende”, recorremos los escenarios de Almería, Madrid y Burgos donde el cineasta forjó parte de su leyenda bajo la dirección de Sergio Leone.Conxita Casanovas comparte sus recuerdos del actor y director estadounidense, mientras que Vicente Monroy nos acerca a su faceta musical, su pasión por el jazz y su trabajo como compositor de bandas sonoras.Recogemos, además, las reacciones del mundo del cine ante la pérdida de una figura imprescindible de la ",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0mII0avm11cUwymnD4qgdQ",
+      "episode_url": "https://open.spotify.com/episode/0mII0avm11cUwymnD4qgdQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8af21ef5e6a4e42773d4c836a3",
+      "duration_ms": 2816497,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-3xGGEa5oNJLb4e7S7UngwQ",
+      "podcast_id": "todo-concostrina",
+      "title": "Acontece que no es poco | Canalejas, el presidente que puso un candado a la religión",
+      "description": "Nieves Concostrina repasa la figura de José Canalejas, la Ley del Candado de 1910 y el debate entre jurar o prometer, desde su asesinato en 1912 hasta hoy.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3xGGEa5oNJLb4e7S7UngwQ",
+      "episode_url": "https://open.spotify.com/episode/3xGGEa5oNJLb4e7S7UngwQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
+      "duration_ms": 1219892,
       "explicit": false
     },
     {
@@ -50,6 +74,18 @@
       "explicit": false
     },
     {
+      "id": "el-abrazo-del-oso-4dZqVcfSbFkK7KtULTICYR",
+      "podcast_id": "el-abrazo-del-oso",
+      "title": "El camino hacia el parasitismo vegetal y documentales de David Attemborough - La Contraportada",
+      "description": "En el programa del domingo hemos hablado de muchas especies parásitas. Algunas de ellas sólo se aprovechaban del agua y de las sales minerales de sus huéspedes y por eso siguen haciendo la fotosíntesis, pero otras han logrado acceder a la savia elaborada de sus víctimas y ya no hacen la fotosíntesis, hasta el punto de que muchas de ellas ya ni tan siquiera tienen clorofila. Así contado puede parecer que hubo una cierta evolución progresiva desde plantas que no eran parásitas, a plantas que eran un poco parásitas y finalmente plantas totalmente parásitas. ¿Va así la cosa o la historia es más compleja? Vamos a tratar de comprender este curioso viaje de la evolución en este nuevo episodio para mecenas donde también hablaremos de documentales, ese espacio maravilloso que nos ofrecen las televisiones y las plataformas y que sirve para mucho más que para coger el sueño después de comer. Muchas gracias por escuchar este podcast para mecenas de El Abrazo del Oso tanto en iVoox como en Patreon ",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4dZqVcfSbFkK7KtULTICYR",
+      "episode_url": "https://open.spotify.com/episode/4dZqVcfSbFkK7KtULTICYR",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a8d63aaa1514544e0f03e3828",
+      "duration_ms": 2461176,
+      "explicit": false
+    },
+    {
       "id": "sucedio-una-noche-3be5Fm5KFL6F198J6aElMT",
       "podcast_id": "sucedio-una-noche",
       "title": "En recuerdo de Clint Eastwood",
@@ -62,6 +98,18 @@
       "explicit": false
     },
     {
+      "id": "la-ventana-del-cine-6svZz5LpJD3zMGRYJSXDy0",
+      "podcast_id": "la-ventana-del-cine",
+      "title": "La Ventana del Cine con Carlos Boyero | Muere Clint Eastwood a los 96 años",
+      "description": "Nuestro crítico de cine Carlos Boyero visita 'La Ventana' para hablarnos de los nuevos estrenos que llegan a la cartelera esta semana. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6svZz5LpJD3zMGRYJSXDy0",
+      "episode_url": "https://open.spotify.com/episode/6svZz5LpJD3zMGRYJSXDy0",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aeacda6d600cf049802e350ec",
+      "duration_ms": 1464426,
+      "explicit": false
+    },
+    {
       "id": "un-tema-al-dia-7nzSbaIrFZr1BSn2i1iH1z",
       "podcast_id": "un-tema-al-dia",
       "title": "PP y Vox negocian Gobierno: lo que sabemos (y lo que no)",
@@ -71,6 +119,78 @@
       "episode_url": "https://open.spotify.com/episode/7nzSbaIrFZr1BSn2i1iH1z",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aec48b59bdf4710436f8c7475",
       "duration_ms": 1086706,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4EYo8vg8QYwYGamcq6eizU",
+      "podcast_id": "la-brujula",
+      "title": "¿Cuánto hay de tradición en nuestra mesa de Navidad? Rosa Tovar desmonta algunos mitos",
+      "description": "Langostinos, besugo, cordero, turrones y roscón: cada año repetimos los mismos platos en Navidad convencidos de que son \"la tradición de toda la vida\". Pero ¿qué comíamos de verdad en invierno antes de los congeladores o de la llegada de productos de otros continentes? Para responderlo, Marta García Aller habla con Rosa Tovar, cocinera, investigadora y autora de libros como \"3000 años de cocina española\" o \"De ida y vuelta\". A lo largo de la entrevista, repasan por qué platos como la lombarda o el cardo han perdido terreno frente al producto de lujo, por qué la Navidad española sigue sabiendo a almendra, miel y especias de origen andalusí y cómo era el roscón original, fruta escarchada incluida. Posteriormente, la investigadora explica qué costumbres navideñas llegaron de América, defiende el arte de aprovechar las sobras y comparte qué no puede faltar en su propia mesa.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4EYo8vg8QYwYGamcq6eizU",
+      "episode_url": "https://open.spotify.com/episode/4EYo8vg8QYwYGamcq6eizU",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a631d7ce360a0f9eaa0c2f502",
+      "duration_ms": 769906,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2x1v9jrvb3ftpa6zp64Be4",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Economía: El año económico que le espera al Gobierno y la despedida de Ignacio Rodríguez Burgos",
+      "description": "Despedimos a Ignacio R. Burgos en el día de su jubilación, con Juan Delgado, Carlos Segovia y Pablo Rodríguez Suanzes y toda la actualidad económica del día.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2x1v9jrvb3ftpa6zp64Be4",
+      "episode_url": "https://open.spotify.com/episode/2x1v9jrvb3ftpa6zp64Be4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a13d7a5e033e4feeb115f6def",
+      "duration_ms": 3083452,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-0yCZL1YzUVgAp9R7yJz791",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula de la Tecnología: Ideas para conversar de tecnología y no de política en la cena de Navidad",
+      "description": "Lucía Gómez Aguilera quiere evitar las discusiones en la cena de Navidad y la política muchas veces es la causante, por eso ha traído una serie de preguntas sobre tecnología que te pueden ayudar a amenizar de manera distendida la cena de Nochebuena.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0yCZL1YzUVgAp9R7yJz791",
+      "episode_url": "https://open.spotify.com/episode/0yCZL1YzUVgAp9R7yJz791",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1eb87fa2b9911110773cfeed",
+      "duration_ms": 602488,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4LzN6zgC7fTpGVTYtI7oH2",
+      "podcast_id": "la-brujula",
+      "title": "Monólogo de Marta García Aller: \"Subirse a la camioneta del poder puede costarle a Vox la vida que conoce\"",
+      "description": "Con motivo de la muerte del célebre actor y director estadounidense, Clint Eastwood, la directora de La Brújula ha rescatado una de sus películas más conocidas para hacer una metáfora con la actualidad política.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4LzN6zgC7fTpGVTYtI7oH2",
+      "episode_url": "https://open.spotify.com/episode/4LzN6zgC7fTpGVTYtI7oH2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
+      "duration_ms": 581093,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-4qcNEjJh1DsAbxgGrPPhZC",
+      "podcast_id": "la-brujula",
+      "title": "Navidad en China: árboles gigantes, citas en pareja y una manzana en Nochebuena",
+      "description": "En China, donde los cristianos son una pequeña minoría, el 25 de diciembre no es festivo, salvo en lugares como Hong Kong. Aun así, las grandes ciudades se llenan de árboles gigantes y luces por todas partes. Nuestra corresponsal en Hong Kong, Isabel Fueyo, explica a Marta García Aller que en el país la Navidad se ha convertido en una fiesta comercial y social, más parecida a San Valentín o a una noche de fiesta con amigos que a nuestra Nochebuena, porque la gran celebración familiar sigue siendo el Año Nuevo Lunar. A continuación, cuenta el origen de su regalo estrella, una manzana, fruto de un juego de palabras en mandarín entre \"manzana\" y \"noche de paz\". Posteriormente, analiza por qué, tras el auge de los años noventa y dos mil, la Navidad está perdiendo fuerza ante el impulso de las autoridades a las tradiciones chinas.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4qcNEjJh1DsAbxgGrPPhZC",
+      "episode_url": "https://open.spotify.com/episode/4qcNEjJh1DsAbxgGrPPhZC",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afbd489d7600ec4ab72fb7c89",
+      "duration_ms": 340924,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-59d1I7MfnnRDjk4oz7NEHC",
+      "podcast_id": "la-brujula",
+      "title": "La portada de Marta García Aller: ¿Cuándo tendremos nuevo Gobierno?",
+      "description": "La directora de La Brújula realiza un repaso de la actualidad de este miércoles 23 diciembre en el que se han constituido las cortes de la XVI legislatura, una ceremonia en la que Cayetana Álvarez de Toledo ha sido la elegida como presidenta del Congreso.",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/59d1I7MfnnRDjk4oz7NEHC",
+      "episode_url": "https://open.spotify.com/episode/59d1I7MfnnRDjk4oz7NEHC",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
+      "duration_ms": 553877,
       "explicit": false
     },
     {
@@ -178,7 +298,7 @@
       "spotify_url": "https://open.spotify.com/episode/5P0c4z6PpvnLz089tNaCah",
       "episode_url": "https://open.spotify.com/episode/5P0c4z6PpvnLz089tNaCah",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aea1129cbc589780ff7cba046",
-      "duration_ms": 4922791,
+      "duration_ms": 4843583,
       "explicit": false
     },
     {
@@ -1358,54 +1478,6 @@
       "explicit": false
     },
     {
-      "id": "la-brujula-67xtjh2v4NJDrZFxu31b5i",
-      "podcast_id": "la-brujula",
-      "title": "Los desafíos en materia internacional a los que se enfrenta el próximo gobierno: \"Necesitamos dar un paso adelante en la integración europea\"",
-      "description": "La más que probable llegada del nuevo Ejecutivo abre interrogantes sobre los cambios que puede introducir la diplomacia española después de ocho años de política exterior de Pedro Sánchez. Para analizarlos, Marta García Aller habla con el diplomático y exembajador Rafael Dezcallar. A lo largo de la entrevista, repasan los principales desafíos: cómo mantener una buena relación con Marruecos sin ceder ante presiones, cómo recuperar peso en Europa en las negociaciones sobre Ucrania y si es posible un acuerdo de paz con Rusia. Posteriormente, abordan la relación con la Administración Trump y el aumento del gasto en Defensa, el equilibrio entre Estados Unidos y China y el futuro de las relaciones con Israel, además de si España podría volver a mediar en Oriente Próximo, como hizo en la Conferencia de Paz de Madrid de 1991.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/67xtjh2v4NJDrZFxu31b5i",
-      "episode_url": "https://open.spotify.com/episode/67xtjh2v4NJDrZFxu31b5i",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8adcee96df6595f7a4864ff8ea",
-      "duration_ms": 600189,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-09WsnramEG20AZ0eFRWh5U",
-      "podcast_id": "la-brujula",
-      "title": "Monólogo de Marta García Aller: \"No estaría de más que Rajoy nos pidiera disculpas\"",
-      "description": "La directora de La Brújula ha afirmado que respetar las decisiones de la justicia, como ha hecho el expresidente del Gobierno, es lo mínimo exigible al tiempo que ha lamentado la bajada de listón respecto al respeto al Estado de derecho en España.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/09WsnramEG20AZ0eFRWh5U",
-      "episode_url": "https://open.spotify.com/episode/09WsnramEG20AZ0eFRWh5U",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa5debb2a10dbccfa61d263d0",
-      "duration_ms": 571089,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6nJITbE61bgJIkxwxmov8e",
-      "podcast_id": "la-brujula",
-      "title": "La portada de Marta García Aller: ¿Qué tiene que decir Mariano Rajoy después de que quede probado que durante su Gobierno se utilizaran los medios de la seguridad del Estado de forma ilegal para destruir posibles pruebas comprometedoras del caso Gürtel?",
-      "description": "La directora de La Brújula realiza un repaso de la actualidad de este miércoles 16 de diciembre en el que el expresidente del Gobierno ha afirmado que respeta la sentencia de la Audiencia Nacional que condena a Fernández Díaz a 12 años de cárcel.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6nJITbE61bgJIkxwxmov8e",
-      "episode_url": "https://open.spotify.com/episode/6nJITbE61bgJIkxwxmov8e",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abb9372f9cda1a00937164cb3",
-      "duration_ms": 759745,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-4k9CJQZsnTxwO380CQMo83",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula 16/12/2026",
-      "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4k9CJQZsnTxwO380CQMo83",
-      "episode_url": "https://open.spotify.com/episode/4k9CJQZsnTxwO380CQMo83",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad74e0ab3269510e1e9b93925",
-      "duration_ms": 13531435,
-      "explicit": false
-    },
-    {
       "id": "el-ojo-critico-38Sz5DyEapbYkf9Vz1huVD",
       "podcast_id": "el-ojo-critico",
       "title": "'La bola negra': 20 nominaciones a los Goya y los secretos de su diseño sonoro",
@@ -1523,30 +1595,6 @@
       "episode_url": "https://open.spotify.com/episode/5pPUOMhtfMhoozB1Mz5u2s",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a909b80bf4526d00271f9646f",
       "duration_ms": 3873258,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-6H2S3gee89NxYxOlgnRtjo",
-      "podcast_id": "la-brujula",
-      "title": "La firma de Peláez: Billetes, el abejaruco y la decadencia de Occidente",
-      "description": "El Banco Central Europeo trabaja en el diseño de los nuevos billetes de euro, y una de las propuestas, ilustrarlos con aves y ríos europeos, ha despertado críticas de quienes ven en ella una renuncia a la identidad del continente. Desde la cafetería del Congreso, José Peláez explica a Marta García Aller por qué le cansa la tendencia a leer cualquier asunto cotidiano en clave de batalla cultural. A continuación, el columnista se pregunta qué habría que poner en los billetes para representar a una Europa que ha dado a Lutero y a Ignacio de Loyola, a Mozart y a Hitler, la mantequilla y el aceite de oliva. Según Peláez, lo valioso de Europa es precisamente poder compartir una moneda sin ponernos de acuerdo en casi nada, por lo que reivindica el derecho a que un billete sea simplemente bonito o feo.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6H2S3gee89NxYxOlgnRtjo",
-      "episode_url": "https://open.spotify.com/episode/6H2S3gee89NxYxOlgnRtjo",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a648cd63770179acd90b32ee9",
-      "duration_ms": 265536,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-2QED7RWpF06lmpGfEli60g",
-      "podcast_id": "la-brujula",
-      "title": "Activistas venezolanos: \"Los presos y perseguidos políticos son inocentes, pensar distinto no puede ser criminalizado\"",
-      "description": "Omar Mora Tosta, abogado de opositores venezolanos, y Albany Colmenares, secretaria política de Vente Venezuela, han intervenido en La Brújula para describir cómo se están viviendo estos momentos en el país sudamericano después de que el Gobierno de Delcy Rodríguez haya liberado a 1.000 presos políticos.",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2QED7RWpF06lmpGfEli60g",
-      "episode_url": "https://open.spotify.com/episode/2QED7RWpF06lmpGfEli60g",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a223a2f7ef4a2662e58525ea9",
-      "duration_ms": 742530,
       "explicit": false
     },
     {
@@ -5354,18 +5402,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-5J5HUHsAcPsPiZiiEV1WWz",
-      "podcast_id": "el-ojo-critico",
-      "title": "Gonçalo M. Tavares, Premio Formentor: \"Ninguna máquina puede imitar la experiencia del traductor\"",
-      "description": "Viajamos hasta Mallorca para conversar con Gonçalo M. Tavares, Premio Formentor de las Letras 2026. Considerado uno de los escritores más destacados de su generación, el autor portugués repasa su obra, su particular forma de escribir y su defensa de la traducción, una profesión sometida hoy a nuevas presiones por la expansión de la inteligencia artificial.En la segunda parte del programa, Basilio Baltasar, director de la Fundación Formentor, nos adelanta algunos de los temas que se debatirán durante este encuentro cultural, uno de los más prestigiosos del panorama literario.Por último, nos asomamos a La Ventana del Nautilus con Guillermo Busutil para recordar \"Novecento\", la monumental película de Bernardo Bertolucci, cuando se cumplen 50 años de su estreno.",
-      "published_at": "2026-11-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5J5HUHsAcPsPiZiiEV1WWz",
-      "episode_url": "https://open.spotify.com/episode/5J5HUHsAcPsPiZiiEV1WWz",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a57cb81d79e8b9cad0ca9c2d2",
-      "duration_ms": 3251392,
-      "explicit": false
-    },
-    {
       "id": "sucedio-una-noche-4LLG36h8PNXuJ9lfezhhj4",
       "podcast_id": "sucedio-una-noche",
       "title": "‘El cartero siempre llama dos veces’, Houdini y Estatua de la Libertad",
@@ -7643,18 +7679,6 @@
       "episode_url": "https://open.spotify.com/episode/4WMJC4kY6ZiaSNeJ8qxcfE",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aa98e6876e0984b22178fb277",
       "duration_ms": 3279401,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-6HA1OqA952IJiXDc1ssvhs",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 28 de agosto de 1854: La “definitiva” (¡Ja!) expulsión de María Cristina de Borbón",
-      "description": "Nieves Concostrina relata la expulsión de María Cristina de Borbón en 1854 y la posterior caída de Isabel II, señalando cómo se evitó juzgar su corrupción para proteger a la monarquía.",
-      "published_at": "2026-09-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6HA1OqA952IJiXDc1ssvhs",
-      "episode_url": "https://open.spotify.com/episode/6HA1OqA952IJiXDc1ssvhs",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 895738,
       "explicit": false
     },
     {
@@ -11630,18 +11654,6 @@
       "explicit": false
     },
     {
-      "id": "el-abrazo-del-oso-5nUOfJx7L9dakdY5laEtEF",
-      "podcast_id": "el-abrazo-del-oso",
-      "title": "Alejandro en La India - La Contraportada",
-      "description": "Ponemos el broche de oro al viaje de Alejandro Magno que hemos realizado junto a Francisco Muriana profundizando en su choque con lo que a todas luces parecía la última frontera del mundo antiguo, La India. Alejandro cruzó la última frontera para el mundo antiguo de occidente, un mundo a parte muy desconocido a este lado pero repleto de simbolismos que impulsaron al gran general macedonio en su avance histórico. Conocemos algunos detalles más de este viaje hacia la divinidad. Gracias por hacer posible El Abrazo del Oso con vuestro apoyo. Si tú también quieres escuchar este episodio y muchos más que nunca retiramos puedes hacerlo aquí en iVoox en el botón azul Apoyar en nuestro perfil: https://www.ivoox.com/podcast-abrazo-del-oso-podcast_sq_f13737_1.html www.elabrazodeloso.es www.latostadora.com/elabrazodeloso Canal de Telegram para estar informado: https://t.me/+T6RxUKg_xhk0NzE0 Grupo abierto de Telegram para conversar: https://t.me/+tBHrUSWNbZswNThk Twitch: https://www.twitch.tv/elabr",
-      "published_at": "2026-03-25T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5nUOfJx7L9dakdY5laEtEF",
-      "episode_url": "https://open.spotify.com/episode/5nUOfJx7L9dakdY5laEtEF",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a6ce2982aa56671f3023a9b6c",
-      "duration_ms": 2265768,
-      "explicit": false
-    },
-    {
       "id": "la-ventana-del-cine-7xhfSkYLjne63v17Ieeml3",
       "podcast_id": "la-ventana-del-cine",
       "title": "La Ventana del Cine |  \"Ver llover es más entretenido. Le pondría un cero\": Boyero define lo que sintió al ver la nueva película de Almodóvar",
@@ -13619,18 +13631,6 @@
       "episode_url": "https://open.spotify.com/episode/1OM6Fp0IDsbBtVTQBuBpYu",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a80469607cec90c19eb0c0d5d",
       "duration_ms": 27672384,
-      "explicit": false
-    },
-    {
-      "id": "la-ventana-del-cine-3KYtvhz7ZHMtgtOkjsWhmK",
-      "podcast_id": "la-ventana-del-cine",
-      "title": "La Ventana del Cine | La Ventana del Cine con Carlos Boyero | El estreno de 'El Cautivo'",
-      "description": "Nuestro crítico de cine Carlos Boyero visita 'La Ventana' para hablarnos del estreno de 'El Cautivo', la nueva película de Alejandro Amenábar sobre la captura del escritor Miguel de Cervantes en Argel. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2025-09-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3KYtvhz7ZHMtgtOkjsWhmK",
-      "episode_url": "https://open.spotify.com/episode/3KYtvhz7ZHMtgtOkjsWhmK",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab809f26de427fc0c465d5d5c",
-      "duration_ms": 1375085,
       "explicit": false
     },
     {
