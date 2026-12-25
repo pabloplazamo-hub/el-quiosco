@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-25T05:58:05.860111+00:00",
+  "updated_at": "2026-12-25T13:43:56.546471+00:00",
   "episodes": [
+    {
+      "id": "carne-cruda-2msLDvT599VpFc35IKcUhP",
+      "podcast_id": "carne-cruda",
+      "title": "Cuento de Navidad: Regresar es irse. La historia de María Luisa Elío",
+      "description": "El cuento de Navidad de este año tiene que ver con el exilio, México y la incapacidad de regresar donde fuiste feliz. Os ofrecemos el primer episodio del podcast ‘Regresar es irse. La historia de María Luisa Elío’. La vida de una pamplonesa que tuvo que exiliarse a México por la Guerra Civil española y que acabó en la dedicatoria de Cien Años de Soledad de Gabriel García Márquez. Un podcast de nuestra productora La República Independiente de la Radio para el Instituto Navarro de la Memoria del Gobierno de Navarra, en el marco del proyecto Mujer y Memoria. Este es solo el primero de los cuatro episodios disponibles. Si quieres saber cómo acaba la historia, busca los siguientes episodios del podcast ‘Regresar es irse. La historia de Maria Luisa Elío”. https://open.spotify.com/show/033UZ9zkvOodGKQGa7mLJv?si=738728de098a408b Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2msLDvT599VpFc35IKcUhP",
+      "episode_url": "https://open.spotify.com/episode/2msLDvT599VpFc35IKcUhP",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aaf69e0ed64be929c86c69803",
+      "duration_ms": 2146042,
+      "explicit": false
+    },
     {
       "id": "todo-concostrina-7feBDOuRWwg5fP8Yrl58qL",
       "podcast_id": "todo-concostrina",
@@ -6322,7 +6334,7 @@
       "spotify_url": "https://open.spotify.com/episode/0pPeF4gOEI0Imp8sO9zyqA",
       "episode_url": "https://open.spotify.com/episode/0pPeF4gOEI0Imp8sO9zyqA",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1199124,
+      "duration_ms": 1199151,
       "explicit": false
     },
     {
@@ -10510,7 +10522,7 @@
       "spotify_url": "https://open.spotify.com/episode/6v5Jz7V7bnczs197oDQ6Vp",
       "episode_url": "https://open.spotify.com/episode/6v5Jz7V7bnczs197oDQ6Vp",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a6ff84ea495a8a72c4e45ec61",
-      "duration_ms": 3460519,
+      "duration_ms": 3460560,
       "explicit": false
     },
     {
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac32dbb408c6648f63082be",
       "duration_ms": 4091903,
-      "explicit": false
-    },
-    {
-      "id": "histocast-5Ded9hVX80Y3j2zkqpt3I6",
-      "podcast_id": "histocast",
-      "title": "HistoCast 314 - Sitios y asedios legendarios XIV",
-      "description": "Esto es HistoCast. No es Esparta pero casi. Regresan sin remedio uno de nuestros clásicos, los asaltos, sitios, asedios míticos. Se parapetan @fran__olmos, @LordCirencester, @tamtamveramendi, @HugoACanete y @goyix_salduero.Este episodio cuenta con la colaboración de O2, la compañía de fibra y móvil. +info en o2online.esPresentación de HugoMapa de Tarragona 1811Mapa de Brest 1944Mapa de Geok TepeSecciones Historia: - Dura Europos - 9:20 - O2 - 15:06 - Operación Nimrod - 1:18:53 - Tarragona 1811 - 1:59:08 - Brest 1944 - 3:12:20 - Geok Tepe - 5:15:58 - Bibliografía - 6:10:39",
-      "published_at": "2025-03-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5Ded9hVX80Y3j2zkqpt3I6",
-      "episode_url": "https://open.spotify.com/episode/5Ded9hVX80Y3j2zkqpt3I6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acd91d3f6ea33f4f20acf1942",
-      "duration_ms": 23256298,
       "explicit": false
     }
   ],
