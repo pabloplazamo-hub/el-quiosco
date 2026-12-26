@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-25T22:53:03.732842+00:00",
+  "updated_at": "2026-12-26T05:51:08.985412+00:00",
   "episodes": [
+    {
+      "id": "la-estacion-azul-4OplBkD3l4j3aTKxfk5q0d",
+      "podcast_id": "la-estacion-azul",
+      "title": "El cielo en casa, con Manuel Marsol",
+      "description": "Pasamos las páginas de uno de los libros más bonitos del año: El cielo en casa (Ed. Fulgencio Pimentel), el álbum ilustrado en el que Manuel Marsol baraja, con delicadeza y mirada poética, el destino del futbolista Roberto Baggio, el del cantante Gino Paoli y el de su propio padre -fallecido cuando él tenía once años-, al que recupera a partir de una enigmática fotografía.Además, Javier Lostalé nos lee unos versos de el Escondido (Ed. Sonámbulos), el nuevo poemario de Ernesto Pérez Zúñiga, que debe mucho a sus retiros en monasterios, la meditación y el contacto con la naturaleza.En nuestra gira por librerías de todo el país, paramos hoy en una que es casi milagrosa. Nos referimos a La trinchera de la Alpujarra, producto del empeño personal de Borja Garrido, que los fines de semana regenta esta preciosa librería con vigas de madera y paredes encaladas, situada en la entrada al pueblo de Bubión, con vistas al barranco de Poqueira y a las montañas de Sierra Nevada. Desde allí nos recomien",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4OplBkD3l4j3aTKxfk5q0d",
+      "episode_url": "https://open.spotify.com/episode/4OplBkD3l4j3aTKxfk5q0d",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac598c07a224c02e893eefbca",
+      "duration_ms": 3417313,
+      "explicit": false
+    },
+    {
+      "id": "la-cultureta-6GgkRh0y5WUBusfvLd729A",
+      "podcast_id": "la-cultureta",
+      "title": "La cultureta 26/12/2026",
+      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6GgkRh0y5WUBusfvLd729A",
+      "episode_url": "https://open.spotify.com/episode/6GgkRh0y5WUBusfvLd729A",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
+      "duration_ms": 5342357,
+      "explicit": false
+    },
+    {
+      "id": "de-pelicula-7ErqqivspDlctCWhIR9AS4",
+      "podcast_id": "de-pelicula",
+      "title": "De película celebra la Navidad con cine familiar, de autor y un documental que ha roto la taquilla",
+      "description": "Cerramos el año con propuestas para todas las edades y empezamos con una película para disfrutar en familia, Jumanji: Mundo abierto. Jake Kasdan vuelve a ponerse tras las cámaras para firmar la cuarta y última entrega de la saga. Esta vez los protagonistas no entran en el videojuego es el propio universo de Jumanji el que invade el mundo real. Acción, humor y nostalgia para cerrar una franquicia que lleva más de tres décadas haciéndonos tirar los dados.Para los amantes del cine europeo de autor llegan dos joyas muy distintas, por un lado, la ópera prima de la cineasta mexicana Karla Badillo, Oca. Una comedia dramática y espiritual protagonizada por Natalia Solián y Cecilia Suárez, donde se cuestiona la fe, la vocación, la religión, la superstición e incluso la hipocresía.Por otro lado, regresa uno de los grandes maestros del cine contemporáneo: el italiano Nanni Moretti, que estrena Sucederá esta noche, protagonizada por Louis Garrel y Jasmine Trinca.Nos detenemos en el documental más ",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7ErqqivspDlctCWhIR9AS4",
+      "episode_url": "https://open.spotify.com/episode/7ErqqivspDlctCWhIR9AS4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abbf7db1c2e449dd99eb17dc9",
+      "duration_ms": 6998623,
+      "explicit": false
+    },
     {
       "id": "carne-cruda-2msLDvT599VpFc35IKcUhP",
       "podcast_id": "carne-cruda",
@@ -5062,7 +5098,7 @@
       "spotify_url": "https://open.spotify.com/episode/0u94UHibNFGc2JaMLqEf6g",
       "episode_url": "https://open.spotify.com/episode/0u94UHibNFGc2JaMLqEf6g",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a0283ae9792cc741af081348c",
-      "duration_ms": 2065240,
+      "duration_ms": 2065266,
       "explicit": false
     },
     {
@@ -5326,7 +5362,7 @@
       "spotify_url": "https://open.spotify.com/episode/4ixkKwEFPDOHcIWpcAxA37",
       "episode_url": "https://open.spotify.com/episode/4ixkKwEFPDOHcIWpcAxA37",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 940199,
+      "duration_ms": 940225,
       "explicit": false
     },
     {
@@ -8543,18 +8579,6 @@
       "episode_url": "https://open.spotify.com/episode/4mDlhTdApmvs6Fa2hrwkRm",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
       "duration_ms": 5398726,
-      "explicit": false
-    },
-    {
-      "id": "la-cultureta-4BSx6GRnxUei0BEWOoYNgC",
-      "podcast_id": "la-cultureta",
-      "title": "La Cultureta 13x01: En los archivos de Stephen King",
-      "description": "Correcciones, tachaduras, versiones, personajes que desaparecen, manuscritos que se pierden, tramas que cambian, editores crueles pero también pacientes y leales. La vida de la profesora de literatura Caroline Bicks, experta en Shakespeare, cambió por primera vez cuando descubrió la literatura de Stephen King siendo una niña y luego de nuevo cuando éste le dio acceso a sus archivos personales de trabajo. ¿Por qué ‘El resplandor’ iba a ser casi una obra de teatro? ¿Qué opina King de la adaptación de Kubrick? ¿Por qué ‘Carrie’ casi acaba para siempre en la papelera? ¿Y cómo de bien o de mal se ha traducido al castellano? Lo analizamos con Carlos Alsina, Rubén Amón, Rosa Belmonte, Guillermo Altares y Sergio del Molino, que han leído el libro ‘Monstruos en el archivo’. Además, estrenamos un concurso entre los propios culturetas y que durará todo el año. Y comentan sus lecturas, películas y series de este verano.",
-      "published_at": "2026-09-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4BSx6GRnxUei0BEWOoYNgC",
-      "episode_url": "https://open.spotify.com/episode/4BSx6GRnxUei0BEWOoYNgC",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c696828b653f41ac447b0f1",
-      "duration_ms": 2133734,
       "explicit": false
     },
     {
@@ -14375,30 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
       "duration_ms": 4143725,
-      "explicit": false
-    },
-    {
-      "id": "deforme-semanal-0kCUci0MPgAeT2NUjsE9E6",
-      "podcast_id": "deforme-semanal",
-      "title": "08x14 - UNA HABITACIÓN PROPIA",
-      "description": "UNA HABITACIÓN PROPIA es el tema del Deforme de hoy. Tras el éxito de los pulpos, Lucía habla de bichejos varios y sus prácticas reproductivas: suricatas cooperativas del Opus (a las que nunca volverás a ver igual tras este podcast haga Disney lo que haga…), chimpancés, el hamster Mister Wilson de Isabel Calderon, el mono de Gibraltar ovulando, babuino amarillo, orcas menopáusicas lesbianas, arañas caníbales, escorpiones,.. Vamos, un circo.Y siguiendo con los apareamientos en el reino animal, Isabel nos trae su visión de LA ISLA DE LAS TENTACIONES. Sí, amigas. Está pasando. A lo mejor crees que sabes cómo funciona ese programa, peroooo te lo cuenta Isabel y bueno,… ehhh. No sabemos bien que escribir aquí. Esto ha sido casi una experiencia religiosa con anabolizantes, piscina y alcohol, mucho alcohol.Pero no te pierdas este programa. Yo personalmente es lo que me llevaría a una isla desierta. ___________________________________ Este contenido y todo lo demás es posible gracias a persona",
-      "published_at": "2025-03-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
-      "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
-      "duration_ms": 5334548,
-      "explicit": false
-    },
-    {
-      "id": "amiga-date-cuenta-48TnBgZ5aeQvCasJGYEbum",
-      "podcast_id": "amiga-date-cuenta",
-      "title": "FASCISMO DEL CUERPO II: natalismo y eugenesia",
-      "description": "Los 14 hijos de El*n M*sk, el repugnante retorno de términos como “retrasado”, la obsesión de los broligarcas con el Coeficiente Intelectual y la fijación de Tik Tok con la armonización facial son todo síntomas de la misma pesadilla. No queremos ponernos catastrofistas pero el horror está aquí y se está dando un nuevo envoltorio a ideas que tienen muy mal pasado.Links artículos:Sobre el encuentro de natalistas y tecnopuritanos: US natalist conference to host race-science promoters and eugenicists (The Guardian)Perfil de Simone y Malcolm Collins, el matrimonio del ‘pronatalismo hipster’ (New York Magazine)‘Baby Talk’, Moira Donegan escribe en Bookforum sobre el pronatalismo entre la izquierda“Idiota”, “imbécil”, “débil mental”: el Gobierno de Milei resucita insultos para clasificar la discapacidad (El País)‘The cruel kids of the table’: los votantes de Trump porque quieren volver a decir “retrasado” (New York Magazine)‘The basis of eugenics’: Elon Musk and the menacing return of the R-w",
-      "published_at": "2025-03-18T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
-      "episode_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac32dbb408c6648f63082be",
-      "duration_ms": 4091903,
       "explicit": false
     }
   ],
