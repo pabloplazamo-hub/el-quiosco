@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:51:08.985412+00:00",
+  "updated_at": "2026-12-26T12:59:39.478668+00:00",
   "episodes": [
     {
       "id": "la-estacion-azul-4OplBkD3l4j3aTKxfk5q0d",
@@ -16,7 +16,7 @@
     {
       "id": "la-cultureta-6GgkRh0y5WUBusfvLd729A",
       "podcast_id": "la-cultureta",
-      "title": "La cultureta 26/12/2026",
+      "title": "La Cultureta Gran Reserva 26/12/2026",
       "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
       "published_at": "2026-12-26T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/6GgkRh0y5WUBusfvLd729A",
@@ -35,6 +35,18 @@
       "episode_url": "https://open.spotify.com/episode/7ErqqivspDlctCWhIR9AS4",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8abbf7db1c2e449dd99eb17dc9",
       "duration_ms": 6998623,
+      "explicit": false
+    },
+    {
+      "id": "la-sala-rne-4NVYNZzKx8AOIOJ4bh3DIT",
+      "podcast_id": "la-sala-rne",
+      "title": "Dos cómplices, Marina Romero y Julia Varela, y sus novelas; meter el teatro en la vida",
+      "description": "Álex Ramos y Santos Sánchez, Ymedio Teatro, comienzan el último de La sala de RNE de este 2026. Recuperamos un relato del dramaturgo y actor Javier Lara y Laura Peláez nos propone un musical para cada estación del año. Inko Martín abre su “A doble cara” para traernos El sentido artístico de los animales.Cómplices, colaboradoras, voces habituales (además de rostros en RTVE), Marina Romero Naranjo y Julia Varela Ruano acudieron a la caseta-estudio de RTVE en la 85ª Feria del Libro de Madrid en el Parque de El Retiro para hablar de cultura, artes escénicas y de sus últimas novelas: la segunda, en el caso de Julia, Todo por hacer (Ediciones B), tras ¿Por qué me pido un gin-tonic si no me gusta?; la primera de Marina Romero, Como si al mundo le importara (Roca Editorial).Muchos se acercan a las tablas de manera tímida, con anhelo y ganas; otros no se atreven por respeto a un oficio tan profesional como apasionante. Hoy queremos conocer los beneficios de hacer teatro aficionado, de jugar sin",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4NVYNZzKx8AOIOJ4bh3DIT",
+      "episode_url": "https://open.spotify.com/episode/4NVYNZzKx8AOIOJ4bh3DIT",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a017b0fe69a387ab0417816f4",
+      "duration_ms": 7522744,
       "explicit": false
     },
     {
@@ -12526,7 +12538,7 @@
       "spotify_url": "https://open.spotify.com/episode/2EyFMdCisyg3PAQNycQTDp",
       "episode_url": "https://open.spotify.com/episode/2EyFMdCisyg3PAQNycQTDp",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4db92b09dee2edf97d35e80e",
-      "duration_ms": 6665665,
+      "duration_ms": 6665666,
       "explicit": false
     },
     {
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae10eb7adf567c75a09c54699",
       "duration_ms": 4056111,
-      "explicit": false
-    },
-    {
-      "id": "las-hijas-de-felipe-2fgOi4BL5jkEPB6gGoT1Vb",
-      "podcast_id": "las-hijas-de-felipe",
-      "title": "La Caridad Carnal",
-      "description": "Turbadísimas y apesadumbradas al darnos cuenta de que en esta temporada escasean los estrellatos conventuales, y resignadas a transitar una vez más el calvario del sonrojo, en esta ordinariez de episodio os regalamos la incorporación más socialité, estratega y casquivana de vuestros cuadernitos de monjas. ¿Su nombre? Giulia di Marco. ¿Su pecado? Haber jugado, como haría cualquiera, a fingir un poquito de santidad y haber fundado, en secreto, la secta poliamorosa más exclusiva de Nápoles. Bienvenidas, amigas, a este recorrido por los cuartos oscuros del virreinato napolitano, la trieja más maquinadora de Italia, un club de swingers frecuentado por monjas, curas, obispos, virreyes, tarifas planas con dios, insólitas terapias de fertilidad, el inquietante espacio Santo Amor y guerras encarnizadas entre dominicos y jesuitas. Acompañadnos en nuestra incursión en las truculencias de la Caridad Carnal: la comunidad pansexual, el cenáculo orgiástico, los Illuminati de Eros. Os garantizamos, es",
-      "published_at": "2025-03-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
-      "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
-      "duration_ms": 4143725,
       "explicit": false
     }
   ],
