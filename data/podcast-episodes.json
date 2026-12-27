@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:42:58.967260+00:00",
+  "updated_at": "2026-12-27T13:14:09.392268+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-0JGR6o8LjsKuJVQ0yMG5o5",
@@ -16,8 +16,8 @@
     {
       "id": "la-rosa-de-los-vientos-3Lxxh3HMX4lDJg1lQYJ6Vz",
       "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La Rosa de los Vientos 27/12/2026",
-      "description": "Escucha el programa completo de 'La Rosa de los Vientos', conducido por de Bruno Cardeñosa y Silvia Casasola. Historia, misterio, investigación y relatos de las madrugadas del sábado y del domingo en Onda Cero. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "title": "La Rosa de los Vientos 27/12/2026 | El 11-S, Tamerlán y un poltergeist",
+      "description": "En este programa: - Entrevista a Jesús Sánchez Adalid: el escritor presenta 'Tres halcones para Tamerlán', novela basada en la embajada que Enrique III de Castilla envió a Samarcanda en 1403 con Ruy González de Clavijo. Explica el contexto político de la misión, la búsqueda de una alianza frente a los turcos, el valor simbólico de los halcones como regalo y el choque cultural que vivieron los castellanos en la corte de Tamerlán. - 'Materia reservada': Fernando Rueda conversa con Mark Rossini, exagente del FBI, y con el periodista Álvaro Soto, autor de 'Agente Rossini'. Rossini sostiene que la CIA le impidió trasladar al FBI información sobre dos miembros de Al Qaeda con visado para entrar en Estados Unidos y que ello pudo haber cambiado la historia del 11-S. Se analizan las posibles razones, desde la relación con Arabia Saudí hasta la rivalidad entre agencias o un intento de reclutamiento, y la huella personal que aquello le dejó. - 'El sexto sentido': la neurocientífica Ana Ibáñez, au",
       "published_at": "2026-12-27T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/3Lxxh3HMX4lDJg1lQYJ6Vz",
       "episode_url": "https://open.spotify.com/episode/3Lxxh3HMX4lDJg1lQYJ6Vz",
@@ -35,6 +35,42 @@
       "episode_url": "https://open.spotify.com/episode/5dzqeGjmUrsfevfMvhvni3",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a3abac7be9023aa1a0bf596f2",
       "duration_ms": 3430704,
+      "explicit": false
+    },
+    {
+      "id": "arte-compacto-2cRbJZ4vB9VWr5c9arMH60",
+      "podcast_id": "arte-compacto",
+      "title": "101. El Museo Castagnino, desde Rosario, Argentina",
+      "description": "Arte compacto llega a Argentina. Grabamos en Rosario en el Museo Municipal de Bellas Artes Juan B. Castagnino, que acaba de cumplir 89 años, rodeados de decenas de esculturas y con el imponente 'Coro de labradores’ de Alfredo Guido a nuestras espaldas. Y con un público en directo muy caluroso en todos los sentidos: el calor húmedo rosarino nos ha desbordado como si fueran las aguas del Paraná.Nos acompañan Melania Toia, directora ejecutiva del Castagnino+macro, y María de la Paz López Carvajal, conservadora de sus colecciones con un vínculo muy especial con el Museo del Prado (escuchad, escuchad), para hablar del pasado, el presente y el futuro de una institución clave en la vida cultural rosarina: su edificio patrimonial, su papel educativo, el reto de la ampliación que están a punto de inaugurar y el de seguir seduciendo al público local para que vuelva.Mientras nos pasamos un mate riquísimo en el que somos totalmente inexpertos, hablamos de Juan B. Castagnino como coleccionista ejem",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2cRbJZ4vB9VWr5c9arMH60",
+      "episode_url": "https://open.spotify.com/episode/2cRbJZ4vB9VWr5c9arMH60",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab14549c8f1b7394af32fbd1d",
+      "duration_ms": 3895840,
+      "explicit": false
+    },
+    {
+      "id": "deforme-semanal-04VuGWARU75aLJkKQmmM30",
+      "podcast_id": "deforme-semanal",
+      "title": "10x08 - LA QUEJA",
+      "description": "Hoy estamos en Valencia, top sitios del mundo mundial, post elecciones, arrepentidas de todo nuestro optimismo. Después del shock, viene LA QUEJA. Aunque este episodio podría llamarse, como nos llaman por ahí los niños “señoras locas que dicen la verdad”. Nosotras somos profesionales de la queja, eso es así. Pero dice Lucía que se ha dado cuenta de que ella, lejos de ser una quejica, se infraqueja. Lo que viene siendo ser muy sufrida y sus consecuencias, como por ejemplo acabar quedando con gente que no te cae tan bien y que quiere ser tu amiga a toda costa y te parte la tarde con un café aburridísimo porque es pronto para beber. Autodestruirse une mucho, la destrucción en general. No es que queramos gente mala, es que queremos gente pícara, que se ría, que lo pase bien, que no nos corte el coti. Odiamos a la gente que nos corta el coti. Hablamos del libro La queja de la modernidad, y de una reflexión en él que dice que la queja es una gran manera de mantener viva una relación, de reco",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/04VuGWARU75aLJkKQmmM30",
+      "episode_url": "https://open.spotify.com/episode/04VuGWARU75aLJkKQmmM30",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
+      "duration_ms": 5956120,
+      "explicit": false
+    },
+    {
+      "id": "el-orden-mundial-4CLyF8bUIaeXT9epbwtyDl",
+      "podcast_id": "el-orden-mundial",
+      "title": "El Orden Mundial | De Cuba a Sajonia-Anhalt: el año en que lo excepcional se volvió normal",
+      "description": "Eduardo Saldaña analiza el movimiento militar de Estados Unidos en torno a Cuba y ve cada vez más probable algún tipo de acción de Donald Trump, que a su juicio sería un error estratégico y un precedente muy peligroso para el orden internacional. En el balance de 2026, sitúa la guerra de Irán, iniciada con la ofensiva estadounidense e israelí en la que murió el ayatolá Jameneí, como la crisis que probablemente más ha marcado el año, y describe la relación entre Washington y Pekín como una calma tensa en plena pugna tecnológica. En Europa, advierte de un giro hacia la derecha y de la normalización de la derecha radical, con la llegada de Alternativa para Alemania al Gobierno de Sajonia-Anhalt como ejemplo más destacado. De cara a 2027, prevé otro año convulso, con un Trump más beligerante en política exterior y sin una solución clara para la guerra de Ucrania. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4CLyF8bUIaeXT9epbwtyDl",
+      "episode_url": "https://open.spotify.com/episode/4CLyF8bUIaeXT9epbwtyDl",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a2d30f78126bf35bedfa8a128",
+      "duration_ms": 924029,
       "explicit": false
     },
     {
@@ -83,6 +119,18 @@
       "episode_url": "https://open.spotify.com/episode/1a6GpsKU9O9qIPqywkLw7i",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a0283ae9792cc741af081348c",
       "duration_ms": 1773923,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-5fVrbsaaKGt1DFzcVvV1R9",
+      "podcast_id": "ser-historia",
+      "title": "SER Historia | 25 años de Cartagena Puerto de Culturas",
+      "description": "Comenzamos el último programa de este año 2026 en Cartagena, donde celebramos los 25 años de Cartagena Puerto de Culturas. Iniciamos el viaje con el cronovisor de Jesús Callejo, en el que descubrimos la historia del cantón de esta ciudad de la Región de Murcia y cómo en el siglo XIX estuvo a punto, dicen, de ser un nuevo estado de Estados Unidos. José Antonio Martínez López, arqueólogo y experto en historia militar, nos lo cuenta. Seguidamente, Noelia Arroyo, alcaldesa de Cartagena, nos presenta la riqueza y variedad del patrimonio cartagenero. Hay un hallazgo que en las últimas semanas ha sido primera página de muchos medios internacionales y de todos los nacionales: el hallazgo de más de 400 cráneos en el anfiteatro de Cartagena. La historia de este hallazgo nos la cuentan Francisco Fernández Matallana, codirector del yacimiento, y María Habert Uriarte, antropóloga. Acabamos nuestro programa descubriendo el cuarto de siglo que acaba de cumplir Cartagena Puerto de Culturas. Su gerente",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5fVrbsaaKGt1DFzcVvV1R9",
+      "episode_url": "https://open.spotify.com/episode/5fVrbsaaKGt1DFzcVvV1R9",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
+      "duration_ms": 5869218,
       "explicit": false
     },
     {
@@ -6650,18 +6698,6 @@
       "explicit": false
     },
     {
-      "id": "ser-historia-7cEljZqQaihRYGc1a8CwIx",
-      "podcast_id": "ser-historia",
-      "title": "Cronovisor | Benjamin Franklin: el sabio que experimentaba con todo",
-      "description": "demás de político y uno de los padres de la independencia de Estados Unidos, Benjamin Franklin fue científico, inventor y escritor. Esta semana descubrimos en el cronovisor de Jesús Callejo a todo un hombre de conocimiento, cultura y sabiduría",
-      "published_at": "2026-10-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7cEljZqQaihRYGc1a8CwIx",
-      "episode_url": "https://open.spotify.com/episode/7cEljZqQaihRYGc1a8CwIx",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0283ae9792cc741af081348c",
-      "duration_ms": 2225711,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-3o1AdftDe0wRj1lYfEjMp9",
       "podcast_id": "el-abrazo-del-oso",
       "title": "Romanos - Gladiadores",
@@ -12770,18 +12806,6 @@
       "explicit": false
     },
     {
-      "id": "el-orden-mundial-5lgmv1DC1jhUJc1KPJnicM",
-      "podcast_id": "el-orden-mundial",
-      "title": "El Orden Mundial: Zaporiyia y el Donbás, principales escollos en el plan de paz para Ucrania",
-      "description": "Este episodio de EOM aborda diversos acontecimientos políticos y geopolíticos ocurridos en 2025, incluyendo la reunión entre Trump y Zelenski en Florida, la guerra en Ucrania, los conflictos en Oriente Medio, las protestas en Asia y América Latina, el avance de la derecha radical en Europa, y los cambios de liderazgo en países como Corea del Sur, Japón y el Vaticano. Fernando Arancón y Eduardo Saldaña comentan cómo estos eventos han marcado el panorama internacional, con un enfoque en el papel de Estados Unidos y la \"doctrina Trump\" que ha acelerado la demolición del orden internacional liberal. Sin embargo, el presidente de Ucrania, Volodímir Zelenski​ ha tratado de dibujar las 'líneas rojas' existentes en el borrador del plan de paz horas antes de reunirse con el presidente Trump. También se analizan las implicaciones de estos acontecimientos a nivel doméstico en Estados Unidos, como el retroceso de las libertades y el avance del autoritarismo. Se presenta 2025 como un año clave que ",
-      "published_at": "2025-12-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5lgmv1DC1jhUJc1KPJnicM",
-      "episode_url": "https://open.spotify.com/episode/5lgmv1DC1jhUJc1KPJnicM",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a96842fbafee38a648c2a5fb8",
-      "duration_ms": 1120627,
-      "explicit": false
-    },
-    {
       "id": "cualquier-tiempo-pasado-3IHpDzEVqQOOaMTViNbSMy",
       "podcast_id": "cualquier-tiempo-pasado",
       "title": "Cualquier tiempo pasado fue anterior | Pajas de pesebre, pañales cagados, leches de vírgenes, suspiros de España",
@@ -14375,30 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/4UaHS5rja6qmHiqS987BkD",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8adc2d4e72145432565cc3d75b",
       "duration_ms": 3285120,
-      "explicit": false
-    },
-    {
-      "id": "histocast-0I6jBp4jUPxKzEmEQoWGPC",
-      "podcast_id": "histocast",
-      "title": "HistoCast 315 - La enfermedad en la Historia II",
-      "description": "Esto es HistoCast. No es Esparta pero casi. Seguimos con saga para tratar la enfermedad a lo largo de la Historia y el impacto en ella. Por supuesto lo hacemos con Pablo Marina Losada acompañado por @goyix_salduero.Presentación de PabloSecciones Historia: - Resumen - 8:56 - Edad Media - 17:46 - Respuesta en el medievo - 1:07:00 - Hospitales - 1:57:36 - Reyes Católicos - 2:45:07 - La Peste Negra - 3:35:35 - El impacto - 4:05:35",
-      "published_at": "2025-03-31T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0I6jBp4jUPxKzEmEQoWGPC",
-      "episode_url": "https://open.spotify.com/episode/0I6jBp4jUPxKzEmEQoWGPC",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad7e4d82af9b961e288d73494",
-      "duration_ms": 17351936,
-      "explicit": false
-    },
-    {
-      "id": "biblioteca-publica-7FDlyQujWPGJ2voRJE4mSQ",
-      "podcast_id": "biblioteca-publica",
-      "title": "HISTORIAS PARA ANORMALES 06",
-      "description": "El libro de Jason Offutt está repleto de historias que van desde lo espeluznante hasta lo escalofriante, y desde lo extraño hasta lo sorprendente. Los cuentos de hombres lobo arrasadores se combinan cómodamente con relatos salvajes de monstruos de lago de cuello largo. Historias de mamuts vivos y poderosos; de feroces humanoides alados; de gnomos malvados y espeluznantes; y de los hombres salvajes de los bosques, te hará reflexionar sobre cuánto sabemos (o no sabemos) sobre los Estados Unidos y lo que realmente se esconde en sus bosques, ríos, lagos, bosques y cuevas.Nos encantan los libros y compartimos nuestro gusto por la lectura. Hablamos de cómics y libros, también publicamos noticias del mundo literario y lo que se nos ocurra sobre lo que amamos, los libros.Tienda: https://www.redbubble.com/people/bpmundial/shop?asc=uApóyenos con una donación en:https://www.patreon.com/bpmundialhttps://ko-fi.com/bpmundialhttps://www.paypal.me/bpmundialhttps://streamlabs.com/bpmundialhttps://strea",
-      "published_at": "2025-03-27T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
-      "episode_url": "https://open.spotify.com/episode/7FDlyQujWPGJ2voRJE4mSQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae10eb7adf567c75a09c54699",
-      "duration_ms": 4056111,
       "explicit": false
     }
   ],
