@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-26T21:48:22.240922+00:00",
+  "updated_at": "2026-12-27T05:42:58.967260+00:00",
   "episodes": [
+    {
+      "id": "un-libro-una-hora-0JGR6o8LjsKuJVQ0yMG5o5",
+      "podcast_id": "un-libro-una-hora",
+      "title": "'Un libro por Navidad', los relatos de la primera mujer en ganar el Nobel de Literatura",
+      "description": "Selma Lagerlöf fue la primera mujer en obtener el Premio Nobel de Literatura, en 1909. (Mårbaka, Suecia, 1858-1940. Es la autora de, entre otras obras, La saga de Gösta Berling, Jerusalén o El maravilloso viaje de Nils Holgersson a través de Suecia. 'Un libro por Navidad' reúne cuentos navideños escritos entre 1894 y 1945.",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0JGR6o8LjsKuJVQ0yMG5o5",
+      "episode_url": "https://open.spotify.com/episode/0JGR6o8LjsKuJVQ0yMG5o5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
+      "duration_ms": 3148512,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-3Lxxh3HMX4lDJg1lQYJ6Vz",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La Rosa de los Vientos 27/12/2026",
+      "description": "Escucha el programa completo de 'La Rosa de los Vientos', conducido por de Bruno Cardeñosa y Silvia Casasola. Historia, misterio, investigación y relatos de las madrugadas del sábado y del domingo en Onda Cero. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3Lxxh3HMX4lDJg1lQYJ6Vz",
+      "episode_url": "https://open.spotify.com/episode/3Lxxh3HMX4lDJg1lQYJ6Vz",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a40353f86b6ae2f4df8f7a764",
+      "duration_ms": 14339520,
+      "explicit": false
+    },
+    {
+      "id": "sucedio-una-noche-5dzqeGjmUrsfevfMvhvni3",
+      "podcast_id": "sucedio-una-noche",
+      "title": "Sucedió una noche colección | Especial Navidades",
+      "description": "Felices fiestas a todos. En este especial de colección hemos recuperado algunos reportajes ya emitidos en “Sucedió una noche” que tratan temas de las fechas en las que nos encontramos. Os vamos a contar, por ejemplo, cómo ha mostrado el cine la Natividad, es decir, el nacimiento de Jesús. Os proponemos también siete clásicos navideños de cine clásico, de esos con buenos sentimientos, risas, lágrimas e ingenuos a más no poder. Nos prepararemos para la Nochevieja hablando del fin de año tal y como lo hemos visto en un montón de películas. Y para los que no se cortan nada esa noche y no reparan en excesos, tenemos un reportaje de otro clásico de estas fiestas que también viven, vivimos, algunos: la resaca de Año Nuevo.",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5dzqeGjmUrsfevfMvhvni3",
+      "episode_url": "https://open.spotify.com/episode/5dzqeGjmUrsfevfMvhvni3",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3abac7be9023aa1a0bf596f2",
+      "duration_ms": 3430704,
+      "explicit": false
+    },
+    {
+      "id": "un-libro-una-hora-0u349ZhjJpPdxl6PNHK4N6",
+      "podcast_id": "un-libro-una-hora",
+      "title": "Un autor en una hora | Las Hermanas Brontë",
+      "description": "En este episodio les contamos la vida de las hermanas Brontë a través de sus obras: Charlotte Brontë (1816-1855), autora de 'Jane Eyre', 'Vilette' y 'Shirley'; Emily Brontë (1818-1848), autora de 'Cumbres borrascosas'; y Anne Brontë (1820-1849), autora de 'Agnes Grey' y 'La inquilina de Wilfell Hall'.",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0u349ZhjJpPdxl6PNHK4N6",
+      "episode_url": "https://open.spotify.com/episode/0u349ZhjJpPdxl6PNHK4N6",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8acc500dee54aa4d8ea3b422f1",
+      "duration_ms": 3314784,
+      "explicit": false
+    },
     {
       "id": "la-estacion-azul-4OplBkD3l4j3aTKxfk5q0d",
       "podcast_id": "la-estacion-azul",
@@ -23,6 +71,30 @@
       "episode_url": "https://open.spotify.com/episode/6GgkRh0y5WUBusfvLd729A",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
       "duration_ms": 5342357,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-1a6GpsKU9O9qIPqywkLw7i",
+      "podcast_id": "ser-historia",
+      "title": "Cronovisor | Cartagena, el cantón que puso en jaque a una república",
+      "description": "Pocos saben que en 1873 Cartagena quiso ser un estado más de Estados Unidos. En este cronovisor, Jesús Callejo y José Antonio Martínez López, arqueólogo y experto en historia militar, nos descubren una historia curiosa y desconocida de la ciudad",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1a6GpsKU9O9qIPqywkLw7i",
+      "episode_url": "https://open.spotify.com/episode/1a6GpsKU9O9qIPqywkLw7i",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a0283ae9792cc741af081348c",
+      "duration_ms": 1773923,
+      "explicit": false
+    },
+    {
+      "id": "el-abrazo-del-oso-0D3sNRUMq0sHII8BUceU9u",
+      "podcast_id": "el-abrazo-del-oso",
+      "title": "Podcast: Lorca - Más allá de La Bola Negra",
+      "description": "En mayo de 2026 se estrenaba oficialmente en Cannes La bola negra, la película de “los Javis” que recoge y desarrolla en una de sus tramas la obra teatral homónima que Lorca dejó apenas esbozada antes de su muerte. Una película en camino de ser de las cintas con mayor éxito internacional del cine español. De la obra original, que pretendía ser un drama realista (no poético) y que está subtitulada como Drama de costumbres actuales, se conservan tan solo cuatro páginas (celosamente conservadas entre los documentos de la familia Lorca) que incluyen la lista de personajes (36, la de mayor número de toda la producción lorquiana), la acotación inicial y un pequeño diálogo entre el protagonista, Carlos, y su hermana, que le recrimina que pase tanto tiempo encerrado en casa, mientras ella, que desearía salir y lanzar jabalinas, se ve obligada a permanecer en casa endulzando naranjas. Sabemos de su argumento a través de las cartas que Lorca dirigió a sus amigos, especialmente a Cipriano Rivas C",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0D3sNRUMq0sHII8BUceU9u",
+      "episode_url": "https://open.spotify.com/episode/0D3sNRUMq0sHII8BUceU9u",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8abc6b810e742cecc1d7022eec",
+      "duration_ms": 6577536,
       "explicit": false
     },
     {
@@ -2759,18 +2831,6 @@
       "episode_url": "https://open.spotify.com/episode/3SRz8Nny9p5Y6ViC8CryMP",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a33d33a62d0f1be5db06e2935",
       "duration_ms": 1958250,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-4enYYeFQOhVb2UDvAMROdh",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Black Future | Amsterdam, 2080: una Europa congelada por el colapso de la corriente del Atlántico",
-      "description": "Mado Martínez imagina en 'Black Future' un 2080 en el que el colapso de la corriente del Atlántico ha sumido a Ámsterdam en un frío extremo, con escasez de electricidad y alimentos. La pareja protagonista, Clara y Erik, intenta huir hacia España buscando tierras cultivables, pero descubre que grandes fondos de inversión y multimillonarios ya controlan buena parte de las explotaciones agrícolas. El relato, basado en estudios científicos reales sobre el debilitamiento de esa corriente oceánica, plantea un éxodo climático inverso, con europeos buscando refugio en el sur mientras otras regiones del planeta enfrentan inundaciones y sequías. Martínez advierte que, aunque se trata de un ejercicio de ficción especulativa, varios de los fenómenos que describe ya están en marcha. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4enYYeFQOhVb2UDvAMROdh",
-      "episode_url": "https://open.spotify.com/episode/4enYYeFQOhVb2UDvAMROdh",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a26ca1b23e852e891b6bf3300",
-      "duration_ms": 946005,
       "explicit": false
     },
     {
@@ -6599,18 +6659,6 @@
       "episode_url": "https://open.spotify.com/episode/7cEljZqQaihRYGc1a8CwIx",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a0283ae9792cc741af081348c",
       "duration_ms": 2225711,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-19nlGQdi3E28WM0Uv6qa1A",
-      "podcast_id": "ser-historia",
-      "title": "SER Historia | Benjamin Franklin, un polímata en EE. UU",
-      "description": "En 2026 hemos celebrado el 250.º aniversario de la independencia de Estados Unidos. En esa historia, la figura de Benjamin Franklin es fundamental. Él es el protagonista del cronovisor de Jesús Callejo. Después nos adentramos en el mundo de la música. Acaba de estrenarse la película Chopin (Michał Kwieciński, 2025). La pianista Ana Guijarro nos habla de esta figura tan emblemática de la historia de la música. Guillermo Balmori, en su sección «Sala de cine», nos trae a Marilyn Monroe. Y acabamos el programa con Fernando Muñiz, autor de Mundo estrambótico (2026), una colección de historias curiosas y singulares que van más allá de los grandes nombres y las batallas",
-      "published_at": "2026-10-17T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/19nlGQdi3E28WM0Uv6qa1A",
-      "episode_url": "https://open.spotify.com/episode/19nlGQdi3E28WM0Uv6qa1A",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5998942,
       "explicit": false
     },
     {
@@ -11270,18 +11318,6 @@
       "explicit": false
     },
     {
-      "id": "un-libro-una-hora-4517z7EOn40Rqirj2DMgZj",
-      "podcast_id": "un-libro-una-hora",
-      "title": "'Con el viento solano', una novela sobre la fatalidad",
-      "description": "Ignacio Aldecoa (Vitoria, 1925-Madrid, 1969) se dedicó al cultivo del cuento, género del que fue sin duda un maestro. Su novelística, reducida a cuatro títulos: 'El fulgor y la sangre', 'Con el viento solano', 'Gran sol' y 'Parte de una historia'. 'Con el viento solano' se publicó en 1956.",
-      "published_at": "2026-04-19T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4517z7EOn40Rqirj2DMgZj",
-      "episode_url": "https://open.spotify.com/episode/4517z7EOn40Rqirj2DMgZj",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
-      "duration_ms": 3223488,
-      "explicit": false
-    },
-    {
       "id": "sucedio-una-noche-06TNKnAGmOpbbLxyFltQSI",
       "podcast_id": "sucedio-una-noche",
       "title": "‘Capitanes intrépidos’, Otto Preminger y ‘Los olvidados’",
@@ -11411,18 +11447,6 @@
       "episode_url": "https://open.spotify.com/episode/6gsmOjbIDmeQeAZLzy8szo",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a795958fcc12d1397b5ddb6df",
       "duration_ms": 10866752,
-      "explicit": false
-    },
-    {
-      "id": "un-libro-una-hora-73oHCHwWoWHS9OEvxcHsro",
-      "podcast_id": "un-libro-una-hora",
-      "title": "'Madona con abrigo de piel', un clásico de la literatura turca",
-      "description": "Sabahattin Ali (1907-1948) fue uno de los pioneros de la literatura turca moderna. Educado en Turquía y Alemania, escribió poesía, novelas y relatos. Hombre de letras, gran erudito y socialista convencido, fue propietario y editor de un popular semanario de sátira política en los años cuarenta. 'Madona con abrigo de piel' fue editada en formato de libro en 1943, aunque fue publicada por entregas en un periódico entre 1940 y 1941.",
-      "published_at": "2026-04-12T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/73oHCHwWoWHS9OEvxcHsro",
-      "episode_url": "https://open.spotify.com/episode/73oHCHwWoWHS9OEvxcHsro",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
-      "duration_ms": 3247392,
       "explicit": false
     },
     {
@@ -11663,18 +11687,6 @@
       "episode_url": "https://open.spotify.com/episode/17GLcF6VFcXzobBTXTrg2n",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a6ef20da64b25a00314f94bb8",
       "duration_ms": 1447627,
-      "explicit": false
-    },
-    {
-      "id": "el-abrazo-del-oso-5FKMmO8pHyg1zTJEGqpzn7",
-      "podcast_id": "el-abrazo-del-oso",
-      "title": "Napoleón - El General Revolucionario",
-      "description": "Premium anual en oferta exclusiva para oyentes de El Abrazo del Oso: https://www.ivoox.vip/premium?affiliate-code=54aa1e717bf882368a5fa4f18bf67c3f En la raíz más profunda y firme de la Europa moderna. Entre la leyenda brillante de los grandes generales de la historia y del gobierno ilustrado de la gran patria francesa; y la oscura leyenda de la tiranía y la guerra que determinó la muerte de cientos de miles, encontramos al protagonista de nuestro programa de hoy. El pequeño cabo, el gran general. Aquel que transitó desde la Revolución Francesa por la liberación del pueblo y la burguesía emergente, hasta el imperio a mayor gloria de un solo hombre. Hoy, junto a Francisco José García, y desde su análisis, conocemos la primera parte de la historia de un hombre clave del inicio del siglo XIX, aquel que exportó con sus ejércitos por toda Europa los valores de la Revolución francesa: Napoleón Bonaparte. Episodio remasterizado el 29 de marzo de 2026. Emitido originalmente el 16 de junio de 20",
-      "published_at": "2026-03-28T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5FKMmO8pHyg1zTJEGqpzn7",
-      "episode_url": "https://open.spotify.com/episode/5FKMmO8pHyg1zTJEGqpzn7",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5bbeacc392c0754975cf07ff",
-      "duration_ms": 7440576,
       "explicit": false
     },
     {
@@ -12131,18 +12143,6 @@
       "episode_url": "https://open.spotify.com/episode/46BLG9QkXQV8nDADemMG2x",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8af3e1d6bc414f24daf475be5b",
       "duration_ms": 7035390,
-      "explicit": false
-    },
-    {
-      "id": "sucedio-una-noche-40hIwiXoS209bPxiQAB5Km",
-      "podcast_id": "sucedio-una-noche",
-      "title": "‘Tras el corazón verde’, Robert Rossen y Margaret White",
-      "description": "El aniversario de esta semana nos lleva a recordar a un director estadounidense de indudable talento pero poco conocido por el gran público: Robert Rossen, autor de películas como “Cuerpo y alma”, “El político” o “El buscavidas”. La actriz que acompañaba a Paul Newman en “El buscavidas” precisamente, Piper Laurie, pone rostro también a la villana de esta semana en nuestra serie “Esos tipos a los que nos encanta odiar”. Se trata de Margaret White, la fanática religiosa que hacía la vida imposible a Sissy Spacek en “Carrie” de Brian De Palma. Charlamos con la actriz Elena Furiase y en la sección dedicada al cine de aventuras tenemos una película ochentera: “Tras el corazón verde”, dirigida por Robert Zemeckis y protagonizada por Katheleen Turner y Michael Douglas.",
-      "published_at": "2026-02-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/40hIwiXoS209bPxiQAB5Km",
-      "episode_url": "https://open.spotify.com/episode/40hIwiXoS209bPxiQAB5Km",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a60bebcd377cff3a3a0d05f55",
-      "duration_ms": 3397616,
       "explicit": false
     },
     {
