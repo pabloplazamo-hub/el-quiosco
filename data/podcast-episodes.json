@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:14:09.392268+00:00",
+  "updated_at": "2026-12-27T22:15:18.354616+00:00",
   "episodes": [
     {
       "id": "un-libro-una-hora-0JGR6o8LjsKuJVQ0yMG5o5",
@@ -14,6 +14,18 @@
       "explicit": false
     },
     {
+      "id": "todo-concostrina-28YdT8ggSZAYR1zi35a3fp",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Pizarro, a la caza del tesoro",
+      "description": "El extremeño Francisco de Pizarro fue uno de los primeros que se apuntó a la conquista de América. Llegó como vulgar soldado, que, por ser muy bien mandado, acabo bien establecido en Centroamérica gestionando tierras y ganado. Pero como la mayoría de los exploradores, también viajó obsesionado por hacerse con los metales preciosos de los que había oído hablar. Nuevo Cualquier Tiempo Pasado Fue Anterior de Nieves Concostrina y su equipo: la música y los libros de Emma Vallespinós, el arte con Ana Valtierra, la producción de Pepe Rubio y la entrevista de Jesús Pozo, con Joaquín Araújo y su visión actual de Extremadura. Y en la técnica, María Jesús Rodríguez.",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/28YdT8ggSZAYR1zi35a3fp",
+      "episode_url": "https://open.spotify.com/episode/28YdT8ggSZAYR1zi35a3fp",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3160607,
+      "explicit": false
+    },
+    {
       "id": "la-rosa-de-los-vientos-3Lxxh3HMX4lDJg1lQYJ6Vz",
       "podcast_id": "la-rosa-de-los-vientos",
       "title": "La Rosa de los Vientos 27/12/2026 | El 11-S, Tamerlán y un poltergeist",
@@ -23,6 +35,18 @@
       "episode_url": "https://open.spotify.com/episode/3Lxxh3HMX4lDJg1lQYJ6Vz",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a40353f86b6ae2f4df8f7a764",
       "duration_ms": 14339520,
+      "explicit": false
+    },
+    {
+      "id": "cualquier-tiempo-pasado-07A699TeJZO8hAR0a9IWes",
+      "podcast_id": "cualquier-tiempo-pasado",
+      "title": "Cualquier tiempo pasado fue anterior | Pizarro, a la caza del tesoro",
+      "description": "El extremeño Francisco de Pizarro fue uno de los primeros que se apuntó a la conquista de América. Llegó como vulgar soldado, que, por ser muy bien mandado, acabo bien establecido en Centroamérica gestionando tierras y ganado. Pero como la mayoría de los exploradores, también viajó obsesionado por hacerse con los metales preciosos de los que había oído hablar. Nuevo Cualquier Tiempo Pasado Fue Anterior de Nieves Concostrina y su equipo: la música y los libros de Emma Vallespinós, el arte con Ana Valtierra, la producción de Pepe Rubio y la entrevista de Jesús Pozo, con Joaquín Araújo y su visión actual de Extremadura. Y en la técnica, María Jesús Rodríguez.",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/07A699TeJZO8hAR0a9IWes",
+      "episode_url": "https://open.spotify.com/episode/07A699TeJZO8hAR0a9IWes",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8adc2d4e72145432565cc3d75b",
+      "duration_ms": 3160632,
       "explicit": false
     },
     {
@@ -130,7 +154,7 @@
       "spotify_url": "https://open.spotify.com/episode/5fVrbsaaKGt1DFzcVvV1R9",
       "episode_url": "https://open.spotify.com/episode/5fVrbsaaKGt1DFzcVvV1R9",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5869218,
+      "duration_ms": 5869244,
       "explicit": false
     },
     {
@@ -7586,18 +7610,6 @@
       "explicit": false
     },
     {
-      "id": "todo-concostrina-5XSvskpdSNnrUmnIDGFDhD",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 28 de septiembre 1936: Franco, el jefe “mientras dure la guerra”",
-      "description": "Nieves Concostrina relata como el 28 de septiembre de 1936, los generales golpistas se reunieron en Salamanca y nombraron a Francisco Franco jefe del Gobierno del Estado \"mientras dure la guerra\".",
-      "published_at": "2026-09-28T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5XSvskpdSNnrUmnIDGFDhD",
-      "episode_url": "https://open.spotify.com/episode/5XSvskpdSNnrUmnIDGFDhD",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 842057,
-      "explicit": false
-    },
-    {
       "id": "documentos-rne-7rJeFNLohKoGlXz5LbDoKk",
       "podcast_id": "documentos-rne",
       "title": "Eugenia de Montijo, emperatriz española de los franceses",
@@ -10031,18 +10043,6 @@
       "episode_url": "https://open.spotify.com/episode/3qtGDRGSUdgZ89M9IF4jDt",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a5f6d1835778305a18a758de7",
       "duration_ms": 4725353,
-      "explicit": false
-    },
-    {
-      "id": "no-es-el-fin-del-mundo-4Fk1sWv0xKvJ6teiCpTAJN",
-      "podcast_id": "no-es-el-fin-del-mundo",
-      "title": "280. Palantir: el control tecnológico de la defensa, con Marta Peirano",
-      "description": "Palantir es una empresa tecnológica que da servicio a la CIA, el Mossad y los cuerpos de control migratorio de Estados Unidos. Sus fundadores, Peter Thiel y Alex Karp, defienden que Silicon Valley tiene una \"deuda moral\" con la defensa de la civilización occidental y que la tecnología debe ponerse al servicio de la seguridad y la guerra. Pero, ¿qué hace exactamente Palantir? ¿Qué ideología hay detrás de su software de vigilancia? ¿Hasta qué punto estas empresas privadas están influyendo en las decisiones de los gobiernos? ¿Y qué riesgos supone para nuestras democracias la creciente alianza entre Silicon Valley y el complejo militar? Hoy en \"No es el fin del mundo\" hablamos de Palantir y el control tecnológico de la defensa con Marta Peirano, periodista experta en tecnología. Libros recomendados: El pequeño libro rojo del activista en la red - Marta Peirano (Roca Editorial de Libros) El enemigo conoce el sistema - Marta Peirano (Debate) Contra el futuro - Marta Peirano (Debate) El filós",
-      "published_at": "2026-06-18T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4Fk1sWv0xKvJ6teiCpTAJN",
-      "episode_url": "https://open.spotify.com/episode/4Fk1sWv0xKvJ6teiCpTAJN",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aab196f8de2326672656d6808",
-      "duration_ms": 7276202,
       "explicit": false
     },
     {
