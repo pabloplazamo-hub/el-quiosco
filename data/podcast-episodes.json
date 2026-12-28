@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-27T22:15:18.354616+00:00",
+  "updated_at": "2026-12-28T06:27:05.604968+00:00",
   "episodes": [
+    {
+      "id": "la-rosa-de-los-vientos-56Uzs4WDVShjkjtBVdkmza",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La Rosa de los Vientos 28/12/2026 | Caníbales, dioses del Olimpo y la IA",
+      "description": "En este programa: - Entrevista a Miguel Botella: El catedrático emérito de Antropología Física de la Universidad de Granada aborda las evidencias de canibalismo neolítico halladas en cuevas granadinas. Explica las marcas que presentan los huesos y el uso de cráneos como recipientes, y defiende que, a su juicio, algunos grupos consumían a sus propios muertos para que siguieran formando parte de ellos. - 'Sin límites': Álvaro Anula nos lleva al Monte Olimpo para recorrer sus mitos y leyendas: el trono de Zeus, una cueva ligada a una sociedad secreta, la historia de la santa doncella Agia Kori, desapariciones, extrañas criaturas femeninas y supuestos avistamientos de ovnis. - 'Mujeres con alma': La escritora Elena Medel reivindica a Josefina Manresa, viuda de Miguel Hernández. Su historia de amor, las penurias tras la Guerra Civil, la defensa del legado del poeta y el valor literario de sus memorias. - 'La puerta del misterio': Juan Fernández Krohn, el sacerdote que atacó con una bayoneta",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/56Uzs4WDVShjkjtBVdkmza",
+      "episode_url": "https://open.spotify.com/episode/56Uzs4WDVShjkjtBVdkmza",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aaef3818ac725dbef4993b3ab",
+      "duration_ms": 13316231,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-66Q7xGKKTTw4ed9nKnUqiD",
+      "podcast_id": "un-tema-al-dia",
+      "title": "El año de Ceuta, laboratorio para Marruecos y Vox",
+      "description": "El año está terminando y esta es una de las historias de 2026. El 30 de julio más de 70.000 personas entraron desde Marruecos por la frontera de Ceuta. Cientos de personas murieron aquel día y, en ese instante, se inició un conflicto humanitario y político que ha lastrado al Gobierno, hoy en funciones. Esa es una historia que luego desencadenó en otras muchas historias. A lo largo de estos meses en elDiario.es y en este podcast te hemos contado, de la mano de la periodista Gabriela Sánchez, con la que hablamos en este episodio especial, que decenas de migrantes han denunciado palizas y tratos vejatorios por parte de patrullas de militares en la ciudad. Testimonios, vídeos y un informe de Amnistía Internacional que hablaba de “torturas” por parte de las Fuerzas Armadas. Pasaron las semanas y pudimos publicar en exclusiva que un grupo de militares españoles en servicio en la ciudad autónoma describen entre risas algunos detalles de muchas de estas prácticas abusivas en una conversación d",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/66Q7xGKKTTw4ed9nKnUqiD",
+      "episode_url": "https://open.spotify.com/episode/66Q7xGKKTTw4ed9nKnUqiD",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4a22cac2492ac3f1e56fa93e",
+      "duration_ms": 1194016,
+      "explicit": false
+    },
+    {
+      "id": "no-es-el-fin-del-mundo-74oiGyKRET3nGIH1ay26k1",
+      "podcast_id": "no-es-el-fin-del-mundo",
+      "title": "330. En la mente de Fidel y Raúl Castro",
+      "description": "Fidel Castro prometió devolver a Cuba la Constitución de 1940, con elecciones y libertad de prensa, pero acabó gobernando la isla durante medio siglo junto a su hermano Raúl. ¿Cómo acaba el hijo de un terrateniente gallego liderando una revolución comunista? Fernando Arancón, David Gómez y Franco Delle Donne recorren la vida y las ideas de Fidel y Raúl, de Martí a Marx y del asalto al Moncada a la crisis de los misiles, Angola y el Período Especial. Y todo con una pregunta de fondo: con Cuba a oscuras y Estados Unidos al acecho, ¿estamos ante el final del castrismo? Este episodio cuenta con una mención publicitaria de Filmin, donde puedes ver el documental NAZA desde el 21 de diciembre: 💟 Si te gusta este podcast, síguelo para no perderte nuestros episodios semanales. Y si puedes, ¡recomiéndanos a tus amigos, conocidos y familia!⭐️ Pon 5 estrellitas donde escuches el podcast (dale a la campana de Spotify o YouTube, suscríbete desde iVoox, dale al \"+\" de arriba a la derecha de Apple Pod",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/74oiGyKRET3nGIH1ay26k1",
+      "episode_url": "https://open.spotify.com/episode/74oiGyKRET3nGIH1ay26k1",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aca915921f6e017da3d671e94",
+      "duration_ms": 6664680,
+      "explicit": false
+    },
     {
       "id": "un-libro-una-hora-0JGR6o8LjsKuJVQ0yMG5o5",
       "podcast_id": "un-libro-una-hora",
@@ -2891,18 +2927,6 @@
       "episode_url": "https://open.spotify.com/episode/07avAG9HwaCUl4tAE0NNHS",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a496d6d28d044a1679af1c957",
       "duration_ms": 910720,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-3SRz8Nny9p5Y6ViC8CryMP",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Mujeres con alma | Laura Guglielmi: \"Mary Shelley tuvo que construirse a sí misma en un mundo que no estaba preparado para aceptar su talento\"",
-      "description": "La periodista y escritora italiana Laura Guglielmi, ganadora del Premio Carlo Bo-Giovanni Descalzo con su novela 'Mary Shelley', repasa la vida de la autora de 'Frankenstein', escrita con tan solo 18 años durante aquel verano sin sol junto a Lord Byron en el lago de Ginebra. Guglielmi desgrana la infancia marcada por la ausencia de su madre, Mary Wollstonecraft, su fuga con Percy Shelley a los 16 años, las pérdidas de varios hijos y la temprana viudedad que la dejó sola con 24 años. También recuerda el vínculo de la escritora con Italia, el enigmático episodio del corazón de Percy tras su muerte, y la sorprendente vigencia de su novela 'El último hombre', publicada hace dos siglos y hoy vista como una premonición de las pandemias. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3SRz8Nny9p5Y6ViC8CryMP",
-      "episode_url": "https://open.spotify.com/episode/3SRz8Nny9p5Y6ViC8CryMP",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a33d33a62d0f1be5db06e2935",
-      "duration_ms": 1958250,
       "explicit": false
     },
     {
@@ -6863,18 +6887,6 @@
       "episode_url": "https://open.spotify.com/episode/7oSZ9yJ0Jo47uEc1oera9B",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a00803b582f88698bc400991c",
       "duration_ms": 5224171,
-      "explicit": false
-    },
-    {
-      "id": "un-tema-al-dia-4pRLmeDeiPsogRgaF1hLHw",
-      "podcast_id": "un-tema-al-dia",
-      "title": "“Sin guantes mola más”: los audios que confirman las agresiones de los militares en Ceuta",
-      "description": "Llevamos semanas contando en elDiario.es, en este podcast también, que decenas de migrantes llevan meses denunciando palizas y tratos vejatorios por parte de patrullas de militares en la ciudad. Testimonios, vídeos, las primeras denuncias de palizas llegaron a comisaría y el informe de Amnistía Internacional que hablaba de “torturas” por parte de las Fuerzas Armadas. Ahora, otra información que contamos en exclusiva: un grupo de militares españoles en servicio en la ciudad autónoma confirman y describen entre risas algunos detalles de muchas de estas prácticas abusivas en una conversación durante una de sus misiones, la cual quedó parcialmente recogida en varios audios y vídeos a los que ha accedido elDiario.es. Analizamos la implicación de estas nuevas pruebas con la periodista de elDiario.es que ha podido acceder a ellas y que ha estado un mes cubriendo la información de la crisis migratoria en Ceuta, Gabriela Sánchez. *** Escucha el episodio especial de Un tema Al día grabado en dir",
-      "published_at": "2026-10-15T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4pRLmeDeiPsogRgaF1hLHw",
-      "episode_url": "https://open.spotify.com/episode/4pRLmeDeiPsogRgaF1hLHw",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8af373d0f60d07dadec5c3c8a6",
-      "duration_ms": 1113977,
       "explicit": false
     },
     {
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a90b91b7697e4f892c5ee24df",
       "duration_ms": 5466153,
-      "explicit": false
-    },
-    {
-      "id": "cualquier-tiempo-pasado-4UaHS5rja6qmHiqS987BkD",
-      "podcast_id": "cualquier-tiempo-pasado",
-      "title": "Cualquier tiempo pasado fue anterior | Lope de Vega, vida y muerte de un trueno vestido de nazareno",
-      "description": "Este nuevo “Cualquier Tiempo pasado fue anterior”, además de la perdida de los restos del más grande autor teatral, va de su afición a las mujeres, de por qué es el pionero en el marketing literario y, también, de lo actual que es en el siglo XXI para casi todo el mundo del arte.Un genio y un ‘trueno vestido de nazareno’. Todo esto lo cuentan Nieves Concostrina, Ana Valtierra, Jesús Pozo, Pepe Rubio y Emma Vallespinós con letras y músicas. Y con la técnica de María Jesús Rubio.",
-      "published_at": "2025-03-31T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4UaHS5rja6qmHiqS987BkD",
-      "episode_url": "https://open.spotify.com/episode/4UaHS5rja6qmHiqS987BkD",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8adc2d4e72145432565cc3d75b",
-      "duration_ms": 3285120,
       "explicit": false
     }
   ],
