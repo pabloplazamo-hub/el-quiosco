@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-28T06:27:05.604968+00:00",
+  "updated_at": "2026-12-28T22:26:28.095220+00:00",
   "episodes": [
+    {
+      "id": "las-hijas-de-felipe-3A0YRe5bu5ki60a4zjUGk6",
+      "podcast_id": "las-hijas-de-felipe",
+      "title": "Acróbatas del aire. Levitaciones",
+      "description": "En este episodio grabado en la ciudad en la que Catalina de Ledesma le susurraba, día sí y día también, a Inés de Santa Cruz “mi vida quieres j*der”, no podemos evitar dejarnos llevar momentáneamente por el espíritu impúdico de Las Cañitas, para enseguida redimirnos dejando paso a una enumeración atropellada de todos los fenómenos físicos asociados a la experiencia mística: no hablaremos hoy de éxtasis visibles, arrebatos y trances, tampoco de ingravidez ni de transvección. No es hoy el día de la teletransportación ni de la bilocación ni la estigmatización, tampoco de la irradiación luminosa, la hipersomia sobrenatural, la inedia, el insomnio, las agresiones demoníacas, la exudación o la incorrupción. Nada de eso. Hoy, amigas, es el día en el que por fin sucumbimos al encanto acrobático de las levitaciones: sesiones sudorosas de calistenia barroca, contrapuntos aéreos a la ley de la gravitación universal de Newton, levitantes que resultaron ser ágiles strippers entregadas a un complica",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3A0YRe5bu5ki60a4zjUGk6",
+      "episode_url": "https://open.spotify.com/episode/3A0YRe5bu5ki60a4zjUGk6",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
+      "duration_ms": 4480704,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-0qHxcWsSJoy3Kb8eSW4sX2",
+      "podcast_id": "el-ojo-critico",
+      "title": "Cartass no escritas con Pablo Rosal",
+      "description": "Charlamos con el dramaturgo Pablo Rosal sobre el proyecto del dramaturgo francés David Gesels, Cartas no escritas que llega al Teatro de la Abadía. Además, Laura Fernández propone repasar lbros que ahondan en las familias disfuncionales y con VIcente Monroy celebraremos el cuimpleaños del cine que nació tal día como hoy de 1895.",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0qHxcWsSJoy3Kb8eSW4sX2",
+      "episode_url": "https://open.spotify.com/episode/0qHxcWsSJoy3Kb8eSW4sX2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a02020d55bd7e1de971d0ee3b",
+      "duration_ms": 2548663,
+      "explicit": false
+    },
+    {
+      "id": "el-ojo-critico-2NTqeiNXRPi8DUxwWjK97E",
+      "podcast_id": "el-ojo-critico",
+      "title": "Introducción a la filosofía con Javier Gomá",
+      "description": "Celebrmaos el día de Navidad junto al filósofo Javier Gomá, quien nos acerca a su último ensayo, Introducción a la filosofía editado por Debate. Además hacemos un recorrido por las mejores películas del año con Conxtia Casanovas y Carlos García Fernández nos propne los que para él han sido los mejores discos del 2026. Cerramos celebrando con Elena Rosillo la navidad en el underground.",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2NTqeiNXRPi8DUxwWjK97E",
+      "episode_url": "https://open.spotify.com/episode/2NTqeiNXRPi8DUxwWjK97E",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7b234bc815cbca71631da7e4",
+      "duration_ms": 2881725,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-5XbN2vTueSXhXezo3j3bBe",
+      "podcast_id": "ser-historia",
+      "title": "SER Historia | 25 años de Cartagena Puerto de Culturas (completo)",
+      "description": "Comenzamos el último programa de este año 2026 en Cartagena, donde celebramos los 25 años de Cartagena Puerto de Culturas. Iniciamos el viaje con el cronovisor de Jesús Callejo, en el que descubrimos la historia del cantón de esta ciudad de la Región de Murcia y cómo en el siglo XIX estuvo a punto, dicen, de ser un nuevo estado de Estados Unidos. José Antonio Martínez López, arqueólogo y experto en historia militar, nos lo cuenta. Seguidamente, Noelia Arroyo, alcaldesa de Cartagena, nos presenta la riqueza y variedad del patrimonio cartagenero. Hay un hallazgo que en las últimas semanas ha sido primera página de muchos medios internacionales y de todos los nacionales: el hallazgo de más de 400 cráneos en el anfiteatro de Cartagena. La historia de este hallazgo nos la cuentan Francisco Fernández Matallana, codirector del yacimiento, y María Habert Uriarte, antropóloga. Acabamos nuestro programa descubriendo el cuarto de siglo que acaba de cumplir Cartagena Puerto de Culturas. Su gerente",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5XbN2vTueSXhXezo3j3bBe",
+      "episode_url": "https://open.spotify.com/episode/5XbN2vTueSXhXezo3j3bBe",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
+      "duration_ms": 5869244,
+      "explicit": false
+    },
     {
       "id": "la-rosa-de-los-vientos-56Uzs4WDVShjkjtBVdkmza",
       "podcast_id": "la-rosa-de-los-vientos",
@@ -11,6 +59,18 @@
       "episode_url": "https://open.spotify.com/episode/56Uzs4WDVShjkjtBVdkmza",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aaef3818ac725dbef4993b3ab",
       "duration_ms": 13316231,
+      "explicit": false
+    },
+    {
+      "id": "histocast-2nFwP3ruozUDeqVKSZBXtQ",
+      "podcast_id": "histocast",
+      "title": "HistoCast 353 - El perro en la Historia",
+      "description": "Esto es HistoCast. No es Esparta pero casi. Volvemos a hablar de animales, pero esta vez le toca a nuestro mejor socio, el perro. Nos habla de él Rafael Fernández de Zafra acompañado de @cerveranavas y @goyix_salduero.Secciones Historia: - La alianza - 13:46 - El perro de guerra - 55:52 - El perro en América - 1:46:05 - Los perros de la monarquía española - 2:08:33 - Perros con famosos - 2:49:37 - Bibliografía - 3:47:00",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2nFwP3ruozUDeqVKSZBXtQ",
+      "episode_url": "https://open.spotify.com/episode/2nFwP3ruozUDeqVKSZBXtQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ada7a1150e56af01085ba2b0e",
+      "duration_ms": 14393643,
       "explicit": false
     },
     {
@@ -35,6 +95,18 @@
       "episode_url": "https://open.spotify.com/episode/74oiGyKRET3nGIH1ay26k1",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aca915921f6e017da3d671e94",
       "duration_ms": 6664680,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-5IasMeHmgcSeoKzaqji44S",
+      "podcast_id": "carne-cruda",
+      "title": "Javier Gallego en Kelugares: buscar el origen del jazz, jugarse el pellejo o cómo salvar Madrid",
+      "description": "Nos ponemos navideños, reflexivos y viajeros en este episodio especial de Kelugares podcast con Javier Gallego, donde confiesa a Kelu Robles sus mejores y peores viajes por el mundo sin esquivar cuestiones como el turismo de masas, el tensionamiento de la vivienda o casos de liberticidio turístico como el de Madrid. En este recorrido no faltan la Ruta 61, el gorroneo de casas ajenas y un retorno a los orígenes jienenses del director de Carne Cruda. ¿Se puede viajar por motivos políticos?¿A qué novela viajarías una y otra vez? Muchas preguntas y todavía más respuestas en un episodio donde Kelu Robles aspira a parasitar algún seguidor del podcast financiado por sus oyentes Carne Cruda. Así que si te ha gustado, suscríbete en tu plataforma de audio favorita para que este humilde proyecto alternativo de periodismo viajero siga existiendo. Suscríbete aquí: https://larepublicaindependiente.s.gy/KELUGARES Además, te dejamos todos los tips viajeros que nombra Crudo en este reportaje escrito: ⁠",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5IasMeHmgcSeoKzaqji44S",
+      "episode_url": "https://open.spotify.com/episode/5IasMeHmgcSeoKzaqji44S",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aba493a7c09882522d59e4fcc",
+      "duration_ms": 2948841,
       "explicit": false
     },
     {
@@ -4906,7 +4978,7 @@
       "spotify_url": "https://open.spotify.com/episode/2QD81xzySHIo3svl7UWRHw",
       "episode_url": "https://open.spotify.com/episode/2QD81xzySHIo3svl7UWRHw",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4bcd6b6e32de648a98866276",
-      "duration_ms": 1018071,
+      "duration_ms": 1067013,
       "explicit": false
     },
     {
@@ -5558,18 +5630,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-11eFp6yA5ZULGLhowdQi9G",
-      "podcast_id": "el-ojo-critico",
-      "title": "El Patronato de Protección a la Mujer: 'Ruega por nosotras' y 'De aquellos polvos'",
-      "description": "Durante décadas, miles de mujeres sufrieron el control, el adoctrinamiento y la represión del Patronato de Protección a la Mujer, una institución amparada por el franquismo y gestionada por organizaciones religiosas. Hoy, el cine, la investigación y los archivos de memoria recuperan una de las historias menos conocidas de nuestro pasado reciente.En El Ojo Crítico entrevistamos al cineasta Daniel Monzón y a la actriz Manuela Calle para hablar de “Ruega por nosotras”, la película de ficción que aborda la historia del Patronato y las experiencias de las jóvenes que fueron internadas en sus centros.De la ficción pasamos a los testimonios reales con Helena de Llanos, cineasta y artista creadora de “De aquellos polvos”, un archivo digital gratuito que reúne entrevistas, documentos y relatos de mujeres que sufrieron el internamiento en el Patronato. Un proyecto de investigación y memoria que permite reconstruir estas historias a través de sus protagonistas.La actualidad literaria nos lleva ha",
-      "published_at": "2026-11-03T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/11eFp6yA5ZULGLhowdQi9G",
-      "episode_url": "https://open.spotify.com/episode/11eFp6yA5ZULGLhowdQi9G",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a78dd852dd319e712872812b3",
-      "duration_ms": 2723475,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-15b69fLvNj25qFKBqeCtg2",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | El lado oscuro y miserable del mitificado Stanley (y 3)",
@@ -5615,18 +5675,6 @@
       "episode_url": "https://open.spotify.com/episode/0hGq2jb2hNyqhIcTuye698",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
       "duration_ms": 3242595,
-      "explicit": false
-    },
-    {
-      "id": "el-ojo-critico-6Ilyjju5AvZPqrxVkInIuF",
-      "podcast_id": "el-ojo-critico",
-      "title": "'Volar con un ala rota' de Miriam Garlo",
-      "description": "Charlamos con la actriz y creadora Miriam Garlo sobre su primera novela, Volar con un ala rota publicada por Roca Editorial. Además, Laura Fernández nos acerca en su pequeño rincón del mundo a un clásico, Parpadeo de Theodore Roszak. Por último, hacemos un repaso por el cine de anime de la mano de Vicente Monroy a propósito de su dñia.",
-      "published_at": "2026-11-02T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6Ilyjju5AvZPqrxVkInIuF",
-      "episode_url": "https://open.spotify.com/episode/6Ilyjju5AvZPqrxVkInIuF",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acf61c73f758acba262c4a82e",
-      "duration_ms": 2883318,
       "explicit": false
     },
     {
@@ -6551,18 +6599,6 @@
       "episode_url": "https://open.spotify.com/episode/0QT5eGpYBZX4gwbbdJ8q9H",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8adc68441723d3c8ad4193b473",
       "duration_ms": 847464,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-2vPBOrOIgiiWzNYbkqsYBo",
-      "podcast_id": "ser-historia",
-      "title": "El brillante y contradictorio Chopin",
-      "description": "Acaba de estrenarse la película 'Chopin' (dirigida por Michał Kwieciński, 2025). La pianista Ana Guijarro nos habla de esta figura tan emblemática de la historia de la música",
-      "published_at": "2026-10-20T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2vPBOrOIgiiWzNYbkqsYBo",
-      "episode_url": "https://open.spotify.com/episode/2vPBOrOIgiiWzNYbkqsYBo",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1322971,
       "explicit": false
     },
     {
@@ -7583,18 +7619,6 @@
       "episode_url": "https://open.spotify.com/episode/4DGm2C3jBklB2H3Mu66Ws0",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a62d99056da1c9ddf0497ee06",
       "duration_ms": 1352405,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-6ERwkBprckrLGjDq5j8v6y",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 29 de septiembre de 1871: Los benedictinos de Brasil liberan a sus esclavos",
-      "description": "Nieves Concostrina habla de cómo el 29 de septiembre de 1871, la orden benedictina de Brasil fue la primera en liberar a sus esclavos, tras siglos de justificar la esclavitud mediante lecturas bíblicas y el lucrativo negocio negrero.",
-      "published_at": "2026-09-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6ERwkBprckrLGjDq5j8v6y",
-      "episode_url": "https://open.spotify.com/episode/6ERwkBprckrLGjDq5j8v6y",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 923559,
       "explicit": false
     },
     {
@@ -9023,6 +9047,18 @@
       "episode_url": "https://open.spotify.com/episode/04Ja3r6LxppKZQlbTt8FPL",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ed05d5cd9cbb51f70ef797f",
       "duration_ms": 5891498,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-2KbTLLmEIgKFsqszIF5cx5",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Víctor Jara y otras víctimas del golpe de Pinochet en Chile",
+      "description": "Salvador Allende es el muerto más famoso del golpe de Estado de 1973 que dejó casi 4.000 asesinados en Chile. Pero hubo otras víctimas que se están olvidando en la desmemoria: Víctor Jara, Pablo Neruda o Carmelo Soria, por ejemplo, merecen un 'CTPFA' de cómo el golpe de Estado de la extrema derecha que vuelve a gobernar aquel país americano, intentaron acabar también con su obra. Nuestra invitada de hoy es María Antonia Poca, jefa clínica del Servicio de Neurocirugía del Hospital Universitario Vall d'Hebron de Barcelona, experta en hidrocefalia, la enfermedad de la hija de Pablo Neruda. Nuevo episodio con Nieves Concostrina, Emma Vallespinós, Ana Valtierra, Jesús Pozo, Pepe Rubio y en la técnica María Jesús Rodríguez.",
+      "published_at": "2026-08-10T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2KbTLLmEIgKFsqszIF5cx5",
+      "episode_url": "https://open.spotify.com/episode/2KbTLLmEIgKFsqszIF5cx5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3497116,
       "explicit": false
     },
     {
@@ -14363,42 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/63LJIBYPxEVv8oR3TvofjD",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a9b598f98e9b8b4ba1f2b336a",
       "duration_ms": 3152770,
-      "explicit": false
-    },
-    {
-      "id": "todopoderosos-71TzQLIFNLzeV8zi92l0C5",
-      "podcast_id": "todopoderosos",
-      "title": "TODOPODEROSOS #116 Tim Burton y los cuatro agujeros. (Burton Vol. III)",
-      "description": "El universo, dicen, tiende a expandirse. Y el de Tim Burton no iba a ser menos. Por eso nos cabe aún un TODOPODEROSOS más sobre él lleno de ojos, chocolate, peces y conejos blancos en nuestro auditorio. Vente a ver a los niños peculiares: Javier Cansado, Rodrigo Cortés, Juan Gómez-Jurado y Arturo González Campos hablando sobre ese tipo raro con pelo raro. ¡Te esperamos!",
-      "published_at": "2025-04-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/71TzQLIFNLzeV8zi92l0C5",
-      "episode_url": "https://open.spotify.com/episode/71TzQLIFNLzeV8zi92l0C5",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a36905bbe6a4fd77f903778d9",
-      "duration_ms": 7570233,
-      "explicit": false
-    },
-    {
-      "id": "deforme-semanal-3IOKm3jY8I0tIAYaESNJBg",
-      "podcast_id": "deforme-semanal",
-      "title": "08x15 - POSCA TOSCA",
-      "description": "El capítulo de hoy viene sin título. Lo llamamos inicialmente POSCA, peeeeero tras que Isabel nos ilustre brevemente con los arrangements para su mente. En serio, 15 minutos de nada, lo acabamos llamando POSCA TOSCA.Isabel nos habla hoy de Gloria Jean Watkins, mas conocida por bell hooks y de su libro 'SALVACIÓN. Las personas negras y el amor'. En el libro, bell hooks analiza cómo la experiencia del amor en las personas negras ha sido influenciada por factores sociales más amplios, como el racismo y la deshumanización que han sufrido por parte de otras razas, e Isabel nos lo cuenta, ya sabes, a su manera.Lucia nos trae a Leigh Bowery, quizás el performer y artista más influyente de los últimos años, y que más impacto ha tenido en la comunidad LGTBIQ+ en el siglo XXI, aunque mucha gente no lo conozca por su nombre.Historias fuera del mainstream que nos ayudan a entender quienes somos.___________________________________ Este programa y todo lo demás es posible gracias a personas como tú.",
-      "published_at": "2025-04-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3IOKm3jY8I0tIAYaESNJBg",
-      "episode_url": "https://open.spotify.com/episode/3IOKm3jY8I0tIAYaESNJBg",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
-      "duration_ms": 4911401,
-      "explicit": false
-    },
-    {
-      "id": "amiga-date-cuenta-7D16pMXWOYFQephFBbhRl4",
-      "podcast_id": "amiga-date-cuenta",
-      "title": "Estéticas del dinero",
-      "description": "Qué aspecto tiene el dinero en 2025? Uno multiforme y desconcertante. De locales de microcemento que igual pueden ser talleres de cerámica que locales de barre, de reels a lo American Paycho, dientes tintados de rojo, caterings con cascadas de endivias y pirámides de coliflor, de chicas que hacen cosplay de lecherita cachonda y otras que performan esposa de ministro tardofranquista. Too Much Information en este capítulo y toda bien inquietante.Links artículos/ Libros:Libros: ADA FUENTES Y BIEL LLINAS. Self Storage. Estéticas de la emergencia habitacional. (Edición limitada de las Becas de Investigación y Experimentación artística de La Escocesa, 2021)CHAYKA, KYLE. Desear menos. Gatopardo (2022)Links: THE BOOM BOOM AESTHETIC: https://www.8ball.report/p/the-boom-boom-aestheticLA ULTRAPERFECCION DE LOS OSCAR: https://www.washingtonpost.com/style/fashion/2025/03/03/fashion-oscars-dresses-ariana-grande/EL OZEMPIC Y LA IA HAN CREADO LA ESTÉTICA DE LA PERFECCIÓN https://www.washingtonpost.com",
-      "published_at": "2025-04-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
-      "episode_url": "https://open.spotify.com/episode/7D16pMXWOYFQephFBbhRl4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a90b91b7697e4f892c5ee24df",
-      "duration_ms": 5466153,
       "explicit": false
     }
   ],
