@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-29T07:03:32.775907+00:00",
+  "updated_at": "2026-12-29T19:56:37.671024+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-6jsom2rKPjwh4rHCzJ9hd0",
+      "podcast_id": "el-ojo-critico",
+      "title": "Lengua materna con Lauri Fernández",
+      "description": "Charlamos con Lauri Fernández autora del cómic Lengua Materna editado por Astiberri. Además en La rayuela del arte de Susana Blas que nos propone un primer recorrido expositivo por las muestras mas destacadas de 2027 y cerramos con la música de Martín Llade quien repasa vida y obra de Schönberg.",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6jsom2rKPjwh4rHCzJ9hd0",
+      "episode_url": "https://open.spotify.com/episode/6jsom2rKPjwh4rHCzJ9hd0",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9008faade84f0e889d5571ca",
+      "duration_ms": 2831700,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-5PYTEocnlttXe45QSYpl2X",
+      "podcast_id": "ser-historia",
+      "title": "Los 400 cráneos de Cartagena",
+      "description": "Hay un hallazgo impresionante que en las últimas semanas ha sido primera página de muchos medios internacionales y de todos los nacionales: los más de 400 cráneos aparecidos en el anfiteatro de Cartagena. La historia de este descubrimiento nos la cuentan Francisco Fernández Matallana, codirector del yacimiento, y María Habert Uriarte, antropóloga",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5PYTEocnlttXe45QSYpl2X",
+      "episode_url": "https://open.spotify.com/episode/5PYTEocnlttXe45QSYpl2X",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1583229,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-7aU6nDV7wi6OvQ01SvtGR8",
+      "podcast_id": "ser-historia",
+      "title": "Cartagena Puerto de Culturas: 25 años preservando el patrimonio",
+      "description": "La institución Cartagena Puerto de Culturas acaba de cumplir un cuarto de siglo. Su misión: preservar el patrimonio de Cartagena y darle brillo para que podamos disfrutarlo por muchos años. Una tarea ingente de trabajo, investigación y mucho más de la que nos habla su gerente, Cristina Pérez",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7aU6nDV7wi6OvQ01SvtGR8",
+      "episode_url": "https://open.spotify.com/episode/7aU6nDV7wi6OvQ01SvtGR8",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
+      "duration_ms": 1138468,
+      "explicit": false
+    },
+    {
+      "id": "ser-historia-4Qpa0RT1hXTBJ8gvdD44N0",
+      "podcast_id": "ser-historia",
+      "title": "SER Historia | Cartagena, encuentro de culturas y patrimonio",
+      "description": "Vuelve a visitarnos en el programa Noelia Arroyo, alcaldesa de Cartagena. Con ella hablamos de la riqueza y variedad del patrimonio cartagenero y de los últimos descubrimientos",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4Qpa0RT1hXTBJ8gvdD44N0",
+      "episode_url": "https://open.spotify.com/episode/4Qpa0RT1hXTBJ8gvdD44N0",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
+      "duration_ms": 829492,
+      "explicit": false
+    },
     {
       "id": "kinotico-5iW5B4MaWT1FpNgsNKCmd8",
       "podcast_id": "kinotico",
@@ -52,8 +100,8 @@
     {
       "id": "el-ojo-critico-0qHxcWsSJoy3Kb8eSW4sX2",
       "podcast_id": "el-ojo-critico",
-      "title": "Cartass no escritas con Pablo Rosal",
-      "description": "Charlamos con el dramaturgo Pablo Rosal sobre el proyecto del dramaturgo francés David Gesels, Cartas no escritas que llega al Teatro de la Abadía. Además, Laura Fernández propone repasar lbros que ahondan en las familias disfuncionales y con VIcente Monroy celebraremos el cuimpleaños del cine que nació tal día como hoy de 1895.",
+      "title": "'Cartas no escritas' con Pablo Rosal",
+      "description": "Charlamos con el dramaturgo Pablo Rosal sobre el proyecto del dramaturgo francés David Gesels Cartas no escritas, que llega al Teatro de la Abadía.Además, Laura Fernández propone repasar lbros que ahondan en las familias disfuncionales y con VIcente Monroy celebraremos el cuimpleaños del cine que nació tal día como hoy de 1895.",
       "published_at": "2026-12-28T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/0qHxcWsSJoy3Kb8eSW4sX2",
       "episode_url": "https://open.spotify.com/episode/0qHxcWsSJoy3Kb8eSW4sX2",
@@ -86,6 +134,114 @@
       "explicit": false
     },
     {
+      "id": "la-rosa-de-los-vientos-1eg3mGXeqmRi6Bvsz2zevu",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "De tú a tú | ¿Por qué discutimos tanto? Cenas navideñas, redes sociales y relaciones tóxicas, con Lara Ferreiro",
+      "description": "Las reuniones navideñas, con familia o compañeros de trabajo, pueden convertirse en un campo minado, y la psicóloga Lara Ferreiro, autora de 'Adicta a un gilipollas' y '¡Ni un capullo más!', ofrece claves para sobrevivir a ellas. La conversación aborda también el papel de las neuronas espejo en la empatía, la polarización política y los efectos que, a su juicio, tienen las redes sociales sobre la autoestima y la salud mental. Además, explica cómo detectar los vínculos que nos hacen daño y por qué conviene escuchar nuestro \"termómetro emocional\". Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1eg3mGXeqmRi6Bvsz2zevu",
+      "episode_url": "https://open.spotify.com/episode/1eg3mGXeqmRi6Bvsz2zevu",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1718700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-0wa2w3Co68Jy4Rjx90HZsQ",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Héctor Socas Navarro: \"Hemos aprendido a vivir asustados de todo\"",
+      "description": "La humanidad vive un momento de avances científicos sin precedentes y, sin embargo, el pesimismo gana terreno. El astrofísico Héctor Socas Navarro, autor de 'Horizontes de la civilización', analiza las causas de ese desánimo y alerta del riesgo de caer en la apatía ante la ciencia y la tecnología. También reflexiona sobre la inteligencia artificial, la búsqueda de vida fuera de la Tierra y la necesidad de seguir aprendiendo durante toda la vida para adaptarse a un mundo que cambia cada vez más deprisa. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0wa2w3Co68Jy4Rjx90HZsQ",
+      "episode_url": "https://open.spotify.com/episode/0wa2w3Co68Jy4Rjx90HZsQ",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1085700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-5wmNKjqruzpjSiDFUKNuVl",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Cuéntame cómo pasó | Ángel Carracedo: \"La genómica es una herramienta imprescindible para entender la enfermedad\"",
+      "description": "Ángel Carracedo, referente mundial en genética forense y clínica, repasa cómo el estudio del ADN ha transformado la investigación criminal y la medicina. El catedrático de la Universidad de Santiago de Compostela explica la labor del proyecto IMPaCT para dar respuesta a pacientes con enfermedades raras sin diagnóstico y el peso de la genética en la salud mental. También defiende invertir más en prevención y advierte de los riesgos éticos de elegir a los hijos \"a la carta\". Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5wmNKjqruzpjSiDFUKNuVl",
+      "episode_url": "https://open.spotify.com/episode/5wmNKjqruzpjSiDFUKNuVl",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1492700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4OcececKp2ZYM5RaNBj95p",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Silvia Leal: \"Han ido muy rápido, sin establecer los frenos\"",
+      "description": "¿Por qué quienes han impulsado la inteligencia artificial advierten ahora de sus riesgos y plantean frenar? La socióloga y experta en tecnología Silvia Leal analiza los peligros de un desarrollo sin suficientes controles, los intereses económicos en juego y la competencia entre Estados Unidos y China. También aborda su impacto en el empleo, sus posibles beneficios en campos como la medicina y la necesidad de formarse para un futuro que contempla con optimismo. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4OcececKp2ZYM5RaNBj95p",
+      "episode_url": "https://open.spotify.com/episode/4OcececKp2ZYM5RaNBj95p",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1542000,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4wNYl2vgL2DUhylmHkLS8N",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Si no me crees, compruébalo | ¿Hay una avispa muerta dentro de los higos?",
+      "description": "Los higos están de temporada, pero en realidad no son una fruta, sino un receptáculo carnoso y hueco, llamado sicono, que encierra numerosas flores. Además, una de sus variedades solo sobrevive gracias a la polinización de la avispa del higo, una relación que ha dado pie a una curiosa leyenda. ¿Qué ocurre con el insecto cuando entra en su interior y qué estamos comiendo cuando notamos ese toque crujiente? Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4wNYl2vgL2DUhylmHkLS8N",
+      "episode_url": "https://open.spotify.com/episode/4wNYl2vgL2DUhylmHkLS8N",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 133750,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4GwhxwjoGKqWSCbks9RLeX",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La puerta del misterio | Juan Fernández Krohn, el sacerdote que atacó a Juan Pablo II en Fátima: \"No me arrepiento\"",
+      "description": "En 1982, un año después de sobrevivir a un atentado a tiros, Juan Pablo II fue atacado con una bayoneta en Fátima por el sacerdote español Juan Fernández Krohn. Décadas más tarde, el agresor sostiene que aquello fue un \"gesto\" y que no quería matar al Pontífice, pese a haber declarado lo contrario ante el tribunal. En esta entrevista recuerda cómo logró acercarse al Papa, su paso por el movimiento del arzobispo Lefebvre y las ideas que le llevaron hasta allí. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4GwhxwjoGKqWSCbks9RLeX",
+      "episode_url": "https://open.spotify.com/episode/4GwhxwjoGKqWSCbks9RLeX",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1575400,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-2nXTyY5cCwJBdqNb4vIMcd",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Mujeres con alma | Josefina Manresa, mucho más que la musa de Miguel Hernández",
+      "description": "Apenas pudieron compartir tiempo juntos, entre la guerra y la cárcel, pero Josefina Manresa mantuvo su lealtad a Miguel Hernández mucho después de la muerte del poeta. La escritora Elena Medel, autora del prólogo de la reedición de 'Recuerdos de la viuda de Miguel Hernández', repasa la vida de una mujer que afrontó la pobreza mientras protegía el legado de su marido frente a quienes, según su relato, intentaron aprovecharse de ella. Medel reivindica además el talento literario de Manresa y el valor de su testimonio sobre la España de la guerra y la dictadura. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2nXTyY5cCwJBdqNb4vIMcd",
+      "episode_url": "https://open.spotify.com/episode/2nXTyY5cCwJBdqNb4vIMcd",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1344700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-6aDU0Lk4iIYkVNfVj17c3l",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Sin límites | Monte Olimpo: las leyendas ocultas de la morada de los dioses",
+      "description": "Álvaro Anula viaja al Monte Olimpo, la cadena montañosa más alta de Grecia y, según la mitología, hogar de Zeus y los dioses olímpicos. El recorrido pasa por una cueva vinculada a una sociedad secreta que conspiraba contra el dominio otomano y por la historia de Agia Kori, la joven venerada como santa popular. También hay lugar para los relatos sobre desapariciones, extrañas criaturas femeninas y avistamientos de ovnis en torno a la montaña. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6aDU0Lk4iIYkVNfVj17c3l",
+      "episode_url": "https://open.spotify.com/episode/6aDU0Lk4iIYkVNfVj17c3l",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1036699,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-2lpIgzXdLXGH6qjt0Z7jMu",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Miguel Botella: \"Era un momento en que la costumbre era comerse a su propio muerto\"",
+      "description": "Los restos óseos hallados en cuevas de Granada apuntan a que el canibalismo se practicaba en la Península Ibérica durante el Neolítico. Miguel Botella, forense y catedrático emérito de Antropología Física de la Universidad de Granada, explica las marcas que presentan los huesos, cómo se habrían desarticulado y cocinado los cuerpos y el uso de cráneos como copas. A su juicio, no respondía al hambre ni a un rito religioso, sino posiblemente al deseo de que los fallecidos siguieran formando parte del grupo. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2lpIgzXdLXGH6qjt0Z7jMu",
+      "episode_url": "https://open.spotify.com/episode/2lpIgzXdLXGH6qjt0Z7jMu",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1503700,
+      "explicit": false
+    },
+    {
       "id": "la-rosa-de-los-vientos-56Uzs4WDVShjkjtBVdkmza",
       "podcast_id": "la-rosa-de-los-vientos",
       "title": "La Rosa de los Vientos 28/12/2026 | Caníbales, dioses del Olimpo y la IA",
@@ -94,7 +250,7 @@
       "spotify_url": "https://open.spotify.com/episode/56Uzs4WDVShjkjtBVdkmza",
       "episode_url": "https://open.spotify.com/episode/56Uzs4WDVShjkjtBVdkmza",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aaef3818ac725dbef4993b3ab",
-      "duration_ms": 13316231,
+      "duration_ms": 13250235,
       "explicit": false
     },
     {
@@ -167,6 +323,114 @@
       "episode_url": "https://open.spotify.com/episode/28YdT8ggSZAYR1zi35a3fp",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
       "duration_ms": 3160607,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-3BXhCJGKUTam4heFrhFIaP",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "De tú a tú | Amistad, consumismo y el mito de la caverna: la filosofía para la vida diaria de David Pastor Vico",
+      "description": "El filósofo David Pastor Vico presenta 'Aprende a pensar', un libro que parte de 24 conceptos cotidianos para ofrecer herramientas con las que analizar la realidad y cuestionar ideas asumidas. En conversación con Bruno Cardeñosa, reflexiona sobre el consumismo del Black Friday, la responsabilidad del voto y el papel de la filosofía en la actualidad. También defiende la amistad y la empatía como claves para vivir mejor y recurre al mito de la caverna de Platón para pensar la política. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3BXhCJGKUTam4heFrhFIaP",
+      "episode_url": "https://open.spotify.com/episode/3BXhCJGKUTam4heFrhFIaP",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1833650,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4YBUM6iwMT4WB71fwwk4Vq",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Black Future | Jubilados y todavía con hipoteca: ¿el futuro que nos espera?",
+      "description": "Llegar a la jubilación y seguir pagando la hipoteca o el alquiler es el escenario que plantea Mado Martínez, a partir del ejercicio de prospectiva 'España 2050' y de las dificultades actuales para acceder a la vivienda. Una situación que podría reducir el ahorro y condicionar la capacidad de afrontar los cuidados en la vejez. El aumento de los hogares unipersonales y alternativas como la vivienda colaborativa entran también en este debate sobre cómo viviremos cuando dejemos de trabajar. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4YBUM6iwMT4WB71fwwk4Vq",
+      "episode_url": "https://open.spotify.com/episode/4YBUM6iwMT4WB71fwwk4Vq",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 890700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-6v5540vAZajek3iDXsY0NP",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La noche oscura | Vesna González: \"Tú no eres una lesión\"",
+      "description": "La artista plástica Vesna González enseña arte rehabilitador a pacientes con lesión medular reciente en el Hospital Insular de Gran Canaria, donde la pintura y el color se suman al trabajo de los sanitarios para reforzar la autoestima y la autonomía. A partir de su propia experiencia tras una grave caída a los 12 años, explica cómo acompaña a sus alumnos y a sus familias en uno de los momentos más difíciles de sus vidas. Una conversación sobre la creatividad como herramienta para salir de la oscuridad y descubrir capacidades que parecían imposibles. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6v5540vAZajek3iDXsY0NP",
+      "episode_url": "https://open.spotify.com/episode/6v5540vAZajek3iDXsY0NP",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1520650,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-6P6xKwzEkhjCoLY4S3Ibir",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "La puerta del misterio | Señal Wow!: ¿un mensaje extraterrestre o una anomalía sin resolver?",
+      "description": "El 15 de agosto de 1977, el radiotelescopio Big Ear, en Ohio, captó durante 72 segundos una de las señales más extrañas de la historia de la radioastronomía, identificada por Jerry Ehman y conocida como la señal Wow! En 'La puerta del misterio', dos inteligencias artificiales, Gemini y ChatGPT, debaten sobre su naturaleza desde posturas enfrentadas. La frecuencia del hidrógeno, las limitaciones de los instrumentos de la época y el hecho de que no se haya vuelto a detectar marcan un duelo entre la hipótesis de un origen inteligente y el escepticismo científico. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6P6xKwzEkhjCoLY4S3Ibir",
+      "episode_url": "https://open.spotify.com/episode/6P6xKwzEkhjCoLY4S3Ibir",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 865700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-03fR9JO0VPA6zfjuch9Rki",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Chispa nocturna | Regla 3-30-300: la fórmula para que las ciudades se adapten antes al cambio climático",
+      "description": "Ver tres árboles desde casa, vivir en un barrio con un 30% de cobertura vegetal y tener un parque a menos de 300 metros: es la propuesta del silvicultor neerlandés Cecil Konijnendijk para lograr ciudades más saludables. Con la cumbre del clima COP31 de Antalya como telón de fondo, repasamos cómo se aplica esta regla en urbes como Barcelona o París y qué beneficios puede aportar a la salud física y mental. También abordamos los obstáculos para implantarla, desde la falta de espacio para plantar árboles hasta las prioridades políticas. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/03fR9JO0VPA6zfjuch9Rki",
+      "episode_url": "https://open.spotify.com/episode/03fR9JO0VPA6zfjuch9Rki",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 312000,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-1heHzSlhQf9jyNLDlFRyfg",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "El argonauta del misterio | ¿Qué se escondía tras la estremecedora voz de la niña de Enfield?",
+      "description": "Manuel Carballal revisa el poltergeist de Enfield, iniciado en 1977 en una vivienda social del norte de Londres y considerado posiblemente el más documentado de la historia de la parapsicología. Muebles que supuestamente se movían solos, el informe de una agente de policía, fotografías de aparentes levitaciones y la grave voz que brotaba de una niña de 11 años marcaron una investigación de dos años, no exenta de dudas sobre un posible fraude. El recorrido se completa con otra intervención policial por fenómenos extraños, esta vez en San Sebastián de los Reyes. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1heHzSlhQf9jyNLDlFRyfg",
+      "episode_url": "https://open.spotify.com/episode/1heHzSlhQf9jyNLDlFRyfg",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1224050,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-6LhgaPVqP5xd56SVb2VBC2",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "El sexto sentido | Ana Ibáñez: \"Adoro el sexto sentido. Me parece un superpoder\"",
+      "description": "¿Podemos entrenar la intuición? La neurocientífica Ana Ibáñez, autora de 'Neurociencia para la vida real', explica a Bruno Cardeñosa su visión del sexto sentido y cómo los ritmos cerebrales influyen en el estrés, la concentración, la calma y el descanso. Una conversación sobre ansiedad, sueño, hábitos y lo que ella llama \"belleza mental\", con propuestas para aprender a escucharnos y vivir mejor. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6LhgaPVqP5xd56SVb2VBC2",
+      "episode_url": "https://open.spotify.com/episode/6LhgaPVqP5xd56SVb2VBC2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 2403700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-4Bve3VPbzrBAnZGUsAlh0e",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Materia reservada | El exagente del FBI Mark Rossini y la información que, según su testimonio, pudo cambiar el 11-S",
+      "description": "Fernando Rueda recibe a Mark Rossini, exagente del FBI, y al periodista Álvaro Soto, autor de 'Agente Rossini' (Ediciones B). Rossini relata cómo, mientras trabajaba con la CIA en la persecución de Al Qaeda, le impidieron trasladar al FBI datos sobre dos terroristas que tenían visado para entrar en Estados Unidos y que después participaron en los atentados del 11-S. La conversación aborda las posibles razones de aquel silencio, desde la relación con Arabia Saudí hasta la rivalidad entre ambas agencias, y la huella que dejó en su vida. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4Bve3VPbzrBAnZGUsAlh0e",
+      "episode_url": "https://open.spotify.com/episode/4Bve3VPbzrBAnZGUsAlh0e",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 2693700,
+      "explicit": false
+    },
+    {
+      "id": "la-rosa-de-los-vientos-396nKChgpxoFmcR0zooDwN",
+      "podcast_id": "la-rosa-de-los-vientos",
+      "title": "Jesús Sánchez Adalid: \"Tristemente desconocemos que un castellano visitó en aquel tiempo Samarcanda\"",
+      "description": "En 1403, una embajada enviada por Enrique III de Castilla y encabezada por Ruy González de Clavijo partió hacia Samarcanda para buscar una alianza con Tamerlán frente a los turcos. El escritor Jesús Sánchez Adalid recrea aquella aventura en 'Tres halcones para Tamerlán', una novela basada en hechos históricos. En la entrevista explica el sorprendente regalo que precedió a la expedición, el mensaje que encerraban las tres aves y el choque de culturas que vivieron los castellanos en Asia Central. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/396nKChgpxoFmcR0zooDwN",
+      "episode_url": "https://open.spotify.com/episode/396nKChgpxoFmcR0zooDwN",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7bb189d14f9ca41c2cfbd743",
+      "duration_ms": 1530700,
       "explicit": false
     },
     {
@@ -256,7 +520,7 @@
     {
       "id": "la-estacion-azul-4OplBkD3l4j3aTKxfk5q0d",
       "podcast_id": "la-estacion-azul",
-      "title": "El cielo en casa, con Manuel Marsol",
+      "title": "'El cielo en casa', con Manuel Marsol",
       "description": "Pasamos las páginas de uno de los libros más bonitos del año: El cielo en casa (Ed. Fulgencio Pimentel), el álbum ilustrado en el que Manuel Marsol baraja, con delicadeza y mirada poética, el destino del futbolista Roberto Baggio, el del cantante Gino Paoli y el de su propio padre -fallecido cuando él tenía once años-, al que recupera a partir de una enigmática fotografía.Además, Javier Lostalé nos lee unos versos de el Escondido (Ed. Sonámbulos), el nuevo poemario de Ernesto Pérez Zúñiga, que debe mucho a sus retiros en monasterios, la meditación y el contacto con la naturaleza.En nuestra gira por librerías de todo el país, paramos hoy en una que es casi milagrosa. Nos referimos a La trinchera de la Alpujarra, producto del empeño personal de Borja Garrido, que los fines de semana regenta esta preciosa librería con vigas de madera y paredes encaladas, situada en la entrada al pueblo de Bubión, con vistas al barranco de Poqueira y a las montañas de Sierra Nevada. Desde allí nos recomien",
       "published_at": "2026-12-26T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/4OplBkD3l4j3aTKxfk5q0d",
@@ -316,7 +580,7 @@
     {
       "id": "de-pelicula-7ErqqivspDlctCWhIR9AS4",
       "podcast_id": "de-pelicula",
-      "title": "De película celebra la Navidad con cine familiar, de autor y un documental que ha roto la taquilla",
+      "title": "Celebramos la Navidad con cine familiar, de autor y un documental que ha roto la taquilla",
       "description": "Cerramos el año con propuestas para todas las edades y empezamos con una película para disfrutar en familia, Jumanji: Mundo abierto. Jake Kasdan vuelve a ponerse tras las cámaras para firmar la cuarta y última entrega de la saga. Esta vez los protagonistas no entran en el videojuego es el propio universo de Jumanji el que invade el mundo real. Acción, humor y nostalgia para cerrar una franquicia que lleva más de tres décadas haciéndonos tirar los dados.Para los amantes del cine europeo de autor llegan dos joyas muy distintas, por un lado, la ópera prima de la cineasta mexicana Karla Badillo, Oca. Una comedia dramática y espiritual protagonizada por Natalia Solián y Cecilia Suárez, donde se cuestiona la fe, la vocación, la religión, la superstición e incluso la hipocresía.Por otro lado, regresa uno de los grandes maestros del cine contemporáneo: el italiano Nanni Moretti, que estrena Sucederá esta noche, protagonizada por Louis Garrel y Jasmine Trinca.Nos detenemos en el documental más ",
       "published_at": "2026-12-26T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/7ErqqivspDlctCWhIR9AS4",
@@ -2246,102 +2510,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-1ZfQIfPvYIYLXIwR6Rc1Ov",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Si no me crees, compruébalo | Los héroes de todo el mundo siguen un mismo patrón, y empezó en el Mediterráneo oriental",
-      "description": "El físico Aaron Adair ha comparado las historias de 36 héroes de Grecia, Irlanda, India, China, el Congo y Polinesia, entre ellos Aquiles, Heracles, Gilgamesh, el rey Arturo y Krishna. A partir del patrón de 22 rasgos que fijó Lord Raglan en 1936, propone uno propio de 17 rasgos en el que lo decisivo es vencer a un enemigo sobrenatural que amenaza al pueblo. Según su estudio, publicado en 'PLoS One', solo Gilgamesh podría corresponder a un personaje real. Además, cuanto más lejos del Mediterráneo oriental, más tarde aparece por escrito un relato que cumpla el patrón. El propio autor admite limitaciones: la muestra es pequeña, la eligió él y todos los héroes analizados son varones. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1ZfQIfPvYIYLXIwR6Rc1Ov",
-      "episode_url": "https://open.spotify.com/episode/1ZfQIfPvYIYLXIwR6Rc1Ov",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fd6f37618a1d3c741f00755",
-      "duration_ms": 387669,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-55stGArY9Y1L7lKOdbl3SQ",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La nueva era | Los estorninos negros eligen pareja mucho antes de la primavera",
-      "description": "Roger Fusté, investigador del Museo Nacional de Ciencias Naturales, explica un estudio con estorninos negros de la sierra norte de Madrid. Los investigadores marcan a las aves con microchips y los detectan en comederos, lo que les permite saber qué individuos se relacionan entre sí. Han comprobado que las parejas que crían en primavera ya se asociaban durante el otoño y el invierno anteriores, y no al comienzo de la primavera, como se solía suponer. Los científicos todavía investigan por qué se forman tan pronto y qué ventaja les aporta. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
-      "episode_url": "https://open.spotify.com/episode/55stGArY9Y1L7lKOdbl3SQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acad245ab5c29e6d57b7cd683",
-      "duration_ms": 901994,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-1PgbDKvKdFicI4c38Kpene",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Mujeres con alma | Las seis hermanas Mitford: fascistas, comunistas y una duquesa en la Inglaterra del siglo XX",
-      "description": "Carmen Posadas repasa 'Las Mitford' (Espasa), su decimotercera novela, que retrata a seis hermanas de una familia aristocrática arruinada y criadas sin escolarizar. De ellas salieron una gran escritora, dos fascistas, una comunista y una duquesa, y la sexta, Pamela, es la voz que narra la historia. La autora cuenta cómo sus destinos se cruzaron con Hitler, la Guerra Civil española, los Churchill y los Kennedy, en un siglo XX que vio declinar el mundo de la gran aristocracia. Todo lo inverosímil del libro, asegura, es cierto. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1PgbDKvKdFicI4c38Kpene",
-      "episode_url": "https://open.spotify.com/episode/1PgbDKvKdFicI4c38Kpene",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8acf79f03b0a37b9184183b91c",
-      "duration_ms": 1563882,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-0TsPLUaAYYfaVkV8haWcOw",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "De tú a tú | Nativel Preciado, medio siglo en la fila cero de la historia: 'Secretos y mentiras'",
-      "description": "La periodista Nativel Preciado presenta 'Secretos y mentiras. Crónica sentimental de la Transición' (Espasa), un libro de microhistorias y confidencias con los protagonistas de aquellos años. Recuerda anécdotas como su célebre entrevista a Manuel Fraga, la ley del divorcio de Fernández Ordóñez, la llegada de Gregorio Peces-Barba al Congreso y su experiencia en el golpe del 23-F. Compara el periodismo y la política de entonces con los de ahora, y reflexiona sobre la esperanza de aquella época frente a la incertidumbre actual y sobre las lecciones que dejó la pandemia. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0TsPLUaAYYfaVkV8haWcOw",
-      "episode_url": "https://open.spotify.com/episode/0TsPLUaAYYfaVkV8haWcOw",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ac29aaac563017315f29b0e05",
-      "duration_ms": 1618901,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-1enV9yfYAT5wyV3kLfuWOt",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "El argonauta del misterio | El caso de la oleada OVNI gallega que Carballal sigue sin poder explicar",
-      "description": "Emmanuel Carballal repasa la gran oleada OVNI de Galicia de 1995 y 1996, con más de 200 casos recogidos en pocos meses y una concentración geográfica llamativa en la provincia de Lugo. Esa oleada tenía una posible explicación en pruebas militares de un avión no tripulado secreto, hasta que el 7 de marzo de 1996 un ganadero de una aldea lucense aseguró haber visto descender seres de una esfera transparente. Carballal explica qué encontraron él y sus compañeros al llegar al lugar: huellas de unos 40 centímetros y testimonios de vecinos que no creían la historia. Dice que es el único caso de la oleada que se les quedó sin resolver. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1enV9yfYAT5wyV3kLfuWOt",
-      "episode_url": "https://open.spotify.com/episode/1enV9yfYAT5wyV3kLfuWOt",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a81b0a2deff9d7a5113811d92",
-      "duration_ms": 1377984,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-2lQr5XStGViACddX84t1eu",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Materia reservada | Los nuevos papeles de Kennedy: la CIA ocultó que vigilaba a Oswald",
-      "description": "Un informe de 73 páginas de un comité del Congreso de Estados Unidos acusa a la CIA de alimentar las teorías de la conspiración sobre el asesinato de Kennedy al ocultar información durante más de seis décadas. Según los documentos, la agencia investigó a Lee Harvey Oswald durante años e interceptó su correspondencia, aunque su jefe de contrainteligencia, James Angleton, negó ante el Congreso en 1978 que hubiera operaciones contra él. El informe también cuestiona cómo se determinó la tesis del tirador único, con testimonios de médicos y agentes que discrepan, y recoge la preocupación de Robert Kennedy por una posible conspiración política interna. Fernando Rueda repasa los datos y recuerda que, lejos de resolver el misterio, los papeles abren nuevas preguntas. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
-      "episode_url": "https://open.spotify.com/episode/2lQr5XStGViACddX84t1eu",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a538d6bcdd00f47bd04b86892",
-      "duration_ms": 1159296,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-3MlH2nKlx8lQrhj3egM4oo",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Mireya Ortega: \"Las bacterias nos matan más que los virus\"",
-      "description": "La licenciada en Bioquímica y divulgadora científica Mireya Ortega, autora de 'La ciencia y el azar', explica qué son los fagos: virus que infectan solo a las bacterias, introducen en ellas su ADN y acaban haciéndolas estallar. Ante el aumento de las bacterias resistentes a los antibióticos, crece el interés por usarlos como terapia, con cócteles de fagos o modificaciones genéticas para evitar resistencias y el rechazo del sistema inmune. Ortega subraya que la investigación sigue en fases iniciales, que se han probado en pacientes sin alternativas y que la inteligencia artificial puede acelerar la búsqueda de nuevas moléculas. También recuerda que los fagos no son seres vivos ni piensan: actúan por pura química. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3MlH2nKlx8lQrhj3egM4oo",
-      "episode_url": "https://open.spotify.com/episode/3MlH2nKlx8lQrhj3egM4oo",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a80a4d039328d6246954f1b9e",
-      "duration_ms": 1223082,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-5mU3ykCVWYJy8Ybq2By1rj",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La Rosa de los Vientos 13/12/2026 | Virus cazabacterias y un fantasma",
-      "description": "En este programa: - 'Entrevista a Mireia Ortega': La bioquímica y divulgadora Mireia Ortega, autora de 'La ciencia y el azar', explica qué son los fagos: virus que infectan solo a las bacterias, no a nuestras células. Cuenta cómo clavan sus \"patas\" en la bacteria, le inyectan su ADN y la hacen reventar desde dentro. Ante el aumento de las bacterias resistentes a los antibióticos, la terapia con fagos, con cócteles de varios tipos o con fagos modificados genéticamente, se investiga como alternativa. Advierte de que aún está en fases iniciales y de que no hay ningún tratamiento aprobado de uso rutinario. Uno de los posibles problemas es que el sistema inmune los rechace. También habla del papel de la inteligencia artificial para encontrar nuevas moléculas contra las bacterias. - 'Materia reservada': Un informe de 73 páginas de un comité del Congreso de Estados Unidos acusa a la CIA de alimentar las teorías de la conspiración sobre el asesinato de Kennedy al ocultar información durante má",
-      "published_at": "2026-12-13T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5mU3ykCVWYJy8Ybq2By1rj",
-      "episode_url": "https://open.spotify.com/episode/5mU3ykCVWYJy8Ybq2By1rj",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a05d989feeccede3f9adfaa7c",
-      "duration_ms": 13263402,
-      "explicit": false
-    },
-    {
       "id": "sucedio-una-noche-6HRw0603IQIpDYRYBQxmR3",
       "podcast_id": "sucedio-una-noche",
       "title": "Walt Disney, El fantasma de la ópera y ‘Manos peligrosas’",
@@ -2618,18 +2786,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-3zt0xK6Iq1sUWESHtjJXNr",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Cuéntame cómo pasó | Luis Alonso Jiménez: \"O comen o no se operan, no tienen dinero para las dos cosas\"",
-      "description": "El cirujano pediátrico Luis Alonso Jiménez relata su participación en la última misión de la ONG española Hope and Progress, que el pasado mes de octubre se desplazó hasta Oussouye, en la región de Casamance, cerca de la frontera entre Senegal y Guinea Bissau. Allí, el equipo médico operó malformaciones, tumores y quemaduras en niños cuyas familias apenas pueden costear la atención sanitaria. El especialista explica también las dificultades culturales con las que se encuentran, como la práctica tradicional de la circuncisión ritual que aún se mantiene en algunas comunidades de la zona. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3zt0xK6Iq1sUWESHtjJXNr",
-      "episode_url": "https://open.spotify.com/episode/3zt0xK6Iq1sUWESHtjJXNr",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a5fe597740deaaa80e35116a6",
-      "duration_ms": 441770,
-      "explicit": false
-    },
-    {
       "id": "todopoderosos-48R1hB9QljV3JRISVsrAEw",
       "podcast_id": "todopoderosos",
       "title": "TODOPODEROSOS #134 La Navidad y los jipis.",
@@ -2714,30 +2870,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-6MOso1dsX7IGY5VSkt8hQ6",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Mario Fernández: \"La inteligencia artificial superará al cerebro en ciertas tareas cognitivas dentro de unos pocos años\"",
-      "description": "El neurocientífico Mario Fernández, de la Universidad Autónoma de Madrid, explica un estudio que ha logrado estimular zonas profundas del cerebro, como el núcleo accumbens, sin necesidad de cirugía, mediante corrientes eléctricas no invasivas. Según detalla, esta técnica ha acelerado el aprendizaje por recompensa en voluntarios sanos y ha reducido síntomas depresivos en personas con depresión leve tras solo tres sesiones. Fernández repasa también el histórico caso de Phineas Gage para explicar cómo esa misma región cerebral regula el control emocional, y reflexiona sobre los riesgos y posibilidades futuras de combinar estas técnicas con la inteligencia artificial. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6MOso1dsX7IGY5VSkt8hQ6",
-      "episode_url": "https://open.spotify.com/episode/6MOso1dsX7IGY5VSkt8hQ6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a54520ec664672d7d99cdfcd1",
-      "duration_ms": 1308437,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-3QQ9qcfmRRMTNYAli9ypuP",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Cuéntame cómo pasó | Teresa Mayo: \"La mitad de los pueblos indígenas aislados podría desaparecer en diez años\"",
-      "description": "Teresa Mayo, investigadora de Survival International, explica por qué en pleno siglo XXI siguen existiendo al menos 196 pueblos indígenas que han elegido vivir sin contacto con el resto de la sociedad, una decisión que en la mayoría de los casos responde a experiencias pasadas de violencia y enfermedades traídas por foráneos. Mayo detalla cómo la minería, la tala ilegal y otras industrias extractivas amenazan sus territorios en países como Perú, Brasil, Bolivia o Paraguay, poniendo en riesgo la supervivencia de comunidades como los ayoreo o los mashco piro. La experta advierte de que la mitad de estos pueblos podría desaparecer en una década si gobiernos y empresas no hacen cumplir las leyes que protegen su derecho a la autodeterminación y al no contacto. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3QQ9qcfmRRMTNYAli9ypuP",
-      "episode_url": "https://open.spotify.com/episode/3QQ9qcfmRRMTNYAli9ypuP",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1dbfd87e7f0411cca5c89406",
-      "duration_ms": 1426090,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-172KcdfEUe0dzIPkmHmGzK",
       "podcast_id": "el-abrazo-del-oso",
       "title": "Los pueblos del Ártico - La Contraportada",
@@ -2810,30 +2942,6 @@
       "explicit": false
     },
     {
-      "id": "la-rosa-de-los-vientos-68ovt2p45svBSbPoH5Z0gg",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Lo que la verdad esconde | Ángel Domingo: \"El que convierte en propaganda es terrible y peligrosísimo\"",
-      "description": "Tras las elecciones del pasado 29 de noviembre, el profesor de Retórica, Oratoria y Argumentación de la Universidad Nebrija y cofundador de la Liga Española de Debate Universitario, Ángel Domingo, analiza cómo el lenguaje condiciona la forma en que se interpretan los resultados electorales y la realidad política. El experto repasa el papel creciente de las redes sociales en la comunicación política, desde Obama hasta las recientes campañas en Brasil y España, y advierte sobre la deshumanización del adversario que conlleva el uso de un lenguaje bélico y \"zascas\" en el debate público. Domingo reivindica un discurso más respetuoso y argumentado frente a la espectacularización de la política al estilo \"reality show\". Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/68ovt2p45svBSbPoH5Z0gg",
-      "episode_url": "https://open.spotify.com/episode/68ovt2p45svBSbPoH5Z0gg",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8abf68f633d800f7a45a8069a9",
-      "duration_ms": 1361856,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-0Ch8u57kz2dViwJt2YVSv5",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La noche oscura | Joan Garriga: \"Hay que resistir usar las heridas como pasaportes para cerrar el corazón\"",
-      "description": "El psicólogo Joan Garriga, autor del libro \"Cambiar\", recorre las etapas de transformación vital que describía Nietzsche —la ameba, el camello, el búho, el león y el niño— para explicar cómo afrontar las crisis personales y procesar el dolor sin convertirlo en sufrimiento añadido. Garriga comparte también experiencias propias, como un divorcio que describe como \"extraordinariamente terapéutico\", y reflexiona sobre los límites de la terapia a partir del caso de una paciente con una enfermedad grave. El amor, asegura, es el eje central que da sentido a una vida bien vivida. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0Ch8u57kz2dViwJt2YVSv5",
-      "episode_url": "https://open.spotify.com/episode/0Ch8u57kz2dViwJt2YVSv5",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aaa892cd20553214490b22fac",
-      "duration_ms": 1724330,
-      "explicit": false
-    },
-    {
       "id": "kinotico-0XlP5jse705XuEuMngj5b1",
       "podcast_id": "kinotico",
       "title": "Mesa redonda de actores de cine de Kinótico 2026",
@@ -2879,42 +2987,6 @@
       "episode_url": "https://open.spotify.com/episode/4AxAUxeIA6dOLRvHFCUk8u",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
       "duration_ms": 1039255,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-459DxITgazbLpxjJ5FOKI4",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Tertulia Zona Cero | ¿Decide el cerebro antes de que seamos conscientes de la decisión?",
-      "description": "La tertulia repasa la detención del histórico narcotraficante gallego Sito Miñanco en una nueva operación contra el tráfico de cocaína y analiza los experimentos neurocientíficos, desde Benjamin Libet hasta estudios recientes con resonancia magnética, que sugieren que el cerebro inicia una decisión antes de que la conciencia se entere. También se aborda el hallazgo de cientos de cráneos bajo el anfiteatro romano de Cartagena, vinculados posiblemente a la conquista de Escipión, y la historia real de la terapia con fagos que salvó la vida del profesor Tom Patterson tras infectarse con una superbacteria. Completan la conversación las señales de radio rastreadas por el proyecto SETI, el nuevo mapa de la Vía Láctea elaborado por el telescopio Gaia, cómo sobrevivieron algunas especies al meteorito que acabó con los dinosaurios y la evidencia de que el ser humano ya migraba con animales de compañía hace 42.000 años. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/459DxITgazbLpxjJ5FOKI4",
-      "episode_url": "https://open.spotify.com/episode/459DxITgazbLpxjJ5FOKI4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9fffd4f23f7df525135dfbd6",
-      "duration_ms": 5266560,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-2bJ3W6WsSzhTPLAVvR2JOA",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Sin límites | Miguel Pedrero: \"Las Damas Blancas se siguen presentando hoy en día\"",
-      "description": "Miguel Pedrero recorre en 'Sin límites' el origen y la evolución del mito de la Dama Blanca, desde las antiguas divinidades femeninas de la naturaleza hasta las apariciones en castillos medievales y construcciones antiguas. Entre los casos relatados destaca el de un militar que en 1991 disparó varios cargadores contra una figura luminosa en la base aérea de Gando, en Gran Canaria, sin lograr detenerla. También se repasan episodios de 1955 en la sierra de Avión, en Ourense, donde distintos testigos aseguraron ver a una joven voladora vestida de blanco que algunos identificaron con la Virgen María. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2bJ3W6WsSzhTPLAVvR2JOA",
-      "episode_url": "https://open.spotify.com/episode/2bJ3W6WsSzhTPLAVvR2JOA",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a22c2817a29d07ab43fd2000a",
-      "duration_ms": 1285312,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-5xliNR97FBx87JvtVY29CQ",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "La Rosa de los Vientos 07/12/2026 | Pueblos aislados y un cerebro eléctrico",
-      "description": "En este programa: - 'Tertulia Zona Cero': La tertulia repasa la detención del histórico narcotraficante gallego Sito Miñanco en una nueva operación contra el tráfico de cocaína y analiza los experimentos neurocientíficos, desde Benjamin Libet hasta estudios recientes con resonancia magnética, que sugieren que el cerebro inicia una decisión antes de que la conciencia se entere. También se aborda el hallazgo de cientos de cráneos bajo el anfiteatro romano de Cartagena, vinculados posiblemente a la conquista de Escipión, y la historia real de la terapia con fagos que salvó la vida del profesor Tom Patterson tras infectarse con una superbacteria. Completan la conversación las señales de radio rastreadas por el proyecto SETI, el nuevo mapa de la Vía Láctea elaborado por el telescopio Gaia, cómo sobrevivieron algunas especies al meteorito que acabó con los dinosaurios y la evidencia de que el ser humano ya migraba con animales de compañía hace 42.000 años. - 'Sin límites': Miguel Pedrero rec",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5xliNR97FBx87JvtVY29CQ",
-      "episode_url": "https://open.spotify.com/episode/5xliNR97FBx87JvtVY29CQ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a45df9eeee3e526525c273559",
-      "duration_ms": 13200318,
       "explicit": false
     },
     {
@@ -3011,30 +3083,6 @@
       "episode_url": "https://open.spotify.com/episode/2vMBHEudtQX75EWKoxHXpv",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aa3258654337c8e3bf64cf2c1",
       "duration_ms": 5411892,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-0uLwxZ1sU1wFNcTdPGfgyJ",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Si no me crees, compruébalo | ¿Puede la comida ultraprocesada cambiar el cerebro en solo dos semanas?",
-      "description": "Un estudio de la Universidad Tecnológica de Virginia ha comparado dos dietas idénticas en nutrientes pero distintas en su grado de procesamiento para analizar su efecto sobre el cerebro de un grupo de jóvenes voluntarios. Los escáneres cerebrales revelaron cambios en la actividad de la corteza orbitofrontal tras solo dos semanas de consumo de ultraprocesados, aunque únicamente en los participantes menores de 22 años. Los investigadores apuntan a que el cerebro joven sería más vulnerable a este tipo de alimentación y ya preparan una nueva fase del experimento con adolescentes. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0uLwxZ1sU1wFNcTdPGfgyJ",
-      "episode_url": "https://open.spotify.com/episode/0uLwxZ1sU1wFNcTdPGfgyJ",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3755f75a2cfe57791ee3635d",
-      "duration_ms": 324608,
-      "explicit": false
-    },
-    {
-      "id": "la-rosa-de-los-vientos-07avAG9HwaCUl4tAE0NNHS",
-      "podcast_id": "la-rosa-de-los-vientos",
-      "title": "Lo que la mentira esconde | 'El Quijote', el libro de medicina que recomendaban Freud y un Premio Nobel",
-      "description": "Un estudio del CSIC publicado en la revista 'Anales Cervantinos' analiza la sorprendente relación entre 'El Quijote' de Cervantes y la medicina. La profesora de la Universidad Rey Juan Carlos Susana Collado Vázquez explica por qué el médico inglés Thomas Sydenham, conocido como el \"Hipócrates inglés\", recomendó la novela al también médico y poeta Richard Blackmore para aprender medicina. La investigadora repasa las abundantes referencias a plantas medicinales, traumatismos, trastornos neurológicos y enfermedades mentales que Cervantes incorporó con un rigor sorprendente para su época, y recuerda que figuras como William Osler, Paul Ehrlich o Sigmund Freud también se interesaron por la obra. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "published_at": "2026-12-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/07avAG9HwaCUl4tAE0NNHS",
-      "episode_url": "https://open.spotify.com/episode/07avAG9HwaCUl4tAE0NNHS",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a496d6d28d044a1679af1c957",
-      "duration_ms": 910720,
       "explicit": false
     },
     {
@@ -5594,18 +5642,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-5V5E2c6cDlH4Dewy0fm1sE",
-      "podcast_id": "el-ojo-critico",
-      "title": "Cristina Fernández Cubas, Premio Cervantes 2026: entrevista y trayectoria literaria",
-      "description": "Cristina Fernández Cubas, Premio Cervantes 2026, protagoniza El Ojo Crítico. Apenas unas horas después de conocer el fallo del jurado, conversamos con la escritora sobre la emoción y la sorpresa de recibir el máximo reconocimiento de las letras en español. La autora, tercera escritora española en conseguir el galardón después de María Zambrano y Ana María Matute, reflexiona sobre su trayectoria y su particular universo literario, donde lo inquietante y lo invisible se esconden en las situaciones más cotidianas.Considerada una de las grandes maestras del cuento contemporáneo, Fernández Cubas reivindica la precisión, la concisión y el poder de los silencios en un género que exige encontrar las palabras justas. Hablamos de los misterios que encierra cada relato, de la complicidad del lector y de sus comienzos con “Mi hermana Elba”, publicado en 1980. También recordamos “La habitación de Nona” y descubrimos cómo vive este reconocimiento mientras continúa trabajando en un nuevo proyecto lit",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5V5E2c6cDlH4Dewy0fm1sE",
-      "episode_url": "https://open.spotify.com/episode/5V5E2c6cDlH4Dewy0fm1sE",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a23a9c187ae37399adf4a8c76",
-      "duration_ms": 2735335,
-      "explicit": false
-    },
-    {
       "id": "ser-historia-22zU9Ghj3DeJb5GjSjfNDS",
       "podcast_id": "ser-historia",
       "title": "Historia de las palabras | Ostracismo",
@@ -6326,18 +6362,6 @@
       "explicit": false
     },
     {
-      "id": "ser-historia-0E9a0VIcZbmUrFpAdwAWI2",
-      "podcast_id": "ser-historia",
-      "title": "SER Historia | Harry Houdini… y se nos acabó escapando",
-      "description": "El 31 de octubre de 1926 murió Harry Houdini, uno de los grandes referentes de la historia de la magia, el escapismo y el espectáculo. Será el protagonista del cronovisor de Jesús Callejo. Un león para Gaudí es el título de la novela de Maite López Blanch y Marta Muñiz Rueda (Loto Azul, 2025), que aborda la huella dejada por Gaudí en la ciudad de León. En nuestra sección Historia de la Ciencia 2.0, Pablo Arias nos acerca a la figura del matemático asturiano Agustín de Pedrayes. Cerramos el programa con el libro Ni domésticas ni domesticadas (Akal, 2026), en el que la historiadora Laura Tinajero ofrece una visión de las mujeres en la Edad Moderna",
-      "published_at": "2026-10-24T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0E9a0VIcZbmUrFpAdwAWI2",
-      "episode_url": "https://open.spotify.com/episode/0E9a0VIcZbmUrFpAdwAWI2",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a456fcf39b130b20214c29bcf",
-      "duration_ms": 5809554,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-0aYYTJXKkMfzM8PYiTLOoO",
       "podcast_id": "el-abrazo-del-oso",
       "title": "Héroes del Ártico - Expediciones polares",
@@ -6611,30 +6635,6 @@
       "episode_url": "https://open.spotify.com/episode/6GIOhejSbNhZYu3LW1wv1s",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
       "duration_ms": 856398,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-0pPeF4gOEI0Imp8sO9zyqA",
-      "podcast_id": "ser-historia",
-      "title": "Historia estrambótica",
-      "description": "Nos visita Fernando Muñiz, autor de 'Mundo estrambótico', para conocer una colección de historias curiosas y singulares que van más allá de los grandes nombres y las batallas",
-      "published_at": "2026-10-20T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0pPeF4gOEI0Imp8sO9zyqA",
-      "episode_url": "https://open.spotify.com/episode/0pPeF4gOEI0Imp8sO9zyqA",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ad0191d0cdca2f2b30a113a63",
-      "duration_ms": 1199151,
-      "explicit": false
-    },
-    {
-      "id": "ser-historia-0QT5eGpYBZX4gwbbdJ8q9H",
-      "podcast_id": "ser-historia",
-      "title": "Sala de cine | Marilyn Monroe",
-      "description": "Volvemos a nuestra sala privada de cine con Guillermo Balmori, quien nos trae hoy la historia de una de las más conocidas estrellas de Hollywood, Marilyn Monroe",
-      "published_at": "2026-10-20T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0QT5eGpYBZX4gwbbdJ8q9H",
-      "episode_url": "https://open.spotify.com/episode/0QT5eGpYBZX4gwbbdJ8q9H",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8adc68441723d3c8ad4193b473",
-      "duration_ms": 847464,
       "explicit": false
     },
     {
@@ -7619,18 +7619,6 @@
       "episode_url": "https://open.spotify.com/episode/1G1pasoXPhRSyv199l68eA",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a23edf1370260a56ad1abc508",
       "duration_ms": 6541845,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-4jRL14FCCZRCiGefJtrESg",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | 30 de septiembre de 1937: La masacre del perejil",
-      "description": "Nieves Concostrina relata como el 30 de septiembre de 1937, el dictador dominicano Rafael Leónidas Trujillo inició un genocidio en la frontera con Haití en el que fueron asesinados decenas de miles de haitianos.",
-      "published_at": "2026-09-30T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4jRL14FCCZRCiGefJtrESg",
-      "episode_url": "https://open.spotify.com/episode/4jRL14FCCZRCiGefJtrESg",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 904202,
       "explicit": false
     },
     {
@@ -9791,6 +9779,18 @@
       "episode_url": "https://open.spotify.com/episode/2NZtvf4OwSPI4r4JFxKjAL",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8afa84b84b35104d2851386328",
       "duration_ms": 3473952,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-6a6XtahgM38xw561BbJ8gH",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Peripecias funerarias reales",
+      "description": "El nuevo 'Cualquier tiempo pasado fue anterior' va hoy de las peripecias funerarias de nuestros reyes españoles y mucho españoles. De sus caprichos y excentricidades para intentar diferenciarse del pueblo. Por eso a la hora de morirse quieren grandes fastos y grandes gastos, grandes muestras de dolor y mucha parafernalia. Aunque en el féretro, la mayoría de ellos pidieran un sudario o un hábito franciscano para intentar trascender con ‘humildad’. Con Nieves Concostrina acompañada por Emma Vallespinós, Ana Valtierra, Pepe Rubio y Jesús Pozo. Y en la técnica María Jesús Rodríguez.",
+      "published_at": "2026-06-28T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6a6XtahgM38xw561BbJ8gH",
+      "episode_url": "https://open.spotify.com/episode/6a6XtahgM38xw561BbJ8gH",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3361045,
       "explicit": false
     },
     {
