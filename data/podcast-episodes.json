@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-28T22:26:28.095220+00:00",
+  "updated_at": "2026-12-29T07:03:32.775907+00:00",
   "episodes": [
+    {
+      "id": "kinotico-5iW5B4MaWT1FpNgsNKCmd8",
+      "podcast_id": "kinotico",
+      "title": "Kinótico Extra. 'Un millón en la basura', el clásico navideño de José María Forqué",
+      "description": "*** Este episodio de Kinótico Extra es posible gracias a FlixOlé. La película ‘Un millón en la basura’, de José María Forqué, se incluye dentro del catálogo de más de 4.000 títulos que se pueden disfrutar en la plataforma. Ahora puedes suscribirte por solo 4,99€ al mes. Además dispones de 14 días de prueba gratuita. Entra en flixole.com para obtener más información Ya está disponible, en el catálogo de FlixOlé, ‘Un millón en la basura’, la película de 1967 dirigida por José María Forqué. Una película navideña, que recuerda a ‘Qué bello es vivir’ de Frank Capra, en la que Pepe (José Luis López Vázquez), un humilde barrendero de Madrid, se encuentra un millón de pesetas un cubo de basura. Un millón que podría solucionar de un plumazo la situación económica de la familia, a punto de ser desahuciada, pero que, evidentemente, pertenece a alguien. Una decisión que Pepe debe tomar con el consejo de su honrada mujer, Consuelo (Julia Gutiérrez Caba), que le pide que lo devuelva. En un nuevo epi",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5iW5B4MaWT1FpNgsNKCmd8",
+      "episode_url": "https://open.spotify.com/episode/5iW5B4MaWT1FpNgsNKCmd8",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa3234aee6f8df6993f8fc3c2",
+      "duration_ms": 2441880,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-5VzcuJuRwGmu19IAuo3dCu",
+      "podcast_id": "un-tema-al-dia",
+      "title": "Qué pasó con Julio Iglesias: de las denuncias a la Audiencia Nacional [R]",
+      "description": "En este episodio te contamos que hace unos días varios periodistas de elDiario.es fueron a declarar a un juzgado de Madrid, querellados por Julio Iglesias, por la investigación que publicamos a partir del testimonio y la denuncia de dos extrabajadoras que le acusan de agresión sexual. Junto a Juanlu Sánchez, declararon Ignacio Escolar, Elena Cabrera, Ana Requena y María Ramírez. Pero además, recuperamos un episodio en el que contamos que la Audiencia Nacional ha abierto una causa penal contra Julio Iglesias por delitos contra la libertad sexual, lesiones y trato degradante. Rebeca y Laura, nombres que usamos para proteger su identidad, acusaban al cantante español más internacional de agresiones sexuales y un sometimiento laboral casi sin límites cuando trabajaban para él en 2021. Intentamos varias veces hablar con Julio Iglesias para conocer su versión antes de publicar, pero no contestó. Después de la publicación, negó las acusaciones en un comunicado oficial. Además de hablar para e",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5VzcuJuRwGmu19IAuo3dCu",
+      "episode_url": "https://open.spotify.com/episode/5VzcuJuRwGmu19IAuo3dCu",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8afffbd2bb36d8410681216d80",
+      "duration_ms": 1235238,
+      "explicit": false
+    },
+    {
+      "id": "carne-cruda-6ED6OR6bkt9qDtKqxQjiak",
+      "podcast_id": "carne-cruda",
+      "title": "Patronato: en España había cárceles para mujeres díscolas (R)",
+      "description": "Estas fiestas queremos recuperar algunos de los capítulos que hemos emitido estos meses. En noviembre, hicimos un programa sobre el Patronato de Protección a la Mujer. Fue una institución que, entre 1941 y 1985, encerró en España a miles de chicas de entre 16 y 25 años sin que hubieran cometido ningún delito. Contamos su historia y hacemos memoria con una de sus supervivientes, Paca Blanco; con Daniel Monzón y Zoe Bonafonte, director y protagonista de la película “Ruega por nosotras”; y la historiadora Esther López Barceló, coautora de “Inmaculada. La muerte que precipitó el final del Patronato” . Más información aquí: ⁠https://www.eldiario.es/132_d0434b ⁠ Haz posible Carne Cruda: ⁠https://carnecruda.es/hazte_productor/ Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6ED6OR6bkt9qDtKqxQjiak",
+      "episode_url": "https://open.spotify.com/episode/6ED6OR6bkt9qDtKqxQjiak",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae4059cfb1ba82b88f55047cb",
+      "duration_ms": 3998600,
+      "explicit": false
+    },
     {
       "id": "las-hijas-de-felipe-3A0YRe5bu5ki60a4zjUGk6",
       "podcast_id": "las-hijas-de-felipe",
@@ -6878,18 +6914,6 @@
       "explicit": false
     },
     {
-      "id": "un-tema-al-dia-5aOhAbiBvfhH0dA1AikzIs",
-      "podcast_id": "un-tema-al-dia",
-      "title": "Hacia el Santo Grial de los trasplantes",
-      "description": "La palabra clave cuando hablamos de trasplantes de órganos es compatibilidad: que los cuerpos no rechacen el nuevo órgano que han recibido de un donante. Y esta era precisamente una obsesión de dos médicos del Hospital de la Paz, en Madrid. El oncólogo Antonio Pérez Martínez y el cirujano Francisco Hernández Oliveros llevaban un tiempo investigando una técnica que se empezó a experimentar en Estados Unidos, hasta que Nora y Yassine, dos pacientes, se cruzaron en su camino. Seis años después de aplicarles esta nueva técnica, parece que la fórmula funciona y abre un futuro esperanzador para miles de personas necesitadas de un nuevo órgano vital. Con Antonio Martínez Ron, jefe de Ciencia en elDiario.es, conocemos en qué consiste este nuevo método. Y escuchamos en primera persona la historia de Nora y de Yassine, pacientes pioneros de esta nueva técnica. *** Escucha el episodio especial de Un tema Al día grabado en directo el pasado 3 de octubre en el Teatro Lope de Vega de Madrid *** Enví",
-      "published_at": "2026-10-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5aOhAbiBvfhH0dA1AikzIs",
-      "episode_url": "https://open.spotify.com/episode/5aOhAbiBvfhH0dA1AikzIs",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a21e52b578cd835f88a8cf38f",
-      "duration_ms": 1132785,
-      "explicit": false
-    },
-    {
       "id": "punzadas-sonoras-1BQo99W3m1Fq4m1ZvQduVI",
       "podcast_id": "punzadas-sonoras",
       "title": "Paraíso: una fantasía política",
@@ -8690,18 +8714,6 @@
       "explicit": false
     },
     {
-      "id": "kinotico-75ByBrdsLaEVXxTqQmRWPS",
-      "podcast_id": "kinotico",
-      "title": "Kinótico Especial Venecia 2026 [3]. Paul Schrader decepciona en una jornada valle del festival",
-      "description": "Tercer episodio de la serie especial de Kinótico desde la Mostra de Venecia 2026. David Martos, Janina Pérez Arias, Iñaki Mayora, Dani Mantilla y María Guerra se reúnen en torno a los micrófonos del estudio de Fred Film Radio en el Lido, donde grabaremos todos los programas diarios con los que Kinótico te contará el desarrollo del festival. En esta tercera entrega repasamos el anuncio de los jurados del Festival de San Sebastián, con Ira Sachs al frente de la tarea de otorgar la Concha de Oro. Ya en terreno veneciano, desgranamos 'The basics of philosophy' de Paul Schrader, 'Mr Nelson, did you kill people?' de Shinya Tsukamoto, '15/18 (A place to heal)' de Cedric Kahn y 'Queer Edward II' de Theo Rollason. Además rescatamos lo mejor de nuestra entrevista con Carla Simón, presidenta del jurado de las Giornate degli Autori.",
-      "published_at": "2026-09-05T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/75ByBrdsLaEVXxTqQmRWPS",
-      "episode_url": "https://open.spotify.com/episode/75ByBrdsLaEVXxTqQmRWPS",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa40ae590c63d0ac5adf93ad1",
-      "duration_ms": 3225575,
-      "explicit": false
-    },
-    {
       "id": "la-sala-rne-1jEzB3AHfdUObnQzvhqysU",
       "podcast_id": "la-sala-rne",
       "title": "Candela Serrat, Carolina Lapausa, Daniel Muriel y José Ramón Iglesias; Melomans y ‘Libre’, el musical de Nino Bravo",
@@ -8798,18 +8810,6 @@
       "explicit": false
     },
     {
-      "id": "la-estacion-azul-0ZFRaszueDp3NZ2i2OvFov",
-      "podcast_id": "la-estacion-azul",
-      "title": "Energía amorosa",
-      "description": "La próxima semana estrenamos nueva temporada. Mientras, seguimos abonando nuestro ciclo monográfico de verano con algunas de las entrevistas que nos ha dejado esta vigésimo sexta andadura. Las lecturas del programa de hoy son una oda a esa forma de insumisión Empezamos con Flecha de nosotros (Ed. Pre-Textos), el último poemario hasta la fecha de nuestro colaborador Mariano Peyrou, que se ha marcado un librito precioso, erotiquísimo y casi eléctrico en el que explora los primeros compases del enamoramiento. Luego, rescatamos de nuestro archivo la entrevista que nos concedió la escritora y actriz Violeta Gil al hilo de su poemario Andábamos maravillados (Ed. Arrebato), en el que se entrega sin complejos a la intensidad del amor, sin perder de vista el enorme potencial político de esta experiencia íntima que el capitalismo se esfuerza por domesticar a través de discursos emancipadores que quizá solo sean una nueva excusa para justificar el individualismo. El caso es que el programa de hoy",
-      "published_at": "2026-08-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0ZFRaszueDp3NZ2i2OvFov",
-      "episode_url": "https://open.spotify.com/episode/0ZFRaszueDp3NZ2i2OvFov",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a61e583caf30cc40fd9499323",
-      "duration_ms": 3296941,
-      "explicit": false
-    },
-    {
       "id": "el-abrazo-del-oso-3SSwIZl8b00pYupObXKDGK",
       "podcast_id": "el-abrazo-del-oso",
       "title": "De Santo Tomás al racionalismo de Descartes - Historia de la Filosofía",
@@ -8819,30 +8819,6 @@
       "episode_url": "https://open.spotify.com/episode/3SSwIZl8b00pYupObXKDGK",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a8639ba0406301d5935a66ae5",
       "duration_ms": 7779288,
-      "explicit": false
-    },
-    {
-      "id": "de-pelicula-2gxwkdAdpzu9aiNThdpi5b",
-      "podcast_id": "de-pelicula",
-      "title": "¿Hay algo más importante que 'El ser querido'?",
-      "description": "Última semana de agosto y la cartelera llega con estrenos muy esperados, animación para toda la familia, superproducciones de Hollywood y un drama muy potente. Arrancamos con uno de los regresos más esperados de nuestro cine: Rodrigo Sorogoyen vuelve a las salas y lo hace con El ser querido. Su estreno mundial tuvo lugar en la Sección Oficial del Festival de Cine de Cannes, donde tuvo una acogida increíble, ahora llega a salas.Una cinta con la que vuelve a demostrar que es único a la hora de retratar los límites del dolor, con planos asfixiantes, interpretaciones brutales y diálogos impactantes.Con un reparto estelar encabezado por Javier Bardem y Victoria Luengo, precisamente, Victoria Luengo, Sorogoyen y la guionista Isabel Peña pasan por nuestros micrófonos.Nuestra sugerencia para los peques de la casa es Manual para supervivientes: La máscara roja, todo un fenómeno literario juvenil que firman Elías y Agnes Våhlund. Él escribe y ella ilustra y ahora dan el salto del papel a la pant",
-      "published_at": "2026-08-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2gxwkdAdpzu9aiNThdpi5b",
-      "episode_url": "https://open.spotify.com/episode/2gxwkdAdpzu9aiNThdpi5b",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a2bc2ef829f693b7e62ba63c7",
-      "duration_ms": 7664118,
-      "explicit": false
-    },
-    {
-      "id": "la-sala-rne-7AEnKI6BHHHuMU1TYqcMFc",
-      "podcast_id": "la-sala-rne",
-      "title": "'El entusiasmo' de Natalia Hernández y Raúl Prieto; con Xènia Reguant y Carmen Conesa en Mérida",
-      "description": "Comenzando abriendo “La Valquipedia”, de Valquiria Teatro, y recordando a Verónica Echegui cuando se cumple un año de su fallecimiento. Charlamos con Joan Negriè, actor, director de la tarraconense Sala Trono y al frente de la dirección artística del FITT – Noves Dramatúrgies: del 2 al 5 de septiembre se celebra la 13ª edición del Festival Internacional de Teatre de Tarragona.Amigos de La sala de RNE, recibimos en la Casa de la Radio a Natalia Hernández y Raúl Prieto, junto con Francesco Carril y Marina Salas, intérpretes de El entusiasmo, escrita y dirigida por Pablo Remón. Una coproducción entre el Centro Dramático Nacional y Teatro Kamikaze que está de gira por España.El último estreno del 72º Festival Internacional de Teatro Clásico de Mérida es el musical Las 9 musas, adaptación (dramaturgia original) de Ricard Reguant, Ferran González y Xènia Reguant, codirectora junto a Ricard. Charlamos con ella y una de las intérpretes, Carmen Conesa, en gira también con Misery.Nueva propuesta",
-      "published_at": "2026-08-29T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/7AEnKI6BHHHuMU1TYqcMFc",
-      "episode_url": "https://open.spotify.com/episode/7AEnKI6BHHHuMU1TYqcMFc",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a76dabefc3ecb2dabf7ea9622",
-      "duration_ms": 7241614,
       "explicit": false
     },
     {
@@ -14399,6 +14375,30 @@
       "episode_url": "https://open.spotify.com/episode/63LJIBYPxEVv8oR3TvofjD",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a9b598f98e9b8b4ba1f2b336a",
       "duration_ms": 3152770,
+      "explicit": false
+    },
+    {
+      "id": "todopoderosos-71TzQLIFNLzeV8zi92l0C5",
+      "podcast_id": "todopoderosos",
+      "title": "TODOPODEROSOS #116 Tim Burton y los cuatro agujeros. (Burton Vol. III)",
+      "description": "El universo, dicen, tiende a expandirse. Y el de Tim Burton no iba a ser menos. Por eso nos cabe aún un TODOPODEROSOS más sobre él lleno de ojos, chocolate, peces y conejos blancos en nuestro auditorio. Vente a ver a los niños peculiares: Javier Cansado, Rodrigo Cortés, Juan Gómez-Jurado y Arturo González Campos hablando sobre ese tipo raro con pelo raro. ¡Te esperamos!",
+      "published_at": "2025-04-07T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/71TzQLIFNLzeV8zi92l0C5",
+      "episode_url": "https://open.spotify.com/episode/71TzQLIFNLzeV8zi92l0C5",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a36905bbe6a4fd77f903778d9",
+      "duration_ms": 7570233,
+      "explicit": false
+    },
+    {
+      "id": "deforme-semanal-3IOKm3jY8I0tIAYaESNJBg",
+      "podcast_id": "deforme-semanal",
+      "title": "08x15 - POSCA TOSCA",
+      "description": "El capítulo de hoy viene sin título. Lo llamamos inicialmente POSCA, peeeeero tras que Isabel nos ilustre brevemente con los arrangements para su mente. En serio, 15 minutos de nada, lo acabamos llamando POSCA TOSCA.Isabel nos habla hoy de Gloria Jean Watkins, mas conocida por bell hooks y de su libro 'SALVACIÓN. Las personas negras y el amor'. En el libro, bell hooks analiza cómo la experiencia del amor en las personas negras ha sido influenciada por factores sociales más amplios, como el racismo y la deshumanización que han sufrido por parte de otras razas, e Isabel nos lo cuenta, ya sabes, a su manera.Lucia nos trae a Leigh Bowery, quizás el performer y artista más influyente de los últimos años, y que más impacto ha tenido en la comunidad LGTBIQ+ en el siglo XXI, aunque mucha gente no lo conozca por su nombre.Historias fuera del mainstream que nos ayudan a entender quienes somos.___________________________________ Este programa y todo lo demás es posible gracias a personas como tú.",
+      "published_at": "2025-04-06T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3IOKm3jY8I0tIAYaESNJBg",
+      "episode_url": "https://open.spotify.com/episode/3IOKm3jY8I0tIAYaESNJBg",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
+      "duration_ms": 4911401,
       "explicit": false
     }
   ],
