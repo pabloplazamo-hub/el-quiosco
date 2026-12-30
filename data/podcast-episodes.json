@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-29T19:56:37.671024+00:00",
+  "updated_at": "2026-12-30T06:21:24.294317+00:00",
   "episodes": [
+    {
+      "id": "la-escobula-de-la-brujula-3ob9lLbVvjep8cLHgoEBl4",
+      "podcast_id": "la-escobula-de-la-brujula",
+      "title": "Programa 638: La sabiduría del guerrero espiritual",
+      "description": "¿Estamos asistiendo a una evolución de la humanidad o a una involución espiritual disfrazada de progreso tecnológico? ¿Somos más libres que nuestros antepasados o simplemente hemos cambiado unas cadenas por otras? Abordamos estas cuestiones con Gonzalo Rodríguez García, autor de El aullido del lobo, una obra que reivindica la recuperación de la tradición primordial, la filosofía perenne, el sentido de lo sagrado y la dimensión trascendente del ser humano frente al materialismo, el nihilismo y la crisis de valores de nuestra sociedad. De la mano de pensadores como René Guénon, Julius Evola o Antonio Medrano, exploraremos las enseñanzas que comparten las grandes tradiciones sapienciales de Oriente y Occidente. Hablaremos de la diferencia entre el hombre horizontal y el hombre vertical, del significado de «cabalgar el tigre» y de las 12 disciplinas que debe adoptar el guerrero espiritual. También del simbolismo del dragón, del universo mitológico de Hesíodo, de Platón o del cristianismo m",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3ob9lLbVvjep8cLHgoEBl4",
+      "episode_url": "https://open.spotify.com/episode/3ob9lLbVvjep8cLHgoEBl4",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a33d917bd6fca2320c02b552a",
+      "duration_ms": 7734445,
+      "explicit": false
+    },
+    {
+      "id": "un-tema-al-dia-04BhR1fkBbAtkTpJyWToOk",
+      "podcast_id": "un-tema-al-dia",
+      "title": "Un paseo por Catarroja [R]",
+      "description": "Volvemos a escuchar un trabajo muy emocionante y un programa en directo que hicimos desde Catarroja con motivo del segundo aniversario de la dana de Valencia. Juanlu Sánchez recorre estas calles y se encuentra con las historias de Ismael, en la papelería. Nos cuenta su historia de supervivencia, de cómo se salvó esa tarde. O de Rosa, que relata lo que vivió en esas terribles horas y lo que le pasó a su padre. También hablamos con la alcaldesa de Catarroja, Lorena Silvent, desde el salón de plenos del Ayuntamiento, uno de los lugares que aquella noche sirvieron de refugio para muchos vecinos y vecinas. Vecinos y vecinas, como tantos otros que nos vamos encontrando en ese recorrido, como Rosario, José Antonio y Juan Ángel. Te dejo con la primera parte de aquel directo, con el recorrido por Catarroja. *** ESPECIAL | Un paseo por Catarroja, dos años después de la dana *** *** Este episodio se emitió por primera vez el 10 de noviembre de 2026 *** *** ESPECIAL: Caerse de la risa, con Jordi É",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/04BhR1fkBbAtkTpJyWToOk",
+      "episode_url": "https://open.spotify.com/episode/04BhR1fkBbAtkTpJyWToOk",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a48c4313325d78f3f0c042111",
+      "duration_ms": 1619110,
+      "explicit": false
+    },
     {
       "id": "el-ojo-critico-6jsom2rKPjwh4rHCzJ9hd0",
       "podcast_id": "el-ojo-critico",
@@ -6710,18 +6734,6 @@
       "explicit": false
     },
     {
-      "id": "un-tema-al-dia-0ZHMDx1sTEEBX61uVoqeHe",
-      "podcast_id": "un-tema-al-dia",
-      "title": "Las piezas del puzzle imposible de la izquierda",
-      "description": "Hemos esperado a tener el puzzle completo de lo que serán las candidaturas de izquierdas para las elecciones generales del próximo 29 de noviembre. Y en ese puzzle completo no está Podemos. Esta historia comenzó con Gabriel Rufián, proponiendo unir a las izquierdas, y termina con Gabriel Rufián, admitiendo un fracaso casi personal. El Frente Amplio tendrá como candidata a Ada Colau y a Emilio Delgado, de Más Madrid, como cabeza de lista por Madrid. Podemos se presentará con Irene Montero como candidata a la presidencia del Gobierno y hará equipo con Gabriel Rufián en Catalunya. ¿Qué ha pasado en estas últimas semanas? ¿Hasta qué punto se ha minado la moral del electorado de izquierdas ante unas elecciones tan decisivas? ¿Qué papeletas tendrán, después de estas negociaciones, los ciudadanos a su disposición en cada circunscripción? Lo analizamos con Daniel Ríos, periodista de elDiario.es que cubre la información de los partidos de izquierdas y, también, con Arturo Puente, periodista de ",
-      "published_at": "2026-10-19T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0ZHMDx1sTEEBX61uVoqeHe",
-      "episode_url": "https://open.spotify.com/episode/0ZHMDx1sTEEBX61uVoqeHe",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae39340c5edaf2152d409fb05",
-      "duration_ms": 1093294,
-      "explicit": false
-    },
-    {
       "id": "no-es-el-fin-del-mundo-0PK6EeaS66cjBuaNuda3Jc",
       "podcast_id": "no-es-el-fin-del-mundo",
       "title": "312. ¿Vivimos para trabajar? El futuro del trabajo en la era de la IA",
@@ -12659,18 +12671,6 @@
       "episode_url": "https://open.spotify.com/episode/3nWAMKmKMssGsHbCJuATAG",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ac93be14713e981cd191ba6e6",
       "duration_ms": 1372212,
-      "explicit": false
-    },
-    {
-      "id": "la-escobula-de-la-brujula-3299Fog2Skw3xlOWKbhH0P",
-      "podcast_id": "la-escobula-de-la-brujula",
-      "title": "Programa 597: Folk horror o terror rural",
-      "description": "Se basa en tradiciones, creencias populares, dioses oscuros y rituales antiguos para generar miedo. Más que monstruos clásicos, el folk terror juega con la idea de que algo primitivo o ancestral sigue vivo bajo la superficie de la vida cotidiana en islas o aldeas aisladas. Lo dividiremos en dos partes. La primera dedicada a la literatura donde el historiador Gonzalo Rodríguez García hablará de autores principales que cultivaron este género como Ambroce Bierce, Artur Machen, Algernon Blackwood y H.P. Lovecraft. Sin olvidarnos de las “mascaradas de invierno”, fiestas populares que entroncan con ese aspecto. En la segunda parte, dedicada al cine, Gonzalo hablará del origen de este subgénero de los años 60 y 70, especialmente en Reino Unido, citando “La garra de Satán” y “The Wicker Man”. Por su parte, el historiador Daniel Gómez Aragonés hará mención de la reinvención del folk terror a finales del siglo XX y el siglo XXI citando las películas: “El proyecto de la bruja de Blair”, “The Witc",
-      "published_at": "2026-01-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/3299Fog2Skw3xlOWKbhH0P",
-      "episode_url": "https://open.spotify.com/episode/3299Fog2Skw3xlOWKbhH0P",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa45e18698ff322bece27d821",
-      "duration_ms": 8302759,
       "explicit": false
     },
     {
