@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-30T06:21:24.294317+00:00",
+  "updated_at": "2026-12-30T19:29:53.061448+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-7hJVUToScajvf1Cnd9Iw7n",
+      "podcast_id": "el-ojo-critico",
+      "title": "El Ojo Crítico- Los Estanques dicen 'NO'",
+      "description": "Los Estanques visitan El Ojo Crítico de RNE para presentar 'NO', su nuevo disco. Íñigo Bregel llega al programa acompañado de Amaia Bregel, su hermana y nueva incorporación a la banda cántabra. Conversamos con ellos sobre este nuevo trabajo, su universo creativo y las historias, sonidos e inquietudes que dan forma a su música: psicodelia, rock, punk y pop. Además, Susana Santaolalla repasa los libros más destacados de este 2026 - entre ellos 'Cosa Mala' de Alana S. Portero y 'Reliquia' de Pol Guasch, Premio El Ojo Crítico de Narrativa. Y hoy la última historia del año de Pedro Torrijos, sobre territorio, husos horarios, y el lugar que no tiene 30 de diciembre en su calendario.",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7hJVUToScajvf1Cnd9Iw7n",
+      "episode_url": "https://open.spotify.com/episode/7hJVUToScajvf1Cnd9Iw7n",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a127ff0ad3439eba1f90eaac6",
+      "duration_ms": 3081953,
+      "explicit": false
+    },
     {
       "id": "la-escobula-de-la-brujula-3ob9lLbVvjep8cLHgoEBl4",
       "podcast_id": "la-escobula-de-la-brujula",
@@ -11,6 +23,18 @@
       "episode_url": "https://open.spotify.com/episode/3ob9lLbVvjep8cLHgoEBl4",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a33d917bd6fca2320c02b552a",
       "duration_ms": 7734445,
+      "explicit": false
+    },
+    {
+      "id": "el-abrazo-del-oso-4zDiuW6WmO9arwEfNDiQQ0",
+      "podcast_id": "el-abrazo-del-oso",
+      "title": "Lorca: Más allá del poeta - La Contraportada",
+      "description": "Cuando hablamos de Federico García Lorca lo que se nos suele venir a la cabeza es el poeta y dramaturgo, ese poeta, sobre todo vinculado a la tierra, que supo reflejar como nadie la esencia del campo andaluz, de sus gitanos, de sus mujeres, de su duende y sus tragedias. Y es que en nuestra memoria han quedado especialmente fijadas sus tragedias y dramas rurales (Bodas de sangre, Yerma y La casa de Bernarda Alba) y el famoso poemario Romancero gitano, el mismo que hizo que Buñuel y Dalí, baluartes de la modernidad, lo tildaran de putrefacto y lo convirtieran en objeto de burla en su célebre Un perro andaluz, que fue además una de las causas de su profunda crisis en 1929. El propio Lorca se mostraba harto de ese encasillamiento literario como poeta folclórico en una carta enviada a otro de los poetas del 27, Jorge Guillén: \"Me va molestando un poco mi mito de gitanería. Confunden mi vida y mi carácter. No quiero de ninguna manera. Los gitanos son un tema. Y nada más\". Pero Lorca fue much",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4zDiuW6WmO9arwEfNDiQQ0",
+      "episode_url": "https://open.spotify.com/episode/4zDiuW6WmO9arwEfNDiQQ0",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a3a2783a0500807be0ce0de25",
+      "duration_ms": 1793976,
       "explicit": false
     },
     {
@@ -26,10 +50,22 @@
       "explicit": false
     },
     {
+      "id": "carne-cruda-5VVyMWp0QwUMEmThsCE3DS",
+      "podcast_id": "carne-cruda",
+      "title": "Fesser: cronista del imperio Trump (R)",
+      "description": "En nuestros programas recuperados durante estos meses te volvemos a ofrecer la entrevista con Guillermo Fesser. La emitimos a finales de octubre y quedaba una semana para las elecciones de EEUU de medio mandato. Coincidía, además, con el aniversario de los 250 años de la creación del país y Fesser defendió algo que incomodará a más de uno: sin la ayuda española e hispanoamericana, el país nunca se habría independizado de Inglaterra. Más allá de la anécdota, en su último libro \"A 55 millas por hora\", recorre las huellas de la herencia hispana de Estados Unidos que han quedado prácticamente borradas del mapa y aterriza en la historia reciente y la persecución y acoso a migrantes del gobierno de Trump. Y estrenamos \"Derecho al Futuro\", una sección junto a Ayuda en Acción, y viajamos al otro lado de esa frontera americana para entender por qué la migración arranca mucho antes de llegar hasta ella. Más información aquí: https://www.eldiario.es/132_cfc07d https://carnecruda.es/hazte_producto",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/5VVyMWp0QwUMEmThsCE3DS",
+      "episode_url": "https://open.spotify.com/episode/5VVyMWp0QwUMEmThsCE3DS",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aeb3a63ffc6e2a0a4814c9fa4",
+      "duration_ms": 3826750,
+      "explicit": false
+    },
+    {
       "id": "el-ojo-critico-6jsom2rKPjwh4rHCzJ9hd0",
       "podcast_id": "el-ojo-critico",
-      "title": "Lengua materna con Lauri Fernández",
-      "description": "Charlamos con Lauri Fernández autora del cómic Lengua Materna editado por Astiberri. Además en La rayuela del arte de Susana Blas que nos propone un primer recorrido expositivo por las muestras mas destacadas de 2027 y cerramos con la música de Martín Llade quien repasa vida y obra de Schönberg.",
+      "title": "'Lengua materna' con Lauri Fernández",
+      "description": "Charlamos con Lauri Fernández, autora del cómic Lengua materna, editado por Astiberri. Además, \"La rayuela del arte\" de Susana Blas nos propone un primer recorrido expositivo por las muestras mas destacadas de 2027 y cerramos con la música de Martín Llade, quien repasa vida y obra de Schönberg.",
       "published_at": "2026-12-29T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/6jsom2rKPjwh4rHCzJ9hd0",
       "episode_url": "https://open.spotify.com/episode/6jsom2rKPjwh4rHCzJ9hd0",
@@ -5582,18 +5618,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-5SEqqfUL6xgEDh70Zgd6gb",
-      "podcast_id": "el-ojo-critico",
-      "title": "Elizabeth Casillas y Blanca Vázquez, Premio El Ojo Crítico de Cómic 2026",
-      "description": "Elizabeth Casillas y Blanca Vázquez reciben el Premio El Ojo Crítico de Cómic 2026 por “Ya no llama nadie” (Astiberri), una novela gráfica que aborda la vejez, la soledad y los vínculos familiares desde una mirada cercana, emocionante y alejada de los convencionalismos. Con este reconocimiento inauguramos la XXXVII edición de los Premios El Ojo Crítico de RNE, que apuestan por el talento y las nuevas voces de la cultura.Conversamos con las dos autoras sobre el origen de esta historia intergeneracional, protagonizada por Mariona y Vicente, una pareja de ancianos que comparte toda una vida en un pequeño pueblo. A través de sus rutinas, sus silencios y las visitas de hijos, nietos y bisnietos, “Ya no llama nadie” retrata las distintas formas que puede adoptar la soledad en la vejez, incluso cuando existen lazos familiares y afectivos. Hablamos con Elizabeth Casillas, guionista, y Blanca Vázquez, ilustradora, sobre la construcción de los personajes, la delicadeza de su narración y el papel",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/5SEqqfUL6xgEDh70Zgd6gb",
-      "episode_url": "https://open.spotify.com/episode/5SEqqfUL6xgEDh70Zgd6gb",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a9421217f081113fff8ec44b3",
-      "duration_ms": 2733793,
-      "explicit": false
-    },
-    {
       "id": "todo-concostrina-7desyQDLodhOxfvkwCE0dw",
       "podcast_id": "todo-concostrina",
       "title": "Acontece que no es poco | 7 de noviembre de 1826: El aluvión que cambió la fisonomía de Tenerife",
@@ -7595,18 +7619,6 @@
       "episode_url": "https://open.spotify.com/episode/7LuytzQrxTsRCALm9ZzNrk",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a4443e996a37bb337961408fb",
       "duration_ms": 5265513,
-      "explicit": false
-    },
-    {
-      "id": "todo-concostrina-142A3aXFnSeCyJfFdpPmjq",
-      "podcast_id": "todo-concostrina",
-      "title": "Acontece que no es poco | Franco, Hitler, Trujillo y los Nóbel de la Paz",
-      "description": "Nieves Concostrina aborda las contradictorias e insólitas candidaturas al Premio Nobel de la Paz que han recibido controvertidos personajes históricos como Adolf Hitler, Francisco Franco o Rafael Leónidas Trujillo.",
-      "published_at": "2026-10-01T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/142A3aXFnSeCyJfFdpPmjq",
-      "episode_url": "https://open.spotify.com/episode/142A3aXFnSeCyJfFdpPmjq",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a945cab48d15c623f11aa88ee",
-      "duration_ms": 940173,
       "explicit": false
     },
     {
@@ -9950,18 +9962,6 @@
       "explicit": false
     },
     {
-      "id": "no-es-el-fin-del-mundo-32fEMMmGYOINGhrPFkVUfB",
-      "podcast_id": "no-es-el-fin-del-mundo",
-      "title": "281. ¡Especial 8.000 suscriptores! Preguntas y respuestas",
-      "description": "Cumplimos ocho años y 8.000 suscriptores, y lo celebramos en directo respondiendo a todas vuestras preguntas. El pasado 11 de junio celebramos en el Palacio de la Prensa de Madrid nuestros 8 años de vida y los 8.000 suscriptores que hacéis posible este proyecto, acompañados por más de 500 personas. Por eso, hoy traemos un especial de Preguntas y Respuestas en el que Fernando Arancón, David Gómez, Alba Leiva, Jara Monter y Eduardo Saldaña contestan a buena parte de las cuestiones que nos habéis enviado: desde la rivalidad entre Estados Unidos y China, el papel de Taiwán, el incondicional apoyo de Alemania a Israel o cómo se financia El Orden Mundial. Además, dos suscriptores, Gonzalo y Berta, compartieron en directo cómo llegaron hasta nosotros. Hoy, en \"No es el fin del mundo\", ¡estamos de celebración! 💟 Si te gusta este podcast, síguelo para no perderte nuestros episodios semanales. Y si puedes, ¡recomiéndanos a tus amigos, conocidos y familia! ⭐️ Pon 5 estrellitas donde escuches el p",
-      "published_at": "2026-06-22T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/32fEMMmGYOINGhrPFkVUfB",
-      "episode_url": "https://open.spotify.com/episode/32fEMMmGYOINGhrPFkVUfB",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab34306e17b63585fe3429018",
-      "duration_ms": 5876480,
-      "explicit": false
-    },
-    {
       "id": "un-libro-una-hora-25Izd1MB3fDx38YwOsbNFe",
       "podcast_id": "un-libro-una-hora",
       "title": "'Valentino', una pequeña obra maestra de Natalia Ginzburg",
@@ -10379,6 +10379,18 @@
       "episode_url": "https://open.spotify.com/episode/5aBab8WqLVyDhfcDSzW4HY",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab19279af3cba0a6583486550",
       "duration_ms": 3234432,
+      "explicit": false
+    },
+    {
+      "id": "todo-concostrina-6SzS9APMk52tadI6EwDca2",
+      "podcast_id": "todo-concostrina",
+      "title": "Cualquier tiempo pasado fue anterior | Acoso, agonía y muerte de Miguel Hernández",
+      "description": "Nuevo ‘Cualquier tiempo pasado fue anterior’ dedicado al acoso, agonía y muerte de Miguel Hernández. Y de cómo acusaron al poeta de “Adhesión a la rebelión” unos militares rebeldes que dieron un golpe de estado contra el gobierno legítimo y salido de las urnas. Y ya saben el final, a Miguel Hernández “lo murieron” esos rebeldes fascistas por haber defendido la legalidad vigente. Es lo que hay.Gracias al periodista y escritor Mario Amorós hemos sabido que el franquismo reconoció que condenó a muerte al poeta por hemos de \"escasa trascendencia\". El nuevo dato está recogido en su último libro: \"Un poeta en la Historia. Vida de Miguel Hernández\". Con Nieves Concostrina y el resto del equipo de CTPFA: Emma Vallespinós, Ana Valtierra, Jesús Pozo, Pepe Rubio y en la técnica María Jesús Rodríguez. Y con nuestra invitada de hoy, la catedrática Carmen Alemany.",
+      "published_at": "2026-05-31T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6SzS9APMk52tadI6EwDca2",
+      "episode_url": "https://open.spotify.com/episode/6SzS9APMk52tadI6EwDca2",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a4c99b86b2f00e92151e5c402",
+      "duration_ms": 3227768,
       "explicit": false
     },
     {
@@ -11651,18 +11663,6 @@
       "episode_url": "https://open.spotify.com/episode/1WZUG5ORsAT8XOInA4v43E",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a9119735237af48f7fc882728",
       "duration_ms": 1206648,
-      "explicit": false
-    },
-    {
-      "id": "el-abrazo-del-oso-1bmOUb6opC5oB6FtsAhpH4",
-      "podcast_id": "el-abrazo-del-oso",
-      "title": "Historia de la Medicina en Asia",
-      "description": "Premium anual en oferta exclusiva para oyentes de El Abrazo del Oso: https://www.ivoox.vip/premium?affiliate-code=54aa1e717bf882368a5fa4f18bf67c3f En El Abrazo del Oso ya hemos hecho algunos interesantes y profundos recorridos por la historia de la medicina en Occidente. En estos audios hemos podido conocer los métodos utilizados por nuestros antepasados para enfrentarse al demonio de la enfermedad y cómo algunas de esas historias, llenas de curiosidades y misterios desvelados, conformaron los cimientos de la medicina actual. Pero teníamos una deuda con nuestra audiencia y con otros puntos cardinales que también encierran el tesoro de la curiosidad por la historia. En este podcast viajamos a Asia para hacer el mismo recorrido por los albores de la medicina y descubrir sus secretos y algunos de sus mitos, como los relacionados con la Medicina Tradicional China (MTC) y la acupuntura. Visitaremos China, la India, Corea y Japón para encontrarnos con la fascinación por el conocimiento que l",
-      "published_at": "2026-04-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/1bmOUb6opC5oB6FtsAhpH4",
-      "episode_url": "https://open.spotify.com/episode/1bmOUb6opC5oB6FtsAhpH4",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a87ec484be61139d8b68efa4c",
-      "duration_ms": 7136544,
       "explicit": false
     },
     {
