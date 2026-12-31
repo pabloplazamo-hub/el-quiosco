@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-31T06:17:55.726273+00:00",
+  "updated_at": "2026-12-31T19:49:39.716122+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-7LwXwXUlMktCHhPb4hB4Ke",
+      "podcast_id": "el-ojo-critico",
+      "title": "El universo creador de Rosalía",
+      "description": "¿Cómo se construye el universo creativo de Rosalía? En Ojo Crítico descubrimos la trayectoria personal y artística de la cantante catalana de la mano de Daniel Gómez Sánchez, autor de Rosalía, universo creador (Aguilar), un ensayo fruto de ocho años de investigación que recorre su infancia, sus primeros pasos en la música y su evolución artística hasta la era LUX, su último disco. Además, Carlos García Fernández nos adelanta los sonidos, artistas y álbumes que marcarán la música en 2027, con las novedades musicales que no debemos perder de vista: Frank Ocean, Ralphie Choo, Los Planetas, Vetusta Morla o Beyonce. También en este Ojo Crítico, Laia Oliver nos transporta a uno de los primeros festivales de artes escénicas de este 2027: el Festival Actual de Logroño y algunas de sus propuestas. Y este jueves, Helena Cerveto regresa para acercarnos a las imágenes inéditas de Alberto García Alix que publica en su nuevo foto libro Bajo el mismo cielo, editado por Cabeza de Chorlito.",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/7LwXwXUlMktCHhPb4hB4Ke",
+      "episode_url": "https://open.spotify.com/episode/7LwXwXUlMktCHhPb4hB4Ke",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aab35f5ef4bfe6feb2fd2ebd9",
+      "duration_ms": 3015080,
+      "explicit": false
+    },
+    {
+      "id": "kinotico-4f8kjQa2gsUZ5ck3fkyhfq",
+      "podcast_id": "kinotico",
+      "title": "Kinótico 537. Lo que viene en 2027 y el estreno de ‘Perfectos conocidos’",
+      "description": "Nuevo episodio del programa semanal de Kinótico, el último de 2026, en el que entramos de lleno en el nuevo año para analizar todo lo que viene en 2027 para el cine, la televisión y el audiovisual en general. En un programa conducido por Andrés Moraleda, con Matías G. Rebolledo, Luisa N. Jabato, Marina Such, Mirian San Martín y Dani Mantilla, hablamos del nuevo panorama político y empresarial que se nos viene, además de analizar los estrenos del año que entra a nivel nacional, internacional y en clave festivales. También recibimos la visita del director y el protagonista de una de las primeras películas que llegan a los cines en 2027. Javier Fesser y Ernesto Alterio nos presentan la comedia ‘Perfectos conocidos’ Contenidos del programa 00:00.- La portada 05:08.- Lo que viene en 2027 en política e industria 23:15.- Lo que se estrena. Entrevista con Javier Fesser y Ernesto Alterio, director y protagonista de ‘Perfectos conocidos’ 46:25.- Lo que se estrena en 2027 de cine español 58:50.- ",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4f8kjQa2gsUZ5ck3fkyhfq",
+      "episode_url": "https://open.spotify.com/episode/4f8kjQa2gsUZ5ck3fkyhfq",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8affc313034be633e853656fea",
+      "duration_ms": 5658560,
+      "explicit": false
+    },
     {
       "id": "un-tema-al-dia-5WCsNIhvXTxnaP68MuEzw0",
       "podcast_id": "un-tema-al-dia",
@@ -28,7 +52,7 @@
     {
       "id": "el-ojo-critico-7hJVUToScajvf1Cnd9Iw7n",
       "podcast_id": "el-ojo-critico",
-      "title": "El Ojo Crítico- Los Estanques dicen 'NO'",
+      "title": "Los Estanques dicen 'NO'",
       "description": "Los Estanques visitan El Ojo Crítico de RNE para presentar 'NO', su nuevo disco. Íñigo Bregel llega al programa acompañado de Amaia Bregel, su hermana y nueva incorporación a la banda cántabra. Conversamos con ellos sobre este nuevo trabajo, su universo creativo y las historias, sonidos e inquietudes que dan forma a su música: psicodelia, rock, punk y pop. Además, Susana Santaolalla repasa los libros más destacados de este 2026 - entre ellos 'Cosa Mala' de Alana S. Portero y 'Reliquia' de Pol Guasch, Premio El Ojo Crítico de Narrativa. Y hoy la última historia del año de Pedro Torrijos, sobre territorio, husos horarios, y el lugar que no tiene 30 de diciembre en su calendario.",
       "published_at": "2026-12-30T00:00:00+00:00",
       "spotify_url": "https://open.spotify.com/episode/7hJVUToScajvf1Cnd9Iw7n",
@@ -83,6 +107,18 @@
       "episode_url": "https://open.spotify.com/episode/5VVyMWp0QwUMEmThsCE3DS",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8aeb3a63ffc6e2a0a4814c9fa4",
       "duration_ms": 3826750,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-6PoG9J3GidQvdX4OrWECPB",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula 30/12/2026",
+      "description": "Programa completo de La brújula, con José Miguel Azpiroz.",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/6PoG9J3GidQvdX4OrWECPB",
+      "episode_url": "https://open.spotify.com/episode/6PoG9J3GidQvdX4OrWECPB",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a00e7da95e7e9188623c953b8",
+      "duration_ms": 5396046,
       "explicit": false
     },
     {
@@ -167,6 +203,18 @@
       "episode_url": "https://open.spotify.com/episode/6ED6OR6bkt9qDtKqxQjiak",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae4059cfb1ba82b88f55047cb",
       "duration_ms": 3998600,
+      "explicit": false
+    },
+    {
+      "id": "la-brujula-2fwvu415x2XbXpg7u7cPei",
+      "podcast_id": "la-brujula",
+      "title": "La Brújula 29/12/2026",
+      "description": "Programa completo de La brújula, con José Miguel Azpiroz.",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/2fwvu415x2XbXpg7u7cPei",
+      "episode_url": "https://open.spotify.com/episode/2fwvu415x2XbXpg7u7cPei",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a00e7da95e7e9188623c953b8",
+      "duration_ms": 5389310,
       "explicit": false
     },
     {
@@ -2219,30 +2267,6 @@
       "episode_url": "https://open.spotify.com/episode/0CmHmF6hKSLlksEGebzmN6",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8abf02f600750de9e0aec973ef",
       "duration_ms": 4736627,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-17HXZNR9qIsZwFDO5s1cqT",
-      "podcast_id": "la-brujula",
-      "title": "La Brújula de la Economía: Oleada de cibertaques a nivel global",
-      "description": "Bea Triguero, Ingrid Gutiérrez, John Müller e Ignacio R. Burgos analizan la actualidad política del día.",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/17HXZNR9qIsZwFDO5s1cqT",
-      "episode_url": "https://open.spotify.com/episode/17HXZNR9qIsZwFDO5s1cqT",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ab270f91a46e85ce117312f75",
-      "duration_ms": 3028480,
-      "explicit": false
-    },
-    {
-      "id": "la-brujula-0wXaij42k1TeQsPrQ1OPr3",
-      "podcast_id": "la-brujula",
-      "title": "Las excentricidades de los magnates tecnológicos: Del caballo de Darío Amodei al búnker de Sam Altman",
-      "description": "La revista Time ha elegido persona del año a Dario Amodei, fundador de Anthropic, y de su extenso perfil a Olga Viza le ha llamado la atención un detalle personal: el empresario consulta las decisiones importantes con su caballo, Calypso. A partir de ahí, la periodista repasa en su firma de los miércoles otras excentricidades de la nueva aristocracia tecnológica. Entre ellas, los preparativos de Sam Altman ante un posible colapso de la civilización, la obsesión de Bryan Johnson por no envejecer, los más de cien hijos biológicos de Pavel Durov, el fundador de Telegram, o las vacas de Mark Zuckerberg. Y deja una pregunta en el aire: ¿en manos de quién estamos?",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0wXaij42k1TeQsPrQ1OPr3",
-      "episode_url": "https://open.spotify.com/episode/0wXaij42k1TeQsPrQ1OPr3",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aca5ba51fc76baaf5e77aef06",
-      "duration_ms": 418533,
       "explicit": false
     },
     {
@@ -5558,18 +5582,6 @@
       "explicit": false
     },
     {
-      "id": "el-ojo-critico-08AzowyEIOVUHsKRoBzaYV",
-      "podcast_id": "el-ojo-critico",
-      "title": "Kiko Veneno presenta “Precisamente” rumbero y alegre",
-      "description": "Kiko Veneno presenta “Precisamente”, su nuevo álbum, en El Ojo Crítico. Conversamos con el músico sevillano sobre su trayectoria, su manera de componer y las nuevas canciones de un disco en el que vuelve a colaborar con el productor Bronquio. Nos acompaña Carlos García Fernández para descubrir las particularidades de este trabajo, que incluye colaboraciones con Estopa y el periodista musical Ángel Carmona, además de una portada realizada por el artista Miquel Barceló, cuya voz también aparece en el álbum. Hablamos de la evolución de la industria musical, de los cambios en la radio, de la creación de canciones y de proyectos colectivos como G5, junto a Tomasito, Muchachito y miembros de Los Delinqüentes.En la actualidad musical, U2 anuncia “Carnaval de Luz”, su nuevo disco de estudio, que llegará el 13 de noviembre. La banda irlandesa ha presentado en exclusiva en RTVE este trabajo, que incluye el sencillo “Silencio” y una canción inédita dedicada a Rosalía. Además, conocemos los detall",
-      "published_at": "2026-11-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/08AzowyEIOVUHsKRoBzaYV",
-      "episode_url": "https://open.spotify.com/episode/08AzowyEIOVUHsKRoBzaYV",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa21b9b1884a210bfbc564ec1",
-      "duration_ms": 2715403,
-      "explicit": false
-    },
-    {
       "id": "la-cultureta-0jw6HtIeMSR8VMqcC2iG1O",
       "podcast_id": "la-cultureta",
       "title": "La Cultureta 13x10: Los Bach son muy amables (y panaderos)",
@@ -8675,18 +8687,6 @@
       "episode_url": "https://open.spotify.com/episode/2NljVd7mzo1PvVspeRPZJO",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ab67355ecbe803d5b33053245",
       "duration_ms": 3489168,
-      "explicit": false
-    },
-    {
-      "id": "kinotico-6Fnl5TP7Eoe1s8qng8aQUr",
-      "podcast_id": "kinotico",
-      "title": "Kinótico Especial Venecia 2026 [4]. Largo aplauso para Moretti y buena acogida para el documental sobre Oasis",
-      "description": "Cuarto episodio de la serie especial de Kinótico desde la Mostra de Venecia 2026. David Martos, Janina Pérez Arias, Iñaki Mayora, Dani Mantilla y María Guerra se reúnen en torno a los micrófonos del estudio de Fred Film Radio en el Lido, donde grabaremos todos los programas diarios con los que Kinótico te contará el desarrollo del festival. En esta cuarta entrega hacemos una lista de las películas que están pasando por el Festival de Telluride (incluida 'La bola negra'). Sobre Venecia, analizamos el éxito de 'Sucederá esta noche', de Nanni Moretti, y del documental 'Oasis: Don't Look Back in Anger', de Dylan Southern y Will Lovelace. También abordamos el paso por el Lido, más tibio, de 'Primetime', de Lance Oppenheim.",
-      "published_at": "2026-09-06T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/6Fnl5TP7Eoe1s8qng8aQUr",
-      "episode_url": "https://open.spotify.com/episode/6Fnl5TP7Eoe1s8qng8aQUr",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8afb40bb5552411679704d73bc",
-      "duration_ms": 2227281,
       "explicit": false
     },
     {
