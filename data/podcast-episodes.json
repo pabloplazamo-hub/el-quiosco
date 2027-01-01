@@ -1,6 +1,18 @@
 {
-  "updated_at": "2027-01-01T06:51:39.668435+00:00",
+  "updated_at": "2027-01-01T19:50:47.264030+00:00",
   "episodes": [
+    {
+      "id": "el-ojo-critico-0X60MsC2XDsK27tA6PdS11",
+      "podcast_id": "el-ojo-critico",
+      "title": "Año nuevo gourmet con Isabel Coixet",
+      "description": "Damos la bienvenida a 2027 con un programa especial de El Ojo Crítico dedicado a la gastronomía y la cultura. Lo hacemos con una auténtica gourmet: Isabel Coixet, recién nominada a tres premios Goya por su película Tres adioses. Con ella descubrimos su particular relación con la cocina, los sabores y el placer de la buena mesa, a propósito de su ensayo 'Silencio, se come. Crónicas Gourmet', editado por Siruela. También conversamos sobre su pasión por la literatura y su estrecho vínculo con el mundo editorial, que le ha valido en 2026 el Premio Antonio de Sancha, concedido por la Asociación de Editores de Madrid, en reconocimiento a su labor de acercar la literatura al cine y defender las librerías como espacios culturales.Además, nos acercamos a la música con una gourmet de las canciones: Nuria Martín, alma del proyecto musical Dear Leo. Una artista que apuesta por el fuego lento, por el chup-chup que se cocina en casa y también en el estudio. Convencida de que las canciones más autént",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/0X60MsC2XDsK27tA6PdS11",
+      "episode_url": "https://open.spotify.com/episode/0X60MsC2XDsK27tA6PdS11",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a21910fe8f074c48af550a8f0",
+      "duration_ms": 3069310,
+      "explicit": false
+    },
     {
       "id": "el-ojo-critico-7LwXwXUlMktCHhPb4hB4Ke",
       "podcast_id": "el-ojo-critico",
@@ -5483,18 +5495,6 @@
       "episode_url": "https://open.spotify.com/episode/1bdJ8xUveN2rvX3LOMO5fs",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a8f39f55e6d4a07ad2941d12d",
       "duration_ms": 1147663,
-      "explicit": false
-    },
-    {
-      "id": "el-ojo-critico-2ZXBnipG7DvhQdtJFdbYQg",
-      "podcast_id": "el-ojo-critico",
-      "title": "María Velasco, dramaturga: \"El teatro es un tremendo animal de compañía\"",
-      "description": "María Velasco, Premio Nacional de Literatura Dramática 2024, nos presenta “Mantener fuera del alcance de los niños”, su nueva obra, que acaba de llegar al Teatro de La Abadía. En la segunda parte del programa, Susana Santaolalla nos habla de Marta Fernández Cubas, reconocida con el Premio Cervantes 2026. Después, homenajeamos a Leonard Cohen por el décimo aniversario de su muerte con nuestro compañero de Radio Clásica Martín Llade. Terminamos en la Tela de Aracne con María Zaragoza, que nos descubre a la directora de cine Carole de Kalbermatten, conocida como Carole Roussopoulos.",
-      "published_at": "2026-11-07T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/2ZXBnipG7DvhQdtJFdbYQg",
-      "episode_url": "https://open.spotify.com/episode/2ZXBnipG7DvhQdtJFdbYQg",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a1338b486af3be4d78b4ea565",
-      "duration_ms": 3238871,
       "explicit": false
     },
     {
