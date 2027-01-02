@@ -1,6 +1,30 @@
 {
-  "updated_at": "2027-01-01T19:50:47.264030+00:00",
+  "updated_at": "2027-01-02T06:08:15.024892+00:00",
   "episodes": [
+    {
+      "id": "la-estacion-azul-3S8uyBXYQwDpmOLydAoyI8",
+      "podcast_id": "la-estacion-azul",
+      "title": "Necesita mejorar, con Martha Asunción Alonso",
+      "description": "Hablamos de feminismo, comunidad y conciencia de clase con Martha Asunción Alonso. La escritora -que debutó hace casi dos décadas- acaba de publicar, por iniciativa de Alberto García-Teresa, la antología Necesita mejorar (Ed. Lastura), que recoge casi dos décadas de producción poética. No se nos ocurre mejor manera de empezar el año que con sus versos, que saben a copa calentita y se sienten como la casa de la abuela. Porque no podemos saber a dónde nos va a llevar el futuro, pero tenemos claro que no conviene olvidar de dónde venimos. Luego os sugerimos libros para pedir a los Reyes Magos. Javier Lostalé se decanta por tres \"clásicos\": El cántico espiritual y la Poesía completa de san Juan de la Cruz, en su nueva edición de la RAE preparada por la especialista María Jesús Mancho Duque; los dos volúmenes de La poesía completa de Gerardo Diego, en edición de Pre-Textos; y la antología El náufrago metódico (Ed. Visor), de Luis Rosales, al que le apetece reivindicar. En su sección, Sergio",
+      "published_at": "2027-01-02T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/3S8uyBXYQwDpmOLydAoyI8",
+      "episode_url": "https://open.spotify.com/episode/3S8uyBXYQwDpmOLydAoyI8",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8aa46b2eb871e69aaeb18ecc81",
+      "duration_ms": 3403103,
+      "explicit": false
+    },
+    {
+      "id": "la-cultureta-4i72uywOEGLd4r2NnGU3Xa",
+      "podcast_id": "la-cultureta",
+      "title": "La cultureta 02/01/2027",
+      "description": "Escucha 'La Cultureta', de Onda Cero, el programa de cultura conducido por Rubén Amón en la madrugada del viernes al sábado.",
+      "published_at": "2027-01-02T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/4i72uywOEGLd4r2NnGU3Xa",
+      "episode_url": "https://open.spotify.com/episode/4i72uywOEGLd4r2NnGU3Xa",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
+      "duration_ms": 5089254,
+      "explicit": false
+    },
     {
       "id": "el-ojo-critico-0X60MsC2XDsK27tA6PdS11",
       "podcast_id": "el-ojo-critico",
@@ -8654,18 +8678,6 @@
       "explicit": false
     },
     {
-      "id": "la-cultureta-4mDlhTdApmvs6Fa2hrwkRm",
-      "podcast_id": "la-cultureta",
-      "title": "La Cultureta Gran Reserva: Un verano muy cultureta",
-      "description": "Arrancamos nueva temporada haciendo repaso al verano que han pasado los culturetas. Con Rubén Amón, Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez.",
-      "published_at": "2026-09-04T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/4mDlhTdApmvs6Fa2hrwkRm",
-      "episode_url": "https://open.spotify.com/episode/4mDlhTdApmvs6Fa2hrwkRm",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
-      "duration_ms": 5398726,
-      "explicit": false
-    },
-    {
       "id": "la-escobula-de-la-brujula-2jCWj97vUHIMhs5VsgZJyw",
       "podcast_id": "la-escobula-de-la-brujula",
       "title": "08. ESCOBUVERANO: Las ayas de las casas reales",
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
       "duration_ms": 5334548,
-      "explicit": false
-    },
-    {
-      "id": "amiga-date-cuenta-48TnBgZ5aeQvCasJGYEbum",
-      "podcast_id": "amiga-date-cuenta",
-      "title": "FASCISMO DEL CUERPO II: natalismo y eugenesia",
-      "description": "Los 14 hijos de El*n M*sk, el repugnante retorno de términos como “retrasado”, la obsesión de los broligarcas con el Coeficiente Intelectual y la fijación de Tik Tok con la armonización facial son todo síntomas de la misma pesadilla. No queremos ponernos catastrofistas pero el horror está aquí y se está dando un nuevo envoltorio a ideas que tienen muy mal pasado.Links artículos:Sobre el encuentro de natalistas y tecnopuritanos: US natalist conference to host race-science promoters and eugenicists (The Guardian)Perfil de Simone y Malcolm Collins, el matrimonio del ‘pronatalismo hipster’ (New York Magazine)‘Baby Talk’, Moira Donegan escribe en Bookforum sobre el pronatalismo entre la izquierda“Idiota”, “imbécil”, “débil mental”: el Gobierno de Milei resucita insultos para clasificar la discapacidad (El País)‘The cruel kids of the table’: los votantes de Trump porque quieren volver a decir “retrasado” (New York Magazine)‘The basis of eugenics’: Elon Musk and the menacing return of the R-w",
-      "published_at": "2025-03-18T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
-      "episode_url": "https://open.spotify.com/episode/48TnBgZ5aeQvCasJGYEbum",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8a7ac32dbb408c6648f63082be",
-      "duration_ms": 4091903,
       "explicit": false
     }
   ],
