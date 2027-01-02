@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:08:15.024892+00:00",
+  "updated_at": "2027-01-02T13:41:00.049466+00:00",
   "episodes": [
     {
       "id": "la-estacion-azul-3S8uyBXYQwDpmOLydAoyI8",
@@ -23,6 +23,18 @@
       "episode_url": "https://open.spotify.com/episode/4i72uywOEGLd4r2NnGU3Xa",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a338ae0c0e785c7bb32f36653",
       "duration_ms": 5089254,
+      "explicit": false
+    },
+    {
+      "id": "la-sala-rne-1VpG6Q1zfu6SjkW9gTX5g1",
+      "podcast_id": "la-sala-rne",
+      "title": "Carmen Ruiz y Malena Alterio de gira, 44º Festival de Teatro de Málaga, Ángel Ruiz y Miguel Cuerdo",
+      "description": "Patricia Estremera abre el primero de La sala de RNE por este año 2027 a doce dramaturgos, uno por cada mes del nuevo año que comienza: Alberto Conejero, Eva Redondo, Alvaro Tato, Laura Rubio Galletero, Alfonso Mendiguchía, Lucía Miranda, Julio Provencio, María Folguera, Paco Gámez, María San Miguel, Nando López y María Velasco. A ellos, a todos los demás, gracias por tanto.A partir de La vida extraordinaria, escrita y dirigida por Mariano Tenconi Blanco, hablamos con Carmen Ruiz y Malena Alterio, por primera vez juntas sobre las tablas, dos buenas amigas de La sala de RNE, como bien apunta la Inteligencia Artificial, otra excusa para charlar con dos actrices que hacen de lo ordinario algo extraordinario en el teatro y en todo lo que hacen.En dos actos, del 8 al 24 de enero y del 29 de marzo al 22 de mayo, se celebra el 44º Festival de Teatro de Málaga con programación en los dos recintos escénicos municipales: los teatros Cervantes y Echegaray. Juan Luis Artacho, programador y gestor ",
+      "published_at": "2027-01-02T00:00:00+00:00",
+      "spotify_url": "https://open.spotify.com/episode/1VpG6Q1zfu6SjkW9gTX5g1",
+      "episode_url": "https://open.spotify.com/episode/1VpG6Q1zfu6SjkW9gTX5g1",
+      "image_url": "https://i.scdn.co/image/ab6765630000ba8a10b2b2a8610d6fc066f6599c",
+      "duration_ms": 7473895,
       "explicit": false
     },
     {
@@ -14387,18 +14399,6 @@
       "episode_url": "https://open.spotify.com/episode/2fgOi4BL5jkEPB6gGoT1Vb",
       "image_url": "https://i.scdn.co/image/ab6765630000ba8a35808c5f7e8774c24724119a",
       "duration_ms": 4143725,
-      "explicit": false
-    },
-    {
-      "id": "deforme-semanal-0kCUci0MPgAeT2NUjsE9E6",
-      "podcast_id": "deforme-semanal",
-      "title": "08x14 - UNA HABITACIÓN PROPIA",
-      "description": "UNA HABITACIÓN PROPIA es el tema del Deforme de hoy. Tras el éxito de los pulpos, Lucía habla de bichejos varios y sus prácticas reproductivas: suricatas cooperativas del Opus (a las que nunca volverás a ver igual tras este podcast haga Disney lo que haga…), chimpancés, el hamster Mister Wilson de Isabel Calderon, el mono de Gibraltar ovulando, babuino amarillo, orcas menopáusicas lesbianas, arañas caníbales, escorpiones,.. Vamos, un circo.Y siguiendo con los apareamientos en el reino animal, Isabel nos trae su visión de LA ISLA DE LAS TENTACIONES. Sí, amigas. Está pasando. A lo mejor crees que sabes cómo funciona ese programa, peroooo te lo cuenta Isabel y bueno,… ehhh. No sabemos bien que escribir aquí. Esto ha sido casi una experiencia religiosa con anabolizantes, piscina y alcohol, mucho alcohol.Pero no te pierdas este programa. Yo personalmente es lo que me llevaría a una isla desierta. ___________________________________ Este contenido y todo lo demás es posible gracias a persona",
-      "published_at": "2025-03-23T00:00:00+00:00",
-      "spotify_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
-      "episode_url": "https://open.spotify.com/episode/0kCUci0MPgAeT2NUjsE9E6",
-      "image_url": "https://i.scdn.co/image/ab6765630000ba8ae5783358a0672b3c92e421a9",
-      "duration_ms": 5334548,
       "explicit": false
     }
   ],
